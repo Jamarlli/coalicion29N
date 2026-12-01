@@ -1,0 +1,721 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "o-endurecer-la-respuesta-a-los-delitos-violentos-cometidos",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Endurecer la respuesta a los delitos violentos cometidos por menores",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Alargar el internamiento en centros cerrados por delitos graves de menores",
+     "citas": [
+      {
+       "pagina": 16,
+       "extracto": "pp-0035",
+       "cita": "Reformaremos la Ley del Menor para que en delitos graves cometidos con violencia, armas o en el seno de bandas o grupos organizados se incremente el tiempo de internamiento en centros cerrados"
+      }
+     ]
+    },
+    {
+     "titulo": "Castigar la captación de menores para delinquir y aprobar un plan contra bandas juveniles",
+     "citas": [
+      {
+       "pagina": 16,
+       "extracto": "pp-0035",
+       "cita": "Castigaremos como delito propio la captación y utilización de menores para cometer delitos. Aprobaremos un plan contra las bandas juveniles y las armas blancas."
+      }
+     ]
+    },
+    {
+     "titulo": "Establecer consecuencias para los padres o tutores de menores violentos",
+     "citas": [
+      {
+       "pagina": 16,
+       "extracto": "pp-0034",
+       "cita": "estableceremos consecuencias para los padres o tutores que, con conocimiento de la participación reiterada del menor en actos violentos y pudiendo razonablemente impedirla, incumplan de forma grave sus deberes de guarda y vigilancia."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Reducir la edad de responsabilidad penal del menor",
+     "citas": [
+      {
+       "pagina": 45,
+       "extracto": "vox-0080",
+       "cita": "Reducción de la edad de responsabilidad penal del menor y plantear la eliminación de inimputabilidad para ciertos delitos violentos como los homicidios o las agresiones sexuales."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-endurecer-las-penas-de-los-delitos-mas-graves",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Endurecer las penas de los delitos más graves",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Ampliar la prisión permanente revisable"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-ampliar-la-prision-permanente-revisable",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Endurecer las penas de los delitos más graves",
+   "titulo": "Ampliar la prisión permanente revisable",
+   "grado": "parecida",
+   "matiz": "El PP la extiende al asesino que oculte el cadáver y a depredadores sexuales, pederastas y violadores reincidentes; Vox propone ampliarla sin concretar a qué delitos.",
+   "pp": [
+    {
+     "pagina": 17,
+     "extracto": "pp-0039",
+     "cita": "Se aplicará al asesino que oculte el cadáver o se niegue a revelar dónde está, y a los depredadores sexuales, pederastas y violadores reincidentes."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 45,
+     "extracto": "vox-0081",
+     "cita": "Ampliación de la prisión permanente revisable. Los que cometen los peores delitos deben tener las máximas condenas."
+    }
+   ]
+  },
+  {
+   "id": "o-dignificar-y-proteger-a-policias-guardias-civiles-y",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Dignificar y proteger a policías, guardias civiles y funcionarios de prisiones",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Reconocer a Policía Nacional y Guardia Civil como profesión de riesgo",
+    "Completar la equiparación salarial de Policía Nacional y Guardia Civil",
+    "Renovar los medios de Policía Nacional y Guardia Civil",
+    "Mejorar los medios y la protección de los funcionarios de prisiones"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Valorar la actuación policial según lo que el agente sabía y darle defensa jurídica",
+     "citas": [
+      {
+       "pagina": 17,
+       "extracto": "pp-0040",
+       "cita": "Estableceremos que la actuación de los agentes se valore conforme a las circunstancias, información y nivel de amenaza que el agente conocía en el momento de intervenir."
+      },
+      {
+       "pagina": 17,
+       "extracto": "pp-0040",
+       "cita": "La Administración prestará defensa jurídica efectiva y desde el primer momento a los agentes y se personará en todos los procedimientos por agresiones, amenazas y coacciones sufridas con ocasión del servicio."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Equiparación salarial y profesión de riesgo para los funcionarios de prisiones",
+     "citas": [
+      {
+       "pagina": 46,
+       "extracto": "vox-0085",
+       "cita": "equiparación salarial y sueldos dignos, medios materiales y formación frente a los módulos conflictivos y reconocimiento como profesión de riesgo."
+      }
+     ]
+    },
+    {
+     "titulo": "Nombrar directores de Guardia Civil y Policía con experiencia en seguridad",
+     "citas": [
+      {
+       "pagina": 45,
+       "extracto": "vox-0082",
+       "cita": "Asegurar que los directores generales de la Guardia Civil y del Cuerpo Nacional de Policía sean personas con amplia experiencia en el ámbito de la seguridad, y no políticos con carné del partido."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-reconocer-a-policia-nacional-y-guardia-civil-como",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Dignificar y proteger a policías, guardias civiles y funcionarios de prisiones",
+   "titulo": "Reconocer a Policía Nacional y Guardia Civil como profesión de riesgo",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 17,
+     "extracto": "pp-0041",
+     "cita": "Reconoceremos a Policía Nacional y Guardia Civil como profesiones de riesgo"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 46,
+     "extracto": "vox-0084",
+     "cita": "Reconocimiento de la profesión y servicio en la Guardia Civil y el Cuerpo Nacional de Policía como profesión de riesgo."
+    }
+   ]
+  },
+  {
+   "id": "m-completar-la-equiparacion-salarial-de-policia-nacional-y",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Dignificar y proteger a policías, guardias civiles y funcionarios de prisiones",
+   "titulo": "Completar la equiparación salarial de Policía Nacional y Guardia Civil",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 17,
+     "extracto": "pp-0041",
+     "cita": "culminaremos el acuerdo de equiparación salarial y actualizaremos las dietas."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 46,
+     "extracto": "vox-0084",
+     "cita": "Dignificación de las Fuerzas y Cuerpos de Seguridad del Estado. Aumento de la inversión, equiparación salarial y sueldos dignos"
+    }
+   ]
+  },
+  {
+   "id": "m-renovar-los-medios-de-policia-nacional-y-guardia",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Dignificar y proteger a policías, guardias civiles y funcionarios de prisiones",
+   "titulo": "Renovar los medios de Policía Nacional y Guardia Civil",
+   "grado": "parecida",
+   "matiz": "El PP planifica las convocatorias de plazas, renueva sus medios y refuerza la atención a su salud mental; Vox propone programas de modernización y actualización formativa y tecnológica.",
+   "pp": [
+    {
+     "pagina": 17,
+     "extracto": "pp-0041",
+     "cita": "Planificaremos las convocatorias de plazas, renovaremos sus medios y reforzaremos la atención a su salud mental."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 46,
+     "extracto": "vox-0084",
+     "cita": "dignificación de la profesión y programas de modernización y actualización formativa y tecnológica."
+    }
+   ]
+  },
+  {
+   "id": "m-mejorar-los-medios-y-la-proteccion-de-los",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Dignificar y proteger a policías, guardias civiles y funcionarios de prisiones",
+   "titulo": "Mejorar los medios y la protección de los funcionarios de prisiones",
+   "grado": "parecida",
+   "matiz": "El PP plantea protocolos frente a las agresiones, asistencia jurídica y psicológica y más medios; Vox, plantillas dimensionadas, medios materiales y formación frente a los módulos conflictivos.",
+   "pp": [
+    {
+     "pagina": 17,
+     "extracto": "pp-0041",
+     "cita": "Seguiremos avanzando en la mejora de las condiciones profesionales de los funcionarios de prisiones, con protocolos eficaces frente a las agresiones, asistencia jurídica y psicológica y mejora de los medios materiales y humanos."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 46,
+     "extracto": "vox-0085",
+     "cita": "Protección integral para los funcionarios de prisiones. Plantillas adecuadamente dimensionadas, equiparación salarial y sueldos dignos, medios materiales y formación frente a los módulos conflictivos"
+    }
+   ]
+  },
+  {
+   "id": "o-lograr-una-justicia-rapida-y-eficiente",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Lograr una justicia rápida y eficiente",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Aumentar los medios humanos y materiales de la justicia"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Publicar los tiempos de respuesta e incentivar los destinos de difícil cobertura",
+     "citas": [
+      {
+       "pagina": 17,
+       "extracto": "pp-0042",
+       "cita": "Publicaremos los tiempos de respuesta y, cada trimestre, las plazas cubiertas por sus titulares."
+      },
+      {
+       "pagina": 17,
+       "extracto": "pp-0042",
+       "cita": "Estableceremos incentivos para los destinos de difícil cobertura."
+      }
+     ]
+    },
+    {
+     "titulo": "Implantar el expediente electrónico en todas las jurisdicciones",
+     "citas": [
+      {
+       "pagina": 17,
+       "extracto": "pp-0042",
+       "cita": "Impulsaremos el proceso de digitalización y la implantación del expediente electrónico en todo el territorio y en todas las jurisdicciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Corregir las disfunciones de los tribunales de instancia y la oficina judicial",
+     "citas": [
+      {
+       "pagina": 18,
+       "extracto": "pp-0043",
+       "cita": "Eliminaremos las disfunciones y problemas generados en la implantación de los tribunales de instancia y la oficina judicial."
+      }
+     ]
+    },
+    {
+     "titulo": "Especializar órganos judiciales en ciberdelincuencia, delitos fiscales y medioambientales",
+     "citas": [
+      {
+       "pagina": 18,
+       "extracto": "pp-0043",
+       "cita": "Especializaremos órganos en ciberdelincuencia, con especial atención a las estafas digitales, y en delitos fiscales y medioambientales."
+      },
+      {
+       "pagina": 18,
+       "extracto": "pp-0043",
+       "cita": "Se regularán con urgencia los procesos de especialización de jueces y magistrados prioritariamente en materia de violencia sobre la mujer, familia, infancia y capacidad."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Acometer una reforma integral del sistema judicial",
+     "citas": [
+      {
+       "pagina": 55,
+       "extracto": "vox-0102",
+       "cita": "Reforma integral del sistema judicial que deje atrás los desvaríos ideológicos de este Gobierno y permita que los españoles puedan contar con una Administración de Justicia rápida y eficiente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-aumentar-los-medios-humanos-y-materiales-de-la",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Lograr una justicia rápida y eficiente",
+   "titulo": "Aumentar los medios humanos y materiales de la justicia",
+   "grado": "parecida",
+   "matiz": "El PP crea plazas de jueces, fiscales, letrados y funcionarios y refuerza los órganos colapsados; Vox aumenta la inversión en sedes judiciales y en profesionales de la justicia.",
+   "pp": [
+    {
+     "pagina": 17,
+     "extracto": "pp-0042",
+     "cita": "CREAREMOS LAS PLAZAS DE JUECES, FISCALES, LETRADOS Y FUNCIONARIOS DE LA ADMINISTRACIÓN DE JUSTICIA NECESARIAS PARA QUE RESPONDA A TIEMPO."
+    },
+    {
+     "pagina": 17,
+     "extracto": "pp-0042",
+     "cita": "contaremos con personal de refuerzo y medios materiales de forma prioritaria en los órganos colapsados."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 55,
+     "extracto": "vox-0102",
+     "cita": "Aumento de las inversiones en sedes judiciales y profesionales de la justicia."
+    }
+   ]
+  },
+  {
+   "id": "o-despolitizar-la-justicia-y-proteger-la-independencia-de",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Despolitizar la justicia y proteger la independencia de los jueces",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 55,
+      "extracto": "vox-0100",
+      "cita": "Independencia y despolitización de la Justicia."
+     },
+     {
+      "pagina": 55,
+      "extracto": "vox-0100",
+      "cita": "Acabar con la colonización partidista de cualquier institución judicial."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Hacer que los jueces elijan a los doce vocales judiciales del CGPJ"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Extender la incompatibilidad por cargos políticos a todos los vocales y evitar el bloqueo del CGPJ",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "pp-0083",
+       "cita": "Extenderemos a todos los vocales la incompatibilidad por haber ocupado cargos políticos en los cinco años anteriores a su elección."
+      },
+      {
+       "pagina": 27,
+       "extracto": "pp-0083",
+       "cita": "Adaptaremos el sistema de renovación para impedir que el bloqueo parlamentario paralice el Consejo."
+      }
+     ]
+    },
+    {
+     "titulo": "Cubrir las plazas del Tribunal Supremo por concurso reglado de méritos",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "pp-0083",
+       "cita": "Las plazas del Tribunal Supremo se cubrirán por concurso reglado de méritos, con decisiones motivadas y públicas"
+      }
+     ]
+    },
+    {
+     "titulo": "Impedir que jueces y fiscales con cargos políticos vuelvan a ejercer en cinco años",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "pp-0083",
+       "cita": "Los jueces y fiscales que hayan ocupado cargos políticos no podrán volver a juzgar ni a ejercer la acusación hasta cinco años después de su cese."
+      }
+     ]
+    },
+    {
+     "titulo": "Reforzar el amparo y la protección penal de los jueces frente a presiones y amenazas",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "pp-0084",
+       "cita": "Reforzaremos en la Ley Orgánica del Poder Judicial su amparo frente a las presiones políticas y mejoraremos los medios materiales y tecnológicos de juzgados y tribunales."
+      },
+      {
+       "pagina": 27,
+       "extracto": "pp-0084",
+       "cita": "Fortaleceremos la protección penal frente a amenazas, coacciones e injurias graves y estableceremos sanciones administrativas para intimidaciones que no constituyan delito."
+      }
+     ]
+    },
+    {
+     "titulo": "Impedir que las Cámaras citen a los jueces por sus actuaciones judiciales",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "pp-0084",
+       "cita": "Los Reglamentos de las Cámaras impedirán citarlos para responder por sus actuaciones judiciales."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-hacer-que-los-jueces-elijan-a-los-doce",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Despolitizar la justicia y proteger la independencia de los jueces",
+   "titulo": "Hacer que los jueces elijan a los doce vocales judiciales del CGPJ",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 27,
+     "extracto": "pp-0083",
+     "cita": "Los jueces y magistrados de todas las categorías elegirán a los doce vocales judiciales del Consejo General del Poder Judicial."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 55,
+     "extracto": "vox-0100",
+     "cita": "Modificar la Ley Orgánica del Poder Judicial para que los doce vocales de procedencia judicial del Consejo General del Poder Judicial sean elegidos mediante voto personal, directo y secreto por y entre los propios jueces y magistrados"
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-independencia-del-fiscal-general-y-de",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Garantizar la independencia del fiscal general y de la Fiscalía",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 55,
+      "extracto": "vox-0100",
+      "cita": "Garantizar la idoneidad, imparcialidad, competencia profesional e independencia del Fiscal General del Estado."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Dar al fiscal general un mandato único de cinco años",
+     "citas": [
+      {
+       "pagina": 26,
+       "extracto": "pp-0081",
+       "cita": "El fiscal general tendrá un mandato único de cinco años y, como recomienda la Comisión Europea, no cesará con el Gobierno que lo propuso."
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar un nuevo Estatuto del Ministerio Fiscal",
+     "citas": [
+      {
+       "pagina": 26,
+       "extracto": "pp-0081",
+       "cita": "Aprobaremos un nuevo Estatuto del Ministerio Fiscal."
+      }
+     ]
+    },
+    {
+     "titulo": "Hacer vinculante el informe del CGPJ sobre el fiscal general y cesarlo si es procesado",
+     "citas": [
+      {
+       "pagina": 26,
+       "extracto": "pp-0081",
+       "cita": "El informe del Consejo General del Poder Judicial sobre su idoneidad será preceptivo y vinculante para su nombramiento. Su procesamiento conllevará el cese inmediato y automático."
+      }
+     ]
+    },
+    {
+     "titulo": "Reforzar el Consejo Fiscal en las órdenes controvertidas y los nombramientos",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "pp-0082",
+       "cita": "Reforzaremos el Consejo Fiscal para revisar las órdenes controvertidas y proteger la autonomía profesional."
+      },
+      {
+       "pagina": 27,
+       "extracto": "pp-0082",
+       "cita": "Los nombramientos y ascensos responderán a criterios objetivos y necesitarán el respaldo del Consejo Fiscal."
+      }
+     ]
+    },
+    {
+     "titulo": "Dar autonomía presupuestaria a la Fiscalía y hacer públicas sus comunicaciones con el Gobierno",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "pp-0082",
+       "cita": "La Fiscalía gestionará su presupuesto y su organización interna con autonomía. Sus comunicaciones con el Gobierno serán escritas y públicas, salvo las materias legalmente reservadas."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-liberar-el-tribunal-constitucional-de-la-influencia-politica",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Liberar el Tribunal Constitucional de la influencia política",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 55,
+      "extracto": "vox-0101",
+      "cita": "Liberar el Tribunal Constitucional de las manos de los políticos. El control de la constitucionalidad de las leyes no puede depender de un órgano político."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Exigir cinco años sin cargos políticos a los candidatos al Constitucional",
+     "citas": [
+      {
+       "pagina": 26,
+       "extracto": "pp-0078",
+       "cita": "Ningún candidato podrá haber ocupado cargos políticos durante los cinco años anteriores y estableceremos un régimen estricto de incompatibilidades."
+      }
+     ]
+    },
+    {
+     "titulo": "Apartar a los magistrados que participaron en la norma y ampliar la recusación",
+     "citas": [
+      {
+       "pagina": 26,
+       "extracto": "pp-0078",
+       "cita": "Ningún magistrado participará en la decisión sobre la constitucionalidad de una norma en cuya elaboración o impulso haya participado desde el Gobierno o la Administración."
+      },
+      {
+       "pagina": 26,
+       "extracto": "pp-0079",
+       "cita": "Ampliaremos en la ley las causas de abstención y recusación de los magistrados."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-impedir-que-el-constitucional-actue-por-encima-del",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Impedir que el Constitucional actúe por encima del Supremo",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 55,
+      "extracto": "vox-0101",
+      "cita": "Velar por el respeto del papel funcional del Tribunal Supremo y evitar que el Tribunal Constitucional actúe como un tribunal extraordinario por encima del mismo."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Limitar el recurso de amparo para que no revise la legalidad ordinaria",
+     "citas": [
+      {
+       "pagina": 26,
+       "extracto": "pp-0080",
+       "cita": "El recurso de amparo protegerá los derechos fundamentales, pero no servirá para volver a revisar la interpretación de la legalidad ordinaria que corresponde al Tribunal Supremo."
+      },
+      {
+       "pagina": 26,
+       "extracto": "pp-0080",
+       "cita": "Reformaremos la legislación procesal y la Ley Orgánica del Tribunal Constitucional para delimitar con claridad qué recursos de amparo admite y qué efectos tienen sus decisiones."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-garantizar-memoria-dignidad-y-justicia-a-las-victimas",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Garantizar memoria, dignidad y justicia a las víctimas del terrorismo",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Esclarecer los crímenes de ETA sin resolver",
+    "Impedir los homenajes a terroristas",
+    "Restringir los beneficios penitenciarios de los condenados por terrorismo"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": [
+    {
+     "titulo": "Declarar imprescriptibles todos los delitos de terrorismo",
+     "citas": [
+      {
+       "pagina": 57,
+       "extracto": "vox-0109",
+       "cita": "impulsar la consideración de todos y cada uno de los delitos cometidos por la organización terrorista ETA como crímenes de lesa humanidad, para que no prescriban nunca. Garantizar la efectiva imprescriptibilidad de todos los delitos de terrorismo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-esclarecer-los-crimenes-de-eta-sin-resolver",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Garantizar memoria, dignidad y justicia a las víctimas del terrorismo",
+   "titulo": "Esclarecer los crímenes de ETA sin resolver",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 37,
+     "extracto": "pp-0146",
+     "cita": "La memoria de las víctimas de ETA incluirá la verdad sobre los crímenes sin resolver que el Estado se compromete a esclarecer y a publicar cada año."
+    },
+    {
+     "pagina": 37,
+     "extracto": "pp-0147",
+     "cita": "Daremos a la Audiencia Nacional, a la Policía Nacional y a la Guardia Civil los medios para revisar todos los casos, uno por uno."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 57,
+     "extracto": "vox-0109",
+     "cita": "Promover la investigación de todos los crímenes de ETA aún no resueltos"
+    }
+   ]
+  },
+  {
+   "id": "m-impedir-los-homenajes-a-terroristas",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Garantizar memoria, dignidad y justicia a las víctimas del terrorismo",
+   "titulo": "Impedir los homenajes a terroristas",
+   "grado": "parecida",
+   "matiz": "El PP hace efectiva la prohibición y responsabiliza a la autoridad que los permita o financie; Vox aprueba una ley que impida también el enaltecimiento del terrorismo y la humillación de las víctimas.",
+   "pp": [
+    {
+     "pagina": 37,
+     "extracto": "pp-0147",
+     "cita": "Haremos efectiva la prohibición de los homenajes a terroristas y haremos responsable a la autoridad que los permita o financie."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 57,
+     "extracto": "vox-0109",
+     "cita": "Aprobación de una ley que impida de forma efectiva el enaltecimiento del terrorismo, homenajes a terroristas, actos de humillación de las víctimas o ataques a instituciones y símbolos de España."
+    }
+   ]
+  },
+  {
+   "id": "m-restringir-los-beneficios-penitenciarios-de-los-condenados-por",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Garantizar memoria, dignidad y justicia a las víctimas del terrorismo",
+   "titulo": "Restringir los beneficios penitenciarios de los condenados por terrorismo",
+   "grado": "parecida",
+   "matiz": "El PP niega el tercer grado y la libertad condicional sin arrepentimiento y colaboración efectiva con la Justicia; Vox propone el fin de los privilegios penitenciarios de estos condenados.",
+   "pp": [
+    {
+     "pagina": 37,
+     "extracto": "pp-0147",
+     "cita": "no habrá tercer grado ni libertad condicional para los condenados por terrorismo sin arrepentimiento veraz y sin una colaboración efectiva y verificable con la Justicia para esclarecer los asesinatos aún sin resolver."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 57,
+     "extracto": "vox-0109",
+     "cita": "Fin de los privilegios penitenciarios de los condenados por terrorismo."
+    }
+   ]
+  }
+ ]
+}

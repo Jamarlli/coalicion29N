@@ -1,0 +1,1309 @@
+{
+ "evaluaciones": [
+  {
+   "id": "o-endurecer-la-respuesta-a-los-delitos-violentos-cometidos",
+   "via": "Ley orgánica que reforme la Ley Orgánica 5/2000, de responsabilidad penal de los menores, y el Código Penal",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas del PP (más internamiento cerrado, castigar la captación de menores, consecuencias para los padres) caben en una ley orgánica. Las de Vox, bajar la edad penal y tratar como adultos a menores por ciertos delitos, chocan con la Convención sobre los Derechos del Niño.",
+   "estado": "La Ley del Menor se aplica de 14 a 18 años. Ya permite hasta 8 años de internamiento cerrado a mayores de 16 por asesinato, violación o terrorismo. Vox registró en 2025 una proposición para bajar la edad penal a 12 años.",
+   "obstaculos": [
+    {
+     "tipo": "tratados",
+     "nivel": "alto",
+     "texto": "Afecta solo a las medidas de Vox. La Convención sobre los Derechos del Niño obliga a que la privación de libertad de un menor de 18 años sea el último recurso y separada de los adultos. Su Comité, que la interpreta, pide una edad penal de al menos 14 años, sin excepciones por delitos graves, y aplicar la justicia de menores a todo menor de 18.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "La Directiva (UE) 2016/800 da garantías especiales a todo menor de 18 años investigado o acusado. La privación de libertad debe ser el último recurso y durar lo menos posible. Alargar el internamiento es posible, pero cada medida debe poder justificarse caso a caso.",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Castigar a los padres exige que respondan por su propia falta, no por el hecho del hijo (principio de culpabilidad, art. 25 CE). Hoy ya responden civilmente de los daños y el Código Penal castiga el incumplimiento de los deberes de la patria potestad. Un delito nuevo tendría que exigir conocimiento y una omisión grave.",
+     "fuentes": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Las comunidades autónomas ejecutan las medidas que imponen los jueces de menores y gestionan los centros. Alargar el internamiento exige más plazas en esos centros y coordinarse con ellas.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-641",
+     "tipo": "norma",
+     "dice": "Se aplica de 14 a 18 años (art. 1). Internamiento cerrado de 1 a 8 años para mayores de 16 por asesinato, violación o terrorismo (art. 10.2). Padres responsables civiles (art. 61.3). Ejecutan las comunidades (art. 45)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Proposición de Ley Orgánica 122/000175, del Grupo Vox (BOCG Congreso, serie B, núm. 201-1, 1 de abril de 2025)",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-201-1.PDF",
+     "tipo": "oficial",
+     "dice": "Propone reformar la Ley del Menor para rebajar la edad de responsabilidad penal a los 12 años."
+    },
+    {
+     "id": "S3",
+     "titulo": "Instrumento de ratificación de la Convención sobre los Derechos del Niño, de 20 de noviembre de 1989",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1990-31312",
+     "tipo": "norma",
+     "dice": "Art. 37: sin prisión perpetua sin excarcelación para menores de 18; privación de libertad solo como último recurso y separada de los adultos. Art. 40.3: edad mínima de responsabilidad penal."
+    },
+    {
+     "id": "S4",
+     "titulo": "Comité de los Derechos del Niño, Observación general núm. 24 (2019), relativa a los derechos del niño en el sistema de justicia juvenil (CRC/C/GC/24)",
+     "url": "https://digitallibrary.un.org/record/3899429/files/CRC_C_GC_24-ES.pdf",
+     "tipo": "oficial",
+     "dice": "Párr. 22: elevar la edad penal «a 14 años como mínimo» y no reducirla; párr. 25: sin excepciones por delitos graves; párr. 30: justicia juvenil para todos los menores de 18."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva (UE) 2016/800, relativa a las garantías procesales de los menores sospechosos o acusados en los procesos penales",
+     "url": "https://www.boe.es/doue/2016/132/L00001-00020.pdf",
+     "tipo": "norma",
+     "dice": "Menor es toda persona de menos de 18 años (art. 3). La privación de libertad debe ser una medida de último recurso y lo más breve posible (art. 10)."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Art. 19: los menores de 18 no responden con arreglo al Código Penal. Art. 226: castiga incumplir los deberes legales de asistencia de la patria potestad."
+    }
+   ]
+  },
+  {
+   "id": "o-endurecer-las-penas-de-los-delitos-mas-graves",
+   "via": "Ley orgánica de reforma del Código Penal",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La medida común es ampliar la prisión permanente revisable. Basta una ley orgánica, que PP y Vox pueden aprobar solos. El TC la avaló en 2021 por la extraordinaria gravedad de los delitos castigados y porque su revisión da una esperanza real de salir.",
+   "estado": "La prisión permanente revisable existe desde 2015. El 17-3-2026 el Congreso rechazó tomar en consideración una proposición del PP para ampliarla.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El TC reconoce al legislador un margen amplio para fijar penas y solo anula una desproporción «patente». Avaló la prisión permanente revisable atendiendo a la «extraordinaria gravedad» de los delitos a los que se aplica. Cada supuesto nuevo tendrá que justificarse igual.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Las penas más duras solo se aplican a los delitos cometidos después de que entre en vigor la reforma (art. 9.3 y 25.1 CE).",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Art. 140: prisión permanente revisable para asesinatos agravados (víctima menor de 16 o vulnerable, tras delito sexual, organización criminal, más de dos muertes)."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 169/2021, de 6 de octubre (prisión permanente revisable)",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/26820",
+     "tipo": "jurisprudencia",
+     "dice": "Avala la pena: el legislador tiene un margen amplio, la desproporción debe ser patente, y exige una expectativa de libertad «realista, no meramente teórica»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Pleno del Congreso de los Diputados, 17 de marzo de 2026: relación de asuntos tramitados",
+     "url": "https://www.congreso.es/docu/tramit/LegXV/tramit_pleno20260317_165.pdf",
+     "tipo": "oficial",
+     "dice": "La proposición del Grupo Popular para ampliar los supuestos de prisión permanente revisable (expediente 122/000226) figura como «Rechazada»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 9.3: irretroactividad de las disposiciones sancionadoras desfavorables. Art. 25.1: nadie puede ser condenado por lo que no era delito cuando ocurrió."
+    }
+   ]
+  },
+  {
+   "id": "m-ampliar-la-prision-permanente-revisable",
+   "via": "Ley orgánica que añada supuestos al artículo 140 y a los delitos sexuales del Código Penal",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Basta una ley orgánica, al alcance de PP y Vox. El TC avaló la prisión permanente revisable en 2021 para delitos de extraordinaria gravedad. Cada supuesto nuevo, como ocultar el cadáver o reincidir en violaciones, debe ser proporcionado. Vox no concreta a qué delitos la extendería.",
+   "estado": "Existe desde 2015 para asesinatos agravados y otros delitos muy graves. El 17-3-2026 el Congreso rechazó tomar en consideración la proposición del PP para aplicarla a quien oculte el cadáver y al asesino reincidente.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El TC dejó al legislador un margen amplio y solo anula una pena si la desproporción es evidente. Pero la avaló para los supuestos de 2015, de «extraordinaria gravedad». Ocultar el cadáver es una conducta posterior al asesinato, y la reincidencia sexual sin muerte es un supuesto distinto: ambos tendrían que justificar esa gravedad.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "bajo",
+     "texto": "Según el Tribunal Europeo de Derechos Humanos, una pena perpetua solo es compatible con la prohibición de tratos inhumanos si hay una revisión real. La española la tiene (25 años y tercer grado), y debe mantenerse en los supuestos nuevos.",
+     "fuentes": [
+      "S2",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Los supuestos nuevos solo se aplicarán a delitos cometidos después de que la reforma entre en vigor (art. 9.3 y 25.1 CE).",
+     "fuentes": [
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Art. 140: supuestos actuales. Art. 92: la pena se suspende tras 25 años, con tercer grado y pronóstico favorable. Art. 36.1: tercer grado tras 15 a 20 años."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 169/2021, de 6 de octubre (prisión permanente revisable)",
+     "url": "https://hj.tribunalconstitucional.es/HJ/docs/BOE/BOE-A-2021-18372.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Declara constitucional la pena; aplica el criterio Vinter del TEDH; exige expectativa de libertad «realista, no meramente teórica»; la desproporción debe ser patente."
+    },
+    {
+     "id": "S3",
+     "titulo": "Proposición de Ley Orgánica 122/000226, para la ampliación de los supuestos de prisión permanente revisable (BOCG Congreso, serie B, núm. 271-1, 24-10-2025)",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-271-1.PDF",
+     "tipo": "oficial",
+     "dice": "Añade al art. 140.1 CP: que el reo hubiera hecho desaparecer el cadáver o no diera razón de su paradero, y la condena anterior por asesinato."
+    },
+    {
+     "id": "S4",
+     "titulo": "Pleno del Congreso de los Diputados, 17 de marzo de 2026: relación de asuntos tramitados",
+     "url": "https://www.congreso.es/docu/tramit/LegXV/tramit_pleno20260317_165.pdf",
+     "tipo": "oficial",
+     "dice": "La proposición 122/000226 del Grupo Popular figura como «Rechazada» en la toma en consideración."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 9.3: irretroactividad de las disposiciones sancionadoras desfavorables. Art. 25.1: principio de legalidad penal."
+    }
+   ]
+  },
+  {
+   "id": "o-dignificar-y-proteger-a-policias-guardias-civiles-y",
+   "via": "Leyes y reales decretos sobre jubilación, retribuciones y protección de los agentes, con financiación en los Presupuestos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Casi todo cabe en leyes, reglamentos y presupuestos al alcance de PP y Vox. La condición principal es el dinero: jubilación anticipada, equiparación y medios. Precisar cómo se valora la actuación policial exige reformar el Código Penal, pero la última palabra en cada caso será de los jueces.",
+   "estado": "La LO 4/2026 reconoce a los funcionarios de prisiones como agentes de la autoridad. El Gobierno vetó en septiembre de 2026 la ley de jubilación anticipada de policías y guardias civiles por su coste.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "La jubilación anticipada, la equiparación salarial y los medios requieren gasto. En 2026 rigen Presupuestos prorrogados: el gasto nuevo exigirá Presupuestos nuevos o créditos aprobados por ley.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "El Código Penal ya exime a quien actúa en cumplimiento de un deber. Una ley orgánica puede precisar que se valore lo que el agente sabía al intervenir, pero juzgar cada caso sigue siendo función exclusiva de los tribunales (art. 117.3 CE).",
+     "fuentes": [
+      "S4",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Los abogados del Estado ya pueden defender a los empleados públicos en procesos por actos del cargo. Hacerlo desde el primer momento y personarse siempre es una decisión reglamentaria y de medios.",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Los directores generales de Policía y Guardia Civil los nombra el Consejo de Ministros por real decreto. Elegir a personas con experiencia en seguridad es una decisión del Gobierno, sin reforma legal.",
+     "fuentes": [
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Veto del Gobierno a la ley de profesión de riesgo (Artículo 14, 27-10-2026)",
+     "url": "https://www.articulo14.es/politica/encierro-indefinido-interior-policias-nacionales-guardias-civiles-jubilacion-digna-20261027.html",
+     "tipo": "prensa",
+     "dice": "El Gobierno vetó la ley por el art. 134.6 CE el 10-9-2026; la negociación quedó congelada hasta un nuevo Gobierno; afecta a más de 150.000 agentes."
+    },
+    {
+     "id": "S2",
+     "titulo": "El Gobierno aprueba los criterios de aplicación de la prórroga de los Presupuestos Generales del Estado (Ministerio de Hacienda, 23-12-2025)",
+     "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2025/20251223-NP-CM-PRORROGA-PGE.aspx",
+     "tipo": "oficial",
+     "dice": "Fija los criterios para aplicar en 2026 los Presupuestos prorrogados."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 117.3: juzgar corresponde exclusivamente a los juzgados y tribunales. Art. 134.4: prórroga automática de los Presupuestos. Art. 134.6: el Gobierno puede vetar iniciativas que aumenten el gasto."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Art. 20.7: está exento de responsabilidad «el que obre en cumplimiento de un deber o en el ejercicio legítimo de un derecho, oficio o cargo»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 52/1997, de 27 de noviembre, de Asistencia Jurídica al Estado e Instituciones Públicas",
+     "url": "https://www.boe.es/eli/es/l/1997/11/27/52/con",
+     "tipo": "norma",
+     "dice": "Art. 2: los abogados del Estado podrán asumir la defensa de autoridades y empleados del Estado en procesos por actos u omisiones relacionados con el cargo."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+     "tipo": "norma",
+     "dice": "Art. 66.2: los directores generales son nombrados y separados por real decreto del Consejo de Ministros, a propuesta del ministro."
+    },
+    {
+     "id": "S7",
+     "titulo": "Ley Orgánica 4/2026, de 13 de octubre (funcionarios de instituciones penitenciarias)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21317",
+     "tipo": "norma",
+     "dice": "Reconoce a los funcionarios de prisiones como agentes de la autoridad y obliga a la Administración a indemnizar los daños sufridos en servicio."
+    }
+   ]
+  },
+  {
+   "id": "m-reconocer-a-policia-nacional-y-guardia-civil-como",
+   "via": "Ley sobre jubilación anticipada en Clases Pasivas y real decreto de coeficientes reductores en la Seguridad Social, con financiación presupuestaria",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "En la práctica, ser profesión de riesgo significa poder jubilarse antes con coeficientes reductores. Para quien cotiza a la Seguridad Social basta un real decreto; para Clases Pasivas, una ley. PP y Vox tienen la mayoría. La condición es el coste, que afecta a más de 150.000 agentes.",
+   "estado": "El Gobierno vetó la proposición de ley por su coste el 10-9-2026 y la negociación quedó congelada hasta el nuevo Gobierno. Con la disolución de las Cortes decaen las iniciativas pendientes.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Adelantar la jubilación de más de 150.000 agentes tiene un coste que las fuentes consultadas no cuantifican. Con Presupuestos prorrogados no hay crédito nuevo; el veto del art. 134.6 CE desaparece con un Gobierno favorable, pero el gasto debe financiarse.",
+     "fuentes": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El RD 402/2025 regula cómo se fijan los coeficientes en la Seguridad Social: procedimiento con informes, cotización adicional y revisión cada diez años, sin jubilación antes de los 52. Los agentes de Clases Pasivas necesitan además una ley específica.",
+     "fuentes": [
+      "S3",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Veto del Gobierno a la ley de profesión de riesgo (Artículo 14, 27-10-2026)",
+     "url": "https://www.articulo14.es/politica/encierro-indefinido-interior-policias-nacionales-guardias-civiles-jubilacion-digna-20261027.html",
+     "tipo": "prensa",
+     "dice": "Veto por el art. 134.6 CE el 10-9-2026; negociación congelada hasta un nuevo Gobierno; más de 150.000 agentes; sin coeficientes reductores pese al reconocimiento formal."
+    },
+    {
+     "id": "S2",
+     "titulo": "Profesión de riesgo: reunión tras el veto del Gobierno (Artículo 14, 21-9-2026)",
+     "url": "https://www.articulo14.es/politica/profesion-de-riesgo-policia-y-guardia-civil-afrontan-una-reunion-decisiva-tras-el-veto-del-gobierno-a-la-ley-y-con-la-prorroga-78-en-camino-20260921.html",
+     "tipo": "prensa",
+     "dice": "El Gobierno «no presta su conformidad para su tramitación»; las pensiones de Clases Pasivas requieren una ley; la proposición acumulaba 77 prórrogas de enmiendas."
+    },
+    {
+     "id": "S3",
+     "titulo": "Real Decreto 402/2025, de 27 de mayo, procedimiento para establecer coeficientes reductores de la edad de jubilación",
+     "url": "https://www.boe.es/eli/es/rd/2025/05/27/402/con/20260303",
+     "tipo": "norma",
+     "dice": "Regula el procedimiento para fijar coeficientes reductores; no permite jubilarse antes de los 52 años (art. 7.3), prevé cotización adicional (art. 8) y revisión cada diez años."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 134.6: las proposiciones que aumenten el gasto requieren la conformidad del Gobierno para tramitarse."
+    },
+    {
+     "id": "S5",
+     "titulo": "Reglamento del Congreso de los Diputados, de 10 de febrero de 1982",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196",
+     "tipo": "norma",
+     "dice": "Art. 207: disuelto el Congreso, caducan todos los asuntos pendientes de examen, salvo los que deba conocer la Diputación Permanente."
+    }
+   ]
+  },
+  {
+   "id": "m-completar-la-equiparacion-salarial-de-policia-nacional-y",
+   "via": "Nuevo acuerdo retributivo con sindicatos y asociaciones, financiado en la Ley de Presupuestos Generales del Estado",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Subir las retribuciones depende del Gobierno y de la Ley de Presupuestos, que PP y Vox pueden aprobar. No choca con ninguna norma. La condición es el dinero: no hay una cifra oficial de lo que falta, e Interior y los sindicatos discrepan sobre si el acuerdo de 2018 se cumplió.",
+   "estado": "El acuerdo de 2018 aportó 807 millones entre 2018 y 2020, e Interior lo da por cumplido. Sindicatos y asociaciones reclaman una «equiparación salarial real» con las policías autonómicas y dicen que la brecha con los Mossos creció en 2026. No hay cifra oficial.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Cerrar la diferencia que reclaman sindicatos y asociaciones supone un gasto alto que no está cuantificado oficialmente; las cifras que circulan son de parte y no coinciden. En 2026 rigen Presupuestos prorrogados, así que hará falta una Ley de Presupuestos nueva o un crédito aprobado por ley.",
+     "fuentes": [
+      "S3",
+      "S6",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Ninguna norma define con quién se equipara ni cómo se mide. El acuerdo de 2018 tomaba como referencia las policías autonómicas y preveía medidas legislativas que, según los sindicatos, no se aprobaron. Habrá que pactar un nuevo punto de llegada.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Resolución de 19 de marzo de 2018, que publica el Acuerdo para la equiparación salarial de Policía Nacional y Guardia Civil",
+     "url": "https://www.boe.es/eli/es/res/2018/03/19/(1)",
+     "tipo": "norma",
+     "dice": "Compromete 807 millones entre 2018 y 2020; la cláusula octava prevé impulsar medidas legislativas."
+    },
+    {
+     "id": "S2",
+     "titulo": "El Gobierno aprueba el tercer tramo de la equiparación salarial (La Moncloa, 27-11-2020)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2020/271120-equiparacion.aspx",
+     "tipo": "oficial",
+     "dice": "Tercer tramo de 247 millones; con él se completan los 807 millones del acuerdo."
+    },
+    {
+     "id": "S3",
+     "titulo": "Marlaska considera cumplida la equiparación de policías (Vozpópuli, sin fecha de publicación visible)",
+     "url": "https://www.vozpopuli.com/espana/marlaska-considera-cumplida-equiparacion-policias-pese-haberles-aumentado-salario-solo-38.html",
+     "tipo": "prensa",
+     "dice": "Interior da el acuerdo por cumplido; los sindicatos dicen que faltan las cláusulas tercera y octava; atribuye a «varios estudios» sin identificar la brecha con los Mossos."
+    },
+    {
+     "id": "S4",
+     "titulo": "Jusapol, Jupol y Jucil salen a la calle en Madrid (esdiario, 17-4-2026)",
+     "url": "https://www.esdiario.com/nacional/260417/185307/jusapol-jupol-jucil-salen-calle-madrid-exigir-jubilacion-digna-equiparacion-salarial-real.html",
+     "tipo": "prensa",
+     "dice": "Las asociaciones se manifiestan para exigir jubilación digna y «equiparación salarial real»."
+    },
+    {
+     "id": "S5",
+     "titulo": "El Gobierno aprueba los criterios de aplicación de la prórroga de los Presupuestos Generales del Estado (Ministerio de Hacienda, 23-12-2025)",
+     "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2025/20251223-NP-CM-PRORROGA-PGE.aspx",
+     "tipo": "oficial",
+     "dice": "Fija los criterios para aplicar en 2026 los Presupuestos prorrogados."
+    },
+    {
+     "id": "S6",
+     "titulo": "Retribución, jubilación anticipada y 35 horas: la Guardia Civil pide su equiparación a los Mossos (Artículo 14, 13-5-2026)",
+     "url": "https://www.articulo14.es/politica/retribucion-jubilacion-anticipada-y-35-horas-la-guardia-civil-pide-su-equiparacion-a-los-mossos-20260513.html",
+     "tipo": "prensa",
+     "dice": "JUCIL y UGC reclaman equipararse a los Mossos, que en 2026 cobran hasta 4.000 euros por especial complejidad y 3.800 por disponibilidad; dicen que la equiparación de 2018 no se completó."
+    }
+   ]
+  },
+  {
+   "id": "m-renovar-los-medios-de-policia-nacional-y-guardia",
+   "via": "Decisiones del Gobierno: oferta de empleo público, contratos de material y tecnología y programas de salud mental, con crédito en los Presupuestos",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Planificar las convocatorias, renovar vehículos y equipos, formar a los agentes y reforzar la atención psicológica son decisiones del Gobierno. No necesitan cambiar leyes. Solo dependen de que haya crédito en los Presupuestos.",
+   "estado": "",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "La renovación de medios y las plazas nuevas requieren crédito presupuestario. Con los Presupuestos prorrogados de 2026, un aumento importante exigirá una Ley de Presupuestos nueva o créditos extraordinarios.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "El Gobierno aprueba los criterios de aplicación de la prórroga de los Presupuestos Generales del Estado (Ministerio de Hacienda, 23-12-2025)",
+     "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2025/20251223-NP-CM-PRORROGA-PGE.aspx",
+     "tipo": "oficial",
+     "dice": "Fija los criterios para aplicar en 2026 los Presupuestos prorrogados."
+    },
+    {
+     "id": "S2",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 134.4: si no se aprueban Presupuestos, se prorrogan automáticamente los del ejercicio anterior."
+    }
+   ]
+  },
+  {
+   "id": "m-mejorar-los-medios-y-la-proteccion-de-los",
+   "via": "Protocolos y decisiones de Instituciones Penitenciarias, oferta de empleo público y partidas presupuestarias; la jubilación anticipada, por real decreto o ley",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Buena parte de la protección legal ya está en vigor desde octubre de 2026. Lo que queda, protocolos, plantillas, medios y asistencia, depende del Gobierno y del presupuesto. Cataluña y el País Vasco gestionan sus propias cárceles: allí deciden ellos.",
+   "estado": "La LO 4/2026 los reconoce como agentes de la autoridad, da a sus informes valor de base suficiente en los expedientes disciplinarios y obliga a la Administración a indemnizar los daños sufridos en servicio.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Cataluña y el País Vasco ejecutan la legislación penitenciaria y dirigen sus centros y su personal. Las plantillas, los medios y los protocolos que apruebe el Estado no se aplican en sus prisiones; la ley orgánica estatal sí.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Más plantilla, medios y una posible jubilación anticipada (profesión de riesgo, que pide Vox) requieren crédito presupuestario y, en la jubilación, el procedimiento de coeficientes reductores.",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 4/2026, de 13 de octubre (funcionarios de instituciones penitenciarias)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21317",
+     "tipo": "norma",
+     "dice": "Agentes de la autoridad; sus informes son base suficiente en expedientes disciplinarios; indemnización de daños sufridos en servicio; misma protección penal para el personal laboral."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708",
+     "tipo": "norma",
+     "dice": "Art. 80, en la redacción de la LO 4/2026: los funcionarios de instituciones penitenciarias tienen la consideración de agentes de la autoridad."
+    },
+    {
+     "id": "S3",
+     "titulo": "Real Decreto 474/2021, de 29 de junio, de traspaso al País Vasco de la ejecución de la legislación penitenciaria",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-11239",
+     "tipo": "norma",
+     "dice": "Traspasa al País Vasco «las funciones de dirección, supervisión, organización, gestión económica y administrativa» de sus centros penitenciarios y el personal adscrito."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087",
+     "tipo": "norma",
+     "dice": "Art. 168: la Generalitat tiene la competencia ejecutiva penitenciaria, incluida la gestión, dirección y organización de los centros de Cataluña."
+    },
+    {
+     "id": "S5",
+     "titulo": "Real Decreto 402/2025, de 27 de mayo, procedimiento para establecer coeficientes reductores de la edad de jubilación",
+     "url": "https://www.boe.es/eli/es/rd/2025/05/27/402/con/20260303",
+     "tipo": "norma",
+     "dice": "Procedimiento para fijar coeficientes reductores; edad mínima de 52 años y cotización adicional."
+    },
+    {
+     "id": "S6",
+     "titulo": "El Gobierno aprueba los criterios de aplicación de la prórroga de los Presupuestos Generales del Estado (Ministerio de Hacienda, 23-12-2025)",
+     "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2025/20251223-NP-CM-PRORROGA-PGE.aspx",
+     "tipo": "oficial",
+     "dice": "Fija los criterios para aplicar en 2026 los Presupuestos prorrogados."
+    }
+   ]
+  },
+  {
+   "id": "o-lograr-una-justicia-rapida-y-eficiente",
+   "via": "Reforma de la Ley Orgánica del Poder Judicial, reales decretos de plazas y especialización, y Presupuestos",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Publicar tiempos de respuesta, incentivar destinos, digitalizar, especializar juzgados y corregir los tribunales de instancia cabe en leyes y decisiones al alcance de PP y Vox. Depende del dinero y de las comunidades con competencias en justicia, que ponen los medios en su territorio. La reforma integral de Vox no se concreta.",
+   "estado": "Los tribunales de instancia sustituyeron a los juzgados unipersonales entre julio y diciembre de 2025. Justicia hace un balance positivo; el CGPJ consideró insuficientes las 120 plazas de juez creadas para ponerlos en marcha.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Los medios materiales y el personal de los juzgados los pone el Ministerio o la comunidad con competencias en justicia. El expediente electrónico y la oficina judicial dependen también de los sistemas y del dinero de esas comunidades, así que hace falta coordinarse con ellas.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "El CGPJ pide más plazas de juez y grandes inversiones para acercarse a la media europea de jueces por habitante. Crearlas exige crédito presupuestario, y en 2026 rigen Presupuestos prorrogados.",
+     "fuentes": [
+      "S3",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666",
+     "tipo": "norma",
+     "dice": "Art. 37.1: corresponde al Ministerio de Justicia o a la comunidad autónoma con competencias proveer a juzgados y tribunales de los medios precisos."
+    },
+    {
+     "id": "S2",
+     "titulo": "Los primeros tribunales de instancia cumplen un año con más jueces, más juicios y menos litigios (La Moncloa, 1-7-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia-justicia-relaciones-cortes/Paginas/2026/010726-aniversario-tribunales-instancia.aspx",
+     "tipo": "oficial",
+     "dice": "Implantación entre julio y diciembre de 2025; 431 tribunales sustituyen a 3.900 juzgados; sus datos cubren solo el territorio del Ministerio, Asturias y La Rioja."
+    },
+    {
+     "id": "S3",
+     "titulo": "El CGPJ ve insuficientes las 120 plazas de juez autorizadas por Justicia (Legal Today, 30-10-2025)",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-cgpj-ve-insuficientes-las-120-plazas-de-juez-autorizadas-por-justicia-para-los-tribunales-de-instancia-2025-10-30/",
+     "tipo": "prensa",
+     "dice": "El CGPJ considera las 120 plazas «insuficientes»; pide igualar la media de jueces por habitante del Consejo de Europa e invertir en infraestructuras."
+    }
+   ]
+  },
+  {
+   "id": "m-aumentar-los-medios-humanos-y-materiales-de-la",
+   "via": "Reales decretos de creación de plazas de jueces y fiscales, oferta de empleo público y partidas en los Presupuestos del Estado y de las comunidades",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Crear plazas de jueces, fiscales, letrados y funcionarios y mejorar las sedes depende del Gobierno y de los Presupuestos. No hay obstáculo jurídico. Las condiciones son la financiación y las comunidades con competencias en justicia, que pagan funcionarios y edificios en su territorio.",
+   "estado": "En 2026 Justicia convocó 700 plazas de juez y fiscal y anunció un plan para crear 500 plazas de juez y 200 de fiscal. El CGPJ había juzgado insuficientes las 120 plazas creadas en 2025.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado crea las plazas de jueces y fiscales, pero los funcionarios, las sedes y los medios materiales los pone la comunidad que tenga competencias en justicia. El refuerzo de órganos colapsados en esas comunidades depende de ellas.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Justicia calcula que cada plaza nueva de juez con su personal cuesta menos de 100.000 euros, pero el CGPJ pide muchas más plazas e inversiones en infraestructuras. Con Presupuestos prorrogados, hará falta una ley de Presupuestos nueva.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666",
+     "tipo": "norma",
+     "dice": "Art. 37.1: corresponde al Ministerio de Justicia o a la comunidad autónoma con competencias proveer a juzgados y tribunales de los medios precisos."
+    },
+    {
+     "id": "S2",
+     "titulo": "Los primeros tribunales de instancia cumplen un año con más jueces, más juicios y menos litigios (La Moncloa, 1-7-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia-justicia-relaciones-cortes/Paginas/2026/010726-aniversario-tribunales-instancia.aspx",
+     "tipo": "oficial",
+     "dice": "Convocatoria récord de 700 plazas de juez y fiscal; plan para crear 500 plazas de juez y 200 de fiscal; cada plaza cuesta ahora menos de 100.000 euros."
+    },
+    {
+     "id": "S3",
+     "titulo": "El CGPJ ve insuficientes las 120 plazas de juez autorizadas por Justicia (Legal Today, 30-10-2025)",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-cgpj-ve-insuficientes-las-120-plazas-de-juez-autorizadas-por-justicia-para-los-tribunales-de-instancia-2025-10-30/",
+     "tipo": "prensa",
+     "dice": "El CGPJ considera las 120 plazas «insuficientes» y recuerda que la LO 1/2025 «obliga a realizar grandes inversiones en el futuro»."
+    }
+   ]
+  },
+  {
+   "id": "o-despolitizar-la-justicia-y-proteger-la-independencia-de",
+   "via": "Ley orgánica de reforma de la LOPJ y del Código Penal, y reforma de los Reglamentos del Congreso y del Senado",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Casi todo cabe en una ley orgánica y en los Reglamentos de las Cámaras, que exigen mayoría absoluta, y PP y Vox la tienen. El límite es la Constitución: los ocho vocales juristas del CGPJ deben elegirse por tres quintos, y ningún sistema antibloqueo puede saltarse esa mayoría.",
+   "estado": "La LO 3/2024 ya excluye como vocal jurista a quien tuvo cargo político en los cinco años anteriores y obliga a los jueces que vuelven de la política a abstenerse en asuntos de partidos o de sus cargos.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El art. 122.3 CE obliga a que Congreso y Senado elijan por tres quintos a los ocho vocales juristas. Un mecanismo antibloqueo solo puede actuar sobre los doce vocales judiciales o sobre el funcionamiento del Consejo en funciones, no sobre esa mayoría.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Impedir en los Reglamentos que las Cámaras citen a jueces por sus resoluciones es compatible con la independencia judicial, pero la Constitución obliga a comparecer ante las comisiones de investigación. La regla debe limitarse a la actividad jurisdiccional. La LOPJ ya dice que las autoridades se abstendrán de citarlos.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Prohibir durante cinco años juzgar o acusar a quien vuelve de un cargo político endurece la regla actual, que solo obliga a abstenerse en ciertos asuntos. Los jueces solo pueden ser apartados por causas previstas en la ley (art. 117.2 CE), así que debe hacerse por ley orgánica y con destinos alternativos.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 72.1: los Reglamentos de las Cámaras requieren mayoría absoluta. Art. 76.2: es obligatorio comparecer ante las Cámaras. Art. 117.2: inamovilidad judicial. Art. 122.3: ocho juristas elegidos por tres quintos."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666",
+     "tipo": "norma",
+     "dice": "Art. 567: las Cámaras eligen a los vocales por tres quintos; excluye del turno de juristas a quien tuvo cargo político en cinco años. Art. 356.g: abstención tras volver. Art. 399: no se cita a jueces."
+    },
+    {
+     "id": "S3",
+     "titulo": "Proposición de Ley Orgánica 122/000229, del Grupo Popular, de reforma de la LOPJ (BOCG Congreso, serie B, núm. 273-1, 31-10-2025)",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-273-1.PDF",
+     "tipo": "oficial",
+     "dice": "Propone que los jueces elijan a los doce vocales judiciales, sin intervención del Parlamento ni del Ejecutivo, y una cláusula para evitar el bloqueo."
+    }
+   ]
+  },
+  {
+   "id": "m-hacer-que-los-jueces-elijan-a-los-doce",
+   "via": "Ley orgánica de reforma de los artículos 566 y siguientes de la LOPJ para que jueces y magistrados elijan a los doce vocales judiciales",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Basta una ley orgánica, al alcance de PP y Vox. La Constitución deja el sistema a la ley, y el TC dijo en 1986 que la elección por los jueces cumple mejor su finalidad. La Comisión de Venecia lo ve como el estándar europeo. Se aplicaría al renovar el Consejo actual.",
+   "estado": "Hoy las Cortes eligen a los veinte vocales por tres quintos. El PP registró en 2025 una proposición con este sistema, que no se aprobó.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Los vocales tienen un mandato de cinco años fijado por la Constitución. La proposición del PP aplicaba el nuevo sistema desde la convocatoria abierta tres meses antes de que acabe el mandato del Consejo actual, así que el cambio tendría efecto en la siguiente renovación, no de inmediato.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "El TC avaló también la elección parlamentaria, así que ambos sistemas caben. La ley deberá garantizar que entre los doce vocales haya jueces de las distintas categorías, como exige hoy la LOPJ.",
+     "fuentes": [
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 122.3: el CGPJ tiene veinte miembros nombrados por cinco años; doce «entre Jueces y Magistrados de todas las categorías judiciales, en los términos que establezca la ley orgánica»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 108/1986, de 29 de julio",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/671",
+     "tipo": "jurisprudencia",
+     "dice": "FJ 13: la finalidad «se alcanza más fácilmente atribuyendo a los propios Jueces y Magistrados» la elección, «cosa que ofrece poca duda», aunque la elección parlamentaria no es inconstitucional."
+    },
+    {
+     "id": "S3",
+     "titulo": "Proposición de Ley Orgánica 122/000229, del Grupo Popular, de reforma de la LOPJ (BOCG Congreso, serie B, núm. 273-1, 31-10-2025)",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-273-1.PDF",
+     "tipo": "oficial",
+     "dice": "Cita a la Comisión de Venecia (13-10-2025): que elijan los jueces «cumple con el estándar europeo». Se aplicaría desde la convocatoria tres meses antes del fin del mandato actual."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666",
+     "tipo": "norma",
+     "dice": "Art. 567: las Cámaras eligen a los veinte vocales por tres quintos. Art. 578.3: proporción mínima de vocales judiciales por categoría."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-independencia-del-fiscal-general-y-de",
+   "via": "Ley de reforma del Estatuto Orgánico del Ministerio Fiscal (Ley 50/1981) o un Estatuto nuevo",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El mandato único de cinco años, el nuevo Estatuto, el Consejo Fiscal, la autonomía presupuestaria y las comunicaciones escritas caben en una ley al alcance de PP y Vox. Un informe vinculante del CGPJ choca con el art. 124.4 CE, que da la propuesta al Gobierno y solo exige oír al CGPJ.",
+   "estado": "El fiscal general tiene un mandato de cuatro años y cesa con el Gobierno que lo propuso. García Ortiz dimitió en noviembre de 2025 tras ser condenado por el Supremo. El Gobierno anunció en 2025 una reforma parecida que no cambió el Estatuto.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "alto",
+     "texto": "Afecta solo a una medida del PP. La Constitución dice que el fiscal general se nombra a propuesta del Gobierno, oído el CGPJ. El Supremo recordó que ese informe es preceptivo pero no vinculante y que el Gobierno tiene un amplio margen. Un veto del CGPJ podría verse como un cambio de quién decide. Cabría limitarlo a comprobar los requisitos legales.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "El cese automático por procesamiento debe estar en la ley y definir qué acto judicial lo activa. El Estatuto ya fija causas tasadas de cese, así que añadir una es posible.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 124.3: «La ley regulará el estatuto orgánico del Ministerio Fiscal». Art. 124.4: el fiscal general es nombrado por el Rey, a propuesta del Gobierno, oído el CGPJ."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-837",
+     "tipo": "norma",
+     "dice": "Art. 29: propuesta del Gobierno, oído el CGPJ. Art. 31: mandato de cuatro años, no renovable; cesa al cesar el Gobierno que lo propuso; causas tasadas de cese."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Tribunal Supremo desestima el recurso de la APIF contra el nombramiento del fiscal general del Estado (CGPJ, 28-1-2025)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-desestima-recurso-de-la-APIF-contra-el-nombramiento-del-fiscal-general-del-Estado",
+     "tipo": "jurisprudencia",
+     "dice": "El Supremo destaca el «amplio margen de discrecionalidad que confiere al Gobierno el artículo 124.4» y que el informe del CGPJ es «preceptivo, pero no vinculante»."
+    },
+    {
+     "id": "S4",
+     "titulo": "El Gobierno anuncia una reforma para fortalecer la autonomía de la Fiscalía (Legal Today, 13-5-2025)",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-gobierno-anuncia-una-reforma-absolutamente-necesaria-para-fortalecer-la-autonomia-de-la-fiscalia-2025-05-13/",
+     "tipo": "prensa",
+     "dice": "Mandato de cinco años; el Gobierno entrante no podrá cesarlo por pérdida de confianza; cese por incumplimiento con informe previo del CGPJ; comunicaciones por escrito."
+    },
+    {
+     "id": "S5",
+     "titulo": "El fiscal general dimite después de ser condenado por el Supremo (elDiario.es, 24-11-2025)",
+     "url": "https://www.eldiario.es/politica/fiscal-general-dimite-despues-condenado-supremo-he-servido-fielmente-institucion_1_12791200.amp.html",
+     "tipo": "prensa",
+     "dice": "Álvaro García Ortiz dimite tras ser condenado por el Tribunal Supremo a dos años de inhabilitación."
+    }
+   ]
+  },
+  {
+   "id": "o-liberar-el-tribunal-constitucional-de-la-influencia-politica",
+   "via": "Ley orgánica de reforma de la LOTC: requisitos e incompatibilidades de los candidatos y causas de abstención y recusación",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Exigir cinco años sin cargo político y ampliar la abstención y la recusación cabe en una reforma de la LOTC por mayoría absoluta. El TC admitió en 2008 que la ley concrete cómo se elige a sus miembros. Quitar a los políticos la elección, como plantea Vox, exigiría reformar la Constitución.",
+   "estado": "La LOTC exige quince años de ejercicio profesional y fija incompatibilidades durante el mandato, pero no un periodo previo sin cargo político. Para la recusación se aplica de forma supletoria la LOPJ.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "bloquea",
+     "texto": "Solo afecta al enfoque de Vox. La Constitución atribuye la propuesta de los doce magistrados al Congreso y al Senado (por tres quintos), al Gobierno y al CGPJ. Cambiarlo exige reformar el art. 159 CE, con tres quintos de cada Cámara, que PP y Vox no tienen.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El TC admite que la ley limite la elección de magistrados en lo material y en el procedimiento. Pero los requisitos de la Constitución son la base: uno nuevo, como cinco años sin cargo político, no puede vaciar la facultad de proponer de los órganos que la tienen.",
+     "fuentes": [
+      "S3",
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 159.1: doce miembros, cuatro a propuesta del Congreso y cuatro del Senado por tres quintos, dos del Gobierno y dos del CGPJ. Art. 159.2 y 4: requisitos e incompatibilidades."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709",
+     "tipo": "norma",
+     "dice": "Art. 18: requisitos de los magistrados. Art. 19: incompatibilidades durante el cargo. Art. 80: la LOPJ se aplica supletoriamente a la abstención y la recusación."
+    },
+    {
+     "id": "S3",
+     "titulo": "STC 49/2008, de 9 de abril",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/6281",
+     "tipo": "jurisprudencia",
+     "dice": "No hay impedimento para que la regulación constitucional «sea desarrollada y concretada»; la elección «puede verse limitada tanto material como procedimentalmente»."
+    }
+   ]
+  },
+  {
+   "id": "o-impedir-que-el-constitucional-actue-por-encima-del",
+   "via": "Ley orgánica de reforma de la LOTC y de las leyes procesales sobre la admisión y los efectos del recurso de amparo",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Precisar en la LOTC qué amparos se admiten y qué efectos tienen cabe en una ley orgánica. Pero la Constitución hace del TC el último garante de los derechos fundamentales, también frente al Supremo, y es el propio TC quien decide si una interpretación judicial vulnera un derecho.",
+   "estado": "La LOTC ya prohíbe al TC revisar los hechos y exige «especial trascendencia constitucional» para admitir un amparo. En la STC 93/2024 (caso ERE) el TC anuló condenas confirmadas por el Supremo por una interpretación imprevisible de la ley penal.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El Supremo es el órgano superior «salvo lo dispuesto en materia de garantías constitucionales», y el amparo protege los derechos frente a cualquier poder, incluidos los jueces. La ley puede ordenar el amparo, pero no excluir las lesiones de derechos causadas por una interpretación judicial. El TC controlaría además la propia reforma.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "El TC ya dice que no le corresponde fijar la interpretación última de la ley penal, que es tarea de los jueces. La frontera entre legalidad y derechos la sigue trazando él caso a caso, así que una ley tendrá un efecto limitado.",
+     "fuentes": [
+      "S3",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 53.2: amparo ante el TC. Art. 123.1: el Supremo es el órgano superior «salvo lo dispuesto en materia de garantías constitucionales». Art. 161.1.b: amparo «en los casos y formas que la ley establezca»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709",
+     "tipo": "norma",
+     "dice": "Art. 44.1.b: el TC «en ningún caso» conocerá de los hechos. Art. 50.1.b: solo se admite el amparo con «especial trascendencia constitucional»."
+    },
+    {
+     "id": "S3",
+     "titulo": "STC 93/2024, de 19 de junio (recurso de amparo, caso ERE)",
+     "url": "https://hj.tribunalconstitucional.es/HJ/docs/BOE/BOE-A-2024-15428.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Otorga el amparo por vulnerar la legalidad penal con una interpretación imprevisible; afirma que al TC no le corresponde «la determinación de la interpretación última» de un enunciado penal."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-memoria-dignidad-y-justicia-a-las-victimas",
+   "via": "Leyes orgánicas de reforma del Código Penal y de la Ley 29/2011 de víctimas del terrorismo, y más medios para investigar",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Esclarecer crímenes, impedir homenajes y endurecer los beneficios penitenciarios cabe en leyes. Desde 2010 ya no prescribe el terrorismo con víctimas mortales. La propuesta de Vox de aplicar la imprescriptibilidad o la lesa humanidad a crímenes ya prescritos choca con la prohibición de leyes penales retroactivas.",
+   "estado": "Desde 2010 no prescriben los delitos de terrorismo que causan la muerte. Un informe del Parlamento Europeo de 2022 cifra en 379 los asesinatos de ETA sin resolver. En octubre de 2026 el Supremo anuló el archivo por prescripción de un atentado de 1981.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "alto",
+     "texto": "Afecta solo a la medida de Vox. Declarar imprescriptibles, o de lesa humanidad, crímenes de ETA cuyo plazo ya venció supondría aplicar hacia atrás una norma penal desfavorable, que prohíben los arts. 9.3 y 25.1 CE. La Audiencia Nacional, con apoyo de la Fiscalía, se negó en 2024 a aplicar la reforma de 2010 a hechos anteriores.",
+     "fuentes": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "Del Río Prada separa los cambios en la forma de cumplir la pena, que el art. 7 del Convenio no prohíbe aplicar a quien ya cumple condena, de los que redefinen su alcance, que sí prohíbe. Castigar homenajes exige valorar si hay incitación a la violencia o humillación de las víctimas: en Erkizia el TEDH condenó a España por un discurso que no incitaba a la violencia.",
+     "fuentes": [
+      "S6",
+      "S8"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 9.3: irretroactividad de las disposiciones sancionadoras no favorables. Art. 25.1: nadie puede ser condenado por acciones que no constituían delito según la legislación vigente entonces."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Art. 131.3: no prescriben la lesa humanidad, el genocidio ni el terrorismo que cause la muerte. Art. 578: enaltecimiento y humillación de víctimas. Art. 90.8: libertad condicional en terrorismo."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 29/2011, de 22 de septiembre, de Reconocimiento y Protección Integral a las Víctimas del Terrorismo",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039",
+     "tipo": "norma",
+     "dice": "Art. 61: prohíbe exhibir símbolos que enaltezcan el terrorismo y obliga a las administraciones a prevenir y evitar homenajes y actos que humillen a las víctimas."
+    },
+    {
+     "id": "S4",
+     "titulo": "Proposición de Ley 124/000026, de modificación de la Ley 29/2011 (BOCG Congreso, serie B, núm. 230-1, 30-5-2025)",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-230-1.PDF",
+     "tipo": "oficial",
+     "dice": "Remitida por el Senado; cita el informe de la Comisión de Peticiones del Parlamento Europeo (21-4-2022) sobre 379 asesinatos de ETA sin resolver, el 44 % del total."
+    },
+    {
+     "id": "S5",
+     "titulo": "La Audiencia Nacional archiva la causa contra la jefa de ETA «Anboto» por el secuestro y asesinato de Miguel Ángel Blanco (CGPJ, 2-10-2024)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-Nacional-archiva-la-causa-contra-la-jefa-de-ETA--Anboto--por-el-secuestro-y-asesinato-de-Miguel-Angel-Blanco",
+     "tipo": "oficial",
+     "dice": "Declara prescritos los hechos de 1997 y rechaza aplicar hacia atrás la LO 5/2010, por los principios «de legalidad, de seguridad jurídica»; la Fiscalía apoyó el recurso de la defensa."
+    },
+    {
+     "id": "S6",
+     "titulo": "STEDH Del Río Prada c. España (Gran Sala, 21-10-2013, n.º 42750/09)",
+     "url": "https://www.uv.es/seminaridret/sesiones2014/STEDH.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "§ 89: las medidas posteriores a la condena que redefinen el alcance de la pena entran en la prohibición de retroactividad del art. 7.1; los cambios en su forma de ejecución, no."
+    },
+    {
+     "id": "S7",
+     "titulo": "El Tribunal Supremo revoca el archivo por prescripción de una causa por un atentado de ETA en 1981 (Legal Today, 16-10-2026)",
+     "url": "https://www.legaltoday.com/practica-juridica/derecho-penal/el-tribunal-supremo-revoca-el-archivo-por-prescripcion-de-una-causa-por-un-atentado-de-eta-en-1981-2026-10-16/",
+     "tipo": "prensa",
+     "dice": "El Supremo anula el archivo acordado por la Audiencia Nacional al considerar interrumpida la prescripción por la reapertura de la causa; hay dos votos particulares."
+    },
+    {
+     "id": "S8",
+     "titulo": "El TEDH condena a España por violar la libertad de expresión de un independentista vasco (Swissinfo/EFE, sobre Erkizia Almandoz c. España, 22-6-2021)",
+     "url": "https://www.swissinfo.ch/spa/el-tedh-condena-a-espa%C3%B1a-por-violar-la-libertad-de-expresi%C3%B3n-de-un-independentista-vasco/46725232",
+     "tipo": "prensa",
+     "dice": "Por cuatro votos a tres, el TEDH aprecia violación del art. 10: el discurso en un homenaje a un miembro de ETA no incitaba a la violencia."
+    }
+   ]
+  },
+  {
+   "id": "m-esclarecer-los-crimenes-de-eta-sin-resolver",
+   "via": "Decisión del Gobierno: equipos de Policía, Guardia Civil y Fiscalía para revisar los casos, medios para la Audiencia Nacional e informe público anual",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Dar medios para revisar los casos uno a uno y publicar un informe anual depende del Gobierno y no necesita ley. La condición es judicial: muchos crímenes pueden estar prescritos, y la investigación de cada caso la dirigen los jueces y la Fiscalía, no el Gobierno.",
+   "estado": "Un informe del Parlamento Europeo de 2022 cifra en 379 los asesinatos de ETA sin resolver. En octubre de 2026 el Supremo anuló el archivo por prescripción de un atentado de 1981, al considerar que la reapertura interrumpió el plazo.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "La Audiencia Nacional no aplica la imprescriptibilidad de 2010 a crímenes anteriores: se rigen por los plazos de entonces. Que un caso pueda acabar en condena depende de si el plazo se interrumpió, algo que los tribunales deciden caso a caso.",
+     "fuentes": [
+      "S1",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El Gobierno puede dar medios, pero no dirigir las causas: juzgar y ordenar la instrucción corresponde a los jueces. Muchos hechos tienen más de treinta años, lo que dificulta reunir pruebas e identificar a los autores.",
+     "fuentes": [
+      "S5",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Art. 131.3: desde la LO 5/2010, no prescriben los delitos de terrorismo que causen la muerte de una persona."
+    },
+    {
+     "id": "S2",
+     "titulo": "Proposición de Ley 124/000026, de modificación de la Ley 29/2011 (BOCG Congreso, serie B, núm. 230-1, 30-5-2025)",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-230-1.PDF",
+     "tipo": "oficial",
+     "dice": "Cita 379 asesinatos de ETA sin resolver según el Parlamento Europeo (2022) y propone revisar cada caso con Fiscalía y fuerzas de seguridad «sin entrar a valorar la posible prescripción»."
+    },
+    {
+     "id": "S3",
+     "titulo": "La Audiencia Nacional archiva la causa contra la jefa de ETA «Anboto» por el secuestro y asesinato de Miguel Ángel Blanco (CGPJ, 2-10-2024)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-Nacional-archiva-la-causa-contra-la-jefa-de-ETA--Anboto--por-el-secuestro-y-asesinato-de-Miguel-Angel-Blanco",
+     "tipo": "oficial",
+     "dice": "Declara prescritos los hechos de 1997 y rechaza aplicar hacia atrás la LO 5/2010, por los principios «de legalidad, de seguridad jurídica»; la Fiscalía apoyó el recurso de la defensa."
+    },
+    {
+     "id": "S4",
+     "titulo": "El Tribunal Supremo revoca el archivo por prescripción de una causa por un atentado de ETA en 1981 (Legal Today, 16-10-2026)",
+     "url": "https://www.legaltoday.com/practica-juridica/derecho-penal/el-tribunal-supremo-revoca-el-archivo-por-prescripcion-de-una-causa-por-un-atentado-de-eta-en-1981-2026-10-16/",
+     "tipo": "prensa",
+     "dice": "El Supremo considera interrumpida la prescripción por la reapertura de la causa y anula el archivo de la Audiencia Nacional, con dos votos particulares."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 117.3: juzgar y hacer ejecutar lo juzgado corresponde exclusivamente a los juzgados y tribunales."
+    }
+   ]
+  },
+  {
+   "id": "m-impedir-los-homenajes-a-terroristas",
+   "via": "Ley orgánica de reforma del Código Penal y de la Ley 29/2011 que sancione a la autoridad que permita o financie homenajes",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La prohibición ya existe en la Ley 29/2011, y el Código Penal castiga el enaltecimiento. Responsabilizar a la autoridad que permita o financie homenajes cabe por ley. El límite es la libertad de expresión: el TEDH ha condenado a España por castigar discursos que no incitaban a la violencia.",
+   "estado": "La Ley 29/2011 obliga a las administraciones a prevenir y evitar homenajes y actos que humillen a las víctimas, y el art. 578 del Código Penal castiga el enaltecimiento con uno a tres años de prisión.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "alto",
+     "texto": "Solo afecta a la ampliación de Vox a «ataques a instituciones y símbolos de España». El TEDH condenó a España por la prisión impuesta a quienes quemaron una foto de los Reyes (Stern Taulats) y por sancionar a un sindicalista que insultó a la bandera (Fragoso Dacosta): lo vio como crítica política. Castigar ataques a símbolos sin violencia tiene alto riesgo de condena.",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "El TEDH exige valorar si un homenaje incita a la violencia o humilla a las víctimas. En Erkizia contra España, por cuatro votos a tres, vio violación de la libertad de expresión en la condena por un discurso en un homenaje que no incitaba a la violencia.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Las reuniones no necesitan autorización y solo pueden prohibirse por riesgo para el orden público; la censura previa está prohibida. La autoridad a menudo no «permite» nada: la responsabilidad debe ligarse a financiar actos, ceder espacios públicos o no actuar ante una humillación clara.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Muchos actos los organizan o consienten ayuntamientos. El Estado no puede sancionarlos directamente: la ley actual encarga a los delegados del Gobierno vigilarlos y llevarlos a los tribunales.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 29/2011, de 22 de septiembre, de Reconocimiento y Protección Integral a las Víctimas del Terrorismo",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15039",
+     "tipo": "norma",
+     "dice": "Art. 61: prohíbe exhibir símbolos que enaltezcan el terrorismo; las administraciones «prevendrán y evitarán» homenajes; los delegados del Gobierno vigilan a las entidades locales para acudir a los tribunales."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Art. 578: castiga con prisión de uno a tres años el enaltecimiento del terrorismo y los actos que humillen a las víctimas o a sus familiares."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 20.2: no cabe censura previa. Art. 21: las reuniones no necesitan autorización y solo pueden prohibirse si hay razones fundadas de alteración del orden público."
+    },
+    {
+     "id": "S4",
+     "titulo": "El TEDH condena a España por violar la libertad de expresión de un independentista vasco (Swissinfo/EFE, sobre Erkizia Almandoz c. España, 22-6-2021)",
+     "url": "https://www.swissinfo.ch/spa/el-tedh-condena-a-espa%C3%B1a-por-violar-la-libertad-de-expresi%C3%B3n-de-un-independentista-vasco/46725232",
+     "tipo": "prensa",
+     "dice": "Por cuatro votos a tres, violación del art. 10 del Convenio: el discurso en un homenaje a un miembro de ETA no incitaba a la violencia."
+    },
+    {
+     "id": "S5",
+     "titulo": "STEDH Stern Taulats y Roura Capellera c. España (13-3-2018, n.º 51168/15), resumen del Consejo General de la Abogacía",
+     "url": "https://www.abogacia.es/conocenos/bruselas/sentencias/tedh/libertad-de-expresion-vs-delito-penal-con-pena-de-carcel/",
+     "tipo": "jurisprudencia",
+     "dice": "Violación unánime del art. 10: la pena de prisión fue desproporcionada y el acto «no fue más allá del uso de un cierto grado de provocación permisible» para un mensaje crítico."
+    },
+    {
+     "id": "S6",
+     "titulo": "STEDH Fragoso Dacosta c. España (8-6-2023, n.º 27926/21), reseña del CENDOJ",
+     "url": "https://www.poderjudicial.es/cgpj/es/Temas/Centro-de-Documentacion-Judicial--CENDOJ-/Jurisprudencia/Sentencias-de-actualidad/Otros-Organos/Tribunal-Europeo-de-Derechos-Humanos/Tribunal-Europeo-de-Derechos-Humanos--Articulo-10-Libertad-de-expresion-Pena-desproporcionada-impuesta-a-un-representante-sindical-por-injurias-a-la-bandera-nacional-en-una-base-militar-durante-una-protesta-como-consecuencia-del-impago-de-salarios---No-se-cuestiona-el-discurso-del-odio-o-la-incitacion-a-la-violencia---No-se-produjeron-disturbios-o-desordenes---Debate-sobre-un-asunto-de-interes-general---No-se-alcanzo-un-equilibrio-justo-entre-los-intereses-relevantes-en-juego--",
+     "tipo": "jurisprudencia",
+     "dice": "Art. 10: pena desproporcionada a un representante sindical por injurias a la bandera durante una protesta; no hubo discurso de odio, incitación a la violencia ni disturbios."
+    }
+   ]
+  },
+  {
+   "id": "m-restringir-los-beneficios-penitenciarios-de-los-condenados-por",
+   "via": "Ley orgánica de reforma del Código Penal (art. 90) y de la Ley Orgánica General Penitenciaria (art. 72)",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Ya está en vigor: el tercer grado y la libertad condicional de los terroristas exigen abandonar la violencia, colaborar y pedir perdón. Endurecerlo cabe por ley orgánica, pero aplicarlo a quienes ya cumplen condena tiene riesgos. El País Vasco clasifica a sus presos, con control de la Audiencia Nacional.",
+   "estado": "Desde 2003 la ley exige estos requisitos a los condenados por terrorismo. El País Vasco gestiona sus prisiones desde 2021; en 2026 jueces de la Audiencia Nacional revocaron cinco decisiones suyas sobre presos de ETA.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "Aplicar las reglas nuevas a quienes ya cumplen condena tiene riesgo. Del Río Prada admite cambiar la forma de ejecutar la pena, pero no redefinir su alcance a posteriori: si el endurecimiento alarga de hecho la pena, choca con el art. 7 del Convenio. La Constitución prohíbe además las disposiciones sancionadoras desfavorables retroactivas (art. 9.3).",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El País Vasco y Cataluña ejecutan la legislación penitenciaria y deciden la clasificación de sus presos. El Estado fija los requisitos por ley, pero su aplicación diaria depende de esas administraciones y del control de los jueces de vigilancia.",
+     "fuentes": [
+      "S5",
+      "S7",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Las penas deben orientarse a la reinserción (art. 25.2 CE). Endurecer los requisitos cabe, pero suprimir todo acceso al tercer grado y a la libertad condicional para un grupo de presos chocaría con ese mandato.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Art. 90.8: la libertad condicional en terrorismo exige signos inequívocos de abandono de la actividad terrorista, colaboración activa con las autoridades y petición expresa de perdón a las víctimas."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708",
+     "tipo": "norma",
+     "dice": "Art. 72.6, añadido por la LO 7/2003: el tercer grado de los condenados por terrorismo exige los mismos signos de abandono, colaboración y petición de perdón."
+    },
+    {
+     "id": "S3",
+     "titulo": "STEDH Del Río Prada c. España (Gran Sala, 21-10-2013, n.º 42750/09)",
+     "url": "https://www.uv.es/seminaridret/sesiones2014/STEDH.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "§ 89: las medidas posteriores a la condena que redefinen el alcance de la pena entran en la prohibición de retroactividad del art. 7.1; los cambios en su forma de ejecución, no."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 9.3: irretroactividad de las disposiciones sancionadoras desfavorables. Art. 25.2: las penas privativas de libertad se orientan a la reeducación y reinserción social."
+    },
+    {
+     "id": "S5",
+     "titulo": "Real Decreto 474/2021, de 29 de junio, de traspaso al País Vasco de la ejecución de la legislación penitenciaria",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-11239",
+     "tipo": "norma",
+     "dice": "Corresponde al País Vasco «la ejecución de la legislación del Estado en materia penitenciaria», con la dirección y gestión de sus centros."
+    },
+    {
+     "id": "S6",
+     "titulo": "La Audiencia Nacional frena los terceros grados de presos de ETA (Ara, 20-8-2026)",
+     "url": "https://es.ara.cat/politica/audiencia-nacional-frena-terceros-grados-presos-eta_1_5827812.amp.html",
+     "tipo": "prensa",
+     "dice": "El País Vasco gestiona las prisiones desde el 1-10-2021; jueces de vigilancia de la Audiencia Nacional revocaron en 2026 cinco decisiones vascas; la AVT cuenta 122 terceros grados desde 2021."
+    },
+    {
+     "id": "S7",
+     "titulo": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087",
+     "tipo": "norma",
+     "dice": "Art. 168: la Generalitat tiene la competencia ejecutiva penitenciaria y gestiona la totalidad de la actividad penitenciaria en Cataluña."
+    }
+   ]
+  }
+ ]
+}

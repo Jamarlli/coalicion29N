@@ -1,0 +1,719 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "m-eliminar-las-barreras-de-accesibilidad-para-las-personas",
+   "tipo": "medida",
+   "bloque": "Familias, cuidados y protección social",
+   "objetivo": "Garantizar la autonomía y las oportunidades de las personas con discapacidad",
+   "titulo": "Eliminar las barreras de accesibilidad para las personas con discapacidad",
+   "grado": "parecida",
+   "matiz": "El PP impulsa la accesibilidad universal junto a la asistencia personal y la vivienda con apoyos; Vox pone fin a las barreras arquitectónicas que dificultan su movilidad.",
+   "pp": [
+    {
+     "pagina": 35,
+     "extracto": "pp-0128",
+     "cita": "Aseguraremos una atención temprana de calidad y la continuidad de los apoyos a lo largo de toda la vida, impulsando la asistencia personal, la vivienda con apoyos, el empleo inclusivo y la accesibilidad universal."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 52,
+     "extracto": "vox-0095",
+     "cita": "poner fin a las barreras arquitectónicas que dificultan su movilidad"
+    }
+   ]
+  },
+  {
+   "id": "o-eliminar-los-obstaculos-a-la-carrera-profesional-de",
+   "tipo": "objetivo",
+   "bloque": "Igualdad y derechos civiles",
+   "titulo": "Eliminar los obstáculos a la carrera profesional de las mujeres",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 35,
+      "extracto": "pp-0131",
+      "cita": "Eliminaremos los obstáculos que todavía frenan la trayectoria profesional y personal de las mujeres."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Crear un programa nacional de mujer rural y del mar",
+     "citas": [
+      {
+       "pagina": 50,
+       "extracto": "pp-0223",
+       "cita": "Un programa nacional de mujer rural y del mar reunirá todas las políticas y apoyos: vivienda, financiación, fiscalidad, simplificación, incorporación, titularidad, formación y liderazgo."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Facilitar la reincorporación al trabajo de las madres que interrumpieron su carrera",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "vox-0099",
+       "cita": "Combatir la brecha maternal facilitando la formación, permanencia, promoción y reincorporación al trabajo de las madres que han interrumpido sus carreras por la maternidad o cuidado de familiares y desean retomarla."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-proteger-a-las-mujeres-frente-a-la-violencia",
+   "tipo": "objetivo",
+   "bloque": "Igualdad y derechos civiles",
+   "titulo": "Proteger a las mujeres frente a la violencia",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 17,
+      "extracto": "pp-0037",
+      "cita": "LAS MUJERES NO QUEDARÁN DESPROTEGIDAS POR EL CAOS ADMINISTRATIVO."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 46,
+      "extracto": "vox-0087",
+      "cita": "Protección efectiva de las mujeres frente a la violencia y las agresiones sexuales."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Reforzar la protección policial y judicial de las víctimas"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Pasar a Interior los dispositivos de control de las órdenes de alejamiento",
+     "citas": [
+      {
+       "pagina": 17,
+       "extracto": "pp-0037",
+       "cita": "Garantizaremos la fiabilidad de los dispositivos que vigilan las órdenes de alejamiento. El sistema pasará a depender del Ministerio del Interior, con supervisión continua de las fuerzas de seguridad"
+      }
+     ]
+    },
+    {
+     "titulo": "Integrar los servicios asistenciales autonómicos y municipales en VioGen",
+     "citas": [
+      {
+       "pagina": 17,
+       "extracto": "pp-0037",
+       "cita": "Integraremos los servicios asistenciales autonómicos y municipales en VioGen para que Policía, Justicia y asistencia actúen sin dejar espacios de desprotección."
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar una ley integral contra la trata de seres humanos",
+     "citas": [
+      {
+       "pagina": 17,
+       "extracto": "pp-0038",
+       "cita": "Aprobaremos una ley integral contra la trata de seres humanos para proteger a las víctimas y perseguir a las redes que se lucran con ellas."
+      }
+     ]
+    },
+    {
+     "titulo": "Fijar criterios comunes contra la mutilación genital y los matrimonios forzados",
+     "citas": [
+      {
+       "pagina": 17,
+       "extracto": "pp-0038",
+       "cita": "Fijaremos criterios comunes en toda España para detectar, prevenir y actuar ante la mutilación genital femenina y los matrimonios forzados, y puertos, aeropuertos y fronteras dispondrán de un protocolo para identificar los viajes de riesgo."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Aprobar nuevas leyes que protejan a las mujeres víctimas de violencia",
+     "citas": [
+      {
+       "pagina": 30,
+       "extracto": "vox-0047",
+       "cita": "En su lugar, impulsar la aprobación de leyes y normas que protejan de verdad a las mujeres víctimas de violencia, en especial a aquellas que sufran maltrato, y que no dejen a ninguna víctima desamparada."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-la-proteccion-policial-y-judicial-de-las",
+   "tipo": "medida",
+   "bloque": "Igualdad y derechos civiles",
+   "objetivo": "Proteger a las mujeres frente a la violencia",
+   "titulo": "Reforzar la protección policial y judicial de las víctimas",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 17,
+     "extracto": "pp-0037",
+     "cita": "Dotaremos de más medios a las unidades especializadas de Policía Nacional y Guardia Civil y reforzaremos la valoración del riesgo y los planes individuales de seguridad"
+    },
+    {
+     "pagina": 17,
+     "extracto": "pp-0037",
+     "cita": "Dotaremos de más medios y mayor especialización a las secciones de violencia sobre la mujer de los tribunales."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 46,
+     "extracto": "vox-0087",
+     "cita": "Reforzar la prevención, la protección policial y judicial y la asistencia integral a las víctimas, evitando que ninguna mujer quede desamparada."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-los-cuidados-paliativos-hasta-el-final-de",
+   "tipo": "objetivo",
+   "bloque": "Igualdad y derechos civiles",
+   "titulo": "Garantizar los cuidados paliativos hasta el final de la vida",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 53,
+      "extracto": "pp-0245",
+      "cita": "Aseguraremos el acceso a los cuidados paliativos para que ninguna persona se quede sin la atención y el acompañamiento que necesita hasta el último momento."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 52,
+      "extracto": "vox-0098",
+      "cita": "y farmacéuticos y potenciar los cuidados paliativos."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Aprobar una ley nacional de cuidados paliativos",
+     "citas": [
+      {
+       "pagina": 53,
+       "extracto": "pp-0245",
+       "cita": "aprobaremos una ley nacional de cuidados paliativos con el fin de que nadie se vea empujado a la aceleración de la muerte por falta de alternativas ni tenga que afrontarla en soledad."
+      }
+     ]
+    },
+    {
+     "titulo": "Reforzar los equipos de paliativos y garantizar paliativos pediátricos y domiciliarios",
+     "citas": [
+      {
+       "pagina": 53,
+       "extracto": "pp-0245",
+       "cita": "Reforzaremos los equipos especializados y garantizaremos el tratamiento del dolor, los cuidados paliativos pediátricos, la atención domiciliaria y el apoyo psicológico, respetando siempre la voluntad del paciente."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-acabar-con-la-censura-y-garantizar-la-libertad",
+   "tipo": "objetivo",
+   "bloque": "Igualdad y derechos civiles",
+   "titulo": "Acabar con la censura y garantizar la libertad de expresión",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 38,
+      "extracto": "pp-0150",
+      "cita": "Corregiremos los sesgos ideológicos que han excluido del apoyo institucional a determinados proyectos culturales y acabaremos con la censura y la cultura de la cancelación."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 58,
+      "extracto": "vox-0111",
+      "cita": "Garantizar la libertad de expresión de todos los españoles frente a la deriva censora del Gobierno de Sánchez."
+     },
+     {
+      "pagina": 42,
+      "extracto": "vox-0075",
+      "cita": "Garantizar la libertad de cátedra de los profesores en las aulas frente a las imposiciones de la corrección política."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "No excluir de ayudas, premios o espacios públicos a creadores por sus ideas",
+     "citas": [
+      {
+       "pagina": 38,
+       "extracto": "pp-0150",
+       "cita": "No se excluirá arbitrariamente a creadores, artistas o proyectos de ayudas, premios, instituciones o espacios públicos por sus ideas."
+      }
+     ]
+    },
+    {
+     "titulo": "Asegurar la pluralidad en jurados, consejos e instituciones culturales públicas",
+     "citas": [
+      {
+       "pagina": 38,
+       "extracto": "pp-0150",
+       "cita": "Aseguraremos la pluralidad real en jurados, consejos e instituciones culturales públicas para que todas las sensibilidades que forman parte de la sociedad española tengan espacio y reconocimiento."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-restringir-practicas-islamicas-y-programas-extranjeros-en-los",
+   "tipo": "objetivo",
+   "bloque": "Igualdad y derechos civiles",
+   "titulo": "Restringir prácticas islámicas y programas extranjeros en los servicios públicos",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Prohibir el burka y el niqab en los espacios públicos"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": [
+    {
+     "titulo": "Acabar con los menús halal en los comedores escolares",
+     "citas": [
+      {
+       "pagina": 42,
+       "extracto": "vox-0072",
+       "cita": "Fin de los menús halal en los comedores escolares."
+      }
+     ]
+    },
+    {
+     "titulo": "Eliminar el programa de Lengua Árabe y Cultura Marroquí",
+     "citas": [
+      {
+       "pagina": 42,
+       "extracto": "vox-0073",
+       "cita": "Eliminación del programa educativo de Lengua Árabe y Cultura Marroquí."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-prohibir-el-burka-y-el-niqab-en-los",
+   "tipo": "medida",
+   "bloque": "Igualdad y derechos civiles",
+   "objetivo": "Restringir prácticas islámicas y programas extranjeros en los servicios públicos",
+   "titulo": "Prohibir el burka y el niqab en los espacios públicos",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 19,
+     "extracto": "pp-0052",
+     "cita": "Prohibiremos el uso del burka y el niqab en los espacios públicos."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 42,
+     "extracto": "vox-0071",
+     "cita": "Prohibición del burka y el niqab en todos los espacios públicos y lugares donde se presten servicios públicos"
+    }
+   ]
+  },
+  {
+   "id": "o-promover-la-concordia-y-la-reconciliacion-entre-espanoles",
+   "tipo": "objetivo",
+   "bloque": "Igualdad y derechos civiles",
+   "titulo": "Promover la concordia y la reconciliación entre españoles",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Derogar la Ley de Memoria Democrática"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Aprobar una ley de concordia que mantenga la búsqueda de desaparecidos",
+     "citas": [
+      {
+       "pagina": 37,
+       "extracto": "pp-0145",
+       "cita": "La sustituiremos por una norma de concordia que proteja la investigación histórica, la reconciliación y el legado constitucional de la Transición, y que mantenga, con carácter humanitario, la búsqueda e identificación de desaparecidos."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-derogar-la-ley-de-memoria-democratica",
+   "tipo": "medida",
+   "bloque": "Igualdad y derechos civiles",
+   "objetivo": "Promover la concordia y la reconciliación entre españoles",
+   "titulo": "Derogar la Ley de Memoria Democrática",
+   "grado": "parecida",
+   "matiz": "El PP la derogará y la sustituirá por una ley de concordia; Vox propone la «superación» de esta y otras leyes que considera ideológicas y divisivas.",
+   "pp": [
+    {
+     "pagina": 37,
+     "extracto": "pp-0145",
+     "cita": "DEROGAREMOS LA LEY DE MEMORIA DEMOCRÁTICA Y APROBAREMOS UNA LEY DE CONCORDIA. Derogaremos la mal llamada «ley de memoria democrática», corredactada por Bildu"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 30,
+     "extracto": "vox-0046",
+     "cita": "Superación de las divisivas leyes ideológicas que enfrentan a los españoles, tales como la de Memoria Democrática, que dañan la convivencia y dividen y enfrentan a los españoles tratando de imponer una verdad oficial."
+    }
+   ]
+  },
+  {
+   "id": "o-conocer-el-efecto-de-la-inmigracion-en-los",
+   "tipo": "objetivo",
+   "bloque": "Inmigración",
+   "titulo": "Conocer el efecto de la inmigración en los servicios públicos",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Evaluar públicamente el impacto de la inmigración"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-evaluar-publicamente-el-impacto-de-la-inmigracion",
+   "tipo": "medida",
+   "bloque": "Inmigración",
+   "objetivo": "Conocer el efecto de la inmigración en los servicios públicos",
+   "titulo": "Evaluar públicamente el impacto de la inmigración",
+   "grado": "parecida",
+   "matiz": "El PP publicará cada año un informe sobre su efecto en el empleo, los salarios, la vivienda, los servicios públicos y la Seguridad Social; Vox propone una auditoría de su coste en la sanidad pública.",
+   "pp": [
+    {
+     "pagina": 18,
+     "extracto": "pp-0044",
+     "cita": "Publicaremos cada año un informe sobre el efecto de la inmigración en el empleo, los salarios, la vivienda, los servicios públicos y las cuentas de la Seguridad Social."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 19,
+     "extracto": "vox-0020",
+     "cita": "Auditoría del coste de la inmigración masiva en la sanidad pública."
+    }
+   ]
+  },
+  {
+   "id": "o-reforzar-la-proteccion-de-las-fronteras",
+   "tipo": "objetivo",
+   "bloque": "Inmigración",
+   "titulo": "Reforzar la protección de las fronteras",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Reforzar de forma permanente la vigilancia de las fronteras terrestres, marítimas y aéreas",
+    "Implicar a las Fuerzas Armadas en la protección de las fronteras"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Ampliar el rechazo en frontera a las entradas a nado en Ceuta y Melilla",
+     "citas": [
+      {
+       "pagina": 18,
+       "extracto": "pp-0045",
+       "cita": "Reformaremos la Ley de Extranjería para que el rechazo en frontera cubra también las entradas a nado en Ceuta y Melilla."
+      }
+     ]
+    },
+    {
+     "titulo": "Modernizar vallas y vigilancia en Ceuta y Melilla y ampliar las patrulleras en Canarias",
+     "citas": [
+      {
+       "pagina": 18,
+       "extracto": "pp-0045",
+       "cita": "Modernizaremos las vallas, los espigones y los sistemas de vigilancia de Ceuta y Melilla, con sensores, cámaras térmicas y drones."
+      },
+      {
+       "pagina": 18,
+       "extracto": "pp-0045",
+       "cita": "En Canarias, la Guardia Civil aumentará el número de sus patrulleras y la vigilancia marítima integrará medios navales y aéreos, drones y satélites."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-reforzar-de-forma-permanente-la-vigilancia-de-las",
+   "tipo": "medida",
+   "bloque": "Inmigración",
+   "objetivo": "Reforzar la protección de las fronteras",
+   "titulo": "Reforzar de forma permanente la vigilancia de las fronteras terrestres, marítimas y aéreas",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 18,
+     "extracto": "pp-0045",
+     "cita": "Reforzaremos efectivos, vigilancia e infraestructuras en las fronteras terrestres, marítimas y aeroportuarias."
+    },
+    {
+     "pagina": 18,
+     "extracto": "pp-0045",
+     "cita": "tendrán un refuerzo permanente de la Guardia Civil y de la Policía Nacional, presencia estable de Frontex y cooperación con Europol."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 46,
+     "extracto": "vox-0088",
+     "cita": "Establecer un nuevo modelo de protección permanente de las fronteras terrestres, marítimas y aéreas"
+    }
+   ]
+  },
+  {
+   "id": "m-implicar-a-las-fuerzas-armadas-en-la-proteccion",
+   "tipo": "medida",
+   "bloque": "Inmigración",
+   "objetivo": "Reforzar la protección de las fronteras",
+   "titulo": "Implicar a las Fuerzas Armadas en la protección de las fronteras",
+   "grado": "parecida",
+   "matiz": "El PP prevé que las Fuerzas Armadas apoyen en la frontera cuando lo exija la seguridad nacional; Vox, su participación en un modelo de protección permanente, en apoyo a Guardia Civil y Policía.",
+   "pp": [
+    {
+     "pagina": 18,
+     "extracto": "pp-0045",
+     "cita": "Las Fuerzas Armadas apoyarán en la frontera cuando lo exija la seguridad nacional, con cobertura jurídica, reglas claras y medios."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 46,
+     "extracto": "vox-0088",
+     "cita": "protección permanente de las fronteras terrestres, marítimas y aéreas, con participación de las Fuerzas Armadas, en apoyo a la Guardia Civil y el Cuerpo Nacional de Policía"
+    }
+   ]
+  },
+  {
+   "id": "o-responder-al-uso-de-la-inmigracion-como-arma",
+   "tipo": "objetivo",
+   "bloque": "Inmigración",
+   "titulo": "Responder al uso de la inmigración como arma de presión",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 56,
+      "extracto": "pp-0257",
+      "cita": "La inmigración irregular utilizada como arma de presión contra España es un ataque híbrido."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Exigir a Bruselas para Ceuta y Melilla el trato dado a las fronteras con Rusia",
+     "citas": [
+      {
+       "pagina": 56,
+       "extracto": "pp-0257",
+       "cita": "Exigiremos a Bruselas para Ceuta y Melilla el mismo trato que la Unión dio en 2025 a sus regiones fronterizas con Rusia."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Promover sanciones a los Estados que usen la inmigración ilegal como arma",
+     "citas": [
+      {
+       "pagina": 16,
+       "extracto": "vox-0017",
+       "cita": "promover sanciones a aquellos Estados que fomenten la inmigración ilegal o la utilicen como arma de presión política."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-acabar-con-las-redes-que-facilitan-la-inmigracion",
+   "tipo": "objetivo",
+   "bloque": "Inmigración",
+   "titulo": "Acabar con las redes que facilitan la inmigración ilegal",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 46,
+      "extracto": "vox-0088",
+      "cita": "reforzando la lucha contra la inmigración ilegal, las mafias de tráfico de personas y las amenazas híbridas, especialmente en Ceuta y Melilla."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Crear equipos policiales conjuntos en los países de origen y tránsito",
+     "citas": [
+      {
+       "pagina": 18,
+       "extracto": "pp-0048",
+       "cita": "Extenderemos a países de origen y tránsito equipos conjuntos permanentes de investigación policial para desarticular las redes antes de que organicen las salidas."
+      }
+     ]
+    },
+    {
+     "titulo": "Perseguir a quienes suministren embarcaciones a las redes y decomisar su dinero",
+     "citas": [
+      {
+       "pagina": 18,
+       "extracto": "pp-0048",
+       "cita": "Perseguiremos a quien les suministre a sabiendas embarcaciones, motores o combustible y seguiremos su dinero hasta decomisarlo."
+      }
+     ]
+    },
+    {
+     "titulo": "Endurecer las sanciones por contratación clandestina y contratos simulados",
+     "citas": [
+      {
+       "pagina": 18,
+       "extracto": "pp-0048",
+       "cita": "Inspección de Trabajo, Seguridad Social y Policía Nacional actuarán juntas, y endureceremos las sanciones a quienes trafican con contratos simulados, protegiendo siempre los derechos de los trabajadores."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Eliminar las subvenciones a ONG que colaboren con la inmigración ilegal",
+     "citas": [
+      {
+       "pagina": 16,
+       "extracto": "vox-0016",
+       "cita": "Eliminación de todas las subvenciones, ayudas, convenios y conciertos con ONG u otras entidades que participen directa o indirectamente en la promoción, facilitación o sostenimiento de la inmigración ilegal, o que actúen como cooperadores necesarios de las mafias de tráfico de personas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-aumentar-el-retorno-de-inmigrantes-a-sus-paises",
+   "tipo": "objetivo",
+   "bloque": "Inmigración",
+   "titulo": "Aumentar el retorno de inmigrantes a sus países de origen",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Repatriar a los inmigrantes en situación ilegal",
+    "Condicionar la cooperación al desarrollo a la colaboración migratoria de cada país"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Identificar en siete días a quienes entren irregularmente y devolverlos sin demora",
+     "citas": [
+      {
+       "pagina": 18,
+       "extracto": "pp-0046",
+       "cita": "En un máximo de una semana, comprobaremos la identidad de quienes sean interceptados al cruzar ilegalmente nuestras fronteras y si suponen un riesgo para la seguridad."
+      },
+      {
+       "pagina": 18,
+       "extracto": "pp-0046",
+       "cita": "reduciremos los plazos y trámites al máximo para retornar cuanto antes a quienes hayan entrado ilegalmente."
+      }
+     ]
+    },
+    {
+     "titulo": "Ampliar el tiempo máximo en los centros de internamiento",
+     "citas": [
+      {
+       "pagina": 19,
+       "extracto": "pp-0054",
+       "cita": "Ampliaremos el tiempo máximo de permanencia en los centros de internamiento, dentro de los límites europeos, para que las expulsiones se ejecuten."
+      }
+     ]
+    },
+    {
+     "titulo": "Crear centros de retorno en terceros países",
+     "citas": [
+      {
+       "pagina": 19,
+       "extracto": "pp-0054",
+       "cita": "Utilizaremos todos los destinos que el Reglamento permite, incluidos terceros países seguros y primeros países de asilo, e impulsaremos acuerdos para crear centros de retorno en terceros países."
+      }
+     ]
+    },
+    {
+     "titulo": "Impulsar programas de retorno voluntario con incentivos",
+     "citas": [
+      {
+       "pagina": 19,
+       "extracto": "pp-0054",
+       "cita": "Impulsaremos programas de retorno voluntario con incentivos, en colaboración con la Organización Internacional para las Migraciones."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Aprobar un plan de remigración para extranjeros que no contribuyan o vivan de subsidios",
+     "citas": [
+      {
+       "pagina": 15,
+       "extracto": "vox-0013",
+       "cita": "Remigración. Plan para facilitar el retorno a sus países de los extranjeros que no contribuyan o vivan de subsidios públicos que no alcanzan a los españoles."
+      },
+      {
+       "pagina": 19,
+       "extracto": "vox-0022",
+       "cita": "Se promoverá el retorno de aquellos inmigrantes que estén cobrando el IMV o sus complementos autonómicos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-repatriar-a-los-inmigrantes-en-situacion-ilegal",
+   "tipo": "medida",
+   "bloque": "Inmigración",
+   "objetivo": "Aumentar el retorno de inmigrantes a sus países de origen",
+   "titulo": "Repatriar a los inmigrantes en situación ilegal",
+   "grado": "parecida",
+   "matiz": "El PP ejecuta las órdenes de retorno dictadas y acelera la devolución de quienes entran ilegalmente; Vox propone repatriar a quienes permanezcan en situación ilegal.",
+   "pp": [
+    {
+     "pagina": 19,
+     "extracto": "pp-0054",
+     "cita": "Aplicaremos plenamente el nuevo Reglamento Europeo de Retornos y reforzaremos los medios para ejecutar las órdenes dictadas, incluidas las de otros países europeos."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 15,
+     "extracto": "vox-0012",
+     "cita": "Repatriación de quienes permanezcan en situación ilegal en nuestra nación."
+    }
+   ]
+  }
+ ]
+}

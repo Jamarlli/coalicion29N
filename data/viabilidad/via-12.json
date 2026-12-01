@@ -1,0 +1,810 @@
+{
+ "evaluaciones": [
+  {
+   "id": "m-devolver-a-quienes-entraron-ilegalmente-en-ceuta",
+   "via": "Devolución sin expediente (art. 58.3 LOEx) de quien es interceptado en la frontera o sus inmediaciones; expediente de expulsión (art. 53.1.a LOEx) para quien ya está dentro",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Devolver o expulsar a quien entró de forma irregular ya lo prevé la ley. Sin expediente solo se devuelve en la frontera. Exige resolver antes el asilo, proteger a los menores y que Marruecos acepte a los devueltos. Expulsar a todos de inmediato chocaría con la prohibición de expulsiones colectivas.",
+   "estado": "Tras la entrada masiva del 30-31 de julio de 2026, un informe interno de la Guardia Civil estima que unas 88.146 personas podrían haber vuelto a Marruecos. Ceuta atendía en noviembre a 3.688 menores. El Supremo (29-6-2026) excluyó del rechazo en frontera a quien entra a nado.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "alto",
+     "texto": "La versión de Vox (expulsar a todos con carácter inmediato) choca con la prohibición de expulsiones colectivas del art. 4 del Protocolo 4 del CEDH y del art. 19 de la Carta de la UE. El TEDH exige que cada persona tenga una posibilidad real de alegar contra su expulsión; solo lo excusa cuando eludió vías legales de entrada disponibles (N.D. y N.T. c. España, 2020).",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Quien pide asilo tiene derecho a quedarse hasta que se resuelva su solicitud (art. 10 del Reglamento (UE) 2024/1348, aplicable desde el 12-6-2026; art. 58.4 LOEx). Para nacionalidades con una tasa de reconocimiento del 20 % o menos el examen se acelera, pero no se omite. Los menores no acompañados quedan, por regla general, fuera del procedimiento fronterizo.",
+     "fuentes": [
+      "S7",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "La devolución sin expediente del art. 58.3.b LOEx solo alcanza a quien es interceptado en la frontera o en sus inmediaciones (art. 23 del Reglamento de Extranjería). A quien ya está dentro de Ceuta hay que abrirle un expediente de expulsión por estancia irregular (art. 53.1.a LOEx), con audiencia, asistencia letrada y recurso.",
+     "fuentes": [
+      "S10",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El rechazo en frontera solo es constitucional con entradas individualizadas, pleno control judicial y respeto a las obligaciones internacionales (STC 172/2020). El Supremo lo excluye para quien entra a nado sin superar elementos de contención: entonces procede la devolución del art. 58.3 LOEx, con su procedimiento (STS 814/2026, de 29-6-2026).",
+     "fuentes": [
+      "S2",
+      "S3",
+      "S11"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Los menores no acompañados no se devuelven por esta vía. Su repatriación exige un procedimiento individual, informe sobre su familia, oírles y atender a su interés superior (art. 35 LOEx). Según el Gobierno de Ceuta, en noviembre de 2026 atendía a 3.688 menores en 17 recursos extraordinarios; su red ordinaria está pensada para 29.",
+     "fuentes": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "Las devoluciones dependen de que Marruecos acepte a las personas. El acuerdo de readmisión de 1992, en vigor desde 2012, se refiere sobre todo a nacionales de terceros países y se ha aplicado poco: Marruecos lo ha rechazado alegando que España no probaba la procedencia.",
+     "fuentes": [
+      "S8",
+      "S9"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "tipo": "norma",
+     "dice": "Art. 58.3.b: no hace falta expediente de expulsión para devolver a quien pretende entrar ilegalmente; art. 58.4: no se ejecuta si pide protección internacional hasta su inadmisión. Art. 53.1.a: estancia irregular. Art. 35: menores."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 172/2020, de 19 de noviembre (BOE-A-2020-16819)",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-16819",
+     "tipo": "jurisprudencia",
+     "dice": "La DA 10.ª LOEx es constitucional si se aplica a entradas individualizadas, con pleno control judicial y cumpliendo las obligaciones internacionales; especial atención a menores, embarazadas y personas vulnerables."
+    },
+    {
+     "id": "S3",
+     "titulo": "CGPJ (nota de 8-7-2026): el Supremo confirma que la ley no permite las devoluciones en caliente de quienes entran a nado en Ceuta y Melilla (ECLI:ES:TS:2026:2965)",
+     "url": "https://www.poderjudicial.es/portal/site/cgpj/menuitem.65d2c4456b6ddb628e635fc1dc432ea0/?vgnextoid=a55381836b14f910VgnVCM1000004648ac0aRCRD&vgnextchannel=ccc9c38cb605c210VgnVCM100000cb34e20aRCRD&vgnextfmt=default&vgnextlocale=en&lang_choosen=en",
+     "tipo": "oficial",
+     "dice": "El rechazo en frontera solo se aplica a quien supera elementos de contención como vallas; a quien es interceptado a nado se le aplica la devolución del art. 58.3 LOEx."
+    },
+    {
+     "id": "S4",
+     "titulo": "La Guardia Civil estima en 88.146 los migrantes retornados a Marruecos desde Ceuta (Infobae, 6-11-2026)",
+     "url": "https://www.infobae.com/espana/2026/11/06/la-guardia-civil-estima-en-88146-los-migrantes-retornados-a-marruecos-desde-ceuta/",
+     "tipo": "prensa",
+     "dice": "Un informe interno de la Guardia Civil dice que unas 88.146 personas «podrían haber retornado» a Marruecos. El Gobierno de Ceuta atiende a 3.688 menores en 17 recursos extraordinarios; capacidad ordinaria, 29."
+    },
+    {
+     "id": "S5",
+     "titulo": "Carta de los Derechos Fundamentales de la Unión Europea (DO C 83, 30-3-2010)",
+     "url": "https://www.boe.es/doue/2010/083/Z00389-00403.pdf",
+     "tipo": "norma",
+     "dice": "Art. 19: «Se prohíben las expulsiones colectivas». Nadie podrá ser devuelto a un Estado donde corra grave riesgo de tortura o tratos inhumanos o degradantes."
+    },
+    {
+     "id": "S6",
+     "titulo": "STEDH N.D. y N.T. c. España [GS], núms. 8675/15 y 8697/15, 13-2-2020 (resumen de la European Database of Asylum Law)",
+     "url": "https://asylumlawdatabase.eu/summaries/case/ecthr-nd-and-nt-v-spain-gc-nos-867515-and-869715-13-february-2020",
+     "tipo": "jurisprudencia",
+     "dice": "Lo decisivo es un examen razonable y objetivo de cada caso; no hay violación si la falta de decisión individual se debe a la conducta del propio solicitante y existían vías legales de entrada."
+    },
+    {
+     "id": "S7",
+     "titulo": "Reglamento (UE) 2024/1348, por el que se establece un procedimiento común en materia de protección internacional en la Unión",
+     "url": "https://boe.es/doue/2024/1348/L00001-00076.pdf",
+     "tipo": "norma",
+     "dice": "Art. 10: derecho a permanecer hasta la resolución administrativa. Art. 42.1.j: examen acelerado si la tasa de reconocimiento es del 20 % o inferior. Art. 53: menores no acompañados, excepción al procedimiento fronterizo. Aplicable desde 12-6-2026."
+    },
+    {
+     "id": "S8",
+     "titulo": "Entrada en vigor del Acuerdo entre el Reino de España y el Reino de Marruecos relativo a la circulación de personas, el tránsito y la readmisión de extranjeros entrados ilegalmente (BOE-A-2012-15050)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-15050",
+     "tipo": "norma",
+     "dice": "Acuerdo firmado en Madrid el 13 de febrero de 1992; entró en vigor el 21 de octubre de 2012."
+    },
+    {
+     "id": "S9",
+     "titulo": "El problemático acuerdo de 1992 para devolver inmigrantes a Marruecos (El Faro de Ceuta, 2-9-2018)",
+     "url": "https://elfarodeceuta.es/el-problematico-acuerdo-de-1992-para-devolver-inmigrantes-a-marruecos/",
+     "tipo": "prensa",
+     "dice": "El acuerdo regula la readmisión de nacionales de terceros países; Marruecos lo ha rechazado en múltiples ocasiones alegando que España no demostraba que los migrantes procedían de su territorio."
+    },
+    {
+     "id": "S10",
+     "titulo": "Real Decreto 1155/2024, de 19 de noviembre, por el que se aprueba el Reglamento de la Ley Orgánica 4/2000",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+     "tipo": "norma",
+     "dice": "Art. 23.1.b: se devuelve sin expediente a quien pretenda entrar irregularmente; se incluye a quien sea interceptado en la frontera o en sus inmediaciones. Art. 23.3: asistencia jurídica e intérprete."
+    },
+    {
+     "id": "S11",
+     "titulo": "Qué ha cambiado en la ley que ha provocado la crisis migratoria en Ceuta (Artículo 14, 30-7-2026)",
+     "url": "https://www.articulo14.es/politica/que-ha-cambiado-en-la-ley-que-ha-provocado-la-crisis-migratoria-en-ceuta-20260730.html",
+     "tipo": "prensa",
+     "dice": "Sentencia del Supremo de 29 de junio de 2026 (STS 814/2026), que fija doctrina y desestima el recurso de la Abogacía del Estado."
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-la-proteccion-de-la-frontera-de-ceuta",
+   "via": "Obras y medios de Interior; apoyo de Defensa en la situación de interés para la Seguridad Nacional (Ley 36/2015) o en vigilancia marítima y aérea (LO 5/2005); créditos presupuestarios",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Reforzar vallas y espigones es una decisión del Gobierno, ya en marcha. Desplegar militares también cabe sin ley nueva, pero solo en apoyo: la custodia de fronteras es de la Guardia Civil. Repeler entradas debe respetar el derecho de asilo, el control judicial y la prohibición de tratos inhumanos.",
+   "estado": "Situación de interés para la Seguridad Nacional en Ceuta hasta el 31-12-2026, prorrogable (RD 681/2026). Desde el 18-11-2026 se amplían los espigones del Tarajal y Benzú de 50 a 150 metros. El RDL 22/2026 suplementó en 74 millones el crédito de Defensa.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "Impedir la entrada en la frontera solo es legal si se respetan los derechos humanos y la protección internacional: el rechazo en frontera exige entradas individualizadas y pleno control judicial (DA 10.ª LOEx y STC 172/2020). Nadie puede ser devuelto a un Estado donde corra riesgo de tratos inhumanos (art. 19.2 de la Carta de la UE).",
+     "fuentes": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "La custodia de fronteras es de la Guardia Civil (art. 12 LO 2/1986). Las Fuerzas Armadas vigilan los espacios marítimo y aéreo (art. 16.a LO 5/2005); en Ceuta, Defensa aporta medios dentro de la situación de interés para la Seguridad Nacional. Darles la custodia de la frontera como función propia exigiría reformar leyes orgánicas (arts. 8.2 y 104.2 CE), al alcance de su mayoría absoluta.",
+     "fuentes": [
+      "S4",
+      "S5",
+      "S9",
+      "S11"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Las barreras en el mar cambian el régimen aplicable: el Supremo admitió que, si se instalan elementos de contención en el mar, el rechazo en frontera podría aplicarse a quien los supere. Las obras actuales, de emergencia, duran unos tres meses y cuestan unos 5 millones.",
+     "fuentes": [
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "El refuerzo de 2026 se financió con suplementos de crédito del RDL 22/2026: 74 millones para Defensa (art. 27) y cerca de 20 millones para Policía, Guardia Civil y protección internacional (art. 26). Mantenerlo exige consignarlo en los presupuestos de los años siguientes.",
+     "fuentes": [
+      "S12",
+      "S8"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "tipo": "norma",
+     "dice": "DA 10.ª: quienes intenten superar los elementos de contención en Ceuta y Melilla podrán ser rechazados, respetando la normativa internacional de derechos humanos y de protección internacional."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 172/2020, de 19 de noviembre (BOE-A-2020-16819)",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-16819",
+     "tipo": "jurisprudencia",
+     "dice": "El rechazo en frontera es constitucional si se aplica a entradas individualizadas, con pleno control judicial y cumpliendo las obligaciones internacionales."
+    },
+    {
+     "id": "S3",
+     "titulo": "Carta de los Derechos Fundamentales de la Unión Europea (DO C 83, 30-3-2010)",
+     "url": "https://www.boe.es/doue/2010/083/Z00389-00403.pdf",
+     "tipo": "norma",
+     "dice": "Art. 19: se prohíben las expulsiones colectivas; nadie podrá ser devuelto a un Estado en el que corra grave riesgo de tortura o tratos inhumanos o degradantes."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859",
+     "tipo": "norma",
+     "dice": "Art. 12.1.B.d: corresponde a la Guardia Civil «la custodia de vías de comunicación terrestre, costas, fronteras, puertos, aeropuertos»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-18933",
+     "tipo": "norma",
+     "dice": "Art. 15.1: las Fuerzas Armadas garantizan la soberanía e independencia de España y su integridad territorial. Art. 16.a: vigilancia de los espacios marítimos y aéreo; 16.c: apoyo antiterrorista a las fuerzas de seguridad."
+    },
+    {
+     "id": "S6",
+     "titulo": "CGPJ (nota de 8-7-2026): el Supremo confirma que la ley no permite las devoluciones en caliente de quienes entran a nado en Ceuta y Melilla (ECLI:ES:TS:2026:2965)",
+     "url": "https://www.poderjudicial.es/portal/site/cgpj/menuitem.65d2c4456b6ddb628e635fc1dc432ea0/?vgnextoid=a55381836b14f910VgnVCM1000004648ac0aRCRD&vgnextchannel=ccc9c38cb605c210VgnVCM100000cb34e20aRCRD&vgnextfmt=default&vgnextlocale=en&lang_choosen=en",
+     "tipo": "oficial",
+     "dice": "«Nada impediría que, de establecerse elementos de contención en el mar», se aplicara la DA 10.ª a quienes los superen."
+    },
+    {
+     "id": "S7",
+     "titulo": "Empiezan las obras de ampliación de los espigones fronterizos del Tarajal y Benzú en Ceuta (Infobae/Europa Press, 18-11-2026)",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/18/empiezan-las-obras-de-ampliacion-de-los-espigones-fronterizos-del-tarajal-y-benzu-en-ceuta/",
+     "tipo": "prensa",
+     "dice": "Los espigones pasan de 50 a 150 metros, un obstáculo flotante de más de medio kilómetro; intervención de emergencia de cinco millones de euros y tres meses de duración."
+    },
+    {
+     "id": "S8",
+     "titulo": "El Gobierno aprueba 309 millones en ayudas para servicios, seguridad y tejido económico de Ceuta (Última Hora, 1-9-2026)",
+     "url": "https://www.ultimahora.es/noticias/nacional/2026/09/01/2700081/gobierno-aprueba-309-millones-ayudas-para-servicios-seguridad-tejido-economico-ceuta.html",
+     "tipo": "prensa",
+     "dice": "Seguridad, 90 millones: incentivos a Policía Nacional y Guardia Civil y 74 millones para Defensa y Fuerzas Armadas (personal, medios, transporte y logística)."
+    },
+    {
+     "id": "S9",
+     "titulo": "Real Decreto 706/2026, de 1 de septiembre, por el que se modifica el Real Decreto 681/2026, que declara la situación de interés para la seguridad nacional en Ceuta",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18430",
+     "tipo": "norma",
+     "dice": "Modifica los anexos del RD 681/2026 (art. 24 de la Ley 36/2015); Defensa aporta capacidades humanas, logísticas, sanitarias, de transporte, vigilancia, infraestructura y alojamiento en Ceuta."
+    },
+    {
+     "id": "S10",
+     "titulo": "Real Decreto 681/2026, de 25 de agosto, por el que se declara la situación de interés para la seguridad nacional en la ciudad de Ceuta",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-18149",
+     "tipo": "norma",
+     "dice": "Art. 4.1: la situación se extiende hasta el 31 de diciembre de 2026; art. 4.2: el Presidente del Gobierno puede prorrogarla, previo informe del Consejo de Seguridad Nacional."
+    },
+    {
+     "id": "S11",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a104",
+     "tipo": "norma",
+     "dice": "Art. 104.2: una ley orgánica determinará las funciones de las Fuerzas y Cuerpos de seguridad. Art. 8.2: una ley orgánica regulará las bases de la organización militar."
+    },
+    {
+     "id": "S12",
+     "titulo": "Real Decreto-ley 22/2026, de 1 de septiembre, por el que se aprueban medidas urgentes de carácter social y económico de apoyo a la ciudad de Ceuta (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-18429",
+     "tipo": "norma",
+     "dice": "Art. 27: suplementos de crédito para el Ministerio de Defensa por 74.033.475 euros. Art. 26: suplementos para Policía Nacional, Guardia Civil y la Dirección General de Protección Internacional."
+    }
+   ]
+  },
+  {
+   "id": "m-aprobar-un-plan-de-reactivacion-e-inversiones-para",
+   "via": "Real decreto-ley o ley con créditos, ayudas y beneficios fiscales para Ceuta y Melilla, e inversiones en los Presupuestos Generales del Estado",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "media",
+   "resumen": "Un plan de inversiones y ayudas para Ceuta y Melilla está al alcance de la mayoría de PP y Vox, y ya existe un paquete urgente para Ceuta. Las ayudas a empresas deben ajustarse a las reglas de ayudas de Estado de la UE, y el gasto, a las reglas fiscales.",
+   "estado": "El RDL 22/2026, de 1 de septiembre, convalidado el 16-9-2026, aprobó para Ceuta, según el Gobierno, 309 millones hasta fin de 2026: ayudas directas (solicitables hasta el 30-11-2026), avales del ICO, bonificaciones fiscales y aportaciones al puerto en 2027-2031.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Las ayudas a empresas son ayudas de Estado (art. 107 TFUE). Pueden darse sin autorizar hasta 300.000 euros por empresa en tres años (régimen de minimis). Por encima, caben como reparación de daños causados por acontecimientos de carácter excepcional (art. 107.2.b TFUE), previa notificación a la Comisión.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "El paquete de 2026 sumó, según el Gobierno, 309 millones de euros, sin contar 50 millones en avales, y el apoyo a Ceuta y Melilla en 2027-2031 se cifra en unos 507,5 millones. Un plan mayor debe caber en la senda de gasto del Estado.",
+     "fuentes": [
+      "S5",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Resolución de 16 de septiembre de 2026, del Congreso, de convalidación del Real Decreto-ley 22/2026, de medidas urgentes de carácter social y económico de apoyo a la ciudad de Ceuta",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19420",
+     "tipo": "norma",
+     "dice": "El Congreso convalidó el 16-9-2026 el Real Decreto-ley 22/2026, de 1 de septiembre, publicado en el BOE núm. 216, de 2 de septiembre de 2026."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto-ley 22/2026, de 1 de septiembre, por el que se aprueban medidas urgentes de carácter social y económico de apoyo a la ciudad de Ceuta (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-18429",
+     "tipo": "norma",
+     "dice": "Art. 1: ayudas directas de 5.000 a 150.000 euros, solicitables hasta el 30-11-2026. Art. 3: bonificación del Impuesto sobre Sociedades del 60 %. Art. 17: avales hasta 50 millones. Art. 33: 4,25 millones anuales al puerto."
+    },
+    {
+     "id": "S3",
+     "titulo": "Tratado de Funcionamiento de la Unión Europea, versión consolidada (DO C 83, 30-3-2010)",
+     "url": "https://www.boe.es/doue/2010/083/Z00047-00199.pdf",
+     "tipo": "norma",
+     "dice": "Art. 107.2.b: son compatibles «las ayudas destinadas a reparar los perjuicios causados por desastres naturales o por otros acontecimientos de carácter excepcional»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento (UE) 2023/2831 de la Comisión, relativo a las ayudas de minimis",
+     "url": "https://www.boe.es/doue/2023/2831/L00001-00012.pdf",
+     "tipo": "norma",
+     "dice": "Art. 3.2: las ayudas de minimis a una única empresa no excederán de 300 000 EUR durante cualquier período de tres años."
+    },
+    {
+     "id": "S5",
+     "titulo": "El Gobierno aprueba 309 millones en ayudas para servicios, seguridad y tejido económico de Ceuta (Última Hora, 1-9-2026)",
+     "url": "https://www.ultimahora.es/noticias/nacional/2026/09/01/2700081/gobierno-aprueba-309-millones-ayudas-para-servicios-seguridad-tejido-economico-ceuta.html",
+     "tipo": "prensa",
+     "dice": "309 millones para lo que queda de 2026, sin contar 50 millones en avales del ICO; Cuerpo cifra en unos 507,5 millones el apoyo a Ceuta y Melilla en 2027-2031."
+    }
+   ]
+  },
+  {
+   "id": "o-impulsar-la-aplicacion-de-la-inteligencia-artificial-en",
+   "via": "Real decreto que cree el espacio controlado de pruebas del Reglamento (UE) 2024/1689, reorientación de la AESIA y nueva ley de gobernanza de la IA",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "media",
+   "resumen": "El objetivo encaja con el Reglamento europeo de IA, que obliga a crear espacios de prueba y a apoyar a las pymes. Basta un real decreto para el espacio de pruebas y para orientar la AESIA. Falta la ley española de gobernanza de la IA, que caducó al disolverse las Cortes.",
+   "estado": "El Reglamento (UE) 2024/1689 se aplica desde el 2-8-2026; el Reglamento (UE) 2026/1744 retrasó obligaciones y fijó el 2-8-2027 para los espacios de prueba nacionales. El proyecto de ley orgánica española de gobernanza de la IA caducó con la disolución de las Cortes.",
+   "obstaculos": [
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "España no ha completado la adaptación al Reglamento europeo: el proyecto de ley orgánica para el buen uso y la gobernanza de la IA, que designaba autoridades y sanciones, caducó con la disolución de las Cortes. Habrá que presentarlo de nuevo; como ley orgánica necesita mayoría absoluta, que PP y Vox tienen.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "El margen nacional es estrecho, pero va en la misma dirección que la medida: el Reglamento es directamente aplicable, exige un espacio controlado de pruebas operativo antes del 2-8-2027 y obliga a dar a las pymes acceso prioritario, formación y canales de asesoramiento (art. 62). No impide añadir apoyo; sí cambiar sus reglas.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "El entorno de pruebas español de 2023 (RD 817/2023) tenía una vigencia máxima de 36 meses o hasta que el Reglamento europeo fuera aplicable, así que hay que crear uno nuevo. Responder en 30 días exige fijar ese plazo en la norma de cada procedimiento; si no se fija, el plazo general es de tres meses.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Reglamento (UE) 2024/1689, por el que se establecen normas armonizadas en materia de inteligencia artificial (Reglamento de Inteligencia Artificial)",
+     "url": "https://www.boe.es/doue/2024/1689/L00001-00144.pdf",
+     "tipo": "norma",
+     "dice": "Art. 62: los Estados darán a las pymes acceso prioritario a los espacios controlados de pruebas, formación específica y canales de asesoramiento. Art. 113: aplicable desde el 2 de agosto de 2026."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2026/1744, por el que se modifica el Reglamento (UE) 2024/1689 (Ómnibus digital sobre IA)",
+     "url": "https://www.boe.es/doue/2026/1744/L00001-00041.pdf",
+     "tipo": "norma",
+     "dice": "Los Estados miembros establecerán al menos un espacio controlado de pruebas para la IA a escala nacional, operativo a más tardar el 2 de agosto de 2027."
+    },
+    {
+     "id": "S3",
+     "titulo": "Congreso de los Diputados: Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial (121/000096)",
+     "url": "https://www.congreso.es/es/proyectos-de-ley?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121%2F000096",
+     "tipo": "oficial",
+     "dice": "Presentado el 28-5-2026; resultado de la tramitación: caducado, con fecha de conclusión 6-10-2026; caducidad publicada en el BOCG el 4-11-2026."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto 817/2023, de 8 de noviembre, que establece un entorno controlado de pruebas para el ensayo del cumplimiento de la propuesta de Reglamento de IA",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-22767",
+     "tipo": "norma",
+     "dice": "«Este real decreto tendrá una vigencia de máximo treinta y seis meses desde su entrada en vigor», o hasta que el Reglamento europeo sea aplicable."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+     "tipo": "norma",
+     "dice": "Art. 21.2: el plazo máximo para resolver lo fija la norma reguladora de cada procedimiento. Art. 21.3: si no lo fija, «éste será de tres meses»."
+    }
+   ]
+  },
+  {
+   "id": "m-facilitar-la-implantacion-de-la-inteligencia-artificial-en",
+   "via": "Programas de ayudas y servicios a pymes y autónomos aprobados por el Gobierno (Ley 38/2003, General de Subvenciones), con crédito en los Presupuestos",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "media",
+   "resumen": "Ayudas, aplicaciones, asesoramiento y formación para que pymes y autónomos usen la IA dependen del Gobierno y de que haya crédito en los presupuestos. Las ayudas deben respetar las reglas europeas de ayudas de Estado y, donde la materia sea autonómica, la gestión puede corresponder a las comunidades.",
+   "estado": "El Kit Digital, financiado con el Plan de Recuperación, cerró sus convocatorias en octubre de 2025 tras más de 860.000 ayudas. El Reglamento europeo de IA obliga ya a los Estados a formar y asesorar a las pymes (art. 62).",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "El principal programa de digitalización de pymes, el Kit Digital, se pagó con fondos europeos del Plan de Recuperación y cerró sus convocatorias en octubre de 2025. Un programa nuevo de IA necesita crédito en los presupuestos nacionales o en otros fondos europeos. Los programas no cuantifican el gasto.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Si las ayudas inciden en materias autonómicas, como industria o comercio, la gestión corresponde en principio a las comunidades. El Estado solo puede centralizarla si es imprescindible para asegurar su efectividad o la igualdad de acceso en todo el territorio (STC 13/1992, FJ 8).",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "Las subvenciones a empresas son ayudas de Estado. Sin notificar a la Comisión caben hasta 300.000 euros por empresa en tres años (régimen de minimis); las ayudas en especie, como aplicaciones o asesoramiento gratuitos, también computan.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Reglamento (UE) 2024/1689, por el que se establecen normas armonizadas en materia de inteligencia artificial",
+     "url": "https://www.boe.es/doue/2024/1689/L00001-00144.pdf",
+     "tipo": "norma",
+     "dice": "Art. 62: los Estados organizarán actividades de sensibilización y formación adaptadas a las pymes y establecerán canales para asesorarlas y responder a sus dudas."
+    },
+    {
+     "id": "S2",
+     "titulo": "Programa Kit Digital (España Digital, Gobierno de España)",
+     "url": "https://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital",
+     "tipo": "oficial",
+     "dice": "Subvenciona soluciones digitales para pymes y autónomos; más de 860.000 ayudas; el plazo de las dos últimas convocatorias terminó a finales de octubre de 2025."
+    },
+    {
+     "id": "S3",
+     "titulo": "STC 13/1992, de 6 de febrero",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/1900",
+     "tipo": "jurisprudencia",
+     "dice": "La gestión centralizada de subvenciones en materias autonómicas solo cabe si es imprescindible para asegurar la plena efectividad de las medidas o las mismas posibilidades de obtención en todo el territorio."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento (UE) 2023/2831 de la Comisión, relativo a las ayudas de minimis",
+     "url": "https://www.boe.es/doue/2023/2831/L00001-00012.pdf",
+     "tipo": "norma",
+     "dice": "Art. 3.2: el importe total de ayudas de minimis a una única empresa no excederá de 300 000 EUR en cualquier período de tres años, sea cual sea su forma."
+    }
+   ]
+  },
+  {
+   "id": "o-proteger-a-los-menores-en-el-entorno-digital",
+   "via": "Ley orgánica de protección de menores en entornos digitales y reforma del Código Penal, coordinadas con el Reglamento de Servicios Digitales y la propuesta europea EU KIDS ACT",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las reformas penales y la edad para consentir el uso de datos caben con mayoría absoluta. Imponer por ley española edad mínima, verificación o límites de diseño a plataformas con sede en otro país de la UE choca con el derecho europeo. La vía es el reglamento europeo en tramitación.",
+   "estado": "El juego ya está prohibido a menores (Ley 13/2011) y las plataformas de vídeo con sede en España deben verificar la edad ante la pornografía (Ley 13/2022). El proyecto de ley de menores en entornos digitales caducó en octubre de 2026. La EU KIDS ACT se tramita.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Una ley española que imponga obligaciones generales (edad mínima, verificación, límites al scroll infinito) a plataformas establecidas en otro Estado de la UE choca con el principio de país de origen de la Directiva 2000/31/CE (TJUE C-376/22, 2023): solo caben medidas caso por caso y notificadas. El Reglamento de Servicios Digitales armoniza plenamente lo que regula, incluidos los menores (art. 28).",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "La Comisión propuso el 17-9-2026 la EU KIDS ACT, un reglamento que prohíbe las redes sociales a menores de 13 años, fija en 15 la edad para una cuenta propia, exige verificación de edad y prohíbe el scroll infinito. Fija una edad común para la UE; según análisis jurídicos, los Estados no podrían exigir más. Las edades del PP (14 y 16) no coinciden.",
+     "fuentes": [
+      "S3",
+      "S4",
+      "S12"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Las reglas nacionales sobre servicios de la sociedad de la información deben notificarse a la Comisión y esperar al menos tres meses. Si la materia está cubierta por una propuesta europea, como la EU KIDS ACT, la espera es de doce meses, y de dieciocho si el Consejo fija posición (art. 6 de la Directiva (UE) 2015/1535).",
+     "fuentes": [
+      "S9"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Exigir autorización paterna hasta los 16 sí cabe en lo que toca a los datos: el RGPD fija los 16 años por defecto y permite bajarla hasta los 13; España la tiene en 14 (art. 7 LOPDGDD), y cambiarla exige reformar esa ley orgánica.",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "El proyecto de ley orgánica de protección de menores en entornos digitales, que subía a 16 años la edad para registrarse y tipificaba los deepfakes sexuales, caducó con la disolución. Hay que empezar de nuevo; las reformas penales requieren ley orgánica.",
+     "fuentes": [
+      "S7",
+      "S8"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "TJUE, comunicado de prensa 167/23: sentencia en el asunto C-376/22, Google Ireland y otros (9-11-2023)",
+     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-11/cp230167es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Por la Directiva 2000/31/CE, los Estados distintos del de origen no pueden adoptar medidas generales y abstractas aplicables a cualquier prestador de una categoría de servicios; solo excepciones concretas notificadas."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2022/2065, relativo a un mercado único de servicios digitales (Reglamento de Servicios Digitales)",
+     "url": "https://www.boe.es/doue/2022/277/L00001-00102.pdf",
+     "tipo": "norma",
+     "dice": "Considerando 9: armoniza plenamente; los Estados no deben mantener requisitos nacionales adicionales. Art. 28: protección de menores. Art. 56: la Comisión supervisa a las plataformas de muy gran tamaño."
+    },
+    {
+     "id": "S3",
+     "titulo": "Comunicación de la Comisión «An EU approach to online child safety», COM(2026) 680 final, 17-9-2026 (copia de la Cámara de Diputados de Rumanía)",
+     "url": "https://www.cdep.ro/afaceri_europene/CE/2026/COM_2026_680_1_EN_ACT_part1_v9.pdf",
+     "tipo": "oficial",
+     "dice": "La propuesta prohíbe a las redes sociales dar acceso a menores de 13 años y fija una edad mínima común en la UE de 15 años para tener cuenta propia."
+    },
+    {
+     "id": "S4",
+     "titulo": "Comisión Europea: la Ley KIDS, explicada",
+     "url": "https://digital-strategy.ec.europa.eu/es/faqs/kids-act-explained",
+     "tipo": "oficial",
+     "dice": "Propuesta de Reglamento: prohíbe las cuentas de menores de 13 años, cuentas supervisadas de 13 a 15, prohíbe el desplazamiento infinito y fija multas de hasta el 6 % de la facturación mundial."
+    },
+    {
+     "id": "S5",
+     "titulo": "Reglamento (UE) 2016/679, general de protección de datos",
+     "url": "https://www.boe.es/doue/2016/119/L00001-00088.pdf",
+     "tipo": "norma",
+     "dice": "Art. 8: el tratamiento de datos de un niño es lícito con 16 años; por debajo exige autorización paterna. Los Estados pueden fijar una edad inferior, no menor de 13."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+     "tipo": "norma",
+     "dice": "Art. 7.1: el tratamiento de datos de un menor solo puede fundarse en su consentimiento cuando sea mayor de catorce años."
+    },
+    {
+     "id": "S7",
+     "titulo": "Congreso de los Diputados: Proyecto de Ley Orgánica para la protección de las personas menores de edad en los entornos digitales (121/000052)",
+     "url": "https://www.congreso.es/es/proyectos-de-ley?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121%2F000052",
+     "tipo": "oficial",
+     "dice": "Presentado el 27-3-2025; resultado: caducado; concluido el 6-10-2026 y caducidad publicada en el BOCG el 4-11-2026."
+    },
+    {
+     "id": "S8",
+     "titulo": "El Congreso da luz verde a la tramitación de la ley orgánica para la protección de los menores en entornos digitales (Ministerio de la Presidencia, 10-9-2025)",
+     "url": "https://www.mpr.gob.es/prencom/notas/paginas/2025/100925-tramitacion-lo-proteccion-menores-entornos.aspx",
+     "tipo": "oficial",
+     "dice": "El proyecto subía de 14 a 16 años la edad para registrarse en redes, exigía verificación de edad y tipificaba los deepfakes sexuales y el engaño en línea a menores."
+    },
+    {
+     "id": "S9",
+     "titulo": "Directiva (UE) 2015/1535, procedimiento de información en materia de reglamentaciones técnicas y reglas relativas a los servicios de la sociedad de la información",
+     "url": "https://www.boe.es/doue/2015/241/L00001-00015.pdf",
+     "tipo": "norma",
+     "dice": "Art. 6: aplazamiento de tres meses tras la notificación; de doce si la Comisión comunica que la materia está cubierta por una propuesta de reglamento presentada al Parlamento y al Consejo; dieciocho si el Consejo adopta posición."
+    },
+    {
+     "id": "S10",
+     "titulo": "Ley 13/2011, de 27 de mayo, de regulación del juego",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280",
+     "tipo": "norma",
+     "dice": "Art. 6.2.a: se prohíbe la participación en los juegos a los menores de edad; la licencia debe incluir sistemas para comprobar la edad de los participantes."
+    },
+    {
+     "id": "S11",
+     "titulo": "Ley 13/2022, de 7 de julio, General de Comunicación Audiovisual",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-11311",
+     "tipo": "norma",
+     "dice": "Art. 89.1.e: las plataformas de intercambio de vídeos deben operar sistemas de verificación de edad que impidan a los menores acceder a la violencia gratuita o la pornografía."
+    },
+    {
+     "id": "S12",
+     "titulo": "European Commission Proposes EU KIDS Act, a Comprehensive Child-Safety Framework (Davis Wright Tremaine, 30-9-2026)",
+     "url": "https://www.dwt.com/blogs/privacy--security-law-blog/2026/09/eu-kids-act-online-child-safety-proposal",
+     "tipo": "estudio",
+     "dice": "Los tramos de edad se armonizan en toda la UE, de modo que los Estados miembros no pueden imponer edades mínimas más altas; el reglamento sería directamente aplicable."
+    }
+   ]
+  },
+  {
+   "id": "o-defender-el-interes-nacional-y-la-soberania-en",
+   "via": "Decisión del Gobierno de someter a las Cortes los acuerdos sobre soberanía o fronteras; opcionalmente, reforma de la Ley 25/2014, de Tratados",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "media",
+   "resumen": "Las dos medidas del PP están al alcance del Gobierno. Los tratados que afectan a la integridad territorial ya necesitan autorización de las Cortes, y la Estrategia de Acción Exterior ya debe remitirse a ellas. Lo nuevo sería llevar también a las Cortes los acuerdos no vinculantes.",
+   "estado": "El art. 94.1 CE exige autorización previa de las Cortes para tratados políticos, militares o que afecten a la integridad territorial. La Estrategia de Acción Exterior 2025-2028 se remitió a las Cortes en 2025, conforme al art. 35 de la Ley 2/2014.",
+   "obstaculos": [
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Los acuerdos internacionales no normativos, como declaraciones o cartas, no crean obligaciones y no pasan por las Cortes (Ley 25/2014). Someterlos a autorización puede hacerse por compromiso del Gobierno o por ley ordinaria; la Constitución atribuye al Gobierno la dirección de la política exterior (art. 97).",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "Parte de las relaciones exteriores la decide la UE. En el acuerdo sobre Gibraltar de 2026 las partes son la Unión y Euratom (art. 217 TFUE), no España, así que no pasa por las Cortes. El Gobierno sí vota en el Consejo, que lo celebra por unanimidad (art. 218.8 TFUE), y puede condicionar su voto a una autorización previa de las Cortes.",
+     "fuentes": [
+      "S4",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94",
+     "tipo": "norma",
+     "dice": "Art. 94.1: requieren autorización previa de las Cortes los tratados de carácter político, militar o que afecten a la integridad territorial del Estado. Art. 97: el Gobierno dirige la política exterior."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326",
+     "tipo": "norma",
+     "dice": "Art. 43: «Los acuerdos internacionales no normativos no constituyen fuente de obligaciones internacionales». Art. 17: los tratados del art. 94.1 CE requieren autorización previa de las Cortes."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3248",
+     "tipo": "norma",
+     "dice": "Art. 35: el Consejo de Ministros aprueba la Estrategia de Acción Exterior, con vigencia de cuatro años, y la remite antes a las Cortes Generales para su conocimiento y debate."
+    },
+    {
+     "id": "S4",
+     "titulo": "Consejo de la UE, doc. 6431/26: Decisión relativa a la firma y aplicación provisional del Acuerdo respecto a Gibraltar con el Reino Unido",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-6431-2026-INIT/es/pdf",
+     "tipo": "oficial",
+     "dice": "El Consejo decide, de manera excepcional, que la Unión ejerza su competencia externa respecto a Gibraltar; base jurídica: art. 217 TFUE en relación con el art. 218."
+    },
+    {
+     "id": "S5",
+     "titulo": "Albares presenta nueva Estrategia de Acción Exterior (Ministerio de Asuntos Exteriores, 1-4-2025)",
+     "url": "https://www.exteriores.gob.es/es/Comunicacion/NotasPrensa/Paginas/2025_NOTAS_P/Albares-presenta-nueva-Estrategia-de-Accion-Exterior-para-un-contexto-geopol%C3%ADtico-cambiante.aspx",
+     "tipo": "oficial",
+     "dice": "El Consejo de Ministros inició la tramitación de la Estrategia 2025-2028 y acordó remitirla a las Cortes para su conocimiento y debate, según el art. 35 de la Ley 2/2014."
+    },
+    {
+     "id": "S6",
+     "titulo": "Tratado de Funcionamiento de la Unión Europea, versión consolidada (DO C 83, 30-3-2010)",
+     "url": "https://www.boe.es/doue/2010/083/Z00047-00199.pdf",
+     "tipo": "norma",
+     "dice": "Art. 218.8: el Consejo se pronunciará por unanimidad cuando se trate de acuerdos de asociación. Art. 218.6.a: los acuerdos de asociación requieren la aprobación previa del Parlamento Europeo."
+    }
+   ]
+  },
+  {
+   "id": "o-reivindicar-la-soberania-espanola-sobre-gibraltar",
+   "via": "Acción diplomática del Gobierno ante el Reino Unido, la UE y la ONU; plan de inversiones del Gobierno para el Campo de Gibraltar",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "alta",
+   "resumen": "Reivindicar la soberanía y financiar el Campo de Gibraltar depende del Gobierno. Recuperarla, o revisar el acuerdo UE-Reino Unido, depende del Reino Unido y de la UE. España vota por unanimidad su celebración definitiva, puede suspender las piezas de aplicación que gestiona y, tras la evaluación, pedir la denuncia.",
+   "estado": "El acuerdo UE-Reino Unido sobre Gibraltar se firmó el 14-7-2026 y se aplica provisionalmente desde el 15-7-2026. El Parlamento Europeo aún no ha votado; el pleno está previsto para el 14-12-2026. No lo ratifican las Cortes; su Comisión Mixta para la UE pidió rechazarlo en abril.",
+   "obstaculos": [
+    {
+     "tipo": "tratados",
+     "nivel": "alto",
+     "texto": "Recuperar la soberanía exige un acuerdo con el Reino Unido. España sostiene que el Tratado de Utrecht solo cedió la ciudad, el castillo y el puerto, no el istmo ni las aguas, y la ONU pide negociación bilateral; pero ninguna decisión española puede cambiar la situación sin el Reino Unido.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "El acuerdo de 2026 es de la Unión: lo celebra el Consejo por unanimidad (arts. 217 y 218.8 TFUE), tras el consentimiento del Parlamento Europeo, sin ratificación nacional. España puede votar en contra de su celebración, pero revisarlo exige a la UE y al Reino Unido. Puede suspender el plan de ejecución y los acuerdos administrativos, informando antes a la Comisión y al Consejo.",
+     "fuentes": [
+      "S1",
+      "S4",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Recuperar el control de las aguas choca con la posición británica, que reclama hasta 12 millas frente a la tesis española de que no se cedieron. Contra el contrabando y el blanqueo, el acuerdo permite a la Comisión adoptar medidas correctoras o suspender obligaciones si hay incumplimientos en esas materias.",
+     "fuentes": [
+      "S5",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "Un plan de inversiones para el Campo de Gibraltar lo decide el Gobierno con los presupuestos; las ayudas a empresas deben respetar las reglas europeas de ayudas de Estado. Los programas no lo cuantifican.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Consejo de la UE, doc. 6431/26: Decisión relativa a la firma y aplicación provisional del Acuerdo respecto a Gibraltar con el Reino Unido",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-6431-2026-INIT/es/pdf",
+     "tipo": "oficial",
+     "dice": "Base jurídica: art. 217 TFUE en relación con el art. 218. El acuerdo no modifica la posición de España sobre soberanía; España puede suspender el plan de ejecución y, tras la evaluación, solicitar la denuncia."
+    },
+    {
+     "id": "S2",
+     "titulo": "La UE y el Reino Unido firman el acuerdo sobre Gibraltar (SWI swissinfo.ch / EFE, 14-7-2026)",
+     "url": "https://www.swissinfo.ch/spa/la-ue-y-el-reino-unido-firman-el-acuerdo-sobre-gibraltar/91744105",
+     "tipo": "prensa",
+     "dice": "Firmado el 14 de julio de 2026 en Bruselas; aplicación provisional desde el 15 de julio; pendiente la ratificación del Parlamento Europeo, previsiblemente en diciembre."
+    },
+    {
+     "id": "S3",
+     "titulo": "Gibraltar (Ministerio de Asuntos Exteriores, UE y Cooperación)",
+     "url": "https://exteriores.gob.es/es/PoliticaExterior/Paginas/Gibraltar.aspx",
+     "tipo": "oficial",
+     "dice": "España solo cedió la ciudad, el castillo y el puerto (art. X del Tratado de Utrecht); el istmo y las aguas nunca se cedieron. La ONU pide conversaciones bilaterales sobre la soberanía."
+    },
+    {
+     "id": "S4",
+     "titulo": "Tratado de Funcionamiento de la Unión Europea, versión consolidada (DO C 83, 30-3-2010)",
+     "url": "https://www.boe.es/doue/2010/083/Z00047-00199.pdf",
+     "tipo": "norma",
+     "dice": "Art. 218.8: unanimidad en el Consejo para los acuerdos de asociación. Art. 107.1: son incompatibles las ayudas estatales que falseen la competencia favoreciendo a determinadas empresas."
+    },
+    {
+     "id": "S5",
+     "titulo": "Gibraltar y el Tratado de Utrecht (Martín Ortega Carcelén, Real Instituto Elcano, 31-5-2013)",
+     "url": "https://www.realinstitutoelcano.org/analisis/gibraltar-y-el-tratado-de-utrecht/",
+     "tipo": "estudio",
+     "dice": "El Reino Unido se basa en la expansión histórica de la jurisdicción sobre el mar para reclamar hasta 12 millas; España busca reducir al mínimo el espacio marítimo de Gibraltar."
+    },
+    {
+     "id": "S6",
+     "titulo": "Parlamento Europeo, Observatorio Legislativo: procedimiento 2026/0058(NLE), EU-UK agreement in respect of Gibraltar",
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0058(NLE)",
+     "tipo": "oficial",
+     "dice": "Procedimiento de aprobación: a la espera de la decisión de la comisión parlamentaria; pleno indicativo el 14-12-2026. No consta votación del Parlamento."
+    },
+    {
+     "id": "S7",
+     "titulo": "Pregunta E-002104/2026 sobre el rechazo de las Cortes al acuerdo sobre Gibraltar y respuesta de la Comisión (copia en InfoGibraltar)",
+     "url": "https://infogibraltar.com/documentacion/parlamento-europeo/eurocamara-e-002104-2026rechazo-de-las-cortes-generales-de-espana-al-acuerdo-entre-la-ue-y-el-reino-unido-con-respecto-a-gibraltar/",
+     "tipo": "oficial",
+     "dice": "La Comisión Mixta para la UE de las Cortes instó el 13 de abril a rechazar el acuerdo. La Comisión responde: base jurídica, art. 217; el Consejo decide por unanimidad, previa aprobación del Parlamento Europeo."
+    }
+   ]
+  }
+ ]
+}

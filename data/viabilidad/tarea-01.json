@@ -1,0 +1,659 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "o-construir-mas-vivienda-nueva",
+   "tipo": "objetivo",
+   "bloque": "Vivienda",
+   "titulo": "Construir más vivienda nueva",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 23,
+      "extracto": "vox-0028",
+      "cita": "Volver a ver grúas en los cielos. Incrementar de manera sustancial y sostenida en el tiempo la construcción de vivienda nueva"
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Reformar la Ley del Suelo",
+    "Ampliar el suelo disponible para construir vivienda",
+    "Agilizar los trámites urbanísticos y suprimir trabas para construir",
+    "Mejorar los instrumentos de financiación para construir vivienda"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Construir un millón de viviendas",
+     "citas": [
+      {
+       "pagina": 41,
+       "extracto": "pp-0163",
+       "cita": "CONSTRUIREMOS UN MILLÓN DE VIVIENDAS. Movilizaremos suelo público y privado"
+      }
+     ]
+    },
+    {
+     "titulo": "Crear la figura de los proyectos residenciales estratégicos",
+     "citas": [
+      {
+       "pagina": 42,
+       "extracto": "pp-0165",
+       "cita": "Crearemos, con las Comunidades Autónomas y los ayuntamientos, una figura urbanística que unifique los trámites de planeamiento, gestión y ejecución de los grandes desarrollos de vivienda"
+      }
+     ]
+    },
+    {
+     "titulo": "Publicar todas las parcelas públicas destinadas a vivienda",
+     "citas": [
+      {
+       "pagina": 41,
+       "extracto": "pp-0163",
+       "cita": "Publicaremos todas las parcelas públicas destinadas a vivienda para que cualquier promotor o cooperativa pueda conocerlas."
+      }
+     ]
+    },
+    {
+     "titulo": "Suprimir las barreras normativas y financieras a la vivienda industrializada",
+     "citas": [
+      {
+       "pagina": 42,
+       "extracto": "pp-0166",
+       "cita": "La vivienda industrializada permite reducir plazos, mejorar la calidad y la eficiencia de los edificios y aliviar la falta de trabajadores en la construcción. Suprimiremos las barreras normativas y financieras que hoy frenan su desarrollo."
+      }
+     ]
+    },
+    {
+     "titulo": "Impulsar un plan de formación y empleo para los oficios de la construcción",
+     "citas": [
+      {
+       "pagina": 42,
+       "extracto": "pp-0171",
+       "cita": "Impulsaremos un plan de formación y empleo para atender las necesidades del sector y evitar que la falta de trabajadores frene la construcción de viviendas."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Reducir los impuestos que gravan el proceso edificatorio",
+     "citas": [
+      {
+       "pagina": 24,
+       "extracto": "vox-0033",
+       "cita": "Reducción drástica de los impuestos que gravan todo el proceso edificatorio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-reformar-la-ley-del-suelo",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Construir más vivienda nueva",
+   "titulo": "Reformar la Ley del Suelo",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 41,
+     "extracto": "pp-0163",
+     "cita": "Aprobaremos una nueva Ley del Suelo para agilizar el planeamiento urbanístico y reforzar su seguridad jurídica."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 23,
+     "extracto": "vox-0028",
+     "cita": "Reforma de la Ley del Suelo. Volver a ver grúas en los cielos."
+    }
+   ]
+  },
+  {
+   "id": "m-ampliar-el-suelo-disponible-para-construir-vivienda",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Construir más vivienda nueva",
+   "titulo": "Ampliar el suelo disponible para construir vivienda",
+   "grado": "parecida",
+   "matiz": "El PP moviliza suelo público y privado con las comunidades y las entidades locales; Vox propone ampliar el suelo disponible, sin concretar cómo.",
+   "pp": [
+    {
+     "pagina": 41,
+     "extracto": "pp-0163",
+     "cita": "Movilizaremos suelo público y privado en colaboración con las Comunidades Autónomas y las entidades locales."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 23,
+     "extracto": "vox-0028",
+     "cita": "Incrementar de manera sustancial y sostenida en el tiempo la construcción de vivienda nueva: ampliación de suelo disponible"
+    }
+   ]
+  },
+  {
+   "id": "m-agilizar-los-tramites-urbanisticos-y-suprimir-trabas-para",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Construir más vivienda nueva",
+   "titulo": "Agilizar los trámites urbanísticos y suprimir trabas para construir",
+   "grado": "parecida",
+   "matiz": "El PP concreta la eliminación de trámites duplicados, plazos máximos de resolución y licencias en tres meses con silencio positivo; Vox enuncia la agilización de procedimientos y la supresión de trabas innecesarias.",
+   "pp": [
+    {
+     "pagina": 42,
+     "extracto": "pp-0165",
+     "cita": "Reduciremos la tramitación necesaria para iniciar las obras. Eliminaremos trámites e informes duplicados, fijaremos plazos máximos de resolución y facilitaremos la tramitación en paralelo."
+    },
+    {
+     "pagina": 41,
+     "extracto": "pp-0163",
+     "cita": "Las licencias de obra nueva y de rehabilitación se resolverán en tres meses, con silencio positivo."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 23,
+     "extracto": "vox-0028",
+     "cita": "agilización de procedimientos, supresión de trabas regulatorias innecesarias, simplificación administrativa"
+    }
+   ]
+  },
+  {
+   "id": "m-mejorar-los-instrumentos-de-financiacion-para-construir-vivienda",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Construir más vivienda nueva",
+   "titulo": "Mejorar los instrumentos de financiación para construir vivienda",
+   "grado": "parecida",
+   "matiz": "El PP moviliza el ICO, el Banco Europeo de Inversiones y fondos europeos para el suelo, la urbanización y la vivienda asequible; Vox propone mejorar la financiación de promotores y constructores, sin concretar instrumentos.",
+   "pp": [
+    {
+     "pagina": 42,
+     "extracto": "pp-0169",
+     "cita": "Pondremos en marcha instrumentos de financiación para las fases necesarias en la construcción de la vivienda: el desarrollo del suelo, su urbanización y la construcción de vivienda asequible. Para ello movilizaremos el ICO, el Banco Europeo de Inversiones, los fondos europeos y fondos propios."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 24,
+     "extracto": "vox-0033",
+     "cita": "mejora de los instrumentos de financiación para promotores y constructores"
+    }
+   ]
+  },
+  {
+   "id": "o-aumentar-la-vivienda-protegida-y-asequible",
+   "tipo": "objetivo",
+   "bloque": "Vivienda",
+   "titulo": "Aumentar la vivienda protegida y asequible",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Vincular la financiación local a objetivos de vivienda pública y asequible",
+     "citas": [
+      {
+       "pagina": 42,
+       "extracto": "pp-0170",
+       "cita": "Vincularemos las mejoras de financiación y la flexibilización del uso de los superávits y los remanentes de tesorería al cumplimiento de objetivos de suelo, construcción y puesta a disposición de vivienda pública y a precio asequible."
+      }
+     ]
+    },
+    {
+     "titulo": "Permitir vivienda social en suelo dotacional y en oficinas y locales",
+     "citas": [
+      {
+       "pagina": 41,
+       "extracto": "pp-0163",
+       "cita": "Se abrirá la posibilidad de construir vivienda social en suelo dotacional y se permitirá el cambio de uso en suelo de oficinas y locales para transformarlo en vivienda asequible."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Ampliar la inversión pública y la colaboración público-privada en vivienda protegida",
+     "citas": [
+      {
+       "pagina": 23,
+       "extracto": "vox-0029",
+       "cita": "Ampliación de la inversión pública en vivienda por habitante. Aumentar con urgencia la construcción de vivienda protegida para las familias españolas mediante su promoción y colaboración público-privada: cesiones de suelo, subvenciones, descuentos, avales a financiación y créditos blandos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-aumentar-la-oferta-de-alquiler-con-seguridad-juridica",
+   "tipo": "objetivo",
+   "bloque": "Vivienda",
+   "titulo": "Aumentar la oferta de alquiler con seguridad jurídica",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Derogar la Ley de Vivienda",
+    "Crear una deducción fiscal para los inquilinos",
+    "Dar incentivos fiscales al propietario que alquila a largo plazo"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Eliminar las zonas tensionadas y el índice de precios del alquiler",
+     "citas": [
+      {
+       "pagina": 42,
+       "extracto": "pp-0164",
+       "cita": "Eliminaremos las zonas tensionadas y el índice de precios, que han introducido más intervención, más incertidumbre y menos oferta en el mercado del alquiler."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Aplicar una fiscalidad media a las compras destinadas al alquiler de larga duración",
+     "citas": [
+      {
+       "pagina": 25,
+       "extracto": "vox-0035",
+       "cita": "Fiscalidad media para operaciones de personas físicas o jurídicas destinadas a incrementar la oferta en alquiler residencial de larga duración."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-derogar-la-ley-de-vivienda",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Aumentar la oferta de alquiler con seguridad jurídica",
+   "titulo": "Derogar la Ley de Vivienda",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 42,
+     "extracto": "pp-0164",
+     "cita": "DEROGAREMOS LA LEY DE VIVIENDA. Recuperaremos la seguridad jurídica que necesitan propietarios e inquilinos."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 23,
+     "extracto": "vox-0030",
+     "cita": "Recuperar la seguridad jurídica y una oferta de alquileres estable, abundante y asequible. Derogación de la Ley de Vivienda."
+    }
+   ]
+  },
+  {
+   "id": "m-crear-una-deduccion-fiscal-para-los-inquilinos",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Aumentar la oferta de alquiler con seguridad jurídica",
+   "titulo": "Crear una deducción fiscal para los inquilinos",
+   "grado": "parecida",
+   "matiz": "El PP la crea en el IRPF y la gradúa según los ingresos del inquilino; Vox la dirige a los inquilinos españoles.",
+   "pp": [
+    {
+     "pagina": 43,
+     "extracto": "pp-0175",
+     "cita": "Los inquilinos tendrán una deducción en el IRPF por el alquiler de su vivienda habitual, graduada según sus ingresos, con más apoyo para quien menos gana."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 23,
+     "extracto": "vox-0030",
+     "cita": "Incentivos fiscales al alquiler de larga duración y deducciones para inquilinos españoles."
+    }
+   ]
+  },
+  {
+   "id": "m-dar-incentivos-fiscales-al-propietario-que-alquila-a",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Aumentar la oferta de alquiler con seguridad jurídica",
+   "titulo": "Dar incentivos fiscales al propietario que alquila a largo plazo",
+   "grado": "parecida",
+   "matiz": "El PP lo limita al propietario particular que renueve el contrato tres años más subiendo la renta por debajo del IPC; Vox habla de incentivos al alquiler de larga duración, sin concretarlos.",
+   "pp": [
+    {
+     "pagina": 43,
+     "extracto": "pp-0175",
+     "cita": "El propietario particular que, al vencer el contrato de una vivienda habitual, lo renueve a su inquilino por tres años más subiendo la renta por debajo del IPC tendrá una deducción en el IRPF o un crédito fiscal"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 23,
+     "extracto": "vox-0030",
+     "cita": "Incentivos fiscales al alquiler de larga duración"
+    }
+   ]
+  },
+  {
+   "id": "o-facilitar-la-compra-de-la-primera-vivienda",
+   "tipo": "objetivo",
+   "bloque": "Vivienda",
+   "titulo": "Facilitar la compra de la primera vivienda",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 43,
+      "extracto": "pp-0172",
+      "cita": "LOS JÓVENES NO PAGARÁN IMPUESTOS EN EL MOMENTO DE ADQUIRIR SU PRIMERA VIVIENDA."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 24,
+      "extracto": "vox-0034",
+      "cita": "La primera vivienda habitual de una familia española no paga impuestos."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Bajar el IVA de la compra de la primera vivienda",
+    "Rebajar el ITP de la primera vivienda usada"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Ampliar el aval público de hasta el 20 % a compradores menores de 40",
+     "citas": [
+      {
+       "pagina": 43,
+       "extracto": "pp-0173",
+       "cita": "Ampliaremos el aval público, que cubre hasta el 20% del valor de la vivienda, a los compradores menores de 40 años, con la posibilidad de ampliar el límite de edad hasta los 50"
+      }
+     ]
+    },
+    {
+     "titulo": "Crear la Hucha Hogar Joven con una deducción del 20 % de lo aportado",
+     "citas": [
+      {
+       "pagina": 43,
+       "extracto": "pp-0174",
+       "cita": "Los jóvenes menores de 40 años podrán aportar hasta 2.000 euros al año a una cuenta de ahorro para la compra de su primera vivienda, con una deducción fiscal del 20% de lo aportado."
+      }
+     ]
+    },
+    {
+     "titulo": "Permitir pagar el IVA de la primera vivienda al ritmo de la hipoteca",
+     "citas": [
+      {
+       "pagina": 43,
+       "extracto": "pp-0172",
+       "cita": "permitiremos que se pague de forma fraccionada al ritmo de la hipoteca."
+      }
+     ]
+    },
+    {
+     "titulo": "Ampliar a cuatro años el plazo de reinversión exento en el IRPF",
+     "citas": [
+      {
+       "pagina": 43,
+       "extracto": "pp-0172",
+       "cita": "Ampliaremos a cuatro años el plazo para reinvertir el importe de la venta de la vivienda habitual y mantener la exención en el IRPF."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Recuperar la deducción por inversión en vivienda habitual",
+     "citas": [
+      {
+       "pagina": 24,
+       "extracto": "vox-0034",
+       "cita": "Recuperación de la deducción por inversión en vivienda habitual."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-bajar-el-iva-de-la-compra-de-la",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Facilitar la compra de la primera vivienda",
+   "titulo": "Bajar el IVA de la compra de la primera vivienda",
+   "grado": "parecida",
+   "matiz": "El PP lo baja del 10 % al 4 % para los menores de 40 años; Vox lo fija en el 0 % para la primera vivienda habitual de nueva construcción, sin límite de edad.",
+   "pp": [
+    {
+     "pagina": 43,
+     "extracto": "pp-0172",
+     "cita": "Reduciremos el IVA de la compra de primera vivienda del 10% al 4% para menores de 40 años"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 24,
+     "extracto": "vox-0034",
+     "cita": "Tipo 0% de IVA para la compra de tu primera vivienda habitual -de nueva construcción-"
+    }
+   ]
+  },
+  {
+   "id": "m-rebajar-el-itp-de-la-primera-vivienda-usada",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Facilitar la compra de la primera vivienda",
+   "titulo": "Rebajar el ITP de la primera vivienda usada",
+   "grado": "parecida",
+   "matiz": "El PP propone acordar con las comunidades un ITP reducido para los jóvenes; Vox, una bonificación del 100 % para toda primera vivienda habitual de segunda mano.",
+   "pp": [
+    {
+     "pagina": 43,
+     "extracto": "pp-0172",
+     "cita": "Acordaremos con las Comunidades Autónomas un Impuesto de Transmisiones Patrimoniales reducido para la primera vivienda de los jóvenes cuando esta sea usada"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 24,
+     "extracto": "vox-0034",
+     "cita": "bonificación 100% del ITP para la compra de tu primera vivienda habitual -de segunda mano-"
+    }
+   ]
+  },
+  {
+   "id": "o-acabar-con-la-ocupacion-ilegal-de-viviendas",
+   "tipo": "objetivo",
+   "bloque": "Vivienda",
+   "titulo": "Acabar con la ocupación ilegal de viviendas",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Eximir al propietario de impuestos y suministros mientras dure la ocupación",
+    "Desalojar la vivienda ocupada en cuestión de horas",
+    "Endurecer las penas contra la ocupación ilegal",
+    "Impedir el empadronamiento de los ocupas"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Permitir a las comunidades de propietarios pedir el desalojo al juez",
+     "citas": [
+      {
+       "pagina": 43,
+       "extracto": "pp-0176",
+       "cita": "Reformaremos la Ley de Propiedad Horizontal para que las comunidades de propietarios puedan pedir al juez el desalojo."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Dar asistencia jurídica gratuita a los afectados por la okupación",
+     "citas": [
+      {
+       "pagina": 24,
+       "extracto": "vox-0031",
+       "cita": "Asistencia jurídica gratuita para los afectados y exención de impuestos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-eximir-al-propietario-de-impuestos-y-suministros-mientras",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Acabar con la ocupación ilegal de viviendas",
+   "titulo": "Eximir al propietario de impuestos y suministros mientras dure la ocupación",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 43,
+     "extracto": "pp-0176",
+     "cita": "Quien tenga su vivienda ocupada no estará obligado a pagar el agua, la luz, el gas ni los impuestos de esa vivienda mientras dure la ocupación."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 24,
+     "extracto": "vox-0031",
+     "cita": "exención de impuestos y de las cargas fiscales y de suministros del inmueble mientras dure la okupación."
+    }
+   ]
+  },
+  {
+   "id": "m-desalojar-la-vivienda-ocupada-en-cuestion-de-horas",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Acabar con la ocupación ilegal de viviendas",
+   "titulo": "Desalojar la vivienda ocupada en cuestión de horas",
+   "grado": "parecida",
+   "matiz": "El PP fija un plazo de 48 horas por orden judicial; Vox, el desalojo en menos de 24 horas y la recuperación inmediata de la posesión.",
+   "pp": [
+    {
+     "pagina": 43,
+     "extracto": "pp-0176",
+     "cita": "Aprobaremos una ley para que el propietario pueda recuperar su vivienda en 48 horas desde el primer día."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 24,
+     "extracto": "vox-0031",
+     "cita": "Desalojo de la vivienda okupada en menos de 24 horas y recuperación inmediata de la posesión por su legítimo titular, el propietario."
+    }
+   ]
+  },
+  {
+   "id": "m-endurecer-las-penas-contra-la-ocupacion-ilegal",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Acabar con la ocupación ilegal de viviendas",
+   "titulo": "Endurecer las penas contra la ocupación ilegal",
+   "grado": "parecida",
+   "matiz": "El PP endurece las penas a las mafias que promueven la ocupación; Vox endurece el Código penal y tipifica además la inquiocupación como delito de estafa.",
+   "pp": [
+    {
+     "pagina": 43,
+     "extracto": "pp-0176",
+     "cita": "Endureceremos las penas para las mafias que promuevan la ocupación ilegal de viviendas."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 24,
+     "extracto": "vox-0031",
+     "cita": "Endurecimiento del Código penal. Tipificación de la inquiocupación como delito de estafa."
+    }
+   ]
+  },
+  {
+   "id": "m-impedir-el-empadronamiento-de-los-ocupas",
+   "tipo": "medida",
+   "bloque": "Vivienda",
+   "objetivo": "Acabar con la ocupación ilegal de viviendas",
+   "titulo": "Impedir el empadronamiento de los ocupas",
+   "grado": "parecida",
+   "matiz": "El PP declara nulo el empadronamiento del ocupa; Vox propone controlar el fraude en el empadronamiento de okupas e inmigrantes ilegales.",
+   "pp": [
+    {
+     "pagina": 43,
+     "extracto": "pp-0176",
+     "cita": "Se declarará nulo el empadronamiento del ocupa."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 24,
+     "extracto": "vox-0032",
+     "cita": "control del fraude en el empadronamiento por parte de okupas e inmigrantes ilegales, impidiendo que disfruten de los derechos que ello concede"
+    }
+   ]
+  },
+  {
+   "id": "o-reducir-la-deuda-y-el-deficit-publicos",
+   "tipo": "objetivo",
+   "bloque": "Impuestos y cuentas públicas",
+   "titulo": "Reducir la deuda y el déficit públicos",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 34,
+      "extracto": "pp-0122",
+      "cita": "NO HIPOTECAREMOS A QUIENES VIENEN DETRÁS. Reduciremos el déficit estructural y la deuda."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 9,
+      "extracto": "vox-0003",
+      "cita": "Reducción de la deuda pública. Compatibilizar la rebaja de impuestos con la financiación de los servicios públicos esenciales, mediante el control del déficit"
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Fijar objetivos de reducción de la deuda conforme a las reglas europeas",
+     "citas": [
+      {
+       "pagina": 13,
+       "extracto": "pp-0013",
+       "cita": "reduciremos la deuda con objetivos para los próximos años conforme a las reglas europeas."
+      }
+     ]
+    },
+    {
+     "titulo": "Exigir que todo gasto nuevo tenga su financiación garantizada",
+     "citas": [
+      {
+       "pagina": 13,
+       "extracto": "pp-0013",
+       "cita": "Ningún gasto nuevo se aprobará sin garantizar cómo se financiará, también en el futuro."
+      }
+     ]
+    },
+    {
+     "titulo": "Ampliar las competencias de la AIReF",
+     "citas": [
+      {
+       "pagina": 13,
+       "extracto": "pp-0013",
+       "cita": "ampliaremos las competencias de la AIReF para evaluar el gasto y la sostenibilidad de la deuda y reforzar su papel de control en el cumplimiento de las reglas fiscales en todas las administraciones."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  }
+ ]
+}

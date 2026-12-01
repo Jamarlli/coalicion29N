@@ -1,0 +1,512 @@
+[
+ {
+  "eje": "eje-clima-ritmo",
+  "id": "pp-0251",
+  "posicion": "frenar",
+  "cita": "revisar los ritmos de cada sector atendiendo a tres factores: lo que está ocurriendo en el resto del mundo, la tecnología realmente disponible y la evolución de la demanda. Pondremos freno a la imposición de calendarios imposibles."
+ },
+ {
+  "eje": "eje-clima-ritmo",
+  "id": "vox-0008",
+  "posicion": "frenar",
+  "cita": "Revertir las normativas que atacan frontalmente a la industria nacional (prohibición de motores de combustión, impuestos a las emisiones de CO2) inspiradas en el Pacto Verde Europeo, la Agenda 2030"
+ },
+ {
+  "eje": "eje-clima-ritmo",
+  "id": "vox-0044",
+  "posicion": "frenar",
+  "cita": "Acabar con todas las imposiciones climáticas como el Pacto Verde que castigan nuestra industria, nuestro campo o que coartan la libertad de circulación de los españoles, como la imposición de ZBE."
+ },
+ {
+  "eje": "eje-clima-ritmo",
+  "id": "vox-0048",
+  "posicion": "frenar",
+  "cita": "Oposición a todas las medidas que perjudiquen objetivamente al sector primario y proteger a los nuestros activamente -económica, política y jurídicamente- de las imposiciones de Bruselas y del Pacto Verde."
+ },
+ {
+  "eje": "eje-gestion-sanitaria",
+  "id": "vox-0062",
+  "posicion": "colaboracion",
+  "cita": "Fomento de la colaboración público-privada cuando ayude efectivamente a reducir demoras, con transparencia, evaluación de calidad y control del gasto."
+ },
+ {
+  "eje": "eje-aborto",
+  "id": "vox-0098",
+  "posicion": "restringir",
+  "cita": "Defensa del derecho a la vida desde su concepción hasta la muerte natural y fin de la cultura de la muerte."
+ },
+ {
+  "eje": "eje-agua",
+  "id": "vox-0115",
+  "posicion": "si",
+  "cita": "Plan Nacional del Agua. Interconexión de todas las cuencas que permita una gestión más eficiente del agua"
+ },
+ {
+  "eje": "eje-lengua",
+  "id": "pp-0109",
+  "posicion": "espanol",
+  "cita": "Garantizaremos el derecho constitucional de recibir enseñanza en castellano en todas las etapas del sistema educativo y en toda la Nación"
+ },
+ {
+  "eje": "eje-lengua",
+  "id": "vox-0066",
+  "posicion": "espanol",
+  "cita": "Se garantizará la educación en español en todo el territorio nacional."
+ },
+ {
+  "eje": "eje-jubilacion",
+  "id": "pp-0123",
+  "posicion": "mantener-retrasar",
+  "cita": "Incentivaremos la jubilación activa mediante deducciones en el IRPF."
+ },
+ {
+  "eje": "eje-jubilacion",
+  "id": "pp-0128",
+  "posicion": "adelantar",
+  "cita": "Ampliaremos el acceso a la jubilación anticipada de las personas con síndrome de Down"
+ },
+ {
+  "eje": "eje-tauromaquia",
+  "id": "pp-0152",
+  "posicion": "proteger",
+  "cita": "Recuperaremos el respeto y la promoción de las expresiones que mejor combinan tradición y futuro, empezando por la restitución del Premio Nacional de Tauromaquia"
+ },
+ {
+  "eje": "eje-tauromaquia",
+  "id": "vox-0077",
+  "posicion": "proteger",
+  "cita": "Defensa de la Tauromaquia y promoción de la difusión del arte taurino"
+ },
+ {
+  "eje": "eje-sedicion",
+  "id": "pp-0026",
+  "posicion": "si",
+  "cita": "Recuperaremos en el Código Penal el delito de sedición, adaptado a la legislación contemporánea, y el de convocatoria de referéndum ilegal."
+ },
+ {
+  "eje": "eje-sedicion",
+  "id": "vox-0103",
+  "posicion": "si",
+  "cita": "Recuperar el delito de sedición, agravar el tipo delictivo de la malversación de caudales públicos"
+ },
+ {
+  "eje": "eje-sedicion",
+  "id": "vox-0105",
+  "posicion": "si",
+  "cita": "Las penas por las ofensas y ultrajes a España y sus símbolos o emblemas deben agravarse para que ninguna afrenta a ellos quede impune."
+ },
+ {
+  "eje": "eje-burka",
+  "id": "pp-0052",
+  "posicion": "si",
+  "cita": "Prohibiremos el uso del burka y el niqab en los espacios públicos."
+ },
+ {
+  "eje": "eje-burka",
+  "id": "vox-0071",
+  "posicion": "si",
+  "cita": "Prohibición del burka y el niqab en todos los espacios públicos y lugares donde se presten servicios públicos"
+ },
+ {
+  "eje": "eje-violencia-genero",
+  "id": "pp-0037",
+  "posicion": "mantener-reforzar",
+  "cita": "Cada año rendiremos cuentas del cumplimiento del Pacto de Estado contra la Violencia de Género. Dotaremos de más medios y mayor especialización a las secciones de violencia sobre la mujer de los tribunales."
+ },
+ {
+  "eje": "eje-violencia-genero",
+  "id": "vox-0047",
+  "posicion": "derogar",
+  "cita": "Derogar las leyes que han criminalizado a los hombres y desprotegido a las mujeres. Las leyes de género no han contribuido a proteger a las mujeres o reducir el número de víctimas"
+ },
+ {
+  "eje": "eje-financiacion-autonomica",
+  "id": "pp-0116",
+  "posicion": "no",
+  "cita": "Cada Comunidad responderá de sus decisiones y de su deuda."
+ },
+ {
+  "eje": "eje-okupacion",
+  "id": "pp-0036",
+  "posicion": "desalojo-rapido",
+  "cita": "con las reformas legales necesarias para luchar contra la ocupación y para el desalojo inmediato y la eliminación de los narcopisos"
+ },
+ {
+  "eje": "eje-okupacion",
+  "id": "pp-0176",
+  "posicion": "desalojo-rapido",
+  "cita": "Aprobaremos una ley para que el propietario pueda recuperar su vivienda en 48 horas desde el primer día."
+ },
+ {
+  "eje": "eje-okupacion",
+  "id": "vox-0031",
+  "posicion": "desalojo-rapido",
+  "cita": "Desalojo de la vivienda okupada en menos de 24 horas y recuperación inmediata de la posesión por su legítimo titular, el propietario."
+ },
+ {
+  "eje": "eje-iva",
+  "id": "pp-0167",
+  "posicion": "bajar",
+  "cita": "La rehabilitación de vivienda habitual tendrá un IVA superreducido del 4%"
+ },
+ {
+  "eje": "eje-iva",
+  "id": "pp-0172",
+  "posicion": "bajar",
+  "cita": "Reduciremos el IVA de la compra de primera vivienda del 10% al 4% para menores de 40 años"
+ },
+ {
+  "eje": "eje-iva",
+  "id": "pp-0190",
+  "posicion": "bajar",
+  "cita": "SI ERES AUTÓNOMO Y FACTURAS MENOS DE 85.000 EUROS, NO TENDRÁS QUE COBRAR NI DECLARAR EL IVA."
+ },
+ {
+  "eje": "eje-iva",
+  "id": "pp-0199",
+  "posicion": "bajar",
+  "cita": "Mientras persista la actual crisis de inflación y de poder adquisitivo, aplicaremos un IVA del 0% a los alimentos básicos, incluidos la carne, el pescado y las conservas."
+ },
+ {
+  "eje": "eje-iva",
+  "id": "vox-0002",
+  "posicion": "bajar",
+  "cita": "Rebaja del tipo reducido y del tipo general del IVA atendiendo prioritariamente a productos esenciales y de primera necesidad."
+ },
+ {
+  "eje": "eje-iva",
+  "id": "vox-0034",
+  "posicion": "bajar",
+  "cita": "Tipo 0% de IVA para la compra de tu primera vivienda habitual -de nueva construcción-"
+ },
+ {
+  "eje": "eje-cgpj",
+  "id": "pp-0083",
+  "posicion": "jueces",
+  "cita": "Los jueces y magistrados de todas las categorías elegirán a los doce vocales judiciales del Consejo General del Poder Judicial."
+ },
+ {
+  "eje": "eje-cgpj",
+  "id": "vox-0100",
+  "posicion": "jueces",
+  "cita": "Modificar la Ley Orgánica del Poder Judicial para que los doce vocales de procedencia judicial del Consejo General del Poder Judicial sean elegidos mediante voto personal, directo y secreto por y entre los propios jueces y magistrados"
+ },
+ {
+  "eje": "eje-eutanasia",
+  "id": "pp-0245",
+  "posicion": "derogar",
+  "cita": "aprobaremos una ley nacional de cuidados paliativos con el fin de que nadie se vea empujado a la aceleración de la muerte por falta de alternativas"
+ },
+ {
+  "eje": "eje-eutanasia",
+  "id": "vox-0098",
+  "posicion": "derogar",
+  "cita": "Defensa del derecho a la vida desde su concepción hasta la muerte natural y fin de la cultura de la muerte. Garantizar la objeción de conciencia de los profesionales sanitarios y farmacéuticos y potenciar los cuidados paliativos."
+ },
+ {
+  "eje": "eje-lomloe",
+  "id": "pp-0228",
+  "posicion": "derogar",
+  "cita": "Acordaremos con docentes, inspectores, expertos y familias un nuevo marco educativo que sustituya a la LOMLOE."
+ },
+ {
+  "eje": "eje-lomloe",
+  "id": "vox-0069",
+  "posicion": "derogar",
+  "cita": "Derogación de la LOMLOE y recuperación de una enseñanza basada en el esfuerzo, el saber, el mérito, la exigencia, la disciplina y la responsabilidad personal."
+ },
+ {
+  "eje": "eje-reforma-laboral",
+  "id": "vox-0008",
+  "posicion": "derogar",
+  "cita": "Derogar la legislación laboral de Sánchez que ha agravado la precariedad, desincentivado la contratación y empeorado una situación ya de por sí insostenible"
+ },
+ {
+  "eje": "eje-alquiler",
+  "id": "pp-0164",
+  "posicion": "no",
+  "cita": "Eliminaremos las zonas tensionadas y el índice de precios, que han introducido más intervención, más incertidumbre y menos oferta en el mercado del alquiler."
+ },
+ {
+  "eje": "eje-alquiler",
+  "id": "vox-0030",
+  "posicion": "no",
+  "cita": "Recuperar la seguridad jurídica y una oferta de alquileres estable, abundante y asequible. Derogación de la Ley de Vivienda."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "pp-0025",
+  "posicion": "autonomico",
+  "cita": "Defendemos el Estado de las Autonomías y el autogobierno de las Comunidades Autónomas en el marco de la Constitución."
+ },
+ {
+  "eje": "eje-defensa",
+  "id": "vox-0089",
+  "posicion": "aumentar",
+  "cita": "Aumento de la inversión en Defensa, sueldos dignos y ayudas a la movilidad geográfica y a la vivienda y alojamiento."
+ },
+ {
+  "eje": "eje-defensa",
+  "id": "pp-0062",
+  "posicion": "aumentar",
+  "cita": "Aumentaremos los efectivos, los reconoceremos como profesión de riesgo, mejoraremos sus retribuciones y modernizaremos su doctrina, su material y sus medios tecnológicos"
+ },
+ {
+  "eje": "eje-ley-vivienda",
+  "id": "pp-0164",
+  "posicion": "derogar",
+  "cita": "DEROGAREMOS LA LEY DE VIVIENDA. Recuperaremos la seguridad jurídica que necesitan propietarios e inquilinos."
+ },
+ {
+  "eje": "eje-ley-vivienda",
+  "id": "vox-0030",
+  "posicion": "derogar",
+  "cita": "Recuperar la seguridad jurídica y una oferta de alquileres estable, abundante y asequible. Derogación de la Ley de Vivienda."
+ },
+ {
+  "eje": "eje-sociedades",
+  "id": "vox-0002",
+  "posicion": "bajar",
+  "cita": "Reducir el tipo del Impuesto de Sociedades con el fin de promover la dinamización de nuestra economía"
+ },
+ {
+  "eje": "eje-sociedades",
+  "id": "pp-0200",
+  "posicion": "bajar",
+  "cita": "LA EMPRESA QUE INVIERTA PARA CRECER PAGARÁ MENOS IMPUESTO SOBRE SOCIEDADES. Ampliaremos la libertad de amortización"
+ },
+ {
+  "eje": "eje-nuclear",
+  "id": "pp-0247",
+  "posicion": "mantener",
+  "cita": "ELIMINAREMOS EL CALENDARIO DE CIERRE DE ALMARAZ, ASCÓ, VANDELLÓS, COFRENTES Y TRILLO. En los primeros cien días de Gobierno tramitaremos la extensión de su vida útil"
+ },
+ {
+  "eje": "eje-nuclear",
+  "id": "vox-0008",
+  "posicion": "mantener",
+  "cita": "Se garantizará la supervivencia de las centrales nucleares actuales, derogando el calendario de cierre."
+ },
+ {
+  "eje": "eje-jefatura",
+  "id": "vox-0105",
+  "posicion": "monarquia",
+  "cita": "Dotar de la máxima protección jurídica a los símbolos de la Nación, especialmente la Bandera, el Escudo y el Himno o la Corona."
+ },
+ {
+  "eje": "eje-concertada",
+  "id": "pp-0231",
+  "posicion": "apoyar",
+  "cita": "LOS PADRES ELEGIRÁN COLEGIO, Y NINGÚN CONCIERTO EDUCATIVO SE ELIMINARÁ DONDE HAYA DEMANDA SUFICIENTE."
+ },
+ {
+  "eje": "eje-concertada",
+  "id": "vox-0067",
+  "posicion": "apoyar",
+  "cita": "Garantizar la libre elección de centro educativo en todos los niveles para que las familias elijan libremente el modelo educativo que desean"
+ },
+ {
+  "eje": "eje-concertada",
+  "id": "vox-0074",
+  "posicion": "apoyar",
+  "cita": "Distrito único y libre elección de centro escolar para los padres."
+ },
+ {
+  "eje": "eje-mercosur",
+  "id": "vox-0048",
+  "posicion": "rechazar",
+  "cita": "Rechazo explícito al acuerdo UE-Mercosur y de todo acuerdo comercial que obligue a nuestros productores a competir en desigualdad de condiciones. Inclusión de cláusulas espejo."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "pp-0027",
+  "posicion": "recentralizar",
+  "cita": "BLINDAREMOS LA UNIDAD DE LA AGENCIA TRIBUTARIA Y LA CAJA ÚNICA DE LA SEGURIDAD SOCIAL. La gestión de los tributos del Estado no se fragmentará más."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "pp-0070",
+  "posicion": "recentralizar",
+  "cita": "No habrá cesiones en materia de igualdad básica, Hacienda general, Seguridad Social, Defensa y Fuerzas Armadas, política exterior y política migratoria y fronteras"
+ },
+ {
+  "eje": "eje-capital",
+  "id": "pp-0174",
+  "posicion": "bajar",
+  "cita": "Los rendimientos generados estarán exentos de tributación siempre que el ahorro se destine a la compra de la primera vivienda."
+ },
+ {
+  "eje": "eje-capital",
+  "id": "pp-0203",
+  "posicion": "bajar",
+  "cita": "Hacienda dará un trato fiscal equivalente a las distintas formas de ahorro mientras el dinero siga invertido, para que los españoles puedan elegir cómo ahorrar y en qué ahorrar."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "pp-0123",
+  "posicion": "bajar",
+  "cita": "Incentivaremos la jubilación activa mediante deducciones en el IRPF."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "pp-0172",
+  "posicion": "bajar",
+  "cita": "Ampliaremos a cuatro años el plazo para reinvertir el importe de la venta de la vivienda habitual y mantener la exención en el IRPF."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "pp-0175",
+  "posicion": "bajar",
+  "cita": "Los inquilinos tendrán una deducción en el IRPF por el alquiler de su vivienda habitual, graduada según sus ingresos, con más apoyo para quien menos gana."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "pp-0177",
+  "posicion": "bajar",
+  "cita": "Todos los mínimos familiares se actualizarán con la inflación. Refundiremos las deducciones familiares del IRPF en una sola, reembolsable, con un único trámite y abono mensual."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "pp-0196",
+  "posicion": "bajar",
+  "cita": "Elevaremos los mínimos personales y familiares del IRPF y bajaremos el IRPF de las rentas medias y bajas y de las familias. Quien cobre el salario mínimo no pagará IRPF"
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "pp-0197",
+  "posicion": "bajar",
+  "cita": "Deflactaremos la tarifa y actualizaremos los principales parámetros del impuesto para impedir que la inflación vuelva a utilizarse como una subida encubierta de impuestos."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "pp-0198",
+  "posicion": "bajar",
+  "cita": "Reduciremos el IRPF de los trabajadores y autónomos de 18 a 35 años durante los cuatro primeros años en que paguen IRPF."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "pp-0244",
+  "posicion": "bajar",
+  "cita": "Las familias con un enfermo de cáncer, ELA u otra enfermedad grave se deducirán en el IRPF los gastos acreditados derivados del tratamiento y los cuidados."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "vox-0002",
+  "posicion": "bajar",
+  "cita": "Simplificación y bajada del IRPF. Reducción del tipo aplicable del IRPF para cada contribuyente o familia en función del número de hijos."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "vox-0076",
+  "posicion": "bajar",
+  "cita": "Reducción de impuestos para el arte y los espectáculos en vivo. Nueva Ley de Mecenazgo para elevar las deducciones del IRPF."
+ },
+ {
+  "eje": "eje-prioridad-nacional",
+  "id": "pp-0111",
+  "posicion": "si",
+  "cita": "Estableceremos criterios de prioridad en el acceso a determinadas ayudas, prestaciones y recursos públicos para procurar la asignación prioritaria a quienes mantengan un arraigo real, duradero y verificable con España."
+ },
+ {
+  "eje": "eje-prioridad-nacional",
+  "id": "pp-0051",
+  "posicion": "si",
+  "cita": "El empadronamiento, por sí solo, no bastará para acceder a ayudas económicas no urgentes."
+ },
+ {
+  "eje": "eje-prioridad-nacional",
+  "id": "vox-0018",
+  "posicion": "si",
+  "cita": "En España, los españoles primero. Acceso preferente de los españoles a vivienda pública, plazas de guardería, bonos de comedor o transporte, ayudas, prestaciones y servicios sociales."
+ },
+ {
+  "eje": "eje-prioridad-nacional",
+  "id": "vox-0019",
+  "posicion": "si",
+  "cita": "Suprimir toda ayuda y beneficio social a los inmigrantes ilegales."
+ },
+ {
+  "eje": "eje-prioridad-nacional",
+  "id": "vox-0020",
+  "posicion": "si",
+  "cita": "atender las necesidades de los españoles, excluyendo a los extranjeros en situación ilegal salvo casos de urgencia grave."
+ },
+ {
+  "eje": "eje-prioridad-nacional",
+  "id": "vox-0022",
+  "posicion": "si",
+  "cita": "El Ingreso Mínimo Vital atenderá únicamente las necesidades de los españoles con menos recursos."
+ },
+ {
+  "eje": "eje-prioridad-nacional",
+  "id": "vox-0027",
+  "posicion": "si",
+  "cita": "Las casas, en España, para los españoles. Prioridad nacional para acceder a una vivienda protegida, social o a una ayuda al alquiler."
+ },
+ {
+  "eje": "eje-prioridad-nacional",
+  "id": "vox-0074",
+  "posicion": "si",
+  "cita": "Prioridad nacional para escoger centro para los hijos, en la concesión de ayudas y subvenciones educativas y para el acceso a plazas de guardería, becas comedor, becas transporte"
+ },
+ {
+  "eje": "eje-memoria",
+  "id": "pp-0145",
+  "posicion": "derogar",
+  "cita": "Derogaremos la mal llamada «ley de memoria democrática», corredactada por Bildu, porque no puede haber justicia ni reconciliación cuando se pacta con quienes niegan el sufrimiento de las víctimas"
+ },
+ {
+  "eje": "eje-memoria",
+  "id": "vox-0046",
+  "posicion": "derogar",
+  "cita": "Superación de las divisivas leyes ideológicas que enfrentan a los españoles, tales como la de Memoria Democrática"
+ },
+ {
+  "eje": "eje-regularizacion",
+  "id": "pp-0051",
+  "posicion": "no",
+  "cita": "Reformaremos la Ley de Extranjería para prohibir las regularizaciones masivas e indiscriminadas y para que el arraigo sea un reconocimiento individual excepcional, no una vía generalizada de regularización."
+ },
+ {
+  "eje": "eje-regularizacion",
+  "id": "vox-0009",
+  "posicion": "no",
+  "cita": "Prohibición de las regularizaciones masivas. Quien entra de forma ilegal jamás podrá regularizar su situación."
+ },
+ {
+  "eje": "eje-regularizacion",
+  "id": "vox-0011",
+  "posicion": "no",
+  "cita": "Supresión de la institución del arraigo como forma de atajar la inmigración ilegal"
+ },
+ {
+  "eje": "eje-trans",
+  "id": "pp-0131",
+  "posicion": "derogar",
+  "cita": "Revisaremos las normas que hayan generado inseguridad jurídica en nombre de la igualdad, como la Ley Trans, y eliminaremos la libre autodeterminación registral del sexo"
+ },
+ {
+  "eje": "eje-amnistia",
+  "id": "pp-0071",
+  "posicion": "derogar",
+  "cita": "Derogaremos la Ley de Amnistía y prohibiremos que el derecho de gracia se utilice como contraprestación política para formar o mantener un Gobierno."
+ },
+ {
+  "eje": "eje-otan",
+  "id": "pp-0063",
+  "posicion": "seguir",
+  "cita": "Reforzaremos cuando sea necesario los contingentes españoles de la OTAN y contribuiremos a proteger las rutas marítimas de las que depende nuestra economía."
+ },
+ {
+  "eje": "eje-cie",
+  "id": "pp-0054",
+  "posicion": "mantener-ampliar",
+  "cita": "Ampliaremos el tiempo máximo de permanencia en los centros de internamiento, dentro de los límites europeos, para que las expulsiones se ejecuten."
+ },
+ {
+  "eje": "eje-ppr",
+  "id": "vox-0081",
+  "posicion": "mantener-ampliar",
+  "cita": "Ampliación de la prisión permanente revisable. Los que cometen los peores delitos deben tener las máximas condenas."
+ }
+]

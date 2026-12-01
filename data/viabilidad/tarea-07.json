@@ -1,0 +1,728 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "o-proteger-el-patrimonio-y-promover-la-cultura-espanola",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Proteger el patrimonio y promover la cultura española",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 42,
+      "extracto": "vox-0076",
+      "cita": "Promoción de la cultura nacional. Afirmación y difusión de la historia común española."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Aprobar una nueva Ley de Mecenazgo",
+    "Proteger el patrimonio histórico frente al deterioro y el vandalismo"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Actualizar las leyes de protección del patrimonio material e inmaterial",
+     "citas": [
+      {
+       "pagina": 38,
+       "extracto": "pp-0151",
+       "cita": "Actualizaremos las leyes que protegen el patrimonio material e inmaterial de España"
+      }
+     ]
+    },
+    {
+     "titulo": "Impulsar los Museos Nacionales como el Prado y el Reina Sofía",
+     "citas": [
+      {
+       "pagina": 38,
+       "extracto": "pp-0151",
+       "cita": "daremos un impulso nacional e internacional a nuestros Museos Nacionales y Estatales, especialmente a instituciones referentes como el Museo del Prado o el Reina Sofía"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Reducir los impuestos al arte y los espectáculos en vivo",
+     "citas": [
+      {
+       "pagina": 42,
+       "extracto": "vox-0076",
+       "cita": "Reducción de impuestos para el arte y los espectáculos en vivo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-aprobar-una-nueva-ley-de-mecenazgo",
+   "tipo": "medida",
+   "bloque": "Educación, cultura y deporte",
+   "objetivo": "Proteger el patrimonio y promover la cultura española",
+   "titulo": "Aprobar una nueva Ley de Mecenazgo",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 38,
+     "extracto": "pp-0151",
+     "cita": "ampliaremos los incentivos para que ciudadanos, empresas y fundaciones puedan contribuir y ver reconocido su apoyo a la cultura, la ciencia y el deporte a través de una nueva Ley de Mecenazgo."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 42,
+     "extracto": "vox-0076",
+     "cita": "Nueva Ley de Mecenazgo para elevar las deducciones del IRPF."
+    }
+   ]
+  },
+  {
+   "id": "m-proteger-el-patrimonio-historico-frente-al-deterioro-y",
+   "tipo": "medida",
+   "bloque": "Educación, cultura y deporte",
+   "objetivo": "Proteger el patrimonio y promover la cultura española",
+   "titulo": "Proteger el patrimonio histórico frente al deterioro y el vandalismo",
+   "grado": "parecida",
+   "matiz": "El PP vela con las comunidades por los bienes expuestos al deterioro, el vandalismo y el tráfico ilícito; Vox conserva y rehabilita el patrimonio con atención al medio rural, sus iglesias y monumentos.",
+   "pp": [
+    {
+     "pagina": 38,
+     "extracto": "pp-0151",
+     "cita": "velaremos, en colaboración con las Comunidades Autónomas, por la protección de aquellos bienes expuestos al deterioro, el vandalismo y el tráfico ilícito."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 42,
+     "extracto": "vox-0076",
+     "cita": "Conservación y rehabilitación del patrimonio nacional, con especial atención al medio rural, sus iglesias y monumentos. Protección de nuestro patrimonio histórico frente al vandalismo."
+    }
+   ]
+  },
+  {
+   "id": "o-proteger-y-transmitir-las-tradiciones-populares-de-espana",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Proteger y transmitir las tradiciones populares de España",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 38,
+      "extracto": "pp-0152",
+      "cita": "Los diferentes folclores y cada una de nuestras fiestas y tradiciones populares también forman parte del patrimonio y el paisaje cultural común de España. Garantizaremos su protección, apoyaremos a quienes las mantienen vivas y facilitaremos su transmisión a las nuevas generaciones."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 56,
+      "extracto": "vox-0104",
+      "cita": "Protección de nuestros usos y costumbres y de las tradiciones religiosas y populares de España, frente a cualquier intento de imposición ideológica o de oposición extranjera."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-impulsar-el-deporte-espanol",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Impulsar el deporte español",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 39,
+      "extracto": "pp-0155",
+      "cita": "IMPULSAREMOS EL DEPORTE ESPAÑOL Y DEFENDEREMOS LA FINAL DEL MUNDIAL DE 2030 EN ESPAÑA."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 43,
+      "extracto": "vox-0078",
+      "cita": "Fomento del deporte como motor de desarrollo y cohesión nacional."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Aumentar la financiación del deporte y fomentar el patrocinio privado",
+     "citas": [
+      {
+       "pagina": 39,
+       "extracto": "pp-0155",
+       "cita": "Nuestro deporte tendrá una financiación acorde con su importancia para nuestra sociedad y fomentaremos el patrocinio y el mecenazgo privados."
+      }
+     ]
+    },
+    {
+     "titulo": "Corregir los vacíos legales en la cotización de los deportistas de alto nivel",
+     "citas": [
+      {
+       "pagina": 39,
+       "extracto": "pp-0155",
+       "cita": "Reconoceremos la trayectoria de los deportistas de alto nivel que han representado a España y corregiremos los vacíos legales que hayan impedido su cotización a la Seguridad Social."
+      }
+     ]
+    },
+    {
+     "titulo": "Condicionar la participación en el Mundial 2030 a albergar la final",
+     "citas": [
+      {
+       "pagina": 39,
+       "extracto": "pp-0155",
+       "cita": "Defenderemos que España albergue la final del Mundial de fútbol de 2030 y condicionaremos a ello nuestra participación en la competición."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Impulsar becas a deportistas, rebajas fiscales y apoyo a clubes y federaciones",
+     "citas": [
+      {
+       "pagina": 43,
+       "extracto": "vox-0078",
+       "cita": "Impulso de becas a deportistas, rebajas fiscales y apoyo a clubes y federaciones deportivas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-igualdad-real-en-el-deporte-femenino",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Garantizar la igualdad real en el deporte femenino",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Usar el sexo biológico como criterio en las categorías deportivas femeninas"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-usar-el-sexo-biologico-como-criterio-en-las",
+   "tipo": "medida",
+   "bloque": "Educación, cultura y deporte",
+   "objetivo": "Garantizar la igualdad real en el deporte femenino",
+   "titulo": "Usar el sexo biológico como criterio en las categorías deportivas femeninas",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 35,
+     "extracto": "pp-0131",
+     "cita": "Garantizaremos que el sexo biológico sea el criterio para las categorías deportivas femeninas."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 43,
+     "extracto": "vox-0078",
+     "cita": "Compromiso con la defensa del deporte femenino, que debe regirse por criterios biológicos y deportivos objetivos para garantizar la igualdad real en la competición."
+    }
+   ]
+  },
+  {
+   "id": "o-aliviar-el-coste-de-criar-a-los-hijos",
+   "tipo": "objetivo",
+   "bloque": "Familias, cuidados y protección social",
+   "titulo": "Aliviar el coste de criar a los hijos",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 51,
+      "extracto": "vox-0094",
+      "cita": "Plan nacional de natalidad y apoyo a las familias españolas. Las familias españolas, en el centro de las políticas públicas."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Hacer gratuita la educación infantil de 0 a 3 años"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Actualizar todos los mínimos familiares del IRPF con la inflación",
+     "citas": [
+      {
+       "pagina": 43,
+       "extracto": "pp-0177",
+       "cita": "Todos los mínimos familiares se actualizarán con la inflación."
+      }
+     ]
+    },
+    {
+     "titulo": "Refundir las deducciones familiares en una sola reembolsable de abono mensual",
+     "citas": [
+      {
+       "pagina": 43,
+       "extracto": "pp-0177",
+       "cita": "Refundiremos las deducciones familiares del IRPF en una sola, reembolsable, con un único trámite y abono mensual. Ampliaremos su acceso para que llegue a todas las familias, también a las que no tengan cuota suficiente en el IRPF."
+      }
+     ]
+    },
+    {
+     "titulo": "Permitir la declaración conjunta de las parejas de hecho",
+     "citas": [
+      {
+       "pagina": 43,
+       "extracto": "pp-0177",
+       "cita": "Permitiremos la declaración conjunta de las parejas de hecho y adaptaremos la aplicación de los mínimos familiares a su realidad."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Extender los beneficios de familia numerosa a todas las familias desde el primer hijo",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "vox-0094",
+       "cita": "Todos los beneficios que ahora existen para las familias numerosas se aumentarán y se extenderán a todas las familias de manera progresiva desde el primer hijo, intensificando las ayudas y bonificaciones en función del número de hijos."
+      }
+     ]
+    },
+    {
+     "titulo": "Rebajar impuestos a productos infantiles y deducir material escolar y extraescolares",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "vox-0094",
+       "cita": "El plan incluirá todo tipo medidas en apoyo a la familia: para facilitar el acceso a la vivienda, la compra de vehículos por necesidades familiares, la reducción de la carga fiscal de los productos de primera necesidad infantil, deducciones por material escolar o clases extraescolares."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-hacer-gratuita-la-educacion-infantil-de-0-a",
+   "tipo": "medida",
+   "bloque": "Familias, cuidados y protección social",
+   "objetivo": "Aliviar el coste de criar a los hijos",
+   "titulo": "Hacer gratuita la educación infantil de 0 a 3 años",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 44,
+     "extracto": "pp-0182",
+     "cita": "LA ESCUELA INFANTIL DE CERO A TRES AÑOS SERÁ GRATUITA."
+    },
+    {
+     "pagina": 44,
+     "extracto": "pp-0182",
+     "cita": "Acordaremos con las Comunidades Autónomas que el Estado financie la mitad del coste de cada plaza de cero a tres años, pública o concertada, y las Comunidades, la otra mitad. Al terminar la legislatura, la etapa será gratuita para todas las familias que la soliciten."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 51,
+     "extracto": "vox-0094",
+     "cita": "la gratuidad real de la educación infantil de 0 a 3 años."
+    }
+   ]
+  },
+  {
+   "id": "o-conciliar-familia-y-trabajo-sin-penalizar-a-quien",
+   "tipo": "objetivo",
+   "bloque": "Familias, cuidados y protección social",
+   "titulo": "Conciliar familia y trabajo sin penalizar a quien tiene hijos",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 44,
+      "extracto": "pp-0180",
+      "cita": "CONTRATAR A QUIEN TIENE HIJOS NO PENALIZARÁ A LA EMPRESA, NI TENERLOS A QUIEN EMPRENDE."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 52,
+      "extracto": "vox-0099",
+      "cita": "Reforzar los derechos de conciliación de la vida personal, familiar y profesional de todos los trabajadores y la asunción equilibrada de las responsabilidades familiares."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Incentivar a las empresas que apoyan la conciliación o emplean a trabajadores con hijos"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Ampliar los permisos por nacimiento y flexibilizar su disfrute",
+     "citas": [
+      {
+       "pagina": 44,
+       "extracto": "pp-0179",
+       "cita": "De la mano del diálogo social, seguiremos avanzando en la ampliación de los permisos por nacimiento de cada progenitor. Pasadas las semanas obligatorias tras el parto, cada progenitor tendrá más libertad para decidir cómo y cuándo disfrutar del resto del permiso"
+      }
+     ]
+    },
+    {
+     "titulo": "Mejorar las ayudas a contratar sustitutos durante los permisos",
+     "citas": [
+      {
+       "pagina": 44,
+       "extracto": "pp-0180",
+       "cita": "Mejoraremos las ayudas a la contratación de las personas que sustituyan a madres o padres durante sus permisos."
+      }
+     ]
+    },
+    {
+     "titulo": "Bonificar al 100 % durante dos años la cuota de autónomos tras el permiso",
+     "citas": [
+      {
+       "pagina": 44,
+       "extracto": "pp-0180",
+       "cita": "Los autónomos que vuelvan a su actividad tras el permiso tendrán bonificada al 100% su cuota durante dos años."
+      }
+     ]
+    },
+    {
+     "titulo": "Extender los bancos de horas, los horarios flexibles y el teletrabajo",
+     "citas": [
+      {
+       "pagina": 44,
+       "extracto": "pp-0181",
+       "cita": "Extenderemos el uso de los bancos de horas para que los trabajadores con hijos o con personas dependientes a su cargo puedan adaptar parte de su jornada a sus necesidades familiares"
+      },
+      {
+       "pagina": 44,
+       "extracto": "pp-0181",
+       "cita": "Facilitaremos horarios flexibles de entrada y salida y el teletrabajo cuando la naturaleza del puesto lo permita."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Bonificar al 100 % la ayuda en el hogar",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "vox-0094",
+       "cita": "Bonificación del 100% de la ayuda en el hogar."
+      }
+     ]
+    },
+    {
+     "titulo": "Ampliar los servicios de apoyo a las familias en los centros educativos",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "vox-0094",
+       "cita": "Impulso de los servicios de apoyo a las familias en los centros educativos."
+      },
+      {
+       "pagina": 52,
+       "extracto": "vox-0099",
+       "cita": "Aumento del presupuesto en conciliación familiar con ampliación de los servicios complementarios de aula en los centros educativos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-incentivar-a-las-empresas-que-apoyan-la-conciliacion",
+   "tipo": "medida",
+   "bloque": "Familias, cuidados y protección social",
+   "objetivo": "Conciliar familia y trabajo sin penalizar a quien tiene hijos",
+   "titulo": "Incentivar a las empresas que apoyan la conciliación o emplean a trabajadores con hijos",
+   "grado": "parecida",
+   "matiz": "El PP incentiva a las empresas por cada trabajador con hijos pequeños, contratado o en plantilla; Vox, a las empresas que favorezcan la conciliación o hagan descuentos a las familias.",
+   "pp": [
+    {
+     "pagina": 44,
+     "extracto": "pp-0180",
+     "cita": "Estableceremos incentivos para las empresas por los trabajadores con hijos pequeños, tanto por los que contraten como por los que ya tengan en plantilla."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 52,
+     "extracto": "vox-0099",
+     "cita": "Incentivos para las empresas que favorezcan la conciliación familiar y laboral."
+    },
+    {
+     "pagina": 51,
+     "extracto": "vox-0094",
+     "cita": "Bonificaciones fiscales a empresas que fomenten la conciliación y hagan descuentos a las familias."
+    }
+   ]
+  },
+  {
+   "id": "o-ayudar-a-las-mujeres-que-quieren-ser-madres",
+   "tipo": "objetivo",
+   "bloque": "Familias, cuidados y protección social",
+   "titulo": "Ayudar a las mujeres que quieren ser madres",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 44,
+      "extracto": "pp-0178",
+      "cita": "CUALQUIER MUJER QUE QUIERA SER MADRE SERÁ AYUDADA. Pondremos en marcha medidas que favorezcan que las personas puedan tener el número de hijos que desean y en el momento que quieran"
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Facilitar la congelación de óvulos y la reproducción asistida en la sanidad pública",
+     "citas": [
+      {
+       "pagina": 44,
+       "extracto": "pp-0178",
+       "cita": "facilitaremos la congelación de óvulos para mujeres jóvenes, mejorando las oportunidades de acceso a la reproducción asistida en el Sistema Nacional de Salud, incluida la revisión de los límites de edad conforme a criterios médicos y de seguridad."
+      }
+     ]
+    },
+    {
+     "titulo": "Computar al concebido no nacido para las ayudas familiares",
+     "citas": [
+      {
+       "pagina": 44,
+       "extracto": "pp-0178",
+       "cita": "El concebido no nacido computará para determinar las ayudas y beneficios que correspondan a la familia."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Garantizar la atención en embarazo, parto y posparto, también en la maternidad tardía",
+     "citas": [
+      {
+       "pagina": 38,
+       "extracto": "vox-0064",
+       "cita": "garantizar una atención adecuada durante el embarazo, parto y posparto, con especial atención a las necesidades de las madres que afrontan la maternidad a edades más avanzadas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-combatir-la-soledad-no-deseada",
+   "tipo": "objetivo",
+   "bloque": "Familias, cuidados y protección social",
+   "titulo": "Combatir la soledad no deseada",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Reforzar la detección y la atención de la soledad no deseada"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-reforzar-la-deteccion-y-la-atencion-de-la",
+   "tipo": "medida",
+   "bloque": "Familias, cuidados y protección social",
+   "objetivo": "Combatir la soledad no deseada",
+   "titulo": "Reforzar la detección y la atención de la soledad no deseada",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 35,
+     "extracto": "pp-0129",
+     "cita": "Mejoraremos la detección, el acompañamiento y la participación social en colaboración con Comunidades Autónomas, ayuntamientos y sociedad civil."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 52,
+     "extracto": "vox-0095",
+     "cita": "Aumento de los programas de atención a la soledad no deseada y de las plazas en residencias."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-que-la-atencion-a-la-dependencia-llegue",
+   "tipo": "objetivo",
+   "bloque": "Familias, cuidados y protección social",
+   "titulo": "Garantizar que la atención a la dependencia llegue a tiempo",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 35,
+      "extracto": "pp-0130",
+      "cita": "LA DEPENDENCIA LLEGARÁ A TIEMPO Y CUIDAR A FAMILIARES DESGRAVARÁ."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Aumentar la financiación del sistema de dependencia"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Deducir el 40 % del gasto en atención profesional a un mayor dependiente",
+     "citas": [
+      {
+       "pagina": 35,
+       "extracto": "pp-0130",
+       "cita": "Las familias se deducirán el 40% de lo que paguen por la atención profesional de un mayor dependiente"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Eliminar trabas y desburocratizar el reconocimiento de la dependencia y la discapacidad",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "vox-0096",
+       "cita": "Eliminar todas aquellas trabas que impiden que las ayudas a la dependencia lleguen de manera rápida e íntegra a los beneficiarios."
+      },
+      {
+       "pagina": 52,
+       "extracto": "vox-0095",
+       "cita": "desburocratizar los procedimientos de reconocimiento de la discapacidad o dependencia, así como otros trámites relacionados."
+      }
+     ]
+    },
+    {
+     "titulo": "Aumentar las plazas en residencias",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "vox-0095",
+       "cita": "Aumento de los programas de atención a la soledad no deseada y de las plazas en residencias."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-aumentar-la-financiacion-del-sistema-de-dependencia",
+   "tipo": "medida",
+   "bloque": "Familias, cuidados y protección social",
+   "objetivo": "Garantizar que la atención a la dependencia llegue a tiempo",
+   "titulo": "Aumentar la financiación del sistema de dependencia",
+   "grado": "parecida",
+   "matiz": "El PP propone un Pacto de Estado con financiación plurianual y que el Estado aporte el 50 % del coste público; Vox refuerza el presupuesto en dependencia y las ayudas al cuidado en el hogar.",
+   "pp": [
+    {
+     "pagina": 35,
+     "extracto": "pp-0130",
+     "cita": "Impulsaremos un Pacto de Estado por la Dependencia para asegurar una financiación estable y plurianual de acuerdo con las Comunidades Autónomas y haremos efectiva la aportación estatal del 50% del coste público del sistema."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 52,
+     "extracto": "vox-0095",
+     "cita": "Cuidado de nuestros mayores y dependientes. Reforzar el presupuesto en dependencia, las ayudas para el cuidado en el hogar, el apoyo a familiares a cargo."
+    }
+   ]
+  },
+  {
+   "id": "o-evitar-que-cuidar-a-hijos-o-familiares-penalice",
+   "tipo": "objetivo",
+   "bloque": "Familias, cuidados y protección social",
+   "titulo": "Evitar que cuidar a hijos o familiares penalice la jubilación",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Pagar desde el Estado la cotización de quienes se dedican a cuidar"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-pagar-desde-el-estado-la-cotizacion-de-quienes",
+   "tipo": "medida",
+   "bloque": "Familias, cuidados y protección social",
+   "objetivo": "Evitar que cuidar a hijos o familiares penalice la jubilación",
+   "titulo": "Pagar desde el Estado la cotización de quienes se dedican a cuidar",
+   "grado": "parecida",
+   "matiz": "El PP cotizará por quien deje de trabajar o reduzca jornada para cuidar a un familiar dependiente; Vox, por los españoles dedicados al cuidado de sus hijos.",
+   "pp": [
+    {
+     "pagina": 35,
+     "extracto": "pp-0130",
+     "cita": "el Estado cotizará por quien deje de trabajar o reduzca su jornada para cuidar a un familiar dependiente, cobre o no la prestación por cuidados en el entorno familiar."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 51,
+     "extracto": "vox-0094",
+     "cita": "Cotización a la Seguridad Social financiada por el Estado para los españoles dedicados al cuidado de sus hijos. Formar una familia y criar a los hijos es una contribución esencial al futuro de España y no puede ser motivo de penalización en la jubilación."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-autonomia-y-las-oportunidades-de-las",
+   "tipo": "objetivo",
+   "bloque": "Familias, cuidados y protección social",
+   "titulo": "Garantizar la autonomía y las oportunidades de las personas con discapacidad",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 35,
+      "extracto": "pp-0128",
+      "cita": "LA DISCAPACIDAD NO LIMITARÁ LAS OPORTUNIDADES NI LA LIBERTAD DE ELEGIR CÓMO VIVIR."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Eliminar las barreras de accesibilidad para las personas con discapacidad"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Hacer compatibles las pensiones de discapacidad con el empleo",
+     "citas": [
+      {
+       "pagina": 35,
+       "extracto": "pp-0128",
+       "cita": "Haremos compatibles las pensiones de discapacidad con el empleo y ampliaremos los apoyos para adaptar los puestos de trabajo y favorecer el empleo con apoyo."
+      }
+     ]
+    },
+    {
+     "titulo": "Ampliar la jubilación anticipada de las personas con síndrome de Down",
+     "citas": [
+      {
+       "pagina": 35,
+       "extracto": "pp-0128",
+       "cita": "Ampliaremos el acceso a la jubilación anticipada de las personas con síndrome de Down y apoyaremos específicamente a las personas con autismo y sus familias."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Reforzar las bonificaciones y deducciones para personas con discapacidad",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "vox-0095",
+       "cita": "Refuerzo de las bonificaciones y deducciones para personas con discapacidad"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,869 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "m-eximir-de-cuota-a-los-autonomos-que-no",
+   "tipo": "medida",
+   "bloque": "Economía, empresa e industria",
+   "objetivo": "Facilitar el emprendimiento y aliviar las cargas de los autónomos",
+   "titulo": "Eximir de cuota a los autónomos que no lleguen al salario mínimo",
+   "grado": "parecida",
+   "matiz": "El PP lo limita a los nuevos autónomos: cuota cero el primer año y el segundo si no llegan al salario mínimo; Vox lo aplica a todo autónomo por debajo del SMI, con cuota progresiva después.",
+   "pp": [
+    {
+     "pagina": 46,
+     "extracto": "pp-0189",
+     "cita": "Los nuevos autónomos no pagarán cuota a la Seguridad Social durante su primer año, ni durante el segundo si sus ingresos no llegan al salario mínimo."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 9,
+     "extracto": "vox-0002",
+     "cita": "Cuota de cero euros si los ingresos no llegan al Salario Mínimo Interprofesional y, superado dicho umbral, una cuota progresiva desde los 50 euros en función de sus ingresos."
+    }
+   ]
+  },
+  {
+   "id": "o-impulsar-la-investigacion-y-la-innovacion",
+   "tipo": "objetivo",
+   "bloque": "Economía, empresa e industria",
+   "titulo": "Impulsar la investigación y la innovación",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Aumentar los incentivos fiscales a la investigación y la innovación"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Dar continuidad a la financiación pública de la I+D ligada a resultados",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0207",
+       "cita": "La financiación pública de la I+D tendrá continuidad de un año a otro, y una parte dependerá de los resultados, incluida la transferencia a las empresas."
+      }
+     ]
+    },
+    {
+     "titulo": "Mejorar la compra pública innovadora y las licencias de patentes públicas",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0208",
+       "cita": "facilitaremos las licencias de patentes públicas y mejoraremos la compra pública innovadora a startups y pymes tecnológicas, que tendrán así un primer cliente para crecer."
+      }
+     ]
+    },
+    {
+     "titulo": "Crear zonas de innovación estratégica con trato fiscal favorable siete años",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0210",
+       "cita": "CREAREMOS ZONAS DE INNOVACIÓN ESTRATÉGICA PARA QUE LOS GRANDES PROYECTOS TECNOLÓGICOS ELIJAN ESPAÑA."
+      },
+      {
+       "pagina": 48,
+       "extracto": "pp-0210",
+       "cita": "Los proyectos en inteligencia artificial, semiconductores, biotecnología, baterías o del sector aeroespacial tendrán durante siete años un trato fiscal más favorable."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Reforzar la inversión en I+D+i y la transferencia de conocimiento a las pymes",
+     "citas": [
+      {
+       "pagina": 10,
+       "extracto": "vox-0005",
+       "cita": "Reforzar la inversión en I+D+i, los incentivos fiscales a la innovación empresarial, la colaboración entre centros de investigación y empresas e industrias y la transferencia de conocimiento a nuestro tejido productivo, especialmente a las pymes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-aumentar-los-incentivos-fiscales-a-la-investigacion-y",
+   "tipo": "medida",
+   "bloque": "Economía, empresa e industria",
+   "objetivo": "Impulsar la investigación y la innovación",
+   "titulo": "Aumentar los incentivos fiscales a la investigación y la innovación",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 48,
+     "extracto": "pp-0208",
+     "cita": "Incrementaremos la deducción por investigación e innovación y la dotaremos de mayor seguridad jurídica."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 10,
+     "extracto": "vox-0005",
+     "cita": "Reforzar la inversión en I+D+i, los incentivos fiscales a la innovación empresarial"
+    }
+   ]
+  },
+  {
+   "id": "o-recuperar-y-atraer-el-talento-que-emigro",
+   "tipo": "objetivo",
+   "bloque": "Economía, empresa e industria",
+   "titulo": "Recuperar y atraer el talento que emigró",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 48,
+      "extracto": "pp-0207",
+      "cita": "LOS INVESTIGADORES QUE SE FUERON PODRÁN VOLVER Y LOS MEJORES QUERRÁN VENIR."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Agilizar la incorporación de investigadores y el reconocimiento de sus trayectorias",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0207",
+       "cita": "Agilizaremos la incorporación de investigadores y el reconocimiento de sus trayectorias, con procesos abiertos y por mérito."
+      }
+     ]
+    },
+    {
+     "titulo": "Tributar al 20 % durante seis años a los profesionales de grandes proyectos tecnológicos",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0207",
+       "cita": "los profesionales que vengan a trabajar en grandes proyectos tecnológicos tributarán al 20% durante seis años."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Aprobar un plan para recuperar el talento emigrado",
+     "citas": [
+      {
+       "pagina": 10,
+       "extracto": "vox-0005",
+       "cita": "Plan para recuperar el talento que se ha tenido que marchar ante la falta de oportunidades."
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar un plan de retorno para los españoles que emigraron",
+     "citas": [
+      {
+       "pagina": 19,
+       "extracto": "vox-0023",
+       "cita": "Plan de retorno a nuestra Nación para los españoles que tuvieron que abandonar España en los últimos años por falta de oportunidades y deseen volver."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-atraer-inversion-industrial-y-reindustrializar-espana",
+   "tipo": "objetivo",
+   "bloque": "Economía, empresa e industria",
+   "titulo": "Atraer inversión industrial y reindustrializar España",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 48,
+      "extracto": "pp-0211",
+      "cita": "ACELERAREMOS LAS GRANDES INVERSIONES INDUSTRIALES."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 11,
+      "extracto": "vox-0008",
+      "cita": "Reindustrialización radical de la economía española"
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Dar tramitación prioritaria a los proyectos industriales de al menos cien empleos",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0211",
+       "cita": "Declararemos estratégicos de interés nacional los proyectos que creen al menos cien empleos. Tendrán una dirección única, tramitación prioritaria, un único trámite digital para las autorizaciones del Estado, incluidas las ambientales, y su conexión eléctrica planificada en seis meses."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Aprobar un Plan Nacional de Reindustrialización",
+     "citas": [
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "Aprobación de un Plan Nacional de Reindustrialización enfocado a contrarrestar las deslocalizaciones, la competencia desleal, la pérdida de empleo industrial y la baja participación de la industria en el PIB."
+      }
+     ]
+    },
+    {
+     "titulo": "Suspender los acuerdos internacionales que impiden el desarrollo productivo",
+     "citas": [
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "Suspender la aplicación en España de acuerdos internacionales que impiden nuestro desarrollo productivo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-reducir-las-dependencias-criticas-y-asegurar-los-suministros",
+   "tipo": "objetivo",
+   "bloque": "Economía, empresa e industria",
+   "titulo": "Reducir las dependencias críticas y asegurar los suministros esenciales",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 49,
+      "extracto": "pp-0212",
+      "cita": "LO ESENCIAL NO FALTARÁ: ALIMENTOS Y MEDICAMENTOS CON SUMINISTRO ASEGURADO."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 11,
+      "extracto": "vox-0008",
+      "cita": "Protección de España frente a la dependencia excesiva de materias primas, componentes y tecnologías críticas."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Apoyar la extracción, transformación y reciclaje de materias primas",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0211",
+       "cita": "Identificaremos las dependencias críticas y apoyaremos la extracción, transformación y reciclaje de materias primas."
+      }
+     ]
+    },
+    {
+     "titulo": "Crear reservas estratégicas de materias primas y componentes con socios europeos",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0211",
+       "cita": "Fortaleceremos las cadenas de suministro esenciales con pruebas de resistencia periódicas y reservas estratégicas de materias primas y componentes junto a nuestros socios europeos."
+      }
+     ]
+    },
+    {
+     "titulo": "Crear reservas estratégicas de medicamentos y atraer su fabricación a España",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0212",
+       "cita": "Crearemos reservas estratégicas donde esté justificado, también de medicamentos, con las Comunidades Autónomas y la industria. Atraeremos a España la fabricación de medicamentos esenciales, en coordinación con Europa."
+      },
+      {
+       "pagina": 49,
+       "extracto": "pp-0212",
+       "cita": "Acordaremos con cada sector planes de continuidad y suministros alternativos."
+      }
+     ]
+    },
+    {
+     "titulo": "Conectar los sistemas de trazabilidad alimentaria y perseguir el fraude",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0212",
+       "cita": "conectaremos los sistemas de trazabilidad, coordinaremos los controles sanitarios y perseguiremos el fraude, para que el consumidor sepa qué come y de dónde viene."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Eliminar las restricciones a la exploración y explotación de yacimientos minerales",
+     "citas": [
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "Fin a las restricciones para poder explorar, investigar y explotar nuestros recursos naturales y yacimientos minerales."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-fomentar-el-turismo-y-repartirlo-por-el-territorio",
+   "tipo": "objetivo",
+   "bloque": "Economía, empresa e industria",
+   "titulo": "Fomentar el turismo y repartirlo por el territorio",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 49,
+      "extracto": "pp-0213",
+      "cita": "España puede recibir turistas y vivir bien a la vez, con un turismo de más valor, mejor distribuido en el territorio y menos dependiente de la temporada alta."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 11,
+      "extracto": "vox-0008",
+      "cita": "Fomentar la industria turística mediante empleos de calidad y garantizando la convivencia y la preservación de la identidad de nuestros barrios."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Facilitar la modernización tecnológica de hoteles, bares, restaurantes y comercios",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0213",
+       "cita": "Facilitaremos que hoteles, bares, restaurantes, comercios y empresas turísticas incorporen tecnología, modernicen su oferta y ganen productividad."
+      }
+     ]
+    },
+    {
+     "titulo": "Convertir a España en referente mundial en formación turística",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0213",
+       "cita": "Aspiramos a convertir a España en referente mundial en formación vinculada al turismo"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Adoptar medidas fiscales y de promoción del turismo rural e interior",
+     "citas": [
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "Adoptar medidas fiscales y de promoción interior y exterior de esta industria para crear empleo y riqueza"
+      },
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "Fomento del turismo rural, de montaña o interior, y apoyo a la conservación y difusión de nuestro patrimonio natural, cultural y artístico."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-mantener-y-ampliar-la-energia-nuclear",
+   "tipo": "objetivo",
+   "bloque": "Energía, clima y medio ambiente",
+   "titulo": "Mantener y ampliar la energía nuclear",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 11,
+      "extracto": "vox-0008",
+      "cita": "Recuperar urgentemente el plan nuclear nacional."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Eliminar el calendario de cierre de las centrales nucleares"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Aprobar una estrategia nuclear y participar en los pequeños reactores modulares europeos",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0247",
+       "cita": "Aprobaremos una estrategia nacional de energía nuclear y participaremos en las iniciativas europeas de reactores avanzados y de pequeños reactores modulares."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Estudiar nuevas centrales nucleares junto a las actuales",
+     "citas": [
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "Se promoverán estudios urgentes para instalar centrales nucleares en los emplazamientos disponibles adyacentes a las actuales."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-eliminar-el-calendario-de-cierre-de-las-centrales",
+   "tipo": "medida",
+   "bloque": "Energía, clima y medio ambiente",
+   "objetivo": "Mantener y ampliar la energía nuclear",
+   "titulo": "Eliminar el calendario de cierre de las centrales nucleares",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 54,
+     "extracto": "pp-0247",
+     "cita": "ELIMINAREMOS EL CALENDARIO DE CIERRE DE ALMARAZ, ASCÓ, VANDELLÓS, COFRENTES Y TRILLO. En los primeros cien días de Gobierno tramitaremos la extensión de su vida útil"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 11,
+     "extracto": "vox-0008",
+     "cita": "Se garantizará la supervivencia de las centrales nucleares actuales, derogando el calendario de cierre."
+    }
+   ]
+  },
+  {
+   "id": "o-abaratar-la-factura-de-la-luz-y-proteger",
+   "tipo": "objetivo",
+   "bloque": "Energía, clima y medio ambiente",
+   "titulo": "Abaratar la factura de la luz y proteger al consumidor",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Bajar los impuestos de la electricidad"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Crear una Tarifa Social Única que sustituya los bonos eléctrico y térmico",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0248",
+       "cita": "Los hogares más vulnerables tendrán una Tarifa Social Única que sustituirá y mejorará los actuales bonos eléctrico y térmico."
+      }
+     ]
+    },
+    {
+     "titulo": "Aplicar un plan de choque para abaratar los servicios de ajuste del sistema",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0248",
+       "cita": "Aplicaremos un plan de choque para abaratar los servicios que ajustan la producción al consumo y mantienen estable el sistema eléctrico"
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar un Estatuto del Consumidor Energético y compensar automáticamente los cortes",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0248",
+       "cita": "Para el conjunto de los consumidores, aprobaremos un Estatuto del Consumidor Energético que refuerce sus derechos de información, transparencia y reclamación."
+      },
+      {
+       "pagina": 54,
+       "extracto": "pp-0248",
+       "cita": "Quien se quede sin luz por un fallo del sistema recibirá una compensación automática, sin tener que reclamarla."
+      }
+     ]
+    },
+    {
+     "titulo": "Facilitar contratos de electricidad a largo plazo",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0247",
+       "cita": "Facilitaremos contratos de electricidad a largo plazo, que dan precios estables a la industria y a los hogares."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-bajar-los-impuestos-de-la-electricidad",
+   "tipo": "medida",
+   "bloque": "Energía, clima y medio ambiente",
+   "objetivo": "Abaratar la factura de la luz y proteger al consumidor",
+   "titulo": "Bajar los impuestos de la electricidad",
+   "grado": "parecida",
+   "matiz": "El PP elimina el impuesto del 7 % a la producción eléctrica y reduce la carga fiscal del recibo; Vox plantea una bajada masiva de los impuestos eléctricos y el fin de la doble imposición.",
+   "pp": [
+    {
+     "pagina": 54,
+     "extracto": "pp-0248",
+     "cita": "Eliminaremos de inmediato el impuesto del 7% a la producción eléctrica y reduciremos la carga fiscal del recibo."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 11,
+     "extracto": "vox-0008",
+     "cita": "Bajada masiva de los impuestos de la energía eléctrica a familias, empresas e industrias españolas. Fin de la doble imposición."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-un-suministro-electrico-seguro",
+   "tipo": "objetivo",
+   "bloque": "Energía, clima y medio ambiente",
+   "titulo": "Garantizar un suministro eléctrico seguro",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 54,
+      "extracto": "pp-0250",
+      "cita": "REFORZAREMOS EL SISTEMA ELÉCTRICO PARA EVITAR OTRO APAGÓN."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 11,
+      "extracto": "vox-0008",
+      "cita": "Revolucionar la política energética: segura, cierta y asequible."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Aprobar un plan nacional de seguridad del sistema eléctrico",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0250",
+       "cita": "En seis meses actualizaremos las reglas de funcionamiento del sistema eléctrico. Aprobaremos un plan nacional para reforzar su seguridad y controlar las variaciones de tensión que puedan poner en riesgo el suministro."
+      }
+     ]
+    },
+    {
+     "titulo": "No cerrar centrales de gas o hidroeléctricas sin una alternativa acreditada",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0250",
+       "cita": "Ninguna central de gas o hidroeléctrica que permita disponer de electricidad cuando se necesita cerrará sin una alternativa cuya capacidad para sustituirla esté técnicamente acreditada."
+      }
+     ]
+    },
+    {
+     "titulo": "Facilitar el almacenamiento de energía con baterías y centrales hidroeléctricas reversibles",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0250",
+       "cita": "Facilitaremos el almacenamiento de energía con baterías, centrales hidroeléctricas reversibles"
+      },
+      {
+       "pagina": 37,
+       "extracto": "pp-0142",
+       "cita": "Impulsaremos también soluciones de alta eficiencia a gran escala para el almacenamiento de energía como las centrales hidroeléctricas reversibles."
+      }
+     ]
+    },
+    {
+     "titulo": "Reformular el Plan Nacional Integrado de Energía y Clima con neutralidad tecnológica",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0247",
+       "cita": "Reformularemos con realismo el Plan Nacional Integrado de Energía y Clima. Nuclear, renovables, almacenamiento y respaldo suficiente se complementarán, y todas las tecnologías competirán en igualdad en subastas, ayudas y regulación."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Aprobar un Plan Nacional de Soberanía Energética",
+     "citas": [
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "Aprovechamiento de nuestros recursos energéticos, la mejora de las redes y la reducción de cargas fiscales y regulatorias. Plan Nacional de Soberanía Energética."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-ampliar-la-red-electrica-y-agilizar-las-conexiones",
+   "tipo": "objetivo",
+   "bloque": "Energía, clima y medio ambiente",
+   "titulo": "Ampliar la red eléctrica y agilizar las conexiones",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Resolver en 18 meses los bloqueos de conexión a la red con un plan de choque",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0249",
+       "cita": "En 18 meses resolveremos, con un plan de choque, los problemas que frenan la conexión de estos proyectos."
+      }
+     ]
+    },
+    {
+     "titulo": "Anticipar la capacidad eléctrica en zonas industriales, viviendas y centros de datos",
+     "citas": [
+      {
+       "pagina": 54,
+       "extracto": "pp-0249",
+       "cita": "Anticiparemos la capacidad eléctrica necesaria en zonas industriales, logísticas y tecnológicas, y para viviendas y centros de datos."
+      },
+      {
+       "pagina": 54,
+       "extracto": "pp-0249",
+       "cita": "Mejoraremos las conexiones eléctricas con el resto de Europa."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Eliminar el tope regulatorio a la inversión en redes eléctricas",
+     "citas": [
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "Eliminar el tope a la inversión en redes para que España tenga la red eléctrica que necesita para crecer, contratar y construir vivienda."
+      }
+     ]
+    },
+    {
+     "titulo": "Autorizar las líneas y conexiones eléctricas en plazos cerrados con silencio positivo",
+     "citas": [
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "las autorizaciones para construir líneas, subestaciones y puntos de conexión a la red se resolverán en plazos máximos cerrados y con silencio administrativo positivo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-retirar-las-obligaciones-climaticas-y-ambientales-que-perjudican",
+   "tipo": "objetivo",
+   "bloque": "Energía, clima y medio ambiente",
+   "titulo": "Retirar las obligaciones climáticas y ambientales que perjudican a la industria",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Retirar las normas climáticas que perjudican a la industria"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Revisar los ritmos de descarbonización de cada sector",
+     "citas": [
+      {
+       "pagina": 55,
+       "extracto": "pp-0251",
+       "cita": "ha llegado el momento de revisar los ritmos de cada sector atendiendo a tres factores: lo que está ocurriendo en el resto del mundo, la tecnología realmente disponible y la evolución de la demanda. Pondremos freno a la imposición de calendarios imposibles."
+      }
+     ]
+    },
+    {
+     "titulo": "No imponer obligaciones adicionales en economía circular",
+     "citas": [
+      {
+       "pagina": 55,
+       "extracto": "pp-0252",
+       "cita": "No impondremos obligaciones adicionales, no aceleraremos los tiempos ni desaprovecharemos las inversiones, infraestructuras y capacidades que ya tiene España."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Acabar con las imposiciones del Pacto Verde y las ZBE",
+     "citas": [
+      {
+       "pagina": 29,
+       "extracto": "vox-0044",
+       "cita": "Acabar con todas las imposiciones climáticas como el Pacto Verde que castigan nuestra industria, nuestro campo o que coartan la libertad de circulación de los españoles, como la imposición de ZBE."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-retirar-las-normas-climaticas-que-perjudican-a-la",
+   "tipo": "medida",
+   "bloque": "Energía, clima y medio ambiente",
+   "objetivo": "Retirar las obligaciones climáticas y ambientales que perjudican a la industria",
+   "titulo": "Retirar las normas climáticas que perjudican a la industria",
+   "grado": "parecida",
+   "matiz": "El PP retirará las obligaciones que perjudiquen la competitividad, la industria o el empleo, sin señalar cuáles; Vox revierte las normas inspiradas en el Pacto Verde, como la prohibición de motores de combustión y los impuestos al CO2.",
+   "pp": [
+    {
+     "pagina": 55,
+     "extracto": "pp-0251",
+     "cita": "No impondremos obligaciones innecesarias y retiraremos las que perjudiquen la competitividad, la industria o el empleo."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 11,
+     "extracto": "vox-0008",
+     "cita": "Revertir las normativas que atacan frontalmente a la industria nacional (prohibición de motores de combustión, impuestos a las emisiones de CO2) inspiradas en el Pacto Verde Europeo"
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-el-agua-que-necesitan-el-campo-y",
+   "tipo": "objetivo",
+   "bloque": "Energía, clima y medio ambiente",
+   "titulo": "Garantizar el agua que necesitan el campo y la industria",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Modernizar los regadíos",
+    "Aprobar un Pacto o Plan Nacional del Agua"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Modernizar embalses y ampliar la desalación y el agua depurada",
+     "citas": [
+      {
+       "pagina": 50,
+       "extracto": "pp-0218",
+       "cita": "En el marco del Pacto Nacional del Agua, modernizaremos embalses y conducciones, renovaremos los regadíos para reducir su consumo de agua y energía, definiremos nuevos regadíos, ampliaremos el uso de agua depurada y reforzaremos la desalación donde sea necesaria."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Interconectar todas las cuencas hidrográficas",
+     "citas": [
+      {
+       "pagina": 61,
+       "extracto": "vox-0115",
+       "cita": "Interconexión de todas las cuencas que permita una gestión más eficiente del agua y pueda servir para reactivar económicamente a nuestro sector primario"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-modernizar-los-regadios",
+   "tipo": "medida",
+   "bloque": "Energía, clima y medio ambiente",
+   "objetivo": "Garantizar el agua que necesitan el campo y la industria",
+   "titulo": "Modernizar los regadíos",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 37,
+     "extracto": "pp-0142",
+     "cita": "Modernizaremos los regadíos y generaremos recursos nuevos con infraestructuras, desalación y reutilización."
+    },
+    {
+     "pagina": 50,
+     "extracto": "pp-0218",
+     "cita": "renovaremos los regadíos para reducir su consumo de agua y energía, definiremos nuevos regadíos"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 61,
+     "extracto": "vox-0115",
+     "cita": "así como para impulsar y modernizar los regadíos y la producción de energía."
+    }
+   ]
+  },
+  {
+   "id": "m-aprobar-un-pacto-o-plan-nacional-del-agua",
+   "tipo": "medida",
+   "bloque": "Energía, clima y medio ambiente",
+   "objetivo": "Garantizar el agua que necesitan el campo y la industria",
+   "titulo": "Aprobar un Pacto o Plan Nacional del Agua",
+   "grado": "parecida",
+   "matiz": "El PP propone un pacto con hasta 40.000 millones de inversión hasta 2030, desalación y reutilización; Vox, un plan basado en la interconexión de todas las cuencas.",
+   "pp": [
+    {
+     "pagina": 37,
+     "extracto": "pp-0142",
+     "cita": "PROMOVEREMOS UN PACTO NACIONAL DEL AGUA. Dentro del Plan Nacional de Infraestructuras, movilizaremos hasta 40.000 millones de euros en inversiones hasta 2030."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 61,
+     "extracto": "vox-0115",
+     "cita": "Plan Nacional del Agua. Interconexión de todas las cuencas que permita una gestión más eficiente del agua"
+    }
+   ]
+  },
+  {
+   "id": "o-prevenir-las-inundaciones-con-infraestructuras-hidraulicas-seguras",
+   "tipo": "objetivo",
+   "bloque": "Energía, clima y medio ambiente",
+   "titulo": "Prevenir las inundaciones con infraestructuras hidráulicas seguras",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 37,
+      "extracto": "pp-0142",
+      "cita": "Gestionar riesgos y prevenir inundaciones y sequías será prioritario."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 61,
+      "extracto": "vox-0114",
+      "cita": "Obras contra las inundaciones para proteger vidas y hogares. Poner fin al planeamiento y abandono ideológico de las infraestructuras esenciales contra las inundaciones."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Limpiar y conservar los cauces y barrancos",
+    "Ejecutar las obras hidráulicas necesarias contra las inundaciones"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Priorizar la seguridad de las presas y los sistemas de alerta temprana",
+     "citas": [
+      {
+       "pagina": 37,
+       "extracto": "pp-0142",
+       "cita": "Las infraestructuras hidráulicas existentes se regirán por criterios claros y objetivos situando la seguridad y el mantenimiento de presas o la protección frente a avenidas y los sistemas de alerta temprana entre las prioridades."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  }
+ ]
+}

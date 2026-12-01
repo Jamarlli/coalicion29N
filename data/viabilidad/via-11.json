@@ -1,0 +1,1272 @@
+{
+ "evaluaciones": [
+  {
+   "id": "o-fortalecer-la-defensa-nacional-y-las-fuerzas-armadas",
+   "via": "Ley ordinaria de programación y financiación de la defensa, créditos en los Presupuestos y reales decretos de personal",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Casi todo se hace con leyes ordinarias, Presupuestos y decretos que PP y Vox pueden aprobar. El límite es el dinero: el gasto en defensa ronda el 2 % del PIB y la flexibilidad europea para gastar más tiene un tope del 1,5 % del PIB hasta 2028.",
+   "estado": "Según la OTAN, España llegó al 2 % del PIB en defensa en 2025, con presupuestos prorrogados. En junio de 2026 la UE activó para España la cláusula de salvaguardia por gasto en defensa.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "La OTAN acordó en La Haya (2025) un objetivo del 5 % del PIB para 2035, con al menos un 3,5 % en defensa básica. La cláusula europea permite a España desviarse de su senda de gasto solo por el aumento en defensa y hasta el 1,5 % del PIB; lo que pase de ahí cuenta para las reglas fiscales.",
+     "fuentes": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Una ley de programación plurianual no obliga a las Cortes futuras: cada año manda la ley de presupuestos. Los compromisos de gasto a varios años tienen límites en la Ley General Presupuestaria (hasta cuatro ejercicios y porcentajes decrecientes), que el Consejo de Ministros puede ampliar en casos justificados.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Las medidas propias de cada partido (ley de programación del PP, carrera militar por mérito, difusión de la cultura de defensa de Vox) son leyes ordinarias o actos del Gobierno. La cultura de defensa ya es hoy un mandato legal al Ministerio de Defensa.",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "The Hague Summit Declaration (OTAN, 25 de junio de 2025)",
+     "url": "https://www.nato.int/cps/en/natohq/official_texts_236705.htm",
+     "tipo": "oficial",
+     "dice": "«Allies commit to invest 5% of GDP annually on core defence requirements», con al menos un 3,5 % según la definición OTAN de gasto en defensa en 2035."
+    },
+    {
+     "id": "S2",
+     "titulo": "La OTAN estima que España ha llegado al 2% de su gasto del PIB en defensa (Público, 28-8-2025)",
+     "url": "https://www.publico.es/internacional/europa/otan-estima-espana-llegado-2-gasto-pib-defensa.html",
+     "tipo": "prensa",
+     "dice": "La OTAN estima que España destinó el 2 % del PIB a defensa en 2025: 33.123 millones de euros, frente a 22.693 en 2024."
+    },
+    {
+     "id": "S3",
+     "titulo": "Consejo de la UE, nota 9913/26: Recomendación por la que se autoriza a España a desviarse de las tasas máximas de crecimiento del gasto neto (cláusula de salvaguardia nacional)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-9913-2026-INIT/es/pdf",
+     "tipo": "oficial",
+     "dice": "España pidió la cláusula el 13-4-2026 para 2025-2028; la desviación se justifica por gasto en defensa y el exceso anual no debe superar el 1,5 % del PIB."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 47/2003, de 26 de noviembre, General Presupuestaria (art. 47)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+     "tipo": "norma",
+     "dice": "Los compromisos plurianuales no pueden pasar de cuatro ejercicios ni de un 70, 60 y 50 % del crédito inicial; el Consejo de Ministros puede ampliarlos en casos especialmente justificados."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional (arts. 4 y 31)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-18933",
+     "tipo": "norma",
+     "dice": "Art. 31: «El Ministerio de Defensa promoverá el desarrollo de la cultura de defensa». Art. 4.1.b: las Cortes aprueban las leyes de defensa y sus créditos."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley 39/2007, de 19 de noviembre, de la carrera militar",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19880",
+     "tipo": "norma",
+     "dice": "Regula la carrera militar; su art. 16 fija entre 130.000 y 140.000 militares profesionales y remite a la ley de presupuestos el objetivo anual de tropa."
+    }
+   ]
+  },
+  {
+   "id": "m-reconocer-la-profesion-militar-como-profesion-de-riesgo",
+   "via": "Real decreto de coeficientes reductores de la edad de jubilación, tras el procedimiento del RD 402/2025; para militares en Clases Pasivas, reforma legal",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "En la práctica, «profesión de riesgo» significa poder jubilarse antes. El Gobierno puede hacerlo por real decreto tras un procedimiento con estudios de peligrosidad. Ese mecanismo es de la Seguridad Social: los militares que entraron antes de 2011, en Clases Pasivas, necesitarían otra norma.",
+   "estado": "Defensa inició en marzo de 2026 los trámites para declarar la carrera militar profesión de riesgo, solo para quienes cotizan a la Seguridad Social. En octubre de 2026 no había norma aprobada.",
+   "obstaculos": [
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "El procedimiento del RD 402/2025 se aplica a quienes están en el sistema de la Seguridad Social. Según Defensa, alrededor de la mitad de los militares ingresaron antes de 2011 y siguen en Clases Pasivas. Incluirlos exige cambiar su régimen de jubilación con una norma propia.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "El procedimiento exige acreditar que la actividad es excepcionalmente penosa o peligrosa y que tiene índices elevados de morbilidad o mortalidad. Nunca permite jubilarse antes de los 52 años. Lleva tiempo: tras resolverlo, hay que tramitar el real decreto.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 402/2025, de 27 de mayo, procedimiento previo para anticipar la edad de jubilación mediante coeficientes reductores",
+     "url": "https://www.boe.es/eli/es/rd/2025/05/27/402/con",
+     "tipo": "norma",
+     "dice": "Se aplica a quienes están en cualquiera de los regímenes de la Seguridad Social; exige actividad excepcionalmente peligrosa y elevada morbilidad o mortalidad; nunca antes de los 52 años."
+    },
+    {
+     "id": "S2",
+     "titulo": "Defensa excluirá de la profesión de riesgo a todos los militares que entraron antes de 2011 (El Independiente, 26-3-2026)",
+     "url": "https://www.elindependiente.com/espana/2026/03/26/defensa-excluira-profesion-riesgo-todos-militares-entraron-antes-2011/amp/",
+     "tipo": "prensa",
+     "dice": "Defensa inicia los trámites solo para quienes ingresaron desde el 1-1-2011; los de Clases Pasivas, cerca de la mitad, quedan fuera. El real decreto corresponde al Ministerio de Seguridad Social."
+    },
+    {
+     "id": "S3",
+     "titulo": "Las asociaciones militares insisten en que la carrera militar sea declarada profesión de riesgo (Artículo14, 26-10-2026)",
+     "url": "https://www.articulo14.es/defensa/las-asociaciones-militares-insisten-en-que-la-carrera-militar-sea-declarada-profesion-de-riesgo-20261026.html",
+     "tipo": "prensa",
+     "dice": "En octubre de 2026 la carrera militar aún no estaba declarada profesión de riesgo; las asociaciones piden incluir al personal de Clases Pasivas."
+    }
+   ]
+  },
+  {
+   "id": "m-mejorar-las-retribuciones-y-condiciones-de-vida-de",
+   "via": "Ley de Presupuestos, reforma del Reglamento de retribuciones (RD 1314/2005) y de las ayudas a la movilidad y vivienda (Ley 26/1999)",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Es materia del Estado y se hace con la ley de presupuestos y reglamentos que el Gobierno controla. Ninguna de las dos versiones fija cuantías, así que el único límite es su coste, que tendría que caber en los Presupuestos y en la senda fiscal.",
+   "estado": "Las retribuciones militares se rigen por el RD 1314/2005 y las ayudas por cambio de destino y para vivienda por la Ley 26/1999. Para 2026 siguen prorrogados los Presupuestos vigentes en 2025.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Las cuantías se fijan en las leyes de presupuestos (por ejemplo, los trienios, según el art. 2.3 del RD 1314/2005). Con los Presupuestos prorrogados, una subida general necesita una nueva ley de presupuestos o una norma con rango de ley.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Las ayudas a la movilidad y a la vivienda que pide Vox ya existen: compensación mensual por cambio de destino hasta 36 meses y ayudas para comprar vivienda. Ampliarlas se hace por ley ordinaria o reglamento.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 1314/2005, de 4 de noviembre, Reglamento de retribuciones del personal de las Fuerzas Armadas",
+     "url": "https://www.boe.es/eli/es/rd/2005/11/04/1314/con",
+     "tipo": "norma",
+     "dice": "Retribuciones básicas: sueldo, trienios y pagas extraordinarias. «Los trienios están constituidos por una cuantía que se fijará en las leyes de presupuestos generales del Estado de cada año»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 26/1999, de 9 de julio, de medidas de apoyo a la movilidad geográfica de los miembros de las Fuerzas Armadas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-15227",
+     "tipo": "norma",
+     "dice": "Prevé una compensación económica mensual por cambio de destino, hasta 36 meses, y ayudas para facilitar el acceso a la propiedad de vivienda de los militares."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Gobierno aprueba la prórroga de los Presupuestos Generales del Estado (Ministerio de Hacienda, 23-12-2025)",
+     "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2025/20251223-NP-CM-PRORROGA-PGE.aspx",
+     "tipo": "oficial",
+     "dice": "Acuerdo sobre la «prórroga para 2026 de los Presupuestos Generales del Estado vigentes en el año 2025»."
+    }
+   ]
+  },
+  {
+   "id": "m-aumentar-los-efectivos-los-medios-y-la-inversion",
+   "via": "Créditos en los Presupuestos; reforma de la Ley 39/2007 solo si se supera el techo de 140.000 militares profesionales",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Pueden aprobarlo con ley de presupuestos y decretos. Depende de dos cosas: que el gasto quepa en las reglas fiscales europeas, con la flexibilidad para defensa limitada al 1,5 % del PIB hasta 2028, y de lograr cubrir las plazas, que la ley limita a 140.000 militares profesionales.",
+   "estado": "Defensa se fijó 127.500 militares en activo para 2029 y ofertó 11.913 plazas en 2026. La UE activó en junio de 2026 la cláusula de salvaguardia para el gasto español en defensa.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "La medida no fija cifras. La flexibilidad europea solo cubre el aumento del gasto en defensa hasta el 1,5 % del PIB anual hasta 2028; por encima, se aplican las reglas fiscales normales. La Comisión calcula que usarla entera subiría el déficit 1,1 puntos y la deuda 1,5 en 2028.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Aumentar efectivos depende de cubrir las plazas que se convocan. La Ley 39/2007 fija entre 130.000 y 140.000 militares profesionales; el objetivo de Defensa para 2029 es de 127.500. Superar el techo exige reformar la ley, por mayoría simple.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "La versión de Vox extiende los medios a prisiones. En el País Vasco la gestión de los centros penitenciarios es autonómica desde 2021, así que allí el refuerzo de medios corresponde a la comunidad.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Consejo de la UE, nota 9913/26: Recomendación por la que se autoriza a España a desviarse de las tasas máximas de crecimiento del gasto neto (cláusula de salvaguardia nacional)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-9913-2026-INIT/es/pdf",
+     "tipo": "oficial",
+     "dice": "El exceso anual hasta 2028 no debe superar el 1,5 % del PIB; usado entero, el déficit sería 1,1 puntos y la deuda 1,5 puntos mayores en 2028."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 39/2007, de 19 de noviembre, de la carrera militar (art. 16)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19880",
+     "tipo": "norma",
+     "dice": "Fija los militares profesionales en servicio activo «entre 130.000 y 140.000 efectivos»; el objetivo anual de tropa y marinería lo determina la ley de presupuestos."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Ministerio de Defensa cumple su objetivo de incremento de efectivos (La Moncloa, 15-1-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/defensa/Paginas/2026/150126-objetivo-incremento-efectivos.aspx",
+     "tipo": "oficial",
+     "dice": "Objetivo de 127.500 militares en activo en 2029, 7.500 más; oferta de 11.913 plazas en 2026, 9.050 de ellas de tropa y marinería."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto 474/2021, de 29 de junio, de traspaso al País Vasco de la ejecución de la legislación penitenciaria",
+     "url": "https://www.boe.es/eli/es/rd/2021/06/29/474",
+     "tipo": "norma",
+     "dice": "Traspasa al País Vasco la dirección, organización y gestión de los centros penitenciarios desde el 1-10-2021; el Estado conserva la legislación penitenciaria."
+    }
+   ]
+  },
+  {
+   "id": "o-mejorar-la-prevencion-y-la-respuesta-ante-emergencias",
+   "via": "Reforma de la Ley 17/2015 del Sistema Nacional de Protección Civil y de la Ley 43/2003 de Montes, más planes aprobados por el Gobierno",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las leyes estatales se pueden reformar por mayoría simple. La condición es el reparto de competencias: protección civil, bomberos y gestión de los montes son en buena parte autonómicos y municipales, así que el Estado coordina y fija bases, pero no puede asumir esos servicios.",
+   "estado": "La Ley 17/2015 ya permite declarar emergencias de interés nacional y que el Ministerio del Interior asuma la dirección. Su última actualización consolidada es de octubre de 2025.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La ley de coordinación de bomberos del PP choca con el reparto actual: prevención y extinción de incendios es competencia propia de los municipios, obligatoria en los de más de 20.000 habitantes, y las comunidades tienen competencias de protección civil. Una ley estatal tendría que limitarse a coordinar o fijar bases.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Integrar bajo una sola dirección a protección civil, sanidad, seguridad y Fuerzas Armadas ya es posible: declarada la emergencia de interés nacional, el Ministerio del Interior dirige y gestiona medios estatales, autonómicos y locales. El TC avaló ese poder con matices (STC 58/2017).",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "La Ley de Montes se dicta en parte como legislación básica estatal; reformarla para la prevención todo el año es posible, pero la gestión de los montes y de la extinción la hacen sobre todo las comunidades.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 17/2015, de 9 de julio, del Sistema Nacional de Protección Civil (arts. 28-30)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-7730",
+     "tipo": "norma",
+     "dice": "El Ministro del Interior declara la emergencia de interés nacional y asume su dirección, ordenando recursos estatales, autonómicos y locales. Última actualización consolidada: 29-10-2025."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 58/2017, de 11 de mayo",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/25346",
+     "tipo": "jurisprudencia",
+     "dice": "La protección civil se encuadra en seguridad pública (149.1.29 CE) con competencias autonómicas concurrentes; «la competencia en materia de protección civil dependerá de la naturaleza de la situación de emergencia»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (arts. 25 y 26)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+     "tipo": "norma",
+     "dice": "Competencia municipal: «Policía local, protección civil, prevención y extinción de incendios». Obligatoria en municipios de más de 20.000 habitantes."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 43/2003, de 21 de noviembre, de Montes",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21339",
+     "tipo": "norma",
+     "dice": "«Esta ley se dicta en virtud del artículo 149.1.8.a, 14.a, 15.a, 18.ª y 23.ª de la Constitución». Última actualización: 9-11-2024."
+    }
+   ]
+  },
+  {
+   "id": "m-reformar-y-reforzar-el-sistema-nacional-de-proteccion",
+   "via": "Ley ordinaria que reforme la Ley 17/2015 del Sistema Nacional de Protección Civil",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Basta una ley ordinaria. La condición es diseñar el mando único dentro del reparto de competencias: el Estado puede dirigir cuando hay interés nacional, pero las comunidades y los municipios conservan sus competencias en las demás emergencias, según la STC 58/2017.",
+   "estado": "La Ley 17/2015 sigue en vigor y ya prevé que el Ministerio del Interior dirija las emergencias de interés nacional. No consta una reforma de esa ley aprobada en 2025-2026.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Un mando único estatal para todas las emergencias chocaría con la doctrina del TC: la competencia depende de la naturaleza de la emergencia, y el poder de coordinación estatal no puede vaciar las competencias autonómicas. El mando estatal cabe cuando hay interés nacional o supraautonómico.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Si el mando único se quiere vincular a medidas excepcionales que limiten derechos, hace falta el estado de alarma, regulado por ley orgánica. La propia Ley 17/2015 incluye esos casos entre las emergencias de interés nacional.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 17/2015, de 9 de julio, del Sistema Nacional de Protección Civil (arts. 28-30)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-7730",
+     "tipo": "norma",
+     "dice": "Son de interés nacional las emergencias que requieren la LO 4/1981 de estados de alarma, las que afectan a varias comunidades y las que exigen dirección nacional."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 58/2017, de 11 de mayo",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/25346",
+     "tipo": "jurisprudencia",
+     "dice": "Avala el art. 29 de la Ley 17/2015 interpretado según su FJ 10: «la concurrencia de un interés supracomunitario justificará la previsión de unas potestades estatales»."
+    }
+   ]
+  },
+  {
+   "id": "o-combatir-la-corrupcion-y-controlar-el-destino-del",
+   "via": "Leyes orgánicas que reformen el Código Penal y la LO 2/1982 del Tribunal de Cuentas, y transposición de la Directiva (UE) 2026/1021",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las reformas penales y del Tribunal de Cuentas son leyes orgánicas que PP y Vox pueden aprobar. El límite está en los aforamientos y el suplicatorio de diputados, senadores y Gobierno: están en la Constitución y cambiarlos exige tres quintos, que no tienen.",
+   "estado": "La Directiva (UE) 2026/1021 contra la corrupción se publicó en mayo de 2026; el plazo para trasponerla acaba el 1 de junio de 2028. Las penas de malversación vigentes son las de la LO 14/2022.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El suplicatorio y el aforamiento de diputados, senadores y miembros del Gobierno están en los arts. 71 y 102 CE: suprimirlos exige reforma constitucional, con tres quintos. Los demás aforamientos no: los de jueces, fiscales y otros cargos están en la LOPJ, que basta reformar por ley orgánica; los autonómicos están en los Estatutos, que solo cambian con la comunidad, como hizo Aragón en 2022.",
+     "fuentes": [
+      "S1",
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El sistema único de trazabilidad de todas las administraciones del PP afecta a comunidades y ayuntamientos, que tienen sus propios controles. El Estado puede fijar bases comunes; el órgano que fiscaliza a todo el sector público, incluidas comunidades y entidades locales, es el Tribunal de Cuentas, que depende de las Cortes.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Las penas más duras no se pueden aplicar a hechos anteriores a la reforma: la Constitución garantiza la irretroactividad de las disposiciones sancionadoras no favorables.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Otras medidas ya tienen base legal: la Abogacía del Estado solo defiende a autoridades por actos relacionados con su cargo (Ley 52/1997), y quien causa un daño a los fondos públicos ya debe indemnizarlo por responsabilidad contable, como pide Vox.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 9.3, 25.1, 71, 102, 136 y 153)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 71.2: diputados y senadores «no podrán ser inculpados ni procesados sin la previa autorización de la Cámara». Art. 9.3: irretroactividad de las disposiciones sancionadoras no favorables."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 90/1985, de 22 de julio",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/470",
+     "tipo": "jurisprudencia",
+     "dice": "«La inmunidad parlamentaria no puede concebirse como un privilegio personal»; denegar el suplicatorio sin motivación suficiente vulneró el art. 24.1 CE."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584",
+     "tipo": "norma",
+     "dice": "Depende de las Cortes; fiscaliza el sector público, que incluye comunidades autónomas y corporaciones locales (art. 4); quien menoscabe caudales públicos debe indemnizar (art. 38)."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 52/1997, de 27 de noviembre, de Asistencia Jurídica al Estado e Instituciones Públicas (art. 2)",
+     "url": "https://www.boe.es/eli/es/l/1997/11/27/52/con",
+     "tipo": "norma",
+     "dice": "La Abogacía del Estado puede defender a autoridades y empleados públicos «cuando los procedimientos se sigan por actos u omisiones relacionados con el cargo»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva (UE) 2026/1021, de 29 de abril de 2026, sobre la lucha contra la corrupción",
+     "url": "https://www.boe.es/doue/2026/1021/L00001-00031.pdf",
+     "tipo": "norma",
+     "dice": "Transposición a más tardar el 1 de junio de 2028 (art. 37). Las inmunidades frente a la investigación deben poder levantarse, salvo que sea contrario a la constitución (art. 17)."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial (art. 57.1.2.º)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666",
+     "tipo": "norma",
+     "dice": "La Sala de lo Penal del Supremo instruye y juzga las causas contra, entre otros, miembros del Gobierno, diputados y senadores, vocales del CGPJ, magistrados del TC y del Supremo y el Fiscal General."
+    },
+    {
+     "id": "S7",
+     "titulo": "Ley Orgánica 15/2022, de 27 de diciembre, de reforma del Estatuto de Autonomía de Aragón",
+     "url": "https://www.boe.es/eli/es/lo/2022/12/27/15",
+     "tipo": "norma",
+     "dice": "Suprime los aforamientos de los diputados y miembros del Gobierno de Aragón mediante reforma del Estatuto, que exige el procedimiento estatutario y una ley orgánica de las Cortes (art. 147.3 CE)."
+    }
+   ]
+  },
+  {
+   "id": "m-endurecer-las-penas-por-malversacion-de-caudales-publicos",
+   "via": "Ley orgánica que reforme los arts. 432 a 434 del Código Penal, en la redacción de la LO 14/2022",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Basta una ley orgánica que reforme la malversación en el Código Penal, y PP y Vox suman la mayoría absoluta. La directiva europea de 2026 va en la misma dirección. Las penas más duras solo se aplicarán a hechos cometidos después de la reforma.",
+   "estado": "La LO 14/2022 distinguió tres niveles de malversación: con ánimo de lucro (2 a 6 años), uso privado temporal (6 meses a 3 años) y aplicación pública distinta, sin prisión si no hay daño grave.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "La reforma no puede aplicarse a hechos anteriores. La Constitución garantiza la irretroactividad de las normas sancionadoras desfavorables y que nadie sea condenado por lo que no era delito, o no tenía esa pena, al cometerse. Los casos pasados seguirán juzgándose con las penas actuales.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "No hay choque con la UE. La Directiva (UE) 2026/1021 exige para la malversación una pena máxima de al menos cuatro años; el art. 432 CP ya llega a seis. Pero la directiva incluye el uso contrario al fin previsto, y el uso privado temporal (hasta tres años) y el desvío público sin daño grave (sin prisión) quedan por debajo. Endurecerlos ayuda a cumplirla antes de junio de 2028.",
+     "fuentes": [
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 14/2022, de 22 de diciembre, de transposición de directivas europeas y otras disposiciones",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21800",
+     "tipo": "norma",
+     "dice": "Reforma la malversación: art. 432 (2 a 6 años), nuevo 432 bis (uso privado temporal, 6 meses a 3 años) y 433 (aplicación pública diferente; sin daño grave, multa e inhabilitación)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva (UE) 2026/1021, de 29 de abril de 2026, sobre la lucha contra la corrupción",
+     "url": "https://www.boe.es/doue/2026/1021/L00001-00031.pdf",
+     "tipo": "norma",
+     "dice": "Art. 5.1: malversación es usar bienes encomendados «de forma contraria a los fines» previstos. Art. 12.2.b: pena máxima de prisión de al menos cuatro años. Transposición hasta el 1-6-2028 (art. 37)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española (arts. 9.3 y 25.1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Art. 25.1: «Nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito». Art. 9.3: irretroactividad sancionadora desfavorable."
+    },
+    {
+     "id": "S4",
+     "titulo": "Código Penal (arts. 432, 432 bis y 433), texto consolidado",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Apropiación: prisión de dos a seis años (art. 432). Uso privado temporal: seis meses a tres años (432 bis). Aplicación pública diferente sin daño grave: inhabilitación y multa (433)."
+    }
+   ]
+  },
+  {
+   "id": "m-auditar-el-gasto-las-ayudas-las-subvenciones-y",
+   "via": "Encargo de fiscalizaciones al Tribunal de Cuentas por las Cortes y controles internos del Gobierno sobre el sector público estatal",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las Cortes pueden pedir fiscalizaciones al Tribunal de Cuentas, que alcanza al Estado, a las comunidades y a los ayuntamientos. Pero una auditoría integral de todas las administraciones depende de ese tribunal, que publica sus informes con retraso, y llevar los casos a juicio corresponde a fiscales y jueces.",
+   "estado": "El Tribunal de Cuentas ya fiscaliza todo el sector público. Por ejemplo, su informe sobre la atención al ciudadano de la Seguridad Social en 2023, aprobado en septiembre de 2025, lo valoraron las Cortes en junio de 2026.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El Tribunal de Cuentas fija su propio programa, aunque las Cortes pueden pedirle fiscalizaciones. Trabaja con desfase: su informe sobre la Seguridad Social en 2023 lo aprobó en septiembre de 2025, y las Cortes aprobaron en noviembre de 2024 la Declaración sobre la Cuenta General del Estado de 2022 y pidieron acortar esos plazos. Una auditoría integral dependería de ese ritmo.",
+     "fuentes": [
+      "S1",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Gobierno solo puede auditar directamente su propio sector público. Comunidades y ayuntamientos tienen autonomía y sus propios controles; sobre ellos actúa el Tribunal de Cuentas, al que la Constitución atribuye el control económico y presupuestario de las comunidades.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Llevar indicios ante la Justicia no depende del Gobierno: el Ministerio Fiscal actúa con sujeción a la legalidad y la imparcialidad, y la responsabilidad contable es compatible con la penal por los mismos hechos.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584",
+     "tipo": "norma",
+     "dice": "La iniciativa fiscalizadora corresponde al Tribunal, a las Cortes Generales y a las asambleas autonómicas (art. 45); su jurisdicción contable es compatible con la penal (art. 18)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Constitución Española (arts. 124.2, 136 y 153.d)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "El control de las comunidades se ejerce «por el Tribunal de Cuentas, el económico y presupuestario» (art. 153.d); el Fiscal actúa con sujeción a legalidad e imparcialidad (art. 124.2)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Resolución de 9 de junio de 2026, de la Comisión Mixta para las Relaciones con el Tribunal de Cuentas, sobre la fiscalización de la atención al ciudadano en la Seguridad Social, ejercicio 2023",
+     "url": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf",
+     "tipo": "oficial",
+     "dice": "El Tribunal aprobó el 25-9-2025 la fiscalización del ejercicio 2023 sobre la atención al ciudadano de la Seguridad Social; la Comisión Mixta la valoró el 9-6-2026."
+    },
+    {
+     "id": "S4",
+     "titulo": "Resolución de 20 de noviembre de 2024, de las Presidencias del Congreso y del Senado: Dictamen sobre la Declaración de la Cuenta General del Estado de 2022",
+     "url": "https://www.boe.es/boe/dias/2025/12/09/pdfs/BOE-A-2025-25090.pdf",
+     "tipo": "oficial",
+     "dice": "Las Cortes aprueban en noviembre de 2024 la Declaración del ejercicio 2022 y piden reducir los plazos para que se emita en un plazo «no alejado en exceso» del ejercicio."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-los-mismos-derechos-y-servicios-en-toda",
+   "via": "Leyes estatales de condiciones básicas (art. 149.1.1.ª CE) y refuerzo legal de la Alta Inspección del Estado",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Estado puede fijar por ley condiciones básicas comunes y vigilar que se cumplan, pero sanidad, educación y servicios sociales los gestionan las comunidades. La Alta Inspección solo puede comprobar y avisar, no dar órdenes ni sustituir a las comunidades, según la STC 6/1982.",
+   "estado": "Ya hay reglas de traslado en algunas prestaciones: en dependencia, la comunidad de origen sigue pagando la prestación económica mientras la de destino revisa el plan de atención, con un máximo de 60 días.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Reforzar la Alta Inspección tiene un techo: el TC la define como una vigilancia del cumplimiento de las normas estatales, sin control jerárquico sobre las comunidades. No puede usarse para asumir funciones de gestión autonómicas ni para sustituir a sus órganos.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Que cambiar de comunidad no suponga perder prestaciones depende del tipo de prestación. En las que regula el Estado, basta una norma estatal, como en dependencia. Las ayudas creadas por cada comunidad las diseña esa comunidad: el Estado solo puede fijar condiciones básicas de igualdad o pactar con ellas.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 139.1 y 149.1.1.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "«Todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio del Estado»; el Estado regula las condiciones básicas que garanticen la igualdad."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 6/1982, de 22 de febrero",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/48",
+     "tipo": "jurisprudencia",
+     "dice": "La Alta Inspección fiscaliza el cumplimiento de las normas estatales, sin controles genéricos que impliquen dependencia jerárquica; «no cabe -por vía de inspección- extender a otras competencias ejecutivas»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Real Decreto 1051/2013, de 27 de diciembre, prestaciones del Sistema para la Autonomía y Atención a la Dependencia (art. 17)",
+     "url": "https://www.boe.es/eli/es/rd/2013/12/27/1051/con",
+     "tipo": "norma",
+     "dice": "Si el beneficiario se traslada, la comunidad de destino revisa el plan en 60 días y la de origen mantiene mientras tanto el pago de las prestaciones económicas."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-el-respeto-a-los-simbolos-de-espana",
+   "via": "Ley orgánica que reforme los delitos de ultrajes a España (art. 543 del Código Penal) e injurias a la Corona",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "PP y Vox pueden aprobar una ley que refuerce la protección de los símbolos. El obstáculo está en la medida de Vox de agravar las penas: el TEDH condenó a España en 2018 y 2023 por castigar penalmente la quema de una foto de los Reyes y unos insultos a la bandera.",
+   "estado": "El Código Penal castiga con multa los ultrajes a España y sus símbolos (art. 543) y con prisión o multa las injurias a la Corona (art. 490.3). La proposición para suprimirlos caducó al disolverse las Cortes en octubre de 2026.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "alto",
+     "texto": "Afecta a la medida de Vox de agravar las penas. El TEDH declaró desproporcionada la multa a un sindicalista por insultar a la bandera (Fragoso Dacosta c. España, 2023) y la pena de prisión por quemar una foto de los Reyes (Stern Taulats y Roura Capellera c. España, 2018). La prisión por expresiones políticas solo cabe excepcionalmente.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El TC consideró constitucional el delito de ultrajes en la STC 190/2020, pero el TEDH condenó después a España por ese mismo caso. Los derechos se interpretan conforme a esa jurisprudencia, así que unas penas más altas tendrían más riesgo de anularse en su aplicación.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "STC 190/2020, de 15 de diciembre",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/26541",
+     "tipo": "jurisprudencia",
+     "dice": "Desestima el amparo de Fragoso Dacosta. El art. 543 CP castiga las «ofensas o ultrajes de palabra, por escrito o de hecho a España», con publicidad, con multa de 7 a 12 meses."
+    },
+    {
+     "id": "S2",
+     "titulo": "Fragoso Dacosta v. Spain, TEDH, 8 de junio de 2023, n.º 27926/21 (ficha de Columbia Global Freedom of Expression)",
+     "url": "https://globalfreedomofexpression.columbia.edu/cases/fragoso-dacosta-v-spain/",
+     "tipo": "estudio",
+     "dice": "Violación del art. 10 CEDH por la condena por ultrajes a España: «the severity of the punishment imposed exceeded the seriousness of the offence»."
+    },
+    {
+     "id": "S3",
+     "titulo": "STEDH Stern Taulats y Roura Capellera c. España, 13 de marzo de 2018 (traducción del Ministerio de Justicia)",
+     "url": "https://revistas.mjusticia.gob.es/index.php/BMJ/article/download/6173/6111/5994",
+     "tipo": "jurisprudencia",
+     "dice": "La pena de prisión por quemar una foto de los Reyes no era proporcionada ni necesaria en una sociedad democrática; violación del art. 10 del Convenio, por unanimidad."
+    },
+    {
+     "id": "S4",
+     "titulo": "El Congreso da un paso más para eliminar injurias al rey tras rechazar a PP y Vox (Moncloa.com, 15-7-2026)",
+     "url": "https://www.moncloa.com/2026/07/15/congreso-avanza-eliminar-injurias-rey-3400301/",
+     "tipo": "prensa",
+     "dice": "El Pleno rechazó el 15-7-2026 las enmiendas de totalidad a la proposición que suprime injurias a la Corona y ultrajes a los símbolos; quedaban más votaciones y el Senado."
+    },
+    {
+     "id": "S5",
+     "titulo": "Reglamento del Congreso de los Diputados (art. 207)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196",
+     "tipo": "norma",
+     "dice": "«Disuelto el Congreso o expirado su mandato, quedarán caducados todos los asuntos pendientes de examen y resolución por la Cámara», salvo los de la Diputación Permanente."
+    },
+    {
+     "id": "S6",
+     "titulo": "Real Decreto 806/2026, de 5 de octubre, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones (INAP)",
+     "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1269889",
+     "tipo": "oficial",
+     "dice": "Publicado en el BOE el 6-10-2026: disuelve las Cámaras elegidas el 23-7-2023 y convoca elecciones para el 29-11-2026."
+    },
+    {
+     "id": "S7",
+     "titulo": "Código Penal (arts. 490.3 y 543), texto consolidado",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Injurias graves a la Corona: prisión de seis meses a dos años; si no son graves, multa (art. 490.3). Ultrajes a España y sus símbolos: multa de siete a doce meses (art. 543)."
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-por-ley-la-proteccion-de-los-simbolos",
+   "via": "Ley sobre el uso y la protección de los símbolos; si se endurecen delitos, ley orgánica de reforma del Código Penal",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Pueden aprobarla. Si la protección es de uso y presencia de los símbolos o administrativa, no hay obstáculo relevante. Si pasa por más castigo penal, como apunta Vox, choca con el TEDH, que ha condenado a España por sancionar penalmente ofensas a la bandera y a los Reyes.",
+   "estado": "El Código Penal ya castiga con multa los ultrajes a España, a sus comunidades y a sus símbolos (art. 543). Ninguno de los dos programas concreta qué norma reformaría.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "Una protección penal reforzada se aplicaría bajo la doctrina del TEDH: en Fragoso Dacosta (2023) y Stern Taulats (2018) consideró desproporcionado castigar penalmente expresiones contra la bandera y los Reyes en protestas sin violencia ni discurso de odio.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Incluir los símbolos autonómicos, como hace el PP, encaja en la Constitución: los Estatutos reconocen banderas propias que se usan junto a la de España, y el delito de ultrajes ya protege a las comunidades y sus símbolos.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Fragoso Dacosta v. Spain, TEDH, 8 de junio de 2023, n.º 27926/21 (ficha de Columbia Global Freedom of Expression)",
+     "url": "https://globalfreedomofexpression.columbia.edu/cases/fragoso-dacosta-v-spain/",
+     "tipo": "estudio",
+     "dice": "Violación del art. 10 CEDH por una condena por ultrajes a la bandera: «the severity of the punishment imposed exceeded the seriousness of the offence»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STEDH Stern Taulats y Roura Capellera c. España, 13 de marzo de 2018 (traducción del Ministerio de Justicia)",
+     "url": "https://revistas.mjusticia.gob.es/index.php/BMJ/article/download/6173/6111/5994",
+     "tipo": "jurisprudencia",
+     "dice": "Una pena de prisión por una infracción en el debate político solo es compatible con la libertad de expresión en circunstancias excepcionales, como la incitación a la violencia o el discurso de odio."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española (art. 4)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Los Estatutos pueden reconocer banderas y enseñas propias de las comunidades, que se usan junto a la bandera de España en sus edificios públicos y actos oficiales."
+    },
+    {
+     "id": "S4",
+     "titulo": "STC 190/2020, de 15 de diciembre",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/26541",
+     "tipo": "jurisprudencia",
+     "dice": "Reproduce el art. 543 CP: castiga los ultrajes a España, a sus comunidades autónomas o a sus símbolos o emblemas, con publicidad, con multa de 7 a 12 meses."
+    }
+   ]
+  },
+  {
+   "id": "o-simplificar-los-tramites-y-garantizar-la-atencion-al",
+   "via": "Ley ordinaria que reforme la Ley 39/2015 de procedimiento administrativo común, más reglamentos y medios del Gobierno",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Reformar la Ley 39/2015 es ley ordinaria y está a su alcance. Conceder ayudas de oficio con los datos que ya tiene la Administración exige una base legal para cruzar esos datos, como pide el Reglamento europeo de protección de datos, y sistemas capaces de hacerlo.",
+   "estado": "En junio de 2026 las Cortes pidieron al Gobierno estudiar la viabilidad técnica de reconocer prestaciones de oficio. La ley ya permite no aportar documentos que la Administración tiene y seguir adelante si un informe no obligatorio se retrasa.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Conceder ayudas de forma automática supone tratar datos personales recogidos para otros fines. El Reglamento General de Protección de Datos exige una base en una ley que fije la finalidad, y limita las decisiones basadas solo en tratamiento automatizado salvo que una ley lo autorice con garantías.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Depende de que los sistemas de las administraciones se comuniquen y de que haya personal para la asistencia de 24 horas. Las propias Cortes pidieron solo un estudio de viabilidad técnica para el reconocimiento de oficio.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Que un informe tardío no paralice el expediente ya se aplica a los informes no obligatorios. Para los obligatorios, la ley permite suspender el plazo hasta tres meses; acortarlo exige reformar los arts. 22 y 80 de la Ley 39/2015 por ley ordinaria.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "La Ley 39/2015 es legislación básica del procedimiento común (art. 149.1.18.ª CE) y obliga también a comunidades y ayuntamientos. Pero cada administración organiza sus propios servicios y sistemas, así que el resultado práctico depende también de ellas.",
+     "fuentes": [
+      "S1",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+     "tipo": "norma",
+     "dice": "Si un informe no se emite en plazo «se podrán proseguir las actuaciones salvo cuando se trate de un informe preceptivo» (art. 80.3); derecho a no aportar documentos que ya tenga la Administración (art. 28.2)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2016/679, General de Protección de Datos (arts. 5, 6 y 22)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32016R0679",
+     "tipo": "norma",
+     "dice": "Los datos se recogen para fines determinados (art. 5.1.b). La base del tratamiento la fija el Derecho de la Unión o del Estado (art. 6.3). Derecho a no ser objeto de decisiones solo automatizadas (art. 22)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Resolución de 9 de junio de 2026, de la Comisión Mixta para las Relaciones con el Tribunal de Cuentas (atención al ciudadano en la Seguridad Social)",
+     "url": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf",
+     "tipo": "oficial",
+     "dice": "Insta al Gobierno a estudiar la viabilidad técnica del reconocimiento de oficio de prestaciones y a reformar la Ley 39/2015 para garantizar la atención personal."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española (art. 149.1.18.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Competencia exclusiva del Estado sobre las bases del régimen jurídico de las administraciones públicas y el procedimiento administrativo común."
+    }
+   ]
+  },
+  {
+   "id": "m-garantizar-la-atencion-presencial-en-las-oficinas-publicas",
+   "via": "Ley ordinaria que reforme la Ley 39/2015 para reconocer el derecho a la atención presencial, más medios y personal",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Reconocer por ley la atención presencial está a su alcance con mayoría simple, y las Cortes ya lo pidieron en 2026. La atención inmediata sin cita, como plantea Vox, depende de tener personal y oficinas suficientes en cada administración.",
+   "estado": "La ley permite elegir el canal (salvo obligados a relacionarse por vía electrónica) y obliga a ayudar con los medios electrónicos. En junio de 2026 las Cortes pidieron que la cita previa no sea un requisito obligatorio.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Atender sin cita y en el momento exige personal y espacio suficientes. La misma resolución de las Cortes pide al INSS reducir de forma progresiva la atención presencial, salvo para quien no puede usar otros canales o en los casos complejos, lo que muestra que hoy la capacidad de las oficinas es limitada.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "El Estado puede fijar el derecho en la ley básica de procedimiento, que obliga a todas las administraciones. Pero comunidades y ayuntamientos organizan y pagan sus propias oficinas, así que el cumplimiento depende también de sus medios.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común (arts. 12 y 14)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+     "tipo": "norma",
+     "dice": "Las personas físicas pueden elegir si se comunican por medios electrónicos o no (art. 14.1); las administraciones deben asistir en el uso de medios electrónicos (art. 12)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Resolución de 9 de junio de 2026, de la Comisión Mixta para las Relaciones con el Tribunal de Cuentas (atención al ciudadano en la Seguridad Social)",
+     "url": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf",
+     "tipo": "oficial",
+     "dice": "Pide reformar la Ley 39/2015 para reconocer la atención personal y que «la cita previa no podrá constituir requisito obligatorio»; al INSS, una «progresiva reducción de la presencialidad», salvo para quien no puede usar otros canales."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española (art. 149.1.18.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "El Estado fija las bases del régimen jurídico de las administraciones públicas y el procedimiento administrativo común."
+    }
+   ]
+  },
+  {
+   "id": "m-aplicar-la-inteligencia-artificial-en-la-administracion-para",
+   "via": "Decisiones del Gobierno dentro del art. 41 de la Ley 40/2015; ley ordinaria si se automatizan decisiones sobre derechos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Usar inteligencia artificial en la Administración es posible y en parte ya está regulado. Si decide sobre prestaciones o derechos, el reglamento europeo de IA la trata como de alto riesgo y exige supervisión humana. La versión con supervisión humana encaja mejor que una aplicación general.",
+   "estado": "La Ley 40/2015 ya regula la actuación administrativa automatizada. Las obligaciones europeas para sistemas de IA de alto riesgo se aplicarán desde el 2 de diciembre de 2027, tras la simplificación aprobada en 2026.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "El reglamento europeo de IA califica de alto riesgo los sistemas que evalúan el derecho a prestaciones públicas esenciales. Exigen gestión de riesgos, documentación y supervisión humana. Además, el RGPD limita las decisiones basadas únicamente en tratamiento automatizado si no hay una ley con garantías.",
+     "fuentes": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El Tribunal Supremo obligó en 2025 a dar acceso al código fuente de BOSCO, la aplicación que decide el bono social eléctrico. Los sistemas que deciden sobre derechos sociales deben ser transparentes y poder revisarse.",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La Ley 40/2015 ya permite actos totalmente automatizados, si antes se fija qué órgano programa, supervisa y audita el sistema y su código, y quién responde ante los recursos. Para usos internos basta con decisiones del Gobierno.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (art. 41)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+     "tipo": "norma",
+     "dice": "En la actuación automatizada debe fijarse antes el órgano responsable de su programación, supervisión, control de calidad y auditoría del sistema y su código fuente, y el responsable a efectos de impugnación."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2024/1689, de Inteligencia Artificial (anexo III, punto 5.a)",
+     "url": "https://www.boe.es/doue/2024/1689/L00001-00144.pdf",
+     "tipo": "norma",
+     "dice": "Son de alto riesgo los sistemas de IA que usan las autoridades para evaluar si las personas pueden acceder a prestaciones y servicios esenciales de asistencia pública."
+    },
+    {
+     "id": "S3",
+     "titulo": "Inteligencia artificial: el Consejo da luz verde definitiva a la simplificación (Delegación de la UE, 30-6-2026)",
+     "url": "https://www.eeas.europa.eu/delegations/chile/inteligencia-artificial-el-consejo-da-luz-verde-definitiva-la-simplificaci%C3%B3n-y-la-racionalizaci%C3%B3n-de_es",
+     "tipo": "oficial",
+     "dice": "Las normas para los sistemas de IA de alto riesgo independientes se aplicarán a partir del 2 de diciembre de 2027."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento (UE) 2016/679, General de Protección de Datos (art. 22)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32016R0679",
+     "tipo": "norma",
+     "dice": "Derecho a no ser objeto de una decisión basada únicamente en el tratamiento automatizado, salvo que la autorice el Derecho de la Unión o del Estado con medidas adecuadas."
+    },
+    {
+     "id": "S5",
+     "titulo": "El Tribunal Supremo condena a la Administración a facilitar el código fuente de la aplicación del bono social (CGPJ, 17-9-2025)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-la-Administracion-a-facilitar-a-una-Fundacion-Ciudadana-el-codigo-fuente-de-la-aplicacion-informatica-que-acredita-a-los-beneficiarios-del-bono-social-electrico",
+     "tipo": "jurisprudencia",
+     "dice": "Sentencia de 11-9-2025: ordena dar acceso al código fuente de BOSCO; los sistemas automatizados que deciden sobre derechos sociales exigen transparencia."
+    }
+   ]
+  },
+  {
+   "id": "m-unificar-en-un-expediente-unico-los-tramites-de",
+   "via": "Ley ordinaria básica (art. 149.1.18.ª CE) que reforme las leyes 39/2015 y 40/2015, más convenios con comunidades y ayuntamientos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La ley ya obliga a las administraciones a compartir datos y a no pedir documentos que ya tienen. Un expediente único con autorizaciones estatales, autonómicas y locales necesita la colaboración de comunidades y ayuntamientos, porque cada una mantiene sus competencias, y respetar las reglas europeas de protección de datos.",
+   "estado": "El «dato único» existe en parte: cada administración debe facilitar a las demás el acceso a los datos de los interesados (art. 155 Ley 40/2015) y no se pueden pedir documentos ya aportados (art. 28.2 Ley 39/2015).",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado fija las bases del procedimiento común, pero no puede asumir autorizaciones que son de comunidades o ayuntamientos. Un expediente único y centralizado exige que cada administración siga decidiendo lo suyo dentro del expediente, mediante convenios o una ley básica que respete su autoorganización.",
+     "fuentes": [
+      "S3",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Compartir datos entre administraciones tiene límites. El RGPD prohíbe usarlos para fines incompatibles con aquel para el que se recogieron y exige una base legal. Obligar a compartirlo todo, como plantea Vox, debe concretar qué datos, para qué fines y con qué garantías.",
+     "fuentes": [
+      "S2",
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (art. 155)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+     "tipo": "norma",
+     "dice": "Cada administración debe facilitar a las demás el acceso a los datos de los interesados que tenga; no cabe tratarlos después para fines incompatibles con los iniciales."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2016/679, General de Protección de Datos (arts. 5.1.b y 6.3)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32016R0679",
+     "tipo": "norma",
+     "dice": "Los datos se recogen con fines determinados y no se tratan después de forma incompatible; la base del tratamiento por interés público la fija el Derecho de la Unión o del Estado."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española (art. 149.1.18.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "El Estado tiene competencia sobre las bases del régimen jurídico de las administraciones públicas y el procedimiento administrativo común, sin perjuicio de las especialidades autonómicas."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común (art. 28.2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+     "tipo": "norma",
+     "dice": "Los interesados no están obligados a aportar documentos elaborados por cualquier administración o ya aportados; la administración los consulta o recaba."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-medios-publicos-independientes-y-la-libertad-de",
+   "via": "Ley orgánica sobre el secreto profesional de los periodistas, transposición de la Directiva antiSLAPP y reforma de la Ley 17/2006 de RTVE",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Proteger a periodistas y fuentes es viable y el derecho europeo ya lo exige. El límite está en RTVE: el reglamento europeo de medios solo permite cesar antes de tiempo a sus directivos de forma excepcional y justificada, lo que afecta a la medida de Vox.",
+   "estado": "El Reglamento europeo de libertad de los medios se aplica desde agosto de 2025. España no traspuso a tiempo la Directiva antiSLAPP (plazo: 7-5-2026) y la Comisión abrió un procedimiento de infracción en julio de 2026.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "El reglamento europeo exige nombramientos transparentes en los medios públicos. Solo permite cesar antes de tiempo a su consejo o a su presidente de forma justificada, excepcional, con criterios fijados de antemano, aviso previo y control judicial. Esto condiciona la reforma de RTVE.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La Constitución remite a la ley el secreto profesional, parte de un derecho fundamental (art. 20.1.d). Por eso lo previsible es una ley orgánica, como la LO 2/1997 que reguló la cláusula de conciencia del mismo artículo. Exige mayoría absoluta, que PP y Vox tienen.",
+     "fuentes": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "El derecho europeo va en la misma dirección: el reglamento de medios ya protege las fuentes periodísticas, y la Directiva antiSLAPP contra las demandas abusivas a periodistas está pendiente de trasponer, con un expediente de infracción abierto.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 20.1.d, 20.3 y 81)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "Derecho a comunicar información veraz; «la ley regulará el derecho a la cláusula de conciencia y al secreto profesional». La ley regula la organización y el control parlamentario de los medios públicos."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2024/1083, Reglamento Europeo sobre la Libertad de los Medios de Comunicación (arts. 4 y 5)",
+     "url": "https://www.boe.es/doue/2024/1083/L00001-00037.pdf",
+     "tipo": "norma",
+     "dice": "Protege las fuentes periodísticas (art. 4.3). El cese anticipado del responsable o del consejo de un medio público debe estar justificado, ser excepcional y basarse en criterios previos (art. 5.2)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Toque de atención de la Comisión Europea al legislador español en relación con la Directiva antiSLAPP (Legal Today, 24-7-2026)",
+     "url": "https://www.legaltoday.com/practica-juridica/derecho-internacional/toque-de-atencion-de-la-comision-europea-al-legislador-espanol-en-relacion-con-la-directiva-anti-slapp-2026-07-24/",
+     "tipo": "prensa",
+     "dice": "La Directiva (UE) 2024/1069 debía trasponerse antes del 7-5-2026; la Comisión abrió un procedimiento de infracción contra España el 15-7-2026."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 2/1997, de 19 de junio, reguladora de la cláusula de conciencia de los profesionales de la información",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-13374",
+     "tipo": "norma",
+     "dice": "Desarrolla por ley orgánica la cláusula de conciencia del art. 20.1.d CE, «derecho constitucional de los profesionales de la información» que garantiza su independencia."
+    }
+   ]
+  },
+  {
+   "id": "m-reformar-rtve-para-garantizar-su-independencia-y-pluralidad",
+   "via": "Ley ordinaria que reforme la Ley 17/2006 de la radio y la televisión de titularidad estatal; decisiones del Gobierno sobre EFE",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La Ley de RTVE se cambia con mayoría simple. Hoy, cesar a los consejeros por decisión del Congreso exige dos tercios, que no tienen. Una nueva ley que los aparte antes de tiempo choca con el reglamento europeo de medios, que solo admite ceses excepcionales y justificados.",
+   "estado": "El Congreso elige 11 consejeros y el Senado 4, por dos tercios o, en segunda votación, por mayoría absoluta; el mandato dura seis años. En julio de 2026 el Congreso derogó el Real Decreto-ley 16/2026 sobre el servicio público de RTVE.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Apartar a los actuales responsables, como plantea Vox, choca con el reglamento europeo de medios, directamente aplicable: el cese anticipado debe ser excepcional, justificado porque dejan de cumplir condiciones fijadas de antemano, con aviso previo y control judicial. Una reforma que solo cambie las reglas para los próximos nombramientos lo evita.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "Con la ley actual (art. 13, que no cambiaron las reformas de 2017, 2022 y 2024), el Congreso solo puede cesar a un consejero por dos tercios de sus miembros, y PP y Vox no llegan; además, el reglamento europeo exige causa justificada. Sí tienen la mayoría absoluta que basta para elegir consejeros en segunda votación cuando haya vacantes.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "El plazo de 100 días es corto para tramitar una ley en las dos cámaras. El veto del Senado no es un problema, porque lo controla el PP.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal (arts. 11 a 13)",
+     "url": "https://www.boe.es/eli/es/l/2006/06/05/17/con",
+     "tipo": "norma",
+     "dice": "Consejo de 15: 11 del Congreso y 4 del Senado, por dos tercios o, tras 48 horas, mayoría absoluta; seis años. Cese por «Decisión del Congreso de los Diputados por mayoría de dos tercios»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2024/1083, Reglamento Europeo sobre la Libertad de los Medios de Comunicación (art. 5.2)",
+     "url": "https://www.boe.es/doue/2024/1083/L00001-00037.pdf",
+     "tipo": "norma",
+     "dice": "Los ceses anticipados «estarán debidamente justificadas», solo «con carácter excepcional» cuando dejen de cumplirse condiciones fijadas de antemano, con notificación previa y control judicial."
+    },
+    {
+     "id": "S3",
+     "titulo": "Derogación del Real Decreto-ley 16/2026 (La Administración al Día, INAP)",
+     "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1267738",
+     "tipo": "oficial",
+     "dice": "El Congreso acordó el 14-7-2026 derogar el Real Decreto-ley 16/2026, de medidas para garantizar el servicio público encomendado a RTVE; se publicó en el BOE el 16-7-2026."
+    }
+   ]
+  },
+  {
+   "id": "o-defender-la-espanolidad-de-ceuta-y-melilla-y",
+   "via": "Leyes ordinarias y orgánicas (extranjería, financiación), inversiones en los Presupuestos y decisiones del Gobierno",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las inversiones, el refuerzo de la frontera y el modelo de financiación están a su alcance. Las devoluciones deben seguir un procedimiento individual, según el Tribunal Supremo. Procesar al anterior Gobierno depende de los jueces. Ceuta ya tiene plaza en el Comité de las Regiones; Melilla, no.",
+   "estado": "El Supremo declaró ilegal en 2024 la devolución de menores desde Ceuta en 2021, y en julio de 2026 excluyó del rechazo en frontera a quien llega a nado. La UE aprobó en noviembre de 2026 una plaza permanente para Ceuta en el Comité de las Regiones.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "alto",
+     "texto": "Devolver a quienes entraron de forma irregular exige seguir la Ley de Extranjería caso por caso. El Supremo anuló devoluciones de menores sin procedimiento individual y las consideró una expulsión colectiva, prohibida por el Protocolo 4 del Convenio Europeo. El rechazo en frontera solo cubre a quien intenta saltar elementos como la valla.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Procesar al Gobierno anterior, como plantea Vox, depende de los tribunales: juzga el Supremo. Mientras sean miembros del Gobierno, aunque sea en funciones, la acusación por traición o contra la seguridad del Estado solo puede plantearla un cuarto del Congreso con su mayoría absoluta, que PP y Vox tienen. No está claro que esa regla siga aplicándose tras su cese.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "España tiene 21 plazas en el Comité Europeo de las Regiones: 17 de las comunidades y 4 de las entidades locales. Ceuta obtuvo en noviembre de 2026 una plaza permanente, tras cederle la suya la presidenta de la FEMP. Para Melilla haría falta otra cesión; el Consejo de la UE adopta la lista según la propuesta de cada Estado.",
+     "fuentes": [
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 101 y 102)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+     "tipo": "norma",
+     "dice": "El Gobierno cesante sigue en funciones hasta que toma posesión el nuevo (art. 101.2). La acusación por traición «sólo podrá ser planteada por iniciativa de la cuarta parte de los miembros del Congreso» (art. 102.2)."
+    },
+    {
+     "id": "S2",
+     "titulo": "El Tribunal Supremo confirma que la devolución de menores desde Ceuta a Marruecos en agosto de 2021 fue ilegal (CGPJ, 22-1-2024)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-que-la-devolucion-de-menores-desde-Ceuta-a-Marruecos-en-agosto-de-2021-fue-ilegal-al-no-seguir-el-procedimiento-previsto-en-la-Ley-de-Extranjeria",
+     "tipo": "jurisprudencia",
+     "dice": "Las devoluciones no siguieron el procedimiento individual de la Ley de Extranjería y fueron una expulsión colectiva, prohibida por el art. 4 del Protocolo 4 del CEDH."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Tribunal Supremo confirma que la ley no permite las devoluciones en caliente de migrantes que intentan entrar a nado en Ceuta y Melilla (CGPJ, 8-7-2026)",
+     "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Judicial-News/El-Tribunal-Supremo-confirma-que-la-ley-no-permite-las--devoluciones-en-caliente--de-los-migrantes-que-pretenden-entrar-a-nado-en-Ceuta-y-Melilla",
+     "tipo": "jurisprudencia",
+     "dice": "El rechazo en frontera solo cubre a quien intenta superar elementos de contención fronterizos; a los interceptados en el mar se les aplica el procedimiento de devolución del art. 58.3."
+    },
+    {
+     "id": "S4",
+     "titulo": "Comité de las Regiones (Ministerio de Hacienda)",
+     "url": "https://www.hacienda.gob.es/es-ES/Areas%20Tematicas/Internacional/Union%20Europea/Paginas/Comite%20de%20las%20Regiones.aspx",
+     "tipo": "oficial",
+     "dice": "España tiene 21 miembros en el Comité de las Regiones: 17 de las comunidades autónomas y 4 de las entidades locales."
+    },
+    {
+     "id": "S5",
+     "titulo": "Albares anuncia la aprobación definitiva del asiento permanente de Ceuta en el Comité de las Regiones (Ministerio de Asuntos Exteriores, 16-11-2026)",
+     "url": "https://www.exteriores.gob.es/eu/Comunicacion/NotasPrensa/Paginas/2026_NOTAS_P/Albares-anuncia-la-aprobacion-definitiva-del-asiento-permanente-de-Ceuta-en-el-Comite-de-las-Regiones.aspx",
+     "tipo": "oficial",
+     "dice": "El Consejo de Asuntos Exteriores de la UE aprueba un asiento permanente para Ceuta en el Comité Europeo de las Regiones. No menciona una plaza para Melilla."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ceuta logra desde mañana un puesto fijo en el Comité de las Regiones de la UE (Demócrata, 15-11-2026)",
+     "url": "https://www.democrata.es/politica/ceuta-logra-desde-manana-un-puesto-fijo-en-el-comite-de-las-regiones-de-la-ue/",
+     "tipo": "prensa",
+     "dice": "La presidenta de la FEMP renunció a su puesto en el Comité para facilitar la entrada del presidente de Ceuta, que pasa a ser miembro titular de la delegación española."
+    },
+    {
+     "id": "S7",
+     "titulo": "Tratado de Funcionamiento de la Unión Europea, versión consolidada (art. 305)",
+     "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf",
+     "tipo": "norma",
+     "dice": "El Consejo fija por unanimidad la composición del Comité, pero «adoptará la lista de miembros y suplentes establecida de conformidad con las propuestas presentadas por cada Estado miembro»."
+    }
+   ]
+  }
+ ]
+}

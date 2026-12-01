@@ -1,0 +1,1534 @@
+{
+ "evaluaciones": [
+  {
+   "id": "m-eximir-de-cuota-a-los-autonomos-que-no",
+   "via": "Ley ordinaria (o de Presupuestos) que reforme el art. 38 ter de la Ley 20/2007 y la escala de cotización del art. 308 LGSS",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Basta una ley ordinaria. La versión del PP abarata la tarifa plana que ya existe y su coste es acotado. La de Vox extiende la cuota cero a todos los autónomos bajo el SMI; según la propia Vox, cuesta unos 6.250 millones al año y exige financiarlo.",
+   "estado": "Hoy los nuevos autónomos pagan una cuota reducida 12 meses, prorrogable otros 12 si ganan menos del SMI (art. 38 ter Ley 20/2007). Las cuotas por tramos de ingresos de 2025 se prorrogaron para 2026 (RDL 3/2026).",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "alto",
+     "texto": "La versión de Vox deja sin cuota a todo autónomo con ingresos bajo el SMI. Vox estimó en 2024 un coste de unos 6.250 millones al año; Forbes lo comparó con los 11.655 millones recaudados por cuotas de autónomos en 2023: más de la mitad. Habría que compensarlo con transferencias del Estado a la Seguridad Social, dentro de las reglas fiscales.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "La cuantía de la cuota reducida la fija cada año la Ley de Presupuestos y la escala por tramos está en la LGSS, reformada por el RDL 13/2022. Hay que cambiar ambas por ley. Los presupuestos de 2023 siguen prorrogados, así que hace falta aprobar unos nuevos o una ley específica.",
+     "fuentes": [
+      "S1",
+      "S2",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Si la cuota es cero, hay que decidir qué protección generan esos meses (pensión, incapacidad). Las reducciones actuales se pagan con aportaciones del Estado a la Seguridad Social, un modelo que puede extenderse.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 20/2007, de 11 de julio, del Estatuto del trabajo autónomo (art. 38 ter)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409",
+     "tipo": "norma",
+     "dice": "Cuota reducida 12 meses tras el alta, prorrogable otros 12 si los rendimientos son inferiores al SMI; su cuantía la fija la Ley de Presupuestos y la financia el Estado."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto-ley 13/2022, de 26 de julio (sistema de cotización por ingresos reales)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-12482",
+     "tipo": "norma",
+     "dice": "Reforma el art. 308 LGSS: cotización por tramos de rendimientos con una tabla reducida para quien gana menos, desplegada de forma gradual hasta 2032."
+    },
+    {
+     "id": "S3",
+     "titulo": "Vox llevará al Congreso una ley para que los autónomos no paguen la Seguridad Social si no llegan al SMI (Forbes, 28-4-2024)",
+     "url": "https://forbes.es/economia/453218/vox-llevara-al-congreso-una-ley-para-que-los-autonomos-no-paguen-la-seguridad-social-si-no-llegan-al-smi/",
+     "tipo": "prensa",
+     "dice": "«Según los cálculos de Vox», unos 6.250 millones al año; frente a 11.655 millones de cuotas del RETA en 2023, «una merma de más del 50%» (cálculo de Forbes)."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto-ley 3/2026, de 3 de febrero",
+     "url": "https://www.boe.es/eli/es/rdl/2026/02/03/3/con",
+     "tipo": "norma",
+     "dice": "Mantiene para 2026 las tablas general y reducida de cotización de autónomos de la disposición transitoria primera del RDL 13/2022."
+    },
+    {
+     "id": "S5",
+     "titulo": "España cumple 1.000 días sin nuevos presupuestos (Euronews)",
+     "url": "https://es.euronews.com/2026/09/27/espana-cumple-1000-dias-sin-nuevos-presupuestos-es-un-hurto-a-los-ciudadanos",
+     "tipo": "prensa",
+     "dice": "En septiembre de 2026 el Gobierno seguía con los presupuestos de 2023 prorrogados: 1.000 días sin nuevos Presupuestos Generales del Estado."
+    }
+   ]
+  },
+  {
+   "id": "o-impulsar-la-investigacion-y-la-innovacion",
+   "via": "Leyes ordinarias tributarias y de presupuestos; actos del Gobierno para la financiación y la compra pública",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Casi todo cabe en leyes ordinarias y decisiones del Gobierno. El punto delicado son las zonas de innovación del PP: un trato fiscal mejor para ciertos sectores durante siete años es una ayuda de Estado que Bruselas debe autorizar, y en grandes grupos lo neutraliza el impuesto mínimo del 15 %.",
+   "estado": "La Ley 17/2022 fija una financiación pública de la I+D creciente hasta el 1,25 % del PIB en 2030. Los presupuestos de 2023 siguen prorrogados. La deducción por I+D+i está en el art. 35 de la Ley del Impuesto sobre Sociedades.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Las zonas de innovación estratégica dan un trato fiscal más favorable a sectores concretos (IA, semiconductores, baterías…). Una ventaja fiscal selectiva es ayuda de Estado (art. 107 TFUE) y debe notificarse a la Comisión y esperar su autorización antes de aplicarse (art. 108.3 TFUE), salvo que encaje en los reglamentos de exención.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Los grupos con más de 750 millones de facturación tributan como mínimo al 15 % (Directiva 2022/2523). Si la rebaja los deja por debajo, se cobra un impuesto complementario que anula la ventaja. Solo los créditos fiscales reembolsables admisibles se tratan como ingreso y no como menos impuesto.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Dar continuidad plurianual a la financiación pública de la I+D exige presupuestos aprobados; siguen prorrogados los de 2023. La Ley 17/2022 ya marca una senda hasta el 1,25 % del PIB en 2030, que depende de cada ley de presupuestos.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "El Estado tiene competencia sobre el fomento y la coordinación general de la investigación (art. 149.1.15.ª CE), compatible con los planes de I+D de las comunidades.",
+     "fuentes": [
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Tratado de Funcionamiento de la Unión Europea, versión consolidada (arts. 107 y 108)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+     "tipo": "norma",
+     "dice": "Las ayudas estatales que favorezcan a determinadas empresas o producciones son incompatibles con el mercado interior; el Estado no puede ejecutarlas antes de la decisión de la Comisión."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva (UE) 2022/2523 del Consejo, nivel mínimo global de imposición",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81923",
+     "tipo": "norma",
+     "dice": "Tipo impositivo mínimo del 15 %; los créditos fiscales reembolsables admisibles «se tratarán como ingresos» para calcular las ganancias admisibles."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 27/2014, del Impuesto sobre Sociedades (art. 35)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+     "tipo": "norma",
+     "dice": "Deducción del 25 % de los gastos de I+D (42 % sobre el exceso) y del 12 % en innovación tecnológica; el informe motivado del Ministerio es vinculante para Hacienda."
+    },
+    {
+     "id": "S4",
+     "titulo": "Financiación estable — Ley de la Ciencia (Ministerio de Ciencia)",
+     "url": "https://www.ciencia.gob.es/Estrategias-y-Planes/GobernanzaEstrategica/ley_ciencia/financiacion_estable.html",
+     "tipo": "oficial",
+     "dice": "La reforma garantiza una financiación de la I+D+I pública y creciente para alcanzar el objetivo del 1,25 % de inversión pública en 2030."
+    },
+    {
+     "id": "S5",
+     "titulo": "España cumple 1.000 días sin nuevos presupuestos (Euronews)",
+     "url": "https://es.euronews.com/2026/09/27/espana-cumple-1000-dias-sin-nuevos-presupuestos-es-un-hurto-a-los-ciudadanos",
+     "tipo": "prensa",
+     "dice": "En septiembre de 2026 el Gobierno seguía con los presupuestos de 2023 prorrogados."
+    },
+    {
+     "id": "S6",
+     "titulo": "Constitución Española (art. 149.1.15.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Competencia exclusiva del Estado: «Fomento y coordinación general de la investigación científica y técnica»."
+    }
+   ]
+  },
+  {
+   "id": "m-aumentar-los-incentivos-fiscales-a-la-investigacion-y",
+   "via": "Ley ordinaria que modifique el art. 35 de la Ley 27/2014 del Impuesto sobre Sociedades",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Subir la deducción por I+D+i es una ley ordinaria y no choca con ninguna norma superior. La condición es de diseño: en los grandes grupos, el impuesto mínimo global del 15 % puede absorber la rebaja salvo que se configure como crédito fiscal reembolsable.",
+   "estado": "En vigor la deducción del art. 35 LIS: 25 % de los gastos de I+D (42 % sobre el exceso de la media) y 12 % en innovación tecnológica, con informe motivado vinculante.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Para grupos de más de 750 millones de facturación, la Directiva 2022/2523 garantiza un 15 % efectivo. Una deducción mayor puede bajar el tipo efectivo y generar impuesto complementario. Los créditos reembolsables admisibles (pagados en efectivo en cuatro años) cuentan como ingreso y conservan mejor su efecto.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Los beneficios fiscales están reservados a la ley. Hace falta una ley ordinaria; la de Presupuestos solo puede modificar tributos si una ley tributaria sustantiva lo prevé (art. 134.7 CE).",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "Ninguno de los programas cuantifica la subida, así que no hay estimación de coste. Reforzar la seguridad jurídica puede hacerse ampliando el alcance del informe motivado vinculante que ya existe.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 27/2014, del Impuesto sobre Sociedades (art. 35)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+     "tipo": "norma",
+     "dice": "Deducción del 25 % de los gastos de I+D y del 12 % en innovación tecnológica; el informe motivado «tendrá carácter vinculante para la Administración tributaria»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva (UE) 2022/2523 del Consejo, nivel mínimo global de imposición",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81923",
+     "tipo": "norma",
+     "dice": "Tipo mínimo del 15 %; el crédito fiscal reembolsable admisible se paga en efectivo en cuatro años y se trata como ingreso."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española (art. 134.7)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134",
+     "tipo": "norma",
+     "dice": "La Ley de Presupuestos no puede crear tributos; puede modificarlos cuando una ley tributaria sustantiva así lo prevea."
+    }
+   ]
+  },
+  {
+   "id": "o-recuperar-y-atraer-el-talento-que-emigro",
+   "via": "Ley ordinaria que modifique el art. 93 de la Ley del IRPF; planes aprobados por el Consejo de Ministros",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "media",
+   "resumen": "Las medidas caben en una ley ordinaria y en planes del Gobierno. El PP modifica un régimen fiscal que ya existe para quienes se trasladan a España; Vox propone planes de retorno como el aprobado en 2019. El único requisito es definir bien a quién se aplica.",
+   "estado": "El régimen especial de desplazados del art. 93 LIRPF ya grava al 24 % hasta 600.000 euros durante el año del traslado y los cinco siguientes. En 2019 se aprobó un Plan de Retorno con 50 medidas.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El tipo del 20 % del PP se limita a quien trabaje en «grandes proyectos tecnológicos». La ley tendría que definir ese concepto con criterios objetivos para que Hacienda pueda aplicarlo y no genere litigios.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "La incorporación de investigadores al sistema público debe respetar los principios de igualdad, mérito, capacidad, publicidad y concurrencia, que la propia Ley de la Ciencia recoge. Agilizar no puede saltarse esos principios.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "Los planes de retorno dependen de cada presupuesto. El de 2019 tuvo unos 24 millones para dos años.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Régimen fiscal especial aplicable a trabajadores desplazados (Manual IRPF 2025, Agencia Tributaria)",
+     "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/regimen-fiscal-especial-aplicable-trabajadores.html",
+     "tipo": "oficial",
+     "dice": "Quien adquiere la residencia por traslado puede tributar como no residente el año del cambio y los cinco siguientes: 24 % hasta 600.000 euros y 47 % en el exceso."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 14/2011, de la Ciencia, la Tecnología y la Innovación (art. 2.j)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-9617",
+     "tipo": "norma",
+     "dice": "Garantiza el acceso al Sistema «en condiciones de igualdad, mérito, capacidad, publicidad y concurrencia de todas las personas aspirantes»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Referencia del Consejo de Ministros de 22 de marzo de 2019 (Plan de Retorno a España)",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2019/220319-consejo.aspx",
+     "tipo": "oficial",
+     "dice": "El Plan de Retorno desarrollará un total de 50 medidas, con 24.209.400 euros para 2019 y 2020."
+    }
+   ]
+  },
+  {
+   "id": "o-atraer-inversion-industrial-y-reindustrializar-espana",
+   "via": "Ley ordinaria o reglamento para los proyectos estratégicos; acuerdo del Consejo de Ministros para el Plan de Reindustrialización",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El objetivo es alcanzable con ley ordinaria y actos del Gobierno: la tramitación prioritaria del PP y el plan industrial de Vox. Los límites son la evaluación ambiental europea, las competencias autonómicas y la red eléctrica. Una medida de Vox, suspender acuerdos comerciales, no está en manos de España.",
+   "estado": "El RD 731/2026 ya regula los Proyectos Estratégicos de Inversión (RDL 7/2026), sin eximir de autorizaciones. El proyecto de Ley de Industria quedó encallado en el Congreso.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "bloquea",
+     "texto": "Afecta a una sola medida de Vox, que no dice qué acuerdos suspendería. Los comerciales son política comercial común, competencia exclusiva de la UE (arts. 3 y 207 TFUE), y los que celebra la Unión vinculan a los Estados (art. 216.2 TFUE): España no puede suspenderlos sola. Ejemplo: el acuerdo UE-Mercosur se aplica provisionalmente desde mayo de 2026. No impide el resto del objetivo.",
+     "fuentes": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "Los tratados que España firmó por su cuenta solo pueden suspenderse en la forma que prevén o según el derecho internacional (art. 96.1 CE). Una ley no basta para dejarlos de aplicar, pero sí cabe denunciarlos por el mismo procedimiento que se usó para aprobarlos (art. 96.2 CE).",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Un trámite único con las autorizaciones ambientales es posible, pero los proyectos con efectos significativos deben pasar evaluación de impacto antes de autorizarse (Directiva 2011/92/UE). La exención solo cabe en casos excepcionales.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Planificar la conexión eléctrica en seis meses choca con la falta de capacidad: según las distribuidoras (Aelec y UFD), en septiembre de 2025 el 83,4 % de los nudos de distribución no admitía nueva demanda. Es un dato del sector, no de la CNMC.",
+     "fuentes": [
+      "S6"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Muchas autorizaciones industriales y ambientales son autonómicas. El Estado solo agiliza las suyas; el RD 731/2026 ya prevé respetar el reparto competencial y pedir informe a la comunidad.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 731/2026, de 16 de septiembre (Comité de Inversiones Estratégicas y Proyectos Estratégicos de Inversión)",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19327",
+     "tipo": "norma",
+     "dice": "Desarrolla el art. 29 del RDL 7/2026; «La declaración no exime del cumplimiento de las autorizaciones exigibles» y las medidas respetarán el reparto competencial."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva 2011/92/UE, evaluación de las repercusiones de proyectos sobre el medio ambiente",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2012-80072",
+     "tipo": "norma",
+     "dice": "Los proyectos que puedan tener efectos significativos en el medio ambiente se someten a evaluación antes de su autorización; exenciones solo en casos excepcionales."
+    },
+    {
+     "id": "S3",
+     "titulo": "Tratado de Funcionamiento de la Unión Europea, versión consolidada (arts. 2, 3, 207 y 216)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+     "tipo": "norma",
+     "dice": "La política comercial común es competencia exclusiva de la Unión: «sólo la Unión podrá legislar y adoptar actos jurídicamente vinculantes»; sus acuerdos vinculan a los Estados miembros."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española (art. 96)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a96",
+     "tipo": "norma",
+     "dice": "Los tratados solo se suspenden en la forma prevista en ellos o según el Derecho internacional; para denunciarlos se usa el procedimiento de aprobación del art. 94."
+    },
+    {
+     "id": "S5",
+     "titulo": "El acuerdo comercial UE-Mercosur entra en vigor de forma provisional (Euronews, 1-5-2026)",
+     "url": "https://es.euronews.com/2026/05/01/el-polemico-acuerdo-comercial-ue-mercosur-entra-en-vigor-de-forma-provisional",
+     "tipo": "prensa",
+     "dice": "El acuerdo UE-Mercosur entró en vigor de forma provisional; el Parlamento Europeo lo remitió al TJUE y quedaría suspendido si el Tribunal falla en contra."
+    },
+    {
+     "id": "S6",
+     "titulo": "El 83,4% de los nudos de la red de distribución eléctrica están ya saturados, según las grandes eléctricas (Forbes/Europa Press, 9-9-2025)",
+     "url": "https://forbes.es/economia/794008/el-834-de-los-nudos-de-la-red-de-distribucion-electrica-estan-ya-saturados-segun-las-grandes-electricas/",
+     "tipo": "prensa",
+     "dice": "Según Aelec y UFD, que publicaron sus mapas de capacidad conforme a la normativa de la CNMC, el 83,4 % de los nudos está saturado, «lo que impide conectar la nueva demanda eléctrica»."
+    },
+    {
+     "id": "S7",
+     "titulo": "El Gobierno admite que la Ley de Industria ha quedado desactualizada (Forbes, 15-4-2026)",
+     "url": "https://forbes.es/economia/906195/el-gobierno-admite-que-la-ley-de-industria-ha-quedado-desactualizada-tras-dos-anos-encallada-en-el-congreso/",
+     "tipo": "prensa",
+     "dice": "El proyecto de Ley de Industria y Autonomía Estratégica lleva «casi dos años encallado en el Congreso»."
+    }
+   ]
+  },
+  {
+   "id": "o-reducir-las-dependencias-criticas-y-asegurar-los-suministros",
+   "via": "Ley ordinaria que reforme la Ley de Minas y la Ley 7/2021; actos del Gobierno para reservas y coordinación",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas del PP caben en leyes ordinarias y actos del Gobierno, en línea con el reglamento europeo de materias primas. La de Vox solo es posible a medias: las restricciones nacionales pueden levantarse por ley, pero las de la evaluación ambiental europea no.",
+   "estado": "El RD 845/2026 aplica en España el Reglamento (UE) 2024/1252 de materias primas fundamentales. Hay un Programa Nacional de Exploración Minera 2026-2030. La ley europea de medicamentos críticos tiene acuerdo provisional desde el 12-5-2026, pendiente de adopción formal.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Vox pide acabar con «las restricciones» a la minería. Las que vienen del derecho de la UE no pueden suprimirse: los proyectos con efectos significativos necesitan evaluación ambiental antes de autorizarse (Directiva 2011/92/UE). El reglamento de materias primas agiliza plazos (27 meses para extracción en proyectos estratégicos), pero no elimina la evaluación.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "Las restricciones nacionales más claras están en la Ley 7/2021: no se admiten nuevos permisos de exploración de minerales radiactivos ni de hidrocarburos. Levantarlas exige una ley ordinaria que modifique esa ley.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado fija las bases del régimen minero (art. 149.1.25.ª CE); el desarrollo, los permisos y buena parte de la protección ambiental son autonómicos. La gestión sanitaria también lo es, por eso el PP prevé las reservas de medicamentos con las comunidades.",
+     "fuentes": [
+      "S5",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "Las reservas nacionales de medicamentos deberán coordinarse con la futura ley europea de medicamentos críticos, que prevé intercambio de información sobre existencias y redistribución entre Estados. La trazabilidad alimentaria ya es obligatoria en toda la cadena (Reglamento 178/2002).",
+     "fuentes": [
+      "S4",
+      "S8",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 7/2021, de 20 de mayo, de cambio climático y transición energética (arts. 9 y 10)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447",
+     "tipo": "norma",
+     "dice": "No se otorgarán nuevos permisos de exploración o investigación de hidrocarburos y «no se admitirán nuevas solicitudes» de permisos de exploración de minerales radiactivos."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto 845/2026, de 21 de octubre, de aplicación del Reglamento (UE) 2024/1252 y del Reglamento (UE) 2024/1735",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22079",
+     "tipo": "norma",
+     "dice": "Aplica el reglamento de materias primas fundamentales; las comunidades autónomas y Ceuta y Melilla designarán puntos de contacto únicos para los procedimientos de autorización."
+    },
+    {
+     "id": "S3",
+     "titulo": "Reglamento (UE) 2024/1252, de materias primas fundamentales",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80639",
+     "tipo": "norma",
+     "dice": "La concesión de autorizaciones de proyectos estratégicos de extracción no debe exceder de veintisiete meses; quince meses si solo hay procesamiento o reciclado."
+    },
+    {
+     "id": "S4",
+     "titulo": "La UE alcanza un acuerdo sobre medicamentos críticos (Consejo General de Colegios Farmacéuticos)",
+     "url": "https://www.farmaceuticos.com/noticias/ue-acuerdo-medicamentos-criticos/",
+     "tipo": "prensa",
+     "dice": "Acuerdo provisional entre Parlamento y Consejo, que «deberá ser formalmente adoptado por ambas instituciones»; prevé intercambio de información sobre existencias y redistribución en caso de necesidad."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española (art. 149.1.25.ª y 16.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Competencia exclusiva del Estado sobre las «Bases de régimen minero y energético» y las bases y coordinación general de la sanidad."
+    },
+    {
+     "id": "S6",
+     "titulo": "Reglamento (CE) n.º 178/2002, legislación alimentaria (art. 18)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2002-80201",
+     "tipo": "norma",
+     "dice": "«En todas las etapas de la producción, la transformación y la distribución deberá asegurarse la trazabilidad de los alimentos»."
+    },
+    {
+     "id": "S7",
+     "titulo": "Orden TED/352/2026, de 24 de marzo (Programa Nacional de Exploración Minera 2026-2030)",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8469",
+     "tipo": "norma",
+     "dice": "Regula ayudas para investigación geológico-minera de recursos que figuren en la lista del Reglamento (UE) 2024/1252 de materias primas fundamentales."
+    },
+    {
+     "id": "S8",
+     "titulo": "Critical Medicines Act (Legislative Train, Parlamento Europeo, actualizado el 25-10-2026)",
+     "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-era-for-european-defence-and-security/file-critical-medicines-act",
+     "tipo": "oficial",
+     "dice": "«A provisional agreement was reached on 12 May 2026»; Coreper y la comisión SANT lo aprobaron; falta la votación del pleno y la adopción del Consejo."
+    }
+   ]
+  },
+  {
+   "id": "o-fomentar-el-turismo-y-repartirlo-por-el-territorio",
+   "via": "Actos del Gobierno (promoción, ayudas) y, para medidas fiscales, ley ordinaria",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "media",
+   "resumen": "Las medidas son genéricas y caben en programas de ayudas y promoción del Gobierno. No chocan con normas superiores. La limitación es competencial: la promoción y ordenación del turismo dentro de cada territorio es de las comunidades, así que el Estado actúa sobre todo en promoción exterior y fomento.",
+   "estado": "",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La promoción y ordenación del turismo en su territorio es competencia de las comunidades (art. 148.1.18.ª CE). El Estado puede actuar con su competencia sobre la planificación general de la economía (art. 149.1.13.ª CE), pero el turismo rural e interior depende en gran parte de los gobiernos autonómicos.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Vox no concreta qué «medidas fiscales» propone. Sin saber qué impuesto ni qué rebaja, no se puede valorar su encaje ni su coste; cualquier beneficio fiscal requeriría ley.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 148.1.18.ª y 149.1.13.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades pueden asumir la «Promoción y ordenación del turismo en su ámbito territorial»; el Estado tiene las bases y coordinación de la planificación general de la economía."
+    }
+   ]
+  },
+  {
+   "id": "o-mantener-y-ampliar-la-energia-nuclear",
+   "via": "Acuerdo del Consejo de Ministros que modifique el 7.º Plan General de Residuos Radiactivos y el PNIEC; órdenes ministeriales de renovación",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Mantener las centrales depende del Gobierno, pero también de que las empresas propietarias pidan la renovación y el Consejo de Seguridad Nuclear la informe a favor. Estudiar o construir nuevas centrales no está prohibido por ley, aunque exige autorizaciones largas y financiación privada.",
+   "estado": "El calendario prevé cerrar el parque nuclear entre 2027 y 2035. En agosto de 2026 se prorrogó Almaraz hasta el 8 de junio de 2030, sin cambiar la fecha final de 2035.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "La renovación de cada central la pide su titular. El informe del Consejo de Seguridad Nuclear es preceptivo y vinculante si es negativo. Sin solicitud de las empresas o con informe desfavorable, el Gobierno no puede prolongar la explotación.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Nuevas centrales, incluidos pequeños reactores modulares, requieren estudios, autorización previa, de construcción y de explotación, con informe del CSN. La alianza europea de SMR busca los primeros proyectos para principios de la década de 2030, así que el horizonte es largo.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "La gestión de los residuos la pagan los titulares a través del fondo que gestiona Enresa; prolongar la vida de las centrales modifica las previsiones de ese plan, de unos 20.220 millones de costes futuros.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "El Gobierno aprueba el Séptimo Plan General de Residuos Radiactivos (MITECO, 27-12-2023)",
+     "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2023/12/el-gobierno-aprueba-el-septimo-plan-general-de-residuos-radiacti.html",
+     "tipo": "oficial",
+     "dice": "Escenario de referencia: «Cese de la operación de las centrales nucleares entre 2027 y 2035», según el protocolo de 2019 entre Enresa y las propietarias; costes futuros de 20.220 millones."
+    },
+    {
+     "id": "S2",
+     "titulo": "Orden TED/864/2026, de 12 de agosto, renovación de la autorización de explotación de la Central Nuclear Almaraz",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17756",
+     "tipo": "norma",
+     "dice": "Renovación a petición de CNAT, con informe favorable del CSN, válida hasta el 8 de junio de 2030; no altera la fecha de cese del parque nuclear en 2035."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 15/1980, de creación del Consejo de Seguridad Nuclear (art. 2.b)",
+     "url": "https://www.boe.es/eli/es/l/1980/04/22/15/con",
+     "tipo": "norma",
+     "dice": "Los informes del CSN «serán preceptivos en todo caso y, además vinculantes cuando tengan carácter negativo o denegatorio de una concesión»."
+    },
+    {
+     "id": "S4",
+     "titulo": "European Industrial Alliance on Small Modular Reactors (Comisión Europea)",
+     "url": "https://single-market-economy.ec.europa.eu/industry/industrial-alliances/european-industrial-alliance-small-modular-reactors_en",
+     "tipo": "oficial",
+     "dice": "Lanzada en febrero de 2024 para acelerar el despliegue de pequeños reactores modulares en Europa a principios de la década de 2030; abierta a entidades públicas y privadas."
+    }
+   ]
+  },
+  {
+   "id": "m-eliminar-el-calendario-de-cierre-de-las-centrales",
+   "via": "Acuerdo del Consejo de Ministros que revise el 7.º PGRR y órdenes ministeriales de renovación de cada central, a solicitud del titular",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El calendario no está en una ley: está en el plan de residuos radiactivos y en las autorizaciones de cada central. El Gobierno puede cambiarlo, pero cada prórroga necesita que la empresa la pida y que el Consejo de Seguridad Nuclear no la informe en contra.",
+   "estado": "Almaraz se prorrogó en agosto de 2026 hasta junio de 2030 (Orden TED/864/2026). Ascó, Cofrentes, Vandellós II y Trillo mantienen el calendario que termina en 2035.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Las prórrogas dependen de que los titulares las soliciten y asuman las inversiones. En Almaraz, la empresa pidió solo hasta 2030 y la orden mantiene el cese del parque en 2035. «Tramitar en cien días» no acorta la revisión de seguridad del CSN.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "El cierre escalonado entre 2027 y 2035 figura en el 7.º Plan General de Residuos Radiactivos, aprobado por acuerdo del Consejo de Ministros, y en el protocolo de 2019 entre Enresa y las propietarias. Un nuevo acuerdo del Gobierno puede revisarlo sin ley.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "El Gobierno aprueba el Séptimo Plan General de Residuos Radiactivos (MITECO, 27-12-2023)",
+     "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2023/12/el-gobierno-aprueba-el-septimo-plan-general-de-residuos-radiacti.html",
+     "tipo": "oficial",
+     "dice": "El 7.º PGRR prevé el «Cese de la operación de las centrales nucleares entre 2027 y 2035», alineado con el protocolo de cese ordenado firmado en marzo de 2019."
+    },
+    {
+     "id": "S2",
+     "titulo": "Orden TED/864/2026, de 12 de agosto, renovación de la autorización de explotación de la Central Nuclear Almaraz",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17756",
+     "tipo": "norma",
+     "dice": "Validez «hasta el 8 de junio de 2030»; no altera «el resto del calendario ni la fecha de cese definitivo del conjunto del parque nuclear a 2035»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 15/1980, de creación del Consejo de Seguridad Nuclear (art. 2.b)",
+     "url": "https://www.boe.es/eli/es/l/1980/04/22/15/con",
+     "tipo": "norma",
+     "dice": "Informes del CSN preceptivos y vinculantes cuando son negativos o denegatorios; cuando son positivos, vinculantes en cuanto a las condiciones que fijan."
+    }
+   ]
+  },
+  {
+   "id": "o-abaratar-la-factura-de-la-luz-y-proteger",
+   "via": "Ley ordinaria (Estatuto del Consumidor Energético, Tarifa Social) y reglamentos; la CNMC para las metodologías de ajuste",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas caben en leyes ordinarias y reglamentos. Hay dos condiciones: la Tarifa Social debe financiarse sin discriminar entre empresas, como exigieron el TJUE y el Supremo; y abaratar los servicios de ajuste toca metodologías que el derecho europeo reserva a la CNMC, no al Gobierno.",
+   "estado": "Existen el bono social eléctrico y el bono térmico. Los descuentos por mala calidad del suministro ya los aplica de oficio la distribuidora (art. 105 RD 1955/2000). Hubo rebajas temporales de impuestos eléctricos en 2026.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Las metodologías de los servicios de balance y las condiciones de acceso las fija la CNMC desde el RDL 1/2019, que se aprobó para evitar un recurso de la Comisión. Un «plan de choque» del Gobierno solo puede orientar, no fijar esas reglas.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "El Supremo declaró inaplicable en 2021 la financiación del bono social por cargarla solo en ciertos grupos, siguiendo al TJUE: era «discriminatoria, sin justificación». La Tarifa Social Única necesita un reparto de costes transparente y no discriminatorio, o financiarse con presupuestos.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "La compensación automática por cortes ya existe en parte: la distribuidora aplica descuentos en el primer trimestre del año siguiente, con tope del 10 % de la facturación anual. Ampliarla a apagones del sistema exige definir quién paga.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "Los contratos a largo plazo encajan con la reforma europea del mercado eléctrico de 2024: los Estados pueden facilitarlos y crear garantías a precios de mercado, pero no ayudar a contratos de electricidad fósil.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "El Tribunal Supremo declara inaplicable el régimen de financiación del bono social (CGPJ, 28-12-2021)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-declara-inaplicable-el-regimen-de-financiacion-del-bono-social-establecido-en-la-Ley-24-2013--de-26-de-diciembre-por-ser-incompatible-con-la-Directiva-2009-72-CE",
+     "tipo": "jurisprudencia",
+     "dice": "El régimen del art. 45.4 de la Ley 24/2013 «debe considerarse carente de claridad y de transparencia así como discriminatoria, sin justificación», tras la sentencia del TJUE C-683/19."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto-ley 1/2019, de 11 de enero, competencias de la CNMC",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-315",
+     "tipo": "norma",
+     "dice": "La CNMC fija las metodologías de peajes, retribución de redes, acceso y conexión, y servicios de balance; se aprobó ante el riesgo de un recurso de incumplimiento de la Comisión."
+    },
+    {
+     "id": "S3",
+     "titulo": "Real Decreto 1955/2000, de 1 de diciembre (art. 105)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-24019",
+     "tipo": "norma",
+     "dice": "La distribuidora aplica los descuentos por incumplir la calidad individual «dentro del primer trimestre del año siguiente», con tope del 10 % de la facturación anual."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento (UE) 2024/1747, mejora de la configuración del mercado de la electricidad",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80974",
+     "tipo": "norma",
+     "dice": "Los Estados miembros pueden establecer garantías a precios de mercado para los contratos de compra de electricidad, pero «no deben prestar ayudas» a los de electricidad fósil."
+    }
+   ]
+  },
+  {
+   "id": "m-bajar-los-impuestos-de-la-electricidad",
+   "via": "Ley ordinaria (o decreto-ley) que modifique la Ley 15/2012, la Ley 38/1992 de Impuestos Especiales y la Ley 37/1992 del IVA",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Bajar estos impuestos es una ley ordinaria. Hay suelos europeos: el IVA de la luz no puede bajar del 5 % y el impuesto especial tiene mínimos, aunque los hogares pueden quedar exentos. El impuesto del 7 % ya se suprime: 3,5 % en 2027 y 0 % desde 2028.",
+   "estado": "El RDL 18/2026, convalidado en julio de 2026, rebaja el impuesto del 7 % al 3,5 % en 2027 y al 0 % desde 2028. En 2026 hubo rebajas temporales del IVA y del impuesto especial.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Vox no explica qué es la «doble imposición». Si significa no cobrar IVA sobre el impuesto especial, choca con la Directiva del IVA: la base incluye los demás impuestos (art. 78), y cambiarla exige unanimidad (art. 113 TFUE). El mismo ahorro se puede lograr bajando el impuesto especial, sin tocar la base.",
+     "fuentes": [
+      "S3",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "La recaudación del impuesto del 7 % financia costes del sistema eléctrico: la Ley de Presupuestos debe destinar un importe equivalente. Su supresión ya aprobada resta unos 2.700 millones en 2027-2028; adelantarla o bajar otros impuestos aumenta la pérdida.",
+     "fuentes": [
+      "S1",
+      "S7"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "La «bajada masiva» tiene suelos, aunque amplios: el IVA reducido de la electricidad no puede bajar del 5 %; el impuesto especial, de 0,5 euros/MWh (uso profesional) o 1 euro/MWh (resto). Pero la Directiva 2003/96/CE permite eximir la electricidad de los hogares (art. 15.1.h) y dejar a cero a las empresas de elevado consumo con acuerdos de eficiencia (art. 17.2).",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 15/2012, de medidas fiscales para la sostenibilidad energética (art. 8 y disp. adicional 2.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-15649",
+     "tipo": "norma",
+     "dice": "El impuesto sobre el valor de la producción eléctrica será del 3,5 % en 2027 y «del 0 por ciento» desde 2028; los presupuestos destinan su recaudación estimada a costes del sistema."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto-ley 18/2026, de 29 de junio",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-14112",
+     "tipo": "norma",
+     "dice": "Su art. 15 reescribe el art. 8 de la Ley 15/2012 (3,5 % en 2027, 0 % desde 2028); arts. 10 a 13: rebajas condicionadas de IVA e impuesto especial en agosto y septiembre de 2026."
+    },
+    {
+     "id": "S3",
+     "titulo": "Directiva 2006/112/CE, del IVA (art. 78)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2006-82505",
+     "tipo": "norma",
+     "dice": "La base imponible incluye «los impuestos, derechos, tasas y exacciones parafiscales, con excepción del propio IVA»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2003/96/CE, imposición de los productos energéticos y de la electricidad (arts. 15 y 17 y anexo I, cuadro C)",
+     "url": "https://www.boe.es/doue/2003/283/L00051-00070.pdf",
+     "tipo": "norma",
+     "dice": "Mínimos de 0,5 €/MWh (fines profesionales) y 1,0 €/MWh (resto); exención total o parcial para la electricidad de uso doméstico (art. 15.1.h)."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva (UE) 2022/542, tipos del IVA (anexo III, punto 22)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-80541",
+     "tipo": "norma",
+     "dice": "Permite tipo reducido al «Suministro de electricidad y de calefacción y refrigeración urbana»; los tipos reducidos no pueden ser inferiores al 5 % salvo puntos tasados."
+    },
+    {
+     "id": "S6",
+     "titulo": "Tratado de Funcionamiento de la Unión Europea, versión consolidada (art. 113)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+     "tipo": "norma",
+     "dice": "El Consejo armoniza los impuestos sobre el volumen de negocios y los consumos específicos «por unanimidad con arreglo a un procedimiento legislativo especial»."
+    },
+    {
+     "id": "S7",
+     "titulo": "Gobierno y socios eliminan el impuesto sobre la generación eléctrica (Energías Renovables, 24-7-2026)",
+     "url": "https://www.energias-renovables.com/panorama/gobierno-y-socios-eliminan-el-impuesto-sobre-20260724",
+     "tipo": "prensa",
+     "dice": "El IVPEE del 7 % desaparecerá en 2028 por el RDL 18/2026; supone 2.700 millones menos de recaudación en 2027 y 2028."
+    },
+    {
+     "id": "S8",
+     "titulo": "Resolución de 23 de julio de 2026, convalidación del Real Decreto-ley 18/2026",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16170",
+     "tipo": "norma",
+     "dice": "El Congreso «acordó convalidar el Real Decreto-ley 18/2026, de 29 de junio» en su sesión del 23 de julio de 2026."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-un-suministro-electrico-seguro",
+   "via": "Reglamentos y órdenes del Gobierno; revisión del PNIEC por acuerdo del Consejo de Ministros; la CNMC para los procedimientos de operación",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Gran parte cabe en actos del Gobierno, y algunas medidas ya existen. Dos condiciones: las reglas técnicas de operación las aprueba la CNMC, no el Gobierno; y un PNIEC reformulado debe seguir cumpliendo los objetivos climáticos vinculantes de la UE para España.",
+   "estado": "La CNMC modificó en 2025-2026 los procedimientos de control de tensión tras el apagón de 2025. Bruselas autorizó en mayo de 2026 un mercado de capacidad, creado por orden en septiembre. El RDL 7/2025 fue derogado.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "«Actualizar las reglas de funcionamiento del sistema en seis meses» depende de la CNMC: aprueba los procedimientos de operación (como el de control de tensión, modificado en junio de 2026) con base en la Ley 3/2013. El Gobierno solo puede dar orientaciones.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Reformular el PNIEC es una decisión del Gobierno, pero España debe reducir en 2030 un 37,7 % sus emisiones de los sectores difusos respecto a 2005 (Reglamento 2023/857) y contribuir a los objetivos de la Ley europea del clima.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "Mantener centrales de respaldo con pagos es una ayuda de Estado: el mercado de capacidad español ya tiene autorización europea y una orden que lo regula. Excluye nuevas plantas que emitan más de 550 g de CO2/kWh.",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "El cierre de centrales ya requiere autorización previa e informe del operador del sistema sobre si puede hacerse «sin poner en riesgo la seguridad de suministro» (art. 53.5 Ley 24/2013). La medida del PP refuerza un control que existe.",
+     "fuentes": [
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Resolución de 30 de junio de 2026, de la CNMC, que modifica los procedimientos de operación 7.4 y 14.4",
+     "url": "https://www.boe.es/eli/es/res/2026/06/30/(1)",
+     "tipo": "norma",
+     "dice": "La Sala de Supervisión Regulatoria de la CNMC modifica los procedimientos de control de tensión con base en el art. 7.1.c de la Ley 3/2013."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto-ley 1/2019, de 11 de enero, competencias de la CNMC",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-315",
+     "tipo": "norma",
+     "dice": "Atribuye a la CNMC las metodologías de acceso, conexión y servicios de balance; el Ministerio solo puede dictar orientaciones de política energética."
+    },
+    {
+     "id": "S3",
+     "titulo": "Reglamento (UE) 2023/857, reducciones anuales vinculantes de emisiones (anexo I)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80575",
+     "tipo": "norma",
+     "dice": "Cada Estado limitará en 2030 sus emisiones en el porcentaje del anexo I respecto a 2005; para España, «–37,7 %»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento (UE) 2021/1119, Legislación europea sobre el clima",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-80937",
+     "tipo": "norma",
+     "dice": "Neutralidad climática de la Unión a más tardar en 2050 y reducción de al menos un 55 % en 2030; instituciones y Estados adoptarán las medidas necesarias."
+    },
+    {
+     "id": "S5",
+     "titulo": "El MITECO incentiva la firmeza y la flexibilidad del sistema eléctrico (16-9-2026)",
+     "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/septiembre/el-miteco-incentiva-la-firmeza-y-la-flexibilidad-del-sistema-ele.html",
+     "tipo": "oficial",
+     "dice": "La orden crea el mercado de capacidad, con conformidad europea en ayudas de Estado obtenida a finales de mayo; límite de 550 g CO2/kWh para generación."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley 24/2013, del Sector Eléctrico (art. 53.5)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-13645",
+     "tipo": "norma",
+     "dice": "El cierre definitivo de generación requiere autorización e informe del operador del sistema sobre si es posible «sin poner en riesgo la seguridad de suministro»."
+    },
+    {
+     "id": "S7",
+     "titulo": "Real Decreto-ley 7/2025, de 24 de junio, refuerzo del sistema eléctrico",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-12857",
+     "tipo": "norma",
+     "dice": "«Norma derogada por Acuerdo del Congreso de los Diputados publicado por Resolución de 22 de julio de 2025»."
+    }
+   ]
+  },
+  {
+   "id": "o-ampliar-la-red-electrica-y-agilizar-las-conexiones",
+   "via": "Real decreto u orden que modifique el RD 640/2026 sobre límites de inversión; ley ordinaria para plazos y silencio en autorizaciones",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Subir o quitar el tope de inversión en redes es una decisión del Gobierno, aunque encarece los peajes. El silencio positivo para líneas y subestaciones no cabe donde el derecho europeo exige evaluación ambiental expresa. Las interconexiones dependen de Francia.",
+   "estado": "El RD 640/2026 fija el tope de inversión desde 2028 (0,065 % del PIB en transporte, 0,13 % en distribución) y lo eleva en 2027-2030. La planificación de la red a 2030 se presentó al Congreso el 12-11-2026; falta aprobarla el Consejo de Ministros.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "La Ley 39/2015 (art. 24.1) puede cambiarse por otra ley; el derecho europeo, no. Las líneas que requieren evaluación ambiental, como las de 220 kV o más y más de 15 km, necesitan un acto expreso: el TJUE declaró incompatibles las autorizaciones tácitas (C-230/00). El silencio positivo solo cabe donde no se exija esa evaluación.",
+     "fuentes": [
+      "S2",
+      "S8",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "El tope limita la inversión «con derecho a retribución», que pagan los consumidores en los peajes. Eliminarlo permite invertir más, pero la retribución la fija la CNMC y el coste llega a la factura.",
+     "fuentes": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Resolver los bloqueos de conexión en 18 meses choca con la falta de capacidad: según las distribuidoras (Aelec y UFD), en septiembre de 2025 el 83,4 % de los nudos de distribución no admitía nueva demanda.",
+     "fuentes": [
+      "S6"
+     ]
+    },
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "Las conexiones con Europa dependen de Francia. La del golfo de Bizkaia, con el gestor francés RTE, subirá el intercambio de 2.800 a 5.000 MW; en agosto de 2026 estaba ejecutada al 60 %.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 640/2026, de 29 de julio (planes de inversión de las redes de transporte y distribución)",
+     "url": "https://www.boe.es/eli/es/rd/2026/07/29/640/con",
+     "tipo": "norma",
+     "dice": "Desde 2028, límite de inversión del 0,13 % del PIB en distribución y 0,065 % en transporte, modificable por orden; incremento anual del límite para 2027-2030."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva 2011/92/UE, evaluación de las repercusiones de proyectos sobre el medio ambiente",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2012-80072",
+     "tipo": "norma",
+     "dice": "Evaluación antes de autorizar proyectos con efectos significativos; el anexo I incluye las líneas aéreas de 220 kV o más y longitud superior a 15 km."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 39/2015, del Procedimiento Administrativo Común (art. 24.1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+     "tipo": "norma",
+     "dice": "Silencio positivo salvo que una norma con rango de ley o del Derecho de la UE disponga lo contrario; negativo en actividades que puedan dañar el medio ambiente."
+    },
+    {
+     "id": "S4",
+     "titulo": "Red Eléctrica inicia el tendido del cable submarino de la interconexión con Francia por el Golfo de Bizkaia (3-8-2026)",
+     "url": "https://www.ree.es/sites/default/files/2026-08/np-ree-tendido-cable-submarino-golfo-bizkaia.pdf",
+     "tipo": "oficial",
+     "dice": "La interconexión, desarrollada con RTE a través de Inelfe, está ejecutada al 60 % e incrementará el intercambio de 2.800 a 5.000 MW."
+    },
+    {
+     "id": "S5",
+     "titulo": "Real Decreto-ley 1/2019, de 11 de enero, competencias de la CNMC",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-315",
+     "tipo": "norma",
+     "dice": "La CNMC fija «La metodología, los parámetros y la base de activos para la retribución» del transporte y la distribución."
+    },
+    {
+     "id": "S6",
+     "titulo": "El 83,4% de los nudos de la red de distribución eléctrica están ya saturados, según las grandes eléctricas (Forbes/Europa Press, 9-9-2025)",
+     "url": "https://forbes.es/economia/794008/el-834-de-los-nudos-de-la-red-de-distribucion-electrica-estan-ya-saturados-segun-las-grandes-electricas/",
+     "tipo": "prensa",
+     "dice": "Según Aelec y UFD, que publicaron sus mapas de capacidad conforme a la normativa de la CNMC, el 83,4 % de los nudos está saturado, «lo que impide conectar la nueva demanda eléctrica»."
+    },
+    {
+     "id": "S7",
+     "titulo": "Joan Groizard avanza el resultado de la nueva propuesta de planificación (MITECO, 25-9-2026)",
+     "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/septiembre/joan-groizard-avanza-el-resultado-de-la-nueva-propuesta-de-plani1.html",
+     "tipo": "oficial",
+     "dice": "Nueva propuesta de planificación eléctrica a 2030 con más de 17.000 millones; irá a la Comisión de Transición Ecológica del Congreso y al Consejo de Ministros."
+    },
+    {
+     "id": "S8",
+     "titulo": "STJUE C-230/00, Comisión c. Bélgica, de 14 de junio de 2001 (texto en alemán)",
+     "url": "https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Umweltpruefungen/urteil_eugh010614.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Una autorización tácita no es compatible con la Directiva 85/337 (hoy 2011/92), que exige evaluar el proyecto antes de autorizarlo (apdo. 16)."
+    },
+    {
+     "id": "S9",
+     "titulo": "El Gobierno proyecta más de 17.000 millones en redes para atender 47 GW de nueva demanda eléctrica (Energías Renovables, 12-11-2026)",
+     "url": "https://www.energias-renovables.com/panorama/el-gobierno-proyecta-m-s-de-17-20261112",
+     "tipo": "prensa",
+     "dice": "La ministra presentó en la Diputación Permanente del Congreso la planificación: 17.142 millones; el Consejo de Ministros la aprobará «próximamente»."
+    }
+   ]
+  },
+  {
+   "id": "o-retirar-las-obligaciones-climaticas-y-ambientales-que-perjudican",
+   "via": "Ley ordinaria que modifique la Ley 7/2021 y la Ley 7/2022; para las normas europeas, negociación en el Consejo de la UE",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las obligaciones nacionales, como las zonas de bajas emisiones o el impuesto a los envases de plástico, se retiran con ley ordinaria. Las del Pacto Verde están en normas de la UE: España solo puede negociar su revisión en Bruselas, donde ya se han suavizado algunas.",
+   "estado": "El Reglamento (UE) 2026/667 aplazó el ETS2 a 2028 y fijó un objetivo vinculante del 90 % para 2040. La rebaja del objetivo de CO2 de los coches está en el Parlamento Europeo. El Supremo dejó firme en 2026 la anulación de las ZBE de Madrid.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Afecta a la medida de Vox de «acabar con todas las imposiciones climáticas como el Pacto Verde». España no puede hacerlo sola: la Ley europea del clima fija la neutralidad en 2050 y un 90 % menos de emisiones en 2040, y los reglamentos se aplican directamente. Cambiarlos exige mayoría cualificada en el Consejo y acuerdo del Parlamento Europeo.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Revisar a la baja los ritmos de descarbonización tiene un suelo: España debe reducir en 2030 un 37,7 % las emisiones de transporte, edificios, agricultura y residuos respecto a 2005 (Reglamento 2023/857). Relajar medidas nacionales obliga a compensar en otros sectores.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "La obligación de que los municipios de más de 50.000 habitantes tengan zonas de bajas emisiones está en la Ley 7/2021. Suprimirla exige ley ordinaria; los ayuntamientos podrían mantener las suyas con sus competencias.",
+     "fuentes": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "En economía circular, el impuesto a los envases de plástico no reutilizables es nacional (Ley 7/2022) y puede retirarse por ley. Los objetivos de reciclado vienen de directivas europeas y deben mantenerse.",
+     "fuentes": [
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 7/2021, de 20 de mayo, de cambio climático y transición energética (art. 14.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447",
+     "tipo": "norma",
+     "dice": "Los municipios de más de 50.000 habitantes adoptarán planes de movilidad urbana sostenible con «zonas de bajas emisiones antes de 2023»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2021/1119, Legislación europea sobre el clima (arts. 2 y 4)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-80937",
+     "tipo": "norma",
+     "dice": "Neutralidad climática «a más tardar en 2050»; reducción de «al menos, un 55 %» en 2030; los Estados «adoptarán las medidas necesarias»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Reglamento (UE) 2026/667, de 11 de marzo de 2026, que modifica el Reglamento (UE) 2021/1119 (objetivo climático para 2040)",
+     "url": "https://www.boe.es/doue/2026/667/L00001-00008.pdf",
+     "tipo": "norma",
+     "dice": "Objetivo vinculante de reducir un 90 % las emisiones netas en 2040; el comercio de emisiones de edificios y transporte por carretera (ETS2) «se aplazará hasta 2028»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento (UE) 2023/857, reducciones anuales vinculantes de emisiones (anexo I)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80575",
+     "tipo": "norma",
+     "dice": "Reducción de emisiones de gases de efecto invernadero de España en 2030 respecto a 2005: «–37,7 %»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 7/2022, de 8 de abril, de residuos y suelos contaminados",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809",
+     "tipo": "norma",
+     "dice": "Transpone las Directivas 2018/851 y 2019/904 y crea el impuesto especial sobre los envases de plástico no reutilizables."
+    },
+    {
+     "id": "S6",
+     "titulo": "El Tribunal Supremo inadmite el recurso del Ayuntamiento de Madrid sobre la Ordenanza de Movilidad Sostenible (CGPJ, 21-4-2026)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-inadmite-el-recurso-presentado-por-el-Ayuntamiento-de-Madrid-contra-la-sentencia-que-anulo-determinados-articulos-de-la-Ordenanza-de-Movilidad-Sostenible-de-Madrid",
+     "tipo": "jurisprudencia",
+     "dice": "Queda firme la sentencia del TSJ de Madrid que anuló las zonas de bajas emisiones por insuficiente informe de impacto económico y falta de ponderación de alternativas."
+    }
+   ]
+  },
+  {
+   "id": "m-retirar-las-normas-climaticas-que-perjudican-a-la",
+   "via": "Ley ordinaria para las normas nacionales (Ley 7/2021); para el CO2 de los coches y el comercio de emisiones, reforma de normas de la UE en el Consejo y el Parlamento Europeo",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Lo común, retirar normas climáticas nacionales, se hace por ley ordinaria. Los ejemplos de Vox son sobre todo europeos: el fin de los coches de combustión en 2035 y el comercio de emisiones. España no puede revertirlos sola; solo votar su reforma en Bruselas.",
+   "estado": "La Comisión propuso en diciembre de 2025 rebajar el objetivo de 2035 al 90 %. La comisión de Medio Ambiente del Parlamento Europeo votó el 4-11-2026 un 87,5 %, más créditos por acero europeo; el pleno está previsto el 14-12-2026. Sigue rigiendo el 100 %.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "La «prohibición de motores de combustión» que cita Vox es sobre todo europea: el Reglamento 2023/851 exige desde 2035 una reducción del 100 % del CO2 de los coches nuevos y se aplica directamente. España no puede revertirlo sola. La reforma en curso necesita mayoría cualificada en el Consejo y acuerdo del Parlamento, y rebaja el objetivo sin suprimirlo.",
+     "fuentes": [
+      "S1",
+      "S2",
+      "S3",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Los «impuestos a las emisiones de CO2» del Pacto Verde son sobre todo el comercio europeo de derechos de emisión y el ETS2 para edificios y transporte, que el Reglamento 2026/667 aplazó a 2028. Están en la Directiva 2003/87/CE; España debe aplicarlos y solo puede pedir su reforma en el Consejo.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "La versión del PP («retirar las que perjudiquen la competitividad») no dice qué normas. Las nacionales se pueden cambiar por ley ordinaria, pero sin lista no se puede valorar su alcance.",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Parte de lo que pide Vox es nacional: la Ley 7/2021 fija que los turismos nuevos tengan 0 g de CO2/km no más tarde de 2040. Esa meta se puede suprimir con una ley ordinaria, aunque la europea de 2035 seguiría vigente.",
+     "fuentes": [
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Reglamento (UE) 2023/851, normas de emisiones de CO2 de turismos y furgonetas nuevos",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80570",
+     "tipo": "norma",
+     "dice": "A partir de 2035 se aplica a los turismos nuevos un objetivo de «una reducción del 100 % del objetivo en 2021»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Proposal amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles (Legislative Train, Parlamento Europeo)",
+     "url": "https://www.europarl.europa.eu/legislative-train/package-automotive-package/file-co2-emission-standards-for-new-light-duty-vehicles-and-labelling",
+     "tipo": "oficial",
+     "dice": "Propuesta de la Comisión de 16-12-2025 (COM(2025)995): el objetivo de los turismos nuevos pasaría «to become 90 % in 2035 compared to 2021»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Procedimiento 2025/0420(COD), CO2 emission performance standards for new light duty vehicles (Observatorio Legislativo del Parlamento Europeo)",
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)",
+     "tipo": "oficial",
+     "dice": "Votación en la comisión ENVI el 04/11/2026; pleno indicativo el 14/12/2026. Estado: «Awaiting Parliament's position in 1st reading»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento (UE) 2026/667, de 11 de marzo de 2026, que modifica el Reglamento (UE) 2021/1119 (objetivo climático para 2040)",
+     "url": "https://www.boe.es/doue/2026/667/L00001-00008.pdf",
+     "tipo": "norma",
+     "dice": "Art. 2: el comercio de derechos de emisión de edificios, transporte por carretera y otros sectores (capítulo IV bis de la Directiva 2003/87/CE) «se aplazará hasta 2028»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 7/2021, de 20 de mayo, de cambio climático y transición energética (art. 14)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447",
+     "tipo": "norma",
+     "dice": "Medidas para que los turismos y comerciales ligeros nuevos reduzcan sus emisiones «de modo que no más tarde del año 2040 sean vehículos con emisiones de 0 g CO2/km»."
+    },
+    {
+     "id": "S6",
+     "titulo": "MEPs deal another blow to Green Deal with softer car emissions targets (Euronews, 4-11-2026)",
+     "url": "https://www.euronews.com/2026/11/04/meps-deal-another-blow-to-green-deal-with-softer-car-emissions-targets",
+     "tipo": "prensa",
+     "dice": "La comisión de Medio Ambiente votó bajar el objetivo de 2035 del 100 % al 87,5 %, con un 7,5 % extra por acero de bajas emisiones; falta el pleno y negociar con los Estados."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-el-agua-que-necesitan-el-campo-y",
+   "via": "Ley ordinaria del Plan Hidrológico Nacional (art. 45 TRLA); obras de interés general por acuerdo del Gobierno",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Plan Hidrológico Nacional se aprueba por ley ordinaria y las obras de embalses, desalación y reutilización son actos del Gobierno. Las condiciones vienen de la Directiva Marco del Agua: nuevos trasvases y nuevos regadíos deben justificarse y no deteriorar ríos ni acuíferos. Interconectar todas las cuencas es muy costoso.",
+   "estado": "El Plan Hidrológico Nacional vigente es la Ley 10/2001; sus nuevos trasvases se derogaron en 2004. No hay un plan nuevo en tramitación.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Cada trasvase nuevo modifica masas de agua. La Directiva Marco del Agua solo lo admite por interés público superior, si no hay una opción ambientalmente mejor y motivándolo en el plan (art. 4.7). Interconectar «todas las cuencas» exige justificar cada conexión.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Los nuevos regadíos con fondos de la PAC requieren que la masa de agua de la que toman no esté en estado inferior a bueno, y un análisis ambiental previo (art. 74 del Reglamento 2021/2115).",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado gestiona las cuencas que pasan por varias comunidades (art. 149.1.22.ª CE); las comunidades, los regadíos de su interés (art. 148.1.10.ª). El Constitucional anuló en 2011 un intento de gestión autonómica del Guadalquivir. Los trasvases afectan a varias comunidades a la vez.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "La Directiva Marco obliga a tener en cuenta la recuperación de costes de los servicios del agua (art. 9). Las grandes obras repercuten en tarifas a regantes y usuarios o requieren presupuesto, y los presupuestos están prorrogados.",
+     "fuentes": [
+      "S2",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto Legislativo 1/2001, texto refundido de la Ley de Aguas (art. 45)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-14276",
+     "tipo": "norma",
+     "dice": "«El Plan Hidrológico Nacional se aprobará por Ley» y contendrá, entre otros, la previsión de transferencias entre ámbitos territoriales de distintos planes."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva 2000/60/CE, Marco del Agua (arts. 4 y 9)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2000-82524",
+     "tipo": "norma",
+     "dice": "Obliga a «prevenir el deterioro del estado de todas las masas de agua superficial»; las nuevas modificaciones exigen interés público superior y ausencia de mejor opción ambiental."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española (arts. 148.1.10.ª y 149.1.22.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "El Estado tiene «La legislación, ordenación y concesión de recursos y aprovechamientos hidráulicos cuando las aguas discurran por más de una Comunidad Autónoma»."
+    },
+    {
+     "id": "S4",
+     "titulo": "STC 30/2011, de 16 de marzo (Guadalquivir)",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/6812",
+     "tipo": "jurisprudencia",
+     "dice": "El artículo 51 del Estatuto de Andalucía «se separa de la previsión establecida en el art. 149.1.22 CE», al atribuir a la comunidad competencias sobre una cuenca intercomunitaria."
+    },
+    {
+     "id": "S5",
+     "titulo": "Reglamento (UE) 2021/2115, planes estratégicos de la PAC (art. 74)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-81699",
+     "tipo": "norma",
+     "dice": "El aumento neto de superficie regada solo es subvencionable si la masa de agua no está calificada como «inferior a bueno» y hay análisis ambiental."
+    },
+    {
+     "id": "S6",
+     "titulo": "España cumple 1.000 días sin nuevos presupuestos (Euronews, 27-9-2026)",
+     "url": "https://es.euronews.com/2026/09/27/espana-cumple-1000-dias-sin-nuevos-presupuestos-es-un-hurto-a-los-ciudadanos",
+     "tipo": "prensa",
+     "dice": "España funciona con presupuestos prorrogados y suma 1.000 días sin aprobar unas nuevas cuentas."
+    },
+    {
+     "id": "S7",
+     "titulo": "Ley 10/2001, de 5 de julio, del Plan Hidrológico Nacional",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13042",
+     "tipo": "norma",
+     "dice": "El artículo 13, que regulaba nuevas transferencias, está derogado por el Real Decreto-ley 2/2004."
+    }
+   ]
+  },
+  {
+   "id": "m-modernizar-los-regadios",
+   "via": "Acuerdos del Gobierno y convenios con comunidades autónomas y regantes; financiación con presupuestos y fondos de la PAC",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Modernizar regadíos no necesita ley: son obras e inversiones del Gobierno y de las comunidades. Si se financian con fondos europeos, hay condiciones: demostrar ahorro de agua y, para nuevos regadíos, que la masa de agua esté en buen estado. Las comunidades gestionan los regadíos de su interés.",
+   "estado": "",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Con fondos de la PAC, modernizar exige un ahorro potencial evaluado antes y, si la masa de agua está en mal estado por cantidad, una «reducción efectiva del uso de agua». Los regadíos nuevos solo si la masa de agua no está por debajo de «bueno».",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Los «canales y regadíos de interés de la Comunidad Autónoma» son competencia autonómica; el Estado actúa en obras de interés general y en las cuencas que pasan por varias comunidades. Hace falta coordinarse con cada comunidad.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "Los nuevos regadíos y las grandes obras no pueden deteriorar el estado de ríos y acuíferos (Directiva Marco del Agua) y necesitan evaluación ambiental si tienen efectos significativos.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Reglamento (UE) 2021/2115, planes estratégicos de la PAC (art. 74)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-81699",
+     "tipo": "norma",
+     "dice": "Las inversiones en mejora del regadío requieren ahorro potencial evaluado de antemano y, en masas en mal estado cuantitativo, una «reducción efectiva del uso de agua»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Constitución Española (arts. 148.1.10.ª y 149.1.22.ª y 24.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades pueden asumir «aprovechamientos hidráulicos, canales y regadíos de interés de la Comunidad Autónoma»; el Estado, las obras públicas de interés general."
+    },
+    {
+     "id": "S3",
+     "titulo": "Directiva 2000/60/CE, Marco del Agua (art. 4)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2000-82524",
+     "tipo": "norma",
+     "dice": "Los Estados aplicarán las medidas necesarias para «prevenir el deterioro del estado de todas las masas de agua superficial»."
+    }
+   ]
+  },
+  {
+   "id": "m-aprobar-un-pacto-o-plan-nacional-del-agua",
+   "via": "Ley ordinaria que apruebe un nuevo Plan Hidrológico Nacional (art. 45 TRLA); inversiones con presupuestos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Un nuevo Plan Hidrológico Nacional se aprueba por ley ordinaria y PP y Vox tienen mayoría. Las condiciones son dos: cada trasvase debe superar las exigencias de la Directiva Marco del Agua y garantizar las demandas de la cuenca cedente, y los 40.000 millones necesitan presupuestos aprobados.",
+   "estado": "Sigue vigente la Ley 10/2001 del Plan Hidrológico Nacional, sin los nuevos trasvases que derogó el RDL 2/2004. Los presupuestos están prorrogados.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "La interconexión de todas las cuencas implica nuevas modificaciones de masas de agua. La Directiva Marco del Agua solo las permite por interés público superior, sin alternativa ambiental significativamente mejor y motivadas en el plan (art. 4.7).",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Hasta 40.000 millones hasta 2030 exige presupuestos anuales. España lleva más de 1.000 días con presupuestos prorrogados; sin nuevas cuentas, la inversión depende de créditos ya existentes.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La propia Ley del Plan Hidrológico exige que toda transferencia garantice las demandas actuales y futuras de la cuenca cedente. Las comunidades de esas cuencas pueden recurrir el plan ante el Constitucional y los tribunales.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto Legislativo 1/2001, texto refundido de la Ley de Aguas (art. 45)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-14276",
+     "tipo": "norma",
+     "dice": "«El Plan Hidrológico Nacional se aprobará por Ley»; incluye la previsión y condiciones de las transferencias entre ámbitos de distintos planes."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva 2000/60/CE, Marco del Agua (art. 4.7)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2000-82524",
+     "tipo": "norma",
+     "dice": "Nuevas modificaciones de masas de agua solo si hay interés público superior y no existe una «opción medioambiental significativamente mejor», motivándolo en el plan hidrológico."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 10/2001, de 5 de julio, del Plan Hidrológico Nacional (art. 12)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13042",
+     "tipo": "norma",
+     "dice": "«Toda transferencia se basará en los principios de garantía de las demandas actuales y futuras» de la cuenca cedente."
+    },
+    {
+     "id": "S4",
+     "titulo": "España cumple 1.000 días sin nuevos presupuestos (Euronews, 27-9-2026)",
+     "url": "https://es.euronews.com/2026/09/27/espana-cumple-1000-dias-sin-nuevos-presupuestos-es-un-hurto-a-los-ciudadanos",
+     "tipo": "prensa",
+     "dice": "España funciona con presupuestos prorrogados y suma 1.000 días sin aprobar unas nuevas cuentas."
+    }
+   ]
+  },
+  {
+   "id": "o-prevenir-las-inundaciones-con-infraestructuras-hidraulicas-seguras",
+   "via": "Actos del Gobierno: revisión de los planes de gestión del riesgo de inundación por real decreto y obras de interés general",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas caben en los instrumentos que ya existen: planes de riesgo de inundación, normas de seguridad de presas y obras de las confederaciones. Las condiciones son competenciales y de plazo: los cauces urbanos y las alertas a la población dependen también de ayuntamientos y comunidades, y las obras requieren evaluación ambiental.",
+   "estado": "Los planes de gestión del riesgo de inundación 2022-2027 se aprobaron en 2023. Tras la dana de 2024, la Confederación del Júcar redacta diez proyectos para el Poyo, el Magro y la Saleta, sin fechas de obra.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Las actuaciones en cauces de zonas urbanas corresponden a las administraciones con competencia urbanística, sin perjuicio de la hidráulica. Las alertas hidrológicas a la población las declaran las comunidades. El Estado no puede ejecutarlo todo solo.",
+     "fuentes": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Las grandes obras tardan años: los diez proyectos del Júcar estaban en redacción en julio de 2026, con propuestas previstas para el otoño, participación pública y licitación progresiva.",
+     "fuentes": [
+      "S6"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Limpiar cauces y construir encauzamientos o presas modifica masas de agua: debe respetar la Directiva Marco del Agua y, si tiene efectos significativos, pasar evaluación ambiental. Los planes de inundación deben coordinarse con los planes hidrológicos.",
+     "fuentes": [
+      "S2",
+      "S7"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La seguridad de las presas ya tiene normas técnicas obligatorias, cuyo cumplimiento es responsabilidad del titular. Priorizarla es una decisión de gestión y presupuesto, no de cambio legal.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 26/2023, revisión de los planes de gestión del riesgo de inundación",
+     "url": "https://boe.es/buscar/act.php?id=BOE-A-2023-1380",
+     "tipo": "norma",
+     "dice": "«Se aprueba la revisión y actualización de los planes de gestión del riesgo de inundación», entre ellos el de la Demarcación Hidrográfica del Júcar."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto 903/2010, de 9 de julio, de evaluación y gestión de riesgos de inundación (arts. 13, 14 y 21)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-11184",
+     "tipo": "norma",
+     "dice": "Cada administración elabora sus programas de medidas; los planes se coordinan con los hidrológicos y se revisan cada seis años."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 10/2001, de 5 de julio, del Plan Hidrológico Nacional (art. 28.4)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13042",
+     "tipo": "norma",
+     "dice": "«Las actuaciones en cauces públicos situados en zonas urbanas corresponderán a las Administraciones competentes» en ordenación del territorio y urbanismo, sin perjuicio de la Administración hidráulica."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto 264/2021, de 13 de abril, normas técnicas de seguridad para las presas y sus embalses (art. 7.1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5867",
+     "tipo": "norma",
+     "dice": "Los criterios de seguridad prevalecen, «siendo responsabilidad del titular el cumplimiento de los criterios recogidos en las Normas Técnicas de Seguridad»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directriz Básica de Planificación de Protección Civil ante el riesgo de inundaciones (Acuerdo del Consejo de Ministros de 21-4-2026)",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9160",
+     "tipo": "norma",
+     "dice": "Son «las autoridades de protección civil de comunidad autónoma las que declararán las alertas hidrológicas»; ES-Alert forma parte de la Red de Alerta Nacional."
+    },
+    {
+     "id": "S6",
+     "titulo": "El Gobierno presentará proyectos para reducir el riesgo de inundación dos años después de la dana (El Debate, 22-7-2026)",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20260722/gobierno-presentara-proyectos-reducir-riesgo-inundacion-dos-anos-despues-dana-valencia_442553_amp.html",
+     "tipo": "prensa",
+     "dice": "La CHJ «trabaja en la redacción de los diez proyectos»; primeras propuestas en otoño y «tramitación y posterior licitación de forma progresiva»."
+    },
+    {
+     "id": "S7",
+     "titulo": "Directiva 2000/60/CE, Marco del Agua (art. 4)",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2000-82524",
+     "tipo": "norma",
+     "dice": "Obliga a «prevenir el deterioro del estado de todas las masas de agua superficial» y limita las nuevas modificaciones a supuestos justificados."
+    }
+   ]
+  }
+ ]
+}

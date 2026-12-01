@@ -1,0 +1,88 @@
+{
+ "objetivos": [
+  {"titulo": "Prevenir las inundaciones con infraestructuras hidráulicas seguras", "subtema": "agua",
+   "declaran": {"a": [], "b": []},
+   "medidas": [
+    {"titulo": "Limpiar y conservar los cauces y barrancos", "quien": "ambos", "grado": "igual", "matiz": "",
+     "a": [{"id": "pp-0057", "cita": "Las confederaciones hidrográficas darán prioridad al mantenimiento, limpieza y ampliación de los cauces y barrancos"}],
+     "b": [{"id": "vox-0114", "cita": "Conclusión de las obras pendientes, conservación de cauces, adecuación de barrancos"}]},
+    {"titulo": "Ejecutar las obras hidráulicas necesarias contra las inundaciones", "quien": "ambos", "grado": "parecida",
+     "matiz": "El PP ejecutará las obras necesarias, incluidas presas y embalses donde estén técnicamente justificadas, con atención al Mediterráneo; Vox propone concluir las obras pendientes y desarrollar las infraestructuras hidráulicas necesarias.",
+     "a": [{"id": "pp-0057", "cita": "Ejecutaremos las obras necesarias, incluidas presas y embalses donde estén técnicamente justificadas, con especial atención al Mediterráneo."}],
+     "b": [{"id": "vox-0115", "cita": "conclusión de las obras pendientes y desarrollo de las infraestructuras hidráulicas necesarias para garantizar la seguridad de los españoles ante las inundaciones."},
+           {"id": "vox-0114", "cita": "desarrollo de las infraestructuras hidráulicas necesarias para garantizar la seguridad y el bienestar de los españoles."}]}
+   ]},
+  {"titulo": "Prevenir los incendios con la gestión y el aprovechamiento de los montes", "subtema": "naturaleza",
+   "declaran": {"a": [], "b": []},
+   "medidas": [
+    {"titulo": "Aumentar los medios humanos y materiales contra los incendios", "quien": "ambos", "grado": "igual", "matiz": "",
+     "a": [{"id": "pp-0059", "cita": "Aumentaremos el número de brigadas integrales de lucha contra el fuego y modernizaremos y ampliaremos los medios aéreos."}],
+     "b": [{"id": "vox-0055", "cita": "Prevención y lucha contra los incendios: protocolos comunes, coordinación de bomberos y protección civil de distintas administraciones y aumento de los medios humanos, materiales y tecnológicos."}]}
+   ]},
+  {"titulo": "Auditar y recortar el gasto público innecesario", "subtema": "imp-gasto-deuda",
+   "declaran": {"a": [], "b": []},
+   "medidas": [
+    {"titulo": "Reducir el tamaño de la estructura administrativa del Estado", "quien": "ambos", "grado": "parecida",
+     "matiz": "El PP concreta menos ministerios, altos cargos y asesores y la fusión de organismos duplicados; Vox propone reducir al mínimo estrictamente necesario el tamaño de toda la Administración Pública.",
+     "a": [{"id": "pp-0012", "cita": "Habrá menos ministerios, altos cargos y asesores. Fusionaremos organismos con funciones duplicadas, eliminando estructuras y gastos administrativos innecesarios."}],
+     "b": [{"id": "vox-0043", "cita": "Reducir al mínimo estrictamente necesario el tamaño de la Administración Pública."}]}
+   ]},
+  {"titulo": "Formar a los trabajadores ante la inteligencia artificial", "subtema": "trab-empleo",
+   "declaran": {"a": [], "b": []},
+   "medidas": [
+    {"titulo": "Formar a los trabajadores en inteligencia artificial", "quien": "ambos", "grado": "parecida",
+     "matiz": "El PP da a cada trabajador un cheque de formación que conserva aunque cambie de empresa, financiado con las cuotas de formación; Vox propone promover la formación de trabajadores y jóvenes en IA.",
+     "a": [{"id": "pp-0188", "cita": "LA INTELIGENCIA ARTIFICIAL AMPLIARÁ LAS OPORTUNIDADES DE TRABAJAR, Y CADA TRABAJADOR TENDRÁ UN CHEQUE PARA FORMARSE EN ELLA."},
+           {"id": "pp-0188", "cita": "Cada trabajador tendrá un cheque de formación, que conservará, aunque cambie de empresa, para formarse donde elija."}],
+     "b": [{"id": "vox-0037", "cita": "promover la formación de trabajadores y jóvenes para aprovechar las nuevas oportunidades presentes y futuras."}]}
+   ]},
+  {"titulo": "Hacer de la FP una primera opción con plazas donde hay empleo", "subtema": "edu-fp",
+   "declaran": {"a": [], "b": [{"id": "vox-0074", "cita": "Apuesta decidida por la Formación Profesional."}]},
+   "medidas": []},
+  {"titulo": "Restringir prácticas islámicas y programas extranjeros en los servicios públicos", "subtema": "igu-laicidad",
+   "declaran": {"a": [], "b": []},
+   "medidas": [
+    {"titulo": "Prohibir el burka y el niqab en los espacios públicos", "quien": "ambos", "grado": "igual", "matiz": "",
+     "a": [{"id": "pp-0052", "cita": "Prohibiremos el uso del burka y el niqab en los espacios públicos."}],
+     "b": [{"id": "vox-0071", "cita": "Prohibición del burka y el niqab en todos los espacios públicos y lugares donde se presten servicios públicos"}]}
+   ]},
+  {"titulo": "Combatir la corrupción y controlar el destino del dinero público", "subtema": "inst-corrupcion",
+   "declaran": {"a": [], "b": []},
+   "medidas": [
+    {"titulo": "Endurecer las penas por malversación de caudales públicos", "quien": "ambos", "grado": "parecida",
+     "matiz": "El PP restablece las penas por malversación; Vox agrava el tipo delictivo de la malversación de caudales públicos.",
+     "a": [{"id": "pp-0093", "cita": "LOS CORRUPTOS DEVOLVERÁN LO ROBADO. Restableceremos las penas por malversación."}],
+     "b": [{"id": "vox-0103", "cita": "agravar el tipo delictivo de la malversación de caudales públicos"}]}
+   ]},
+  {"titulo": "Garantizar el respeto a los símbolos de España", "subtema": "inst-territorial",
+   "declaran": {"a": [], "b": []},
+   "medidas": [
+    {"titulo": "Reforzar por ley la protección de los símbolos de España", "quien": "ambos", "grado": "parecida",
+     "matiz": "El PP plantea una reforma legal que rehabilite y proteja los símbolos del Estado, incluidos los autonómicos; Vox pide la máxima protección jurídica para la Bandera, el Escudo, el Himno y la Corona, y agravar las penas por ultrajes.",
+     "a": [{"id": "pp-0144", "cita": "Llevaremos a cabo una reforma legal que rehabilite y proteja los símbolos del Estado, incluidos los de las Comunidades Autónomas."}],
+     "b": [{"id": "vox-0105", "cita": "Dotar de la máxima protección jurídica a los símbolos de la Nación, especialmente la Bandera, el Escudo y el Himno o la Corona."}]}
+   ]}
+ ],
+ "choques": [],
+ "sin_medidas": [],
+ "quitar": [
+  "Agravar el delito de malversación de caudales públicos",
+  "Prohibir el burka y el niqab en todos los espacios públicos",
+  "Prohibir el burka y el niqab en los espacios públicos",
+  "Limpiar cauces y barrancos y construir presas donde estén justificadas",
+  "Concluir las obras pendientes contra inundaciones y conservar cauces y barrancos",
+  "Concluir las obras hidráulicas pendientes frente a las inundaciones",
+  "Aumentar las brigadas contra incendios y los medios aéreos",
+  "Dar a cada trabajador un cheque de formación en inteligencia artificial",
+  "Reformar la ley para proteger los símbolos del Estado y de las comunidades",
+  "Reducir ministerios, altos cargos y asesores y fusionar organismos duplicados"
+ ],
+ "fundir": [
+  ["Proteger vidas y hogares frente a las inundaciones", "Prevenir las inundaciones con infraestructuras hidráulicas seguras"],
+  ["Garantizar la libre elección de centro escolar", "Garantizar la libre elección de centro educativo"],
+  ["Facilitar la conciliación del trabajo y la familia", "Conciliar familia y trabajo sin penalizar a quien tiene hijos"],
+  ["Proteger los símbolos de la Nación", "Garantizar el respeto a los símbolos de España"],
+  ["Reducir la estructura política y los gastos innecesarios del Estado", "Auditar y recortar el gasto público innecesario"],
+  ["Facilitar el retorno de los españoles que emigraron", "Recuperar y atraer el talento que emigró"]
+ ]
+}

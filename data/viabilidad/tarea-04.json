@@ -1,0 +1,788 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "m-limpiar-y-conservar-los-cauces-y-barrancos",
+   "tipo": "medida",
+   "bloque": "Energía, clima y medio ambiente",
+   "objetivo": "Prevenir las inundaciones con infraestructuras hidráulicas seguras",
+   "titulo": "Limpiar y conservar los cauces y barrancos",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 20,
+     "extracto": "pp-0057",
+     "cita": "Las confederaciones hidrográficas darán prioridad al mantenimiento, limpieza y ampliación de los cauces y barrancos"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 61,
+     "extracto": "vox-0114",
+     "cita": "Conclusión de las obras pendientes, conservación de cauces, adecuación de barrancos"
+    }
+   ]
+  },
+  {
+   "id": "m-ejecutar-las-obras-hidraulicas-necesarias-contra-las-inundaciones",
+   "tipo": "medida",
+   "bloque": "Energía, clima y medio ambiente",
+   "objetivo": "Prevenir las inundaciones con infraestructuras hidráulicas seguras",
+   "titulo": "Ejecutar las obras hidráulicas necesarias contra las inundaciones",
+   "grado": "parecida",
+   "matiz": "El PP ejecutará las obras necesarias, incluidas presas y embalses donde estén técnicamente justificadas, con atención al Mediterráneo; Vox propone concluir las obras pendientes y desarrollar las infraestructuras hidráulicas necesarias.",
+   "pp": [
+    {
+     "pagina": 20,
+     "extracto": "pp-0057",
+     "cita": "Ejecutaremos las obras necesarias, incluidas presas y embalses donde estén técnicamente justificadas, con especial atención al Mediterráneo."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 61,
+     "extracto": "vox-0115",
+     "cita": "conclusión de las obras pendientes y desarrollo de las infraestructuras hidráulicas necesarias para garantizar la seguridad de los españoles ante las inundaciones."
+    },
+    {
+     "pagina": 61,
+     "extracto": "vox-0114",
+     "cita": "desarrollo de las infraestructuras hidráulicas necesarias para garantizar la seguridad y el bienestar de los españoles."
+    }
+   ]
+  },
+  {
+   "id": "o-prevenir-los-incendios-con-la-gestion-y-el",
+   "tipo": "objetivo",
+   "bloque": "Energía, clima y medio ambiente",
+   "titulo": "Prevenir los incendios con la gestión y el aprovechamiento de los montes",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Aumentar los medios humanos y materiales contra los incendios",
+    "Flexibilizar la normativa forestal para facilitar la prevención y el aprovechamiento"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Adaptar la fiscalidad al ciclo del monte",
+     "citas": [
+      {
+       "pagina": 50,
+       "extracto": "pp-0225",
+       "cita": "Adaptaremos la fiscalidad al ciclo del monte para que pague menos quien lo cuide."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Aumentar los medios y la coordinación contra los incendios",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "vox-0055",
+       "cita": "Prevención y lucha contra los incendios: protocolos comunes, coordinación de bomberos y protección civil de distintas administraciones y aumento de los medios humanos, materiales y tecnológicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Endurecer las penas a los incendiarios",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "vox-0055",
+       "cita": "Endurecimiento de las penas a los incendiarios."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-aumentar-los-medios-humanos-y-materiales-contra-los",
+   "tipo": "medida",
+   "bloque": "Energía, clima y medio ambiente",
+   "objetivo": "Prevenir los incendios con la gestión y el aprovechamiento de los montes",
+   "titulo": "Aumentar los medios humanos y materiales contra los incendios",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 21,
+     "extracto": "pp-0059",
+     "cita": "Aumentaremos el número de brigadas integrales de lucha contra el fuego y modernizaremos y ampliaremos los medios aéreos."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 34,
+     "extracto": "vox-0055",
+     "cita": "Prevención y lucha contra los incendios: protocolos comunes, coordinación de bomberos y protección civil de distintas administraciones y aumento de los medios humanos, materiales y tecnológicos."
+    }
+   ]
+  },
+  {
+   "id": "m-flexibilizar-la-normativa-forestal-para-facilitar-la-prevencion",
+   "tipo": "medida",
+   "bloque": "Energía, clima y medio ambiente",
+   "objetivo": "Prevenir los incendios con la gestión y el aprovechamiento de los montes",
+   "titulo": "Flexibilizar la normativa forestal para facilitar la prevención y el aprovechamiento",
+   "grado": "parecida",
+   "matiz": "El PP reforma la Ley de Montes y elabora modelos de ordenación predefinidos; Vox revisa las restricciones ambientales que obstaculizan la prevención y el aprovechamiento forestal.",
+   "pp": [
+    {
+     "pagina": 50,
+     "extracto": "pp-0225",
+     "cita": "Reformaremos la Ley de Montes para facilitar la prevención, elaboraremos modelos de ordenación predefinidos"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 34,
+     "extracto": "vox-0055",
+     "cita": "Limpieza y aprovechamiento de los montes. Revisión de las restricciones ambientales que obstaculizan las labores de prevención y aprovechamiento forestal."
+    }
+   ]
+  },
+  {
+   "id": "o-frenar-la-despoblacion-del-medio-rural",
+   "tipo": "objetivo",
+   "bloque": "Campo y mundo rural",
+   "titulo": "Frenar la despoblación del medio rural",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Bajar los impuestos a quienes viven en zonas rurales o despobladas"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Eximir de impuestos a los jóvenes que compren vivienda en municipios despoblados",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0215",
+       "cita": "Los jóvenes no pagarán impuestos por adquirir su vivienda habitual en municipios despoblados."
+      }
+     ]
+    },
+    {
+     "titulo": "Incentivar abrir negocios y comprar o rehabilitar vivienda en zonas en declive demográfico",
+     "citas": [
+      {
+       "pagina": 32,
+       "extracto": "pp-0112",
+       "cita": "Estableceremos incentivos económicos en las zonas en declive demográfico para abrir negocios, facilitar el relevo empresarial, atraer inversiones productivas que creen empleo estable y comprar o rehabilitar viviendas destinadas a residencia habitual."
+      }
+     ]
+    },
+    {
+     "titulo": "Reforzar los servicios de proximidad con atención móvil, centros comarcales y transporte a demanda",
+     "citas": [
+      {
+       "pagina": 32,
+       "extracto": "pp-0112",
+       "cita": "fortaleceremos los servicios públicos y los cuidados de proximidad a quienes viven lejos de las grandes ciudades mediante atención móvil, centros comarcales, transporte a demanda y soluciones específicas para los municipios más pequeños."
+      }
+     ]
+    },
+    {
+     "titulo": "Impulsar el teletrabajo y asegurar conectividad de calidad en el medio rural",
+     "citas": [
+      {
+       "pagina": 32,
+       "extracto": "pp-0112",
+       "cita": "Impulsaremos el teletrabajo y aseguraremos conectividad de calidad."
+      }
+     ]
+    },
+    {
+     "titulo": "Dar ayudas directas a los municipios de menos de 250 habitantes",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "pp-0119",
+       "cita": "Destinaremos ayudas directas para los municipios de menos de 250 habitantes, para sostener sus servicios básicos, mantener sus infraestructuras y acceder a proyectos europeos y subvenciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Hacer efectivo el Mecanismo Rural de Garantía en toda nueva norma",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0215",
+       "cita": "Haremos efectivo el Mecanismo Rural de Garantía para que ninguna norma se apruebe sin evaluar antes su impacto en el medio rural."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Vincular el reparto de fondos de la PAC a una variable de despoblación",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "vox-0052",
+       "cita": "Vinculación del reparto de fondos de la PAC a una nueva variable que prime la despoblación."
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar un plan de inversiones para revitalizar municipios y provincias abandonadas",
+     "citas": [
+      {
+       "pagina": 20,
+       "extracto": "vox-0024",
+       "cita": "Plan de inversiones para recuperar y revitalizar barrios, municipios y provincias abandonadas durante décadas por los poderes públicos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-bajar-los-impuestos-a-quienes-viven-en-zonas",
+   "tipo": "medida",
+   "bloque": "Campo y mundo rural",
+   "objetivo": "Frenar la despoblación del medio rural",
+   "titulo": "Bajar los impuestos a quienes viven en zonas rurales o despobladas",
+   "grado": "parecida",
+   "matiz": "El PP baja los impuestos a quienes viven, invierten y producen en el medio rural; Vox fija tipos mínimos y deducciones reforzadas para residentes y nuevos residentes de zonas en riesgo de despoblación.",
+   "pp": [
+    {
+     "pagina": 49,
+     "extracto": "pp-0215",
+     "cita": "Bajaremos los impuestos a quienes viven, invierten y producen en el medio rural."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 10,
+     "extracto": "vox-0006",
+     "cita": "Fiscalidad mínima y diferenciada en las zonas en riesgo de despoblación. Tipos mínimos y bonificaciones y deducciones reforzadas para los residentes españoles de estas zonas y para todos aquellos españoles que decidan trasladar su residencia a las mismas."
+    }
+   ]
+  },
+  {
+   "id": "o-compensar-los-costes-de-la-insularidad-y-la",
+   "tipo": "objetivo",
+   "bloque": "Campo y mundo rural",
+   "titulo": "Compensar los costes de la insularidad y la ultraperiferia",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 34,
+      "extracto": "pp-0120",
+      "cita": "Compensaremos las desventajas de la insularidad y la ultraperiferia y tendremos en cuenta sus costes en las leyes, los planes y las inversiones del Estado."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 10,
+      "extracto": "vox-0004",
+      "cita": "Alivio del esfuerzo fiscal extra soportado en las Islas Baleares y las Islas Canarias."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Compensar el coste de vida a los empleados públicos destinados en las islas"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Asegurar conexiones marítimas y aéreas con obligaciones de servicio público",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "pp-0120",
+       "cita": "Aseguraremos conexiones marítimas y aéreas regulares y suficientes para Canarias, Baleares, Ceuta y Melilla, tanto para viajeros como para mercancías, con obligaciones de servicio público en las rutas justificadas y alternativas ante interrupciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Adecuar los aeropuertos insulares y mejorar agua, energía y telecomunicaciones en las islas",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "pp-0120",
+       "cita": "Adecuaremos los aeropuertos insulares a la demanda e impulsaremos mejoras en las infraestructuras de agua, energía y telecomunicaciones para garantizar los suministros."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Rebajar el IGIC y suprimir el AIEM en Canarias",
+     "citas": [
+      {
+       "pagina": 10,
+       "extracto": "vox-0004",
+       "cita": "Rebaja general del Impuesto General Indirecto Canario y supresión del Arbitrio sobre Importaciones y Entregas de Mercancías en las Islas Canarias."
+      }
+     ]
+    },
+    {
+     "titulo": "Mejorar las ayudas al transporte entre las islas y la Península",
+     "citas": [
+      {
+       "pagina": 10,
+       "extracto": "vox-0004",
+       "cita": "Mejora de las ayudas al transporte a la Península."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-compensar-el-coste-de-vida-a-los-empleados",
+   "tipo": "medida",
+   "bloque": "Campo y mundo rural",
+   "objetivo": "Compensar los costes de la insularidad y la ultraperiferia",
+   "titulo": "Compensar el coste de vida a los empleados públicos destinados en las islas",
+   "grado": "parecida",
+   "matiz": "El PP crea incentivos para atraer y retener empleados públicos en destinos insulares y ultraperiféricos de difícil cobertura; Vox actualiza el complemento de insularidad del personal estatal al coste de vida real.",
+   "pp": [
+    {
+     "pagina": 34,
+     "extracto": "pp-0120",
+     "cita": "Estableceremos incentivos para atraer y retener empleados públicos en destinos insulares y ultraperiféricos de difícil cobertura, atendiendo al coste de la vida y la lejanía."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 10,
+     "extracto": "vox-0004",
+     "cita": "Actualizar el complemento de insularidad para el personal en activo del sector público estatal en los territorios insulares con el fin de adaptarlo al coste de vida real."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-financiacion-estable-del-campo-el-mar",
+   "tipo": "objetivo",
+   "bloque": "Campo y mundo rural",
+   "titulo": "Garantizar la financiación estable del campo, el mar y el monte",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Rechazar recortes en el presupuesto de la PAC y mantenerla como política propia"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Aprobar un Pacto Nacional para el campo, el mar y el monte",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0214",
+       "cita": "UN PACTO NACIONAL PARA EL CAMPO, EL MAR Y EL MONTE. El Pacto abarcará la agricultura, la ganadería, la pesca, los montes y sus cadenas de valor, se acordará con sus protagonistas y con las administraciones y contará con el respaldo del Congreso."
+      },
+      {
+       "pagina": 49,
+       "extracto": "pp-0214",
+       "cita": "Declarará estratégicas las cadenas agroalimentarias, mar-industria y forestal, dará estabilidad a sus políticas y fijará financiación y objetivos medibles por encima de los ciclos electorales."
+      }
+     ]
+    },
+    {
+     "titulo": "Contemplar el coste de ruralidad en la financiación autonómica",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0214",
+       "cita": "El coste de ruralidad se contemplará en la financiación autonómica."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-rechazar-recortes-en-el-presupuesto-de-la-pac",
+   "tipo": "medida",
+   "bloque": "Campo y mundo rural",
+   "objetivo": "Garantizar la financiación estable del campo, el mar y el monte",
+   "titulo": "Rechazar recortes en el presupuesto de la PAC y mantenerla como política propia",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 49,
+     "extracto": "pp-0216",
+     "cita": "MANTENDREMOS LA FINANCIACIÓN DE LA PAC, LA PESCA Y EL PROGRAMA POSEI DE APOYO A LAS REGIONES ULTRAPERIFÉRICAS EN EL NUEVO MARCO FINANCIERO PLURIANUAL 2028- 2034. Serán políticas propias y sin recortes."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 34,
+     "extracto": "vox-0052",
+     "cita": "Rechazo frontal a la propuesta de reducción del presupuesto de la PAC."
+    }
+   ]
+  },
+  {
+   "id": "o-proteger-al-sector-primario-de-la-competencia-desleal",
+   "tipo": "objetivo",
+   "bloque": "Campo y mundo rural",
+   "titulo": "Proteger al sector primario de la competencia desleal exterior",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Exigir a los alimentos importados las mismas condiciones de producción que a los propios",
+    "Intensificar los controles en frontera de los productos importados"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Promover cláusulas de salvaguardia inmediatas en los acuerdos comerciales",
+     "citas": [
+      {
+       "pagina": 50,
+       "extracto": "pp-0220",
+       "cita": "promoveremos cláusulas de salvaguardia inmediatas en todos los acuerdos comerciales cuando proceda."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Rechazar el acuerdo UE-Mercosur y recuperar la preferencia comunitaria",
+     "citas": [
+      {
+       "pagina": 33,
+       "extracto": "vox-0048",
+       "cita": "Rechazo explícito al acuerdo UE-Mercosur y de todo acuerdo comercial"
+      },
+      {
+       "pagina": 33,
+       "extracto": "vox-0048",
+       "cita": "Recuperación del principio de preferencia comunitaria."
+      }
+     ]
+    },
+    {
+     "titulo": "Suprimir la financiación pública de proyectos agrarios en países extracomunitarios",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "vox-0051",
+       "cita": "Fin de cualquier transferencia de fondos públicos destinados a financiar proyectos en cualquier país extracomunitario que haga competencia desleal a nuestros productos y a nuestra industria agroalimentaria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-exigir-a-los-alimentos-importados-las-mismas-condiciones",
+   "tipo": "medida",
+   "bloque": "Campo y mundo rural",
+   "objetivo": "Proteger al sector primario de la competencia desleal exterior",
+   "titulo": "Exigir a los alimentos importados las mismas condiciones de producción que a los propios",
+   "grado": "parecida",
+   "matiz": "El PP exige a los alimentos importados requisitos de seguridad alimentaria y producción equivalentes; Vox lo hace mediante cláusulas espejo y rechaza todo acuerdo comercial que obligue a competir en desigualdad.",
+   "pp": [
+    {
+     "pagina": 50,
+     "extracto": "pp-0220",
+     "cita": "EXIGIREMOS A LAS IMPORTACIONES LO MISMO QUE A NUESTROS PRODUCTORES. Los alimentos importados cumplirán exigencias de seguridad alimentaria y producción equivalentes a las nuestras."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 33,
+     "extracto": "vox-0048",
+     "cita": "todo acuerdo comercial que obligue a nuestros productores a competir en desigualdad de condiciones. Inclusión de cláusulas espejo."
+    }
+   ]
+  },
+  {
+   "id": "m-intensificar-los-controles-en-frontera-de-los-productos",
+   "tipo": "medida",
+   "bloque": "Campo y mundo rural",
+   "objetivo": "Proteger al sector primario de la competencia desleal exterior",
+   "titulo": "Intensificar los controles en frontera de los productos importados",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 50,
+     "extracto": "pp-0220",
+     "cita": "Intensificaremos los controles en frontera y promoveremos cláusulas de salvaguardia inmediatas en todos los acuerdos comerciales cuando proceda."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 33,
+     "extracto": "vox-0048",
+     "cita": "Aumento de los controles en frontera y lucha contra el fraude en el etiquetado."
+    }
+   ]
+  },
+  {
+   "id": "o-proteger-los-ingresos-de-agricultores-y-ganaderos",
+   "tipo": "objetivo",
+   "bloque": "Campo y mundo rural",
+   "titulo": "Proteger los ingresos de agricultores y ganaderos",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 49,
+      "extracto": "pp-0217",
+      "cita": "PROTEGEREMOS LOS INGRESOS DE AGRICULTORES Y GANADEROS."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Mejorar y reforzar el sistema de seguros agrarios"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Crear un seguro de ingresos y rentas frente a alteraciones del mercado",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0217",
+       "cita": "crearemos un seguro de ingresos y rentas frente a alteraciones del mercado."
+      }
+     ]
+    },
+    {
+     "titulo": "Reformar la Ley de la Cadena Alimentaria para informar de costes y márgenes",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0217",
+       "cita": "Reformaremos con el sector la Ley de la Cadena Alimentaria para mejorar la información sobre costes y márgenes."
+      }
+     ]
+    },
+    {
+     "titulo": "Promover el autoconsumo eléctrico y una tarifa energética adaptada a las campañas",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0217",
+       "cita": "Promoveremos el autoconsumo eléctrico y una tarifa energética adaptada a las campañas."
+      }
+     ]
+    },
+    {
+     "titulo": "Favorecer la unión de cooperativas y organizaciones de productores",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0217",
+       "cita": "Favoreceremos la unión de cooperativas y organizaciones de productores para negociar con más fuerza sus compras y ventas."
+      }
+     ]
+    },
+    {
+     "titulo": "Proteger a los ganaderos frente al lobo con criterios técnicos",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0217",
+       "cita": "Garantizaremos la protección de los ganaderos frente al lobo asegurando, al mismo tiempo, su conservación y equilibrio con criterios técnicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Repartir fiscalmente entre varios años los ingresos de una buena campaña",
+     "citas": [
+      {
+       "pagina": 49,
+       "extracto": "pp-0215",
+       "cita": "Permitiremos repartir entre varios años, a efectos fiscales, los ingresos de una buena cosecha, una venta de madera o una campaña pesquera, y crear una reserva en los años buenos para los malos."
+      }
+     ]
+    },
+    {
+     "titulo": "Pagar ingresos extra al sector primario por sus beneficios ambientales",
+     "citas": [
+      {
+       "pagina": 50,
+       "extracto": "pp-0224",
+       "cita": "Agricultores, ganaderos, pescadores y titulares forestales tendrán ingresos extra por beneficios ambientales (carbono, agua, biodiversidad) con un sistema sencillo, verificable y compatible con el mercado europeo de emisiones."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Crear un fondo de compensación frente a imposiciones de Bruselas y desastres naturales",
+     "citas": [
+      {
+       "pagina": 33,
+       "extracto": "vox-0050",
+       "cita": "Creación de un fondo de compensación destinado a mitigar el impacto negativo de las imposiciones normativas de Bruselas, desastres naturales o circunstancias adversas sobrevenidas, para proteger a nuestros sectores productivos."
+      }
+     ]
+    },
+    {
+     "titulo": "Aumentar la inversión ante inundaciones, granizadas y plagas",
+     "citas": [
+      {
+       "pagina": 35,
+       "extracto": "vox-0057",
+       "cita": "Aumentar la inversión destinada a situaciones sobrevenidas, como inundaciones o granizadas, así como plagas que afecten a la sanidad animal y vegetal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-mejorar-y-reforzar-el-sistema-de-seguros-agrarios",
+   "tipo": "medida",
+   "bloque": "Campo y mundo rural",
+   "objetivo": "Proteger los ingresos de agricultores y ganaderos",
+   "titulo": "Mejorar y reforzar el sistema de seguros agrarios",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 49,
+     "extracto": "pp-0217",
+     "cita": "Mejoraremos los seguros agrarios y crearemos un seguro de ingresos y rentas frente a alteraciones del mercado."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 35,
+     "extracto": "vox-0056",
+     "cita": "Revisión y refuerzo del Sistema Español de Seguros Agrarios ante las necesidades del campo español."
+    }
+   ]
+  },
+  {
+   "id": "o-asegurar-el-relevo-generacional-en-el-campo",
+   "tipo": "objetivo",
+   "bloque": "Campo y mundo rural",
+   "titulo": "Asegurar el relevo generacional en el campo",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 50,
+      "extracto": "pp-0222",
+      "cita": "APOYAREMOS EL EMPLEO, LA INCORPORACIÓN DE JÓVENES Y EL RELEVO GENERACIONAL."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 35,
+      "extracto": "vox-0058",
+      "cita": "Favorecer el relevo generacional y la continuidad de las explotaciones familiares en el mundo rural apoyando la incorporación de los jóvenes al sector primario y a las cooperativas agroalimentarias."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Anticipar hasta el 70 % de la ayuda PAC a la incorporación de jóvenes",
+     "citas": [
+      {
+       "pagina": 50,
+       "extracto": "pp-0222",
+       "cita": "Los jóvenes que se incorporen cobrarán por anticipado hasta el 70% de la ayuda de la PAC a la incorporación y tendrán ventajas fiscales especiales."
+      }
+     ]
+    },
+    {
+     "titulo": "Implantar un sistema de sustitución por bajas y apoyar el traspaso de explotaciones",
+     "citas": [
+      {
+       "pagina": 50,
+       "extracto": "pp-0222",
+       "cita": "Implantaremos un sistema de sustitución por bajas y descansos, y apoyaremos a quien se jubile para que traspase su explotación."
+      }
+     ]
+    },
+    {
+     "titulo": "Agilizar la contratación de mano de obra en origen",
+     "citas": [
+      {
+       "pagina": 50,
+       "extracto": "pp-0222",
+       "cita": "Agilizaremos la contratación de mano de obra en origen."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Impulsar la Formación Profesional del sector primario",
+     "citas": [
+      {
+       "pagina": 35,
+       "extracto": "vox-0058",
+       "cita": "Impulso de la Formación Profesional en el sector primario a través de programas públicos y concertados."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-defender-el-sector-pesquero",
+   "tipo": "objetivo",
+   "bloque": "Campo y mundo rural",
+   "titulo": "Defender el sector pesquero",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 51,
+      "extracto": "pp-0227",
+      "cita": "DEFENDEREMOS LA PESCA Y LA CADENA MAR-INDUSTRIA."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Promover la reforma de la Política Pesquera Común",
+    "Renovar y modernizar la flota pesquera"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Reducir los plazos para la acuicultura",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "pp-0227",
+       "cita": "Reduciremos los plazos para la acuicultura"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-promover-la-reforma-de-la-politica-pesquera-comun",
+   "tipo": "medida",
+   "bloque": "Campo y mundo rural",
+   "objetivo": "Defender el sector pesquero",
+   "titulo": "Promover la reforma de la Política Pesquera Común",
+   "grado": "parecida",
+   "matiz": "El PP defiende la reforma junto a fondos europeos suficientes; Vox pide revisar también las cuotas y restricciones que perjudican a los pescadores.",
+   "pp": [
+    {
+     "pagina": 51,
+     "extracto": "pp-0227",
+     "cita": "Defenderemos la reforma de la política pesquera común y fondos europeos suficientes"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 34,
+     "extracto": "vox-0053",
+     "cita": "Promover la revisión de la Política Pesquera Común y de las cuotas y restricciones que perjudican injustificadamente a nuestros pescadores"
+    }
+   ]
+  }
+ ]
+}

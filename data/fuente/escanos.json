@@ -1,0 +1,23 @@
+{
+ "estado": "Escrutinio provisional (99,99 %) del 30 de noviembre de 2026. Falta el escrutinio general con el voto exterior (4-7 de diciembre).",
+ "congreso": {
+  "total": 350,
+  "partidos": [["PP", 132], ["PSOE", 116], ["Vox", 52], ["ERC", 11], ["Frente Amplio", 10], ["EH Bildu", 7], ["Junts", 5], ["Adelante Andalucía", 4], ["Compromís", 3], ["BNG", 3], ["PNV", 3], ["CC", 2], ["UPN", 2]],
+  "coalicion": 184
+ },
+ "senado": {
+  "nota": "El PP tiene 128 senadores electos y unos 23 designados por los parlamentos autonómicos (unos 151 de 265): mayoría absoluta él solo. Vox, 0 electos y unos 5 designados. Juntos (unos 156) no llegan a tres quintos."
+ },
+ "umbrales": [
+  {"que": "Leyes ordinarias y presupuestos", "requisito": "Mayoría simple", "pueden": true, "art": "79"},
+  {"que": "Leyes orgánicas (derechos fundamentales, Poder Judicial, régimen electoral…)", "requisito": "Mayoría absoluta del Congreso: 176", "pueden": true, "art": "81"},
+  {"que": "Reformar la Constitución", "requisito": "Tres quintos de cada cámara: 210 en el Congreso", "pueden": false, "art": "167"},
+  {"que": "Elegir magistrados del TC, vocales del CGPJ o el Defensor del Pueblo", "requisito": "Tres quintos: 210 en el Congreso", "pueden": false, "art": "159"}
+ ],
+ "fuentes": [
+  ["LISA News, con datos del Ministerio del Interior", "https://www.lisanews.org/elecciones-generales-2026/resultados-elecciones-generales-29n/"],
+  ["Noticias Obreras", "https://noticiasobreras.es/2026/11/pp-vox-mayoria-absoluta-elecciones-generales-del-29n/"],
+  ["RTVC (Senado)", "https://rtvc.es/elecciones-generales-29-noviembre-2026-minuto-a-minuto/"],
+  ["Público", "https://www.publico.es/resultados-elecciones/generales"]
+ ]
+}

@@ -1,0 +1,1414 @@
+{
+ "evaluaciones": [
+  {
+   "id": "m-condicionar-la-cooperacion-al-desarrollo-a-la-colaboracion",
+   "via": "Decisión del Gobierno en el Plan Director y la programación de la cooperación; las medidas sobre visados y comercio se adoptan en la UE",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El Gobierno puede orientar la cooperación bilateral y condicionarla a las readmisiones. Los visados y la política comercial no dependen de España: los decide la UE, y España solo puede pedirlo a la Comisión. Cortar la ayuda humanitaria chocaría con sus principios legales.",
+   "estado": "Desde el 16-10-2026, el Reglamento (UE) 2026/2280 obliga a la UE y a los Estados a usar la condicionalidad de visados, comercio y desarrollo con los países que no cooperan en readmisiones, siempre según las normas de la UE.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Los visados de corta duración se rigen por el Código de visados de la UE. La Comisión evalúa la cooperación de cada país y el Consejo adopta las restricciones. España solo puede notificar sus problemas. La política comercial es competencia exclusiva de la UE: España solo puede defender su posición en el Consejo.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "La Ley 1/2023 de cooperación fija el objetivo del 0,7 % de la renta nacional para 2030 y un enfoque de la migración «centrado en las personas y sus derechos». Retirar fondos de forma general aconseja reformarla (basta ley ordinaria). La acción humanitaria se rige por los principios de humanidad, imparcialidad, neutralidad e independencia, así que no puede condicionarse.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "tratados",
+     "nivel": "bajo",
+     "texto": "La cooperación al desarrollo es una competencia compartida que no impide a España tener su propia política, pero la de la UE y la de los Estados deben complementarse. Su objetivo principal es reducir la pobreza.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 1/2023, de 20 de febrero, de Cooperación para el Desarrollo Sostenible y la Solidaridad Global",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-4512",
+     "tipo": "norma",
+     "dice": "Art. 1.6: al menos el 0,7 % de la RNB a la AOD en 2030. Art. 6.4: el Plan Director lo aprueba el Consejo de Ministros. Art. 13.3: principios humanitarios."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2019/1155, que modifica el Código de visados (art. 25 bis, cooperación en materia de readmisión)",
+     "url": "https://www.boe.es/doue/2019/188/L00025-00054.pdf",
+     "tipo": "norma",
+     "dice": "La Comisión evalúa la cooperación en readmisión y propone al Consejo una decisión de ejecución que suspende ventajas de visado o sube la tasa."
+    },
+    {
+     "id": "S3",
+     "titulo": "Tratado de Funcionamiento de la Unión Europea (versión consolidada 2010)",
+     "url": "https://www.boe.es/doue/2010/083/Z00047-00199.pdf",
+     "tipo": "norma",
+     "dice": "Art. 3.1.e: la política comercial común es competencia exclusiva de la UE. Art. 4.4: en cooperación al desarrollo la UE actúa sin impedir que los Estados ejerzan la suya."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento (UE) 2026/2280, por el que se establece un sistema común para el retorno",
+     "url": "https://www.boe.es/doue/2026/2280/L00001-00049.pdf",
+     "tipo": "norma",
+     "dice": "Art. 35: ante la falta de cooperación en readmisión, la UE y los Estados recurrirán a la condicionalidad en visados, comercio y desarrollo según los actos de la UE."
+    }
+   ]
+  },
+  {
+   "id": "o-expulsar-a-los-extranjeros-que-delinquen",
+   "via": "Ley orgánica que reforme el art. 89 del Código Penal y el art. 57 de la LO 4/2000 de extranjería",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "La expulsión de extranjeros condenados ya existe y puede endurecerse por ley orgánica. Los límites son el examen individual de proporcionalidad que exigen el Convenio Europeo y el derecho de la UE, la protección reforzada de ciudadanos europeos y residentes de larga duración, y que el país de origen acepte el retorno.",
+   "estado": "El Código Penal ya sustituye por expulsión las penas de más de un año (art. 89). El Reglamento (UE) 2026/2280, aplicable desde el 17-10-2027, obliga a expulsar a quien suponga un riesgo para la seguridad y permite prohibiciones de entrada indefinidas.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "El TEDH no prohíbe expulsar a extranjeros condenados, pero exige ponderar en cada caso la gravedad del delito, la duración de la estancia, la familia, los hijos y los vínculos con ambos países (criterios Boultif y Üner). Una expulsión automática, sin ese examen, se expone a condenas por violar el artículo 8 del Convenio.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "A un ciudadano de la UE solo se le puede expulsar por su conducta personal, si es una amenaza real, actual y grave; una condena no basta por sí sola, y puede pedir que se levante la prohibición de entrada a los tres años. Al residente de larga duración solo se le expulsa ante una amenaza real y suficientemente grave.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "La expulsión solo se ejecuta si el país de origen identifica y readmite a la persona. Si no se puede ejecutar, el Código Penal obliga a cumplir la pena de prisión. La propia UE reconoce el problema y prevé presionar a los países que no cooperan.",
+     "fuentes": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Medida del PP sobre causas pendientes: la ley ya obliga al juez a autorizar la expulsión en tres días, salvo motivo justificado, y prevé pedir la autorización a todos los juzgados. Endurecerlo es una reforma de la LO 4/2000. Las prohibiciones de entrada permanentes caben con el nuevo reglamento europeo para riesgos de seguridad, si son proporcionadas.",
+     "fuentes": [
+      "S2",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal (art. 89)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a89",
+     "tipo": "norma",
+     "dice": "Las penas de prisión de más de un año de un extranjero se sustituyen por expulsión, salvo que resulte desproporcionada; si no puede ejecutarse, se cumple la pena."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España (art. 57)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#a57",
+     "tipo": "norma",
+     "dice": "Art. 57.2: es causa de expulsión una condena por delito doloso con pena superior a un año. Art. 57.7: el juez autoriza la expulsión del procesado salvo motivo justificado."
+    },
+    {
+     "id": "S3",
+     "titulo": "STEDH Üner c. Países Bajos (Gran Sala, 2006)",
+     "url": "https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-77542",
+     "tipo": "jurisprudencia",
+     "dice": "El art. 8 no da un derecho absoluto a no ser expulsado, pero hay que ponderar gravedad del delito, estancia, familia, interés de los hijos y vínculos con ambos países."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2004/38/CE, sobre el derecho de los ciudadanos de la Unión a circular y residir libremente (arts. 27 y 32)",
+     "url": "https://www.boe.es/doue/2004/158/L00077-00123.pdf",
+     "tipo": "norma",
+     "dice": "Las medidas de orden público se basan en la conducta personal; las condenas anteriores no bastan por sí solas. Se puede pedir el levantamiento de la prohibición a los tres años."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva 2003/109/CE, relativa al estatuto de los residentes de larga duración (art. 12)",
+     "url": "https://www.boe.es/doue/2004/016/L00044-00053.pdf",
+     "tipo": "norma",
+     "dice": "Solo se puede expulsar a un residente de larga duración si representa una amenaza real y suficientemente grave para el orden público o la seguridad pública."
+    },
+    {
+     "id": "S6",
+     "titulo": "Reglamento (UE) 2026/2280, por el que se establece un sistema común para el retorno",
+     "url": "https://www.boe.es/doue/2026/2280/L00001-00049.pdf",
+     "tipo": "norma",
+     "dice": "Art. 13: expulsión prioritaria de quien suponga riesgo para la seguridad o cometa delitos con pena de dos años; prohibición de entrada indefinida si es proporcionada. Aplicable desde 17-10-2027."
+    }
+   ]
+  },
+  {
+   "id": "m-expulsar-a-los-extranjeros-que-cometan-delitos-graves",
+   "via": "Ley orgánica que modifique el art. 89 del Código Penal y el art. 57 de la LO 4/2000 de extranjería",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "La regla ya existe: el Código Penal sustituye por expulsión las penas de prisión de más de un año. Endurecerla cabe por ley orgánica si se mantiene el examen de proporcionalidad caso a caso. La versión de Vox, que incluye a quien vive de delitos leves, es la más expuesta a anulaciones.",
+   "estado": "En vigor el art. 89 del Código Penal (LO 1/2015): expulsión como regla para penas de más de un año, con excepción si es desproporcionada. La LO 1/2026 de multirreincidencia no tocó la expulsión.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "El TEDH exige ponderar en cada caso la naturaleza y gravedad del delito frente a los vínculos familiares y sociales. Suprimir la excepción de desproporción del art. 89.4 o expulsar por delitos leves a residentes legales con familia en España tiene alto riesgo de vulnerar el art. 8 del Convenio.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Los ciudadanos de la UE y los residentes de larga duración solo pueden ser expulsados si su conducta es una amenaza real y grave; la reiteración de delitos leves difícilmente lo es. El nuevo reglamento europeo de retorno sí prevé expulsar a quien cometa varios delitos castigados con un año o más.",
+     "fuentes": [
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "La expulsión depende de que el país de origen readmita al condenado. Si no puede ejecutarse, el Código Penal ordena cumplir la pena impuesta.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal (art. 89)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a89",
+     "tipo": "norma",
+     "dice": "Art. 89.4: no procede la sustitución por expulsión cuando, por las circunstancias del hecho y el arraigo del autor, resulte desproporcionada."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 1/2026, de 8 de abril, en materia de multirreincidencia",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-7966",
+     "tipo": "norma",
+     "dice": "Modifica el Código Penal (arts. 22, 66, 80, 234, 235, 248, 250, 255, 568) y la LECrim, sin tocar el art. 89 ni la expulsión."
+    },
+    {
+     "id": "S3",
+     "titulo": "STEDH Üner c. Países Bajos (Gran Sala, 2006)",
+     "url": "https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-77542",
+     "tipo": "jurisprudencia",
+     "dice": "Criterios para expulsar a un extranjero condenado: naturaleza y gravedad del delito, duración de la estancia, situación familiar, hijos y solidez de los vínculos."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2004/38/CE, sobre el derecho de los ciudadanos de la Unión a circular y residir libremente (art. 27)",
+     "url": "https://www.boe.es/doue/2004/158/L00077-00123.pdf",
+     "tipo": "norma",
+     "dice": "La conducta personal debe constituir una amenaza real, actual y suficientemente grave que afecte a un interés fundamental de la sociedad."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva 2003/109/CE, relativa al estatuto de los residentes de larga duración (art. 12)",
+     "url": "https://www.boe.es/doue/2004/016/L00044-00053.pdf",
+     "tipo": "norma",
+     "dice": "La expulsión exige una amenaza real y suficientemente grave y ponderar residencia, edad, consecuencias familiares y vínculos."
+    },
+    {
+     "id": "S6",
+     "titulo": "Reglamento (UE) 2026/2280, por el que se establece un sistema común para el retorno (art. 13)",
+     "url": "https://www.boe.es/doue/2026/2280/L00001-00049.pdf",
+     "tipo": "norma",
+     "dice": "Expulsión de quienes hayan cometido un delito con pena de dos años o más, o múltiples delitos con pena de un año o más."
+    }
+   ]
+  },
+  {
+   "id": "o-devolver-a-los-menores-extranjeros-no-acompanados-con",
+   "via": "Reforma del art. 35 de la LO 4/2000 (ley ordinaria) y del Código Penal (ley orgánica), más acuerdos de retorno con los países de origen",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "media",
+   "resumen": "La ley ya permite repatriar menores con su familia o a los servicios de protección de su país. El objetivo depende de que esos países localicen a la familia y acepten al menor, y de un procedimiento individual con garantías. Saltárselo ya le costó al Estado una condena del Supremo en 2024.",
+   "estado": "El art. 35 LOEx regula la repatriación. El Supremo declaró ilegales las devoluciones de Ceuta de 2021. El reparto de menores del RDL 2/2025 está recurrido ante el TC por varias comunidades.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "alto",
+     "texto": "El retorno exige informe del país de origen sobre la familia o su compromiso escrito de asumir la tutela del menor. Sin esa colaboración no hay repatriación posible. Un acuerdo bilateral, como el de 2007 con Marruecos, no basta por sí solo según el Supremo.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "alto",
+     "texto": "Cada repatriación necesita expediente individual, audiencia del menor e intervención del Fiscal. El Supremo consideró las devoluciones de Ceuta de 2021 una expulsión colectiva prohibida por el Protocolo 4 del Convenio Europeo y una lesión de la integridad de los menores.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "El derecho de la UE exige que el interés superior del niño sea consideración primordial, que el menor tenga representante y sea oído, y que antes de expulsarlo se compruebe que lo recibirá su familia, un tutor o un servicio de acogida adecuado.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Medidas del PP: que el Estado asuma la atención inicial y revisar la tutela automática chocan con la competencia autonómica de protección de menores. Varias comunidades, como Madrid, han llevado al TC el reparto estatal. El Supremo dijo en 2026 que la atención inmediata es una obligación legal incondicionada.",
+     "fuentes": [
+      "S2",
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "Determinar la edad en 72 horas es posible, pero el Comité de Derechos del Niño de la ONU ha condenado a España en 14 casos por sus pruebas de edad y exige presumir la minoría mientras dure el procedimiento. Tipificar el fraude de edad requiere ley orgánica, a su alcance.",
+     "fuentes": [
+      "S8"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Medida de Vox sobre ONG o redes que sustraigan menores: la detención ilegal y la trata de seres humanos ya son delito en el Código Penal. Sin más concreción no se puede evaluar qué añadiría.",
+     "fuentes": [
+      "S9"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros en España (art. 35)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#a35",
+     "tipo": "norma",
+     "dice": "El Estado pide informe familiar al país de origen, oye al menor y repatria por reagrupación o a los servicios de protección de su país; la atención la prestan las comunidades."
+    },
+    {
+     "id": "S3",
+     "titulo": "Nota del CGPJ: el Supremo confirma que la devolución de menores de Ceuta a Marruecos en 2021 fue ilegal (ECLI:ES:TS:2024:114)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-confirma-que-la-devolucion-de-menores-desde-Ceuta-a-Marruecos-en-agosto-de-2021-fue-ilegal-al-no-seguir-el-procedimiento-previsto-en-la-Ley-de-Extranjeria",
+     "tipo": "jurisprudencia",
+     "dice": "Sin expediente individual ni audiencia, la devolución fue ilegal y una expulsión colectiva; el acuerdo de 2007 «no constituye por sí solo fundamento normativo suficiente»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2008/115/CE, de retorno (art. 10)",
+     "url": "https://www.boe.es/doue/2008/348/L00098-00107.pdf",
+     "tipo": "norma",
+     "dice": "Antes de expulsar a un menor no acompañado, las autoridades se cerciorarán de que será entregado a su familia, a un tutor o a servicios de acogida adecuados."
+    },
+    {
+     "id": "S5",
+     "titulo": "Reglamento (UE) 2026/2280, por el que se establece un sistema común para el retorno (arts. 15 a 17)",
+     "url": "https://www.boe.es/doue/2026/2280/L00001-00049.pdf",
+     "tipo": "norma",
+     "dice": "El interés superior del niño será consideración primordial; el menor no acompañado tendrá representante, será oído y solo se le expulsará si lo recibe su familia o un servicio adecuado."
+    },
+    {
+     "id": "S6",
+     "titulo": "Recurso de inconstitucionalidad n.º 2437-2025 de la Comunidad de Madrid contra el Real Decreto-ley 2/2025",
+     "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1254863",
+     "tipo": "oficial",
+     "dice": "El Pleno del TC admitió a trámite el 29-4-2025 el recurso de Madrid contra el RDL 2/2025 sobre traslado de menores migrantes no acompañados."
+    },
+    {
+     "id": "S7",
+     "titulo": "Nota del CGPJ: el Supremo anula varios aspectos del nuevo Reglamento de Extranjería (ECLI:ES:TS:2026:3113)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-anula-varios-aspectos-del-nuevo-Reglamento-de-Extranjeria--pero-avala-su-estructura-general",
+     "tipo": "jurisprudencia",
+     "dice": "La atención inmediata a los menores localizados en España «constituye una obligación legal incondicionada»; anula la previsión reglamentaria que la rebajaba."
+    },
+    {
+     "id": "S8",
+     "titulo": "La ONU considera que la prueba de determinación de edad que España hace a los migrantes no acompañados viola los derechos humanos (Abogacía Española, 2020)",
+     "url": "https://www.abogacia.es/actualidad/noticias/la-onu-considera-que-la-prueba-de-determinacion-de-edad-que-espana-hace-a-los-migrantes-no-acompanados-viola-los-derechos-humanos/",
+     "tipo": "prensa",
+     "dice": "Catorce decisiones del Comité de Derechos del Niño contra España desde 2019; mientras el procedimiento esté pendiente, la persona debe presumirse menor."
+    },
+    {
+     "id": "S9",
+     "titulo": "Ley Orgánica 10/1995, del Código Penal (art. 177 bis, trata de seres humanos)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a177bis",
+     "tipo": "norma",
+     "dice": "Castiga la trata de personas con fines de explotación; con menores hay trata aunque no se usen violencia ni engaño, y la pena se agrava."
+    }
+   ]
+  },
+  {
+   "id": "m-retornar-a-los-menores-no-acompanados-con-sus",
+   "via": "Reforma del art. 35 de la LO 4/2000 y de la LO 1/1996 de protección jurídica del menor, más acuerdos de retorno con los países de origen",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "media",
+   "resumen": "Reformar las leyes para priorizar la reagrupación familiar es posible con su mayoría: la ley ya prevé esa vía. Que haya retornos efectivos depende de terceros países que localicen a la familia o asuman la tutela, y de expedientes individuales con audiencia del menor e interés superior.",
+   "estado": "Ya regulada en el art. 35.5 LOEx y en los arts. 167 a 171 del Reglamento de extranjería (RD 1155/2024). Las devoluciones de Ceuta de 2021 sin expediente individual fueron declaradas ilegales por el Supremo.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "alto",
+     "texto": "Sin informe del país de origen sobre la familia, o su compromiso escrito de asumir al menor, no puede iniciarse la repatriación. Por eso la vía, ya prevista en la ley, depende de la colaboración de cada país.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "Cada retorno necesita un expediente individual, oír al menor e intervención del Fiscal. Las devoluciones en bloque son una expulsión colectiva prohibida por el Protocolo 4 del Convenio Europeo, como dijo el Supremo sobre Ceuta en 2024.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "El derecho de la UE obliga a comprobar, antes de la expulsión, que el menor será entregado a su familia, a un tutor o a un servicio de acogida adecuado, y a tratar su interés superior como consideración primordial. Las dos citas aceptan ese criterio.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros en España (art. 35.5)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#a35",
+     "tipo": "norma",
+     "dice": "La repatriación se efectuará mediante reagrupación familiar o puesta a disposición de los servicios de protección del país de origen, según el interés superior del menor."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto 1155/2024, Reglamento de la LO 4/2000 (arts. 167 a 171)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+     "tipo": "norma",
+     "dice": "Art. 167.5: si el país sustituye la información familiar por la de sus servicios de protección, debe comprometerse por escrito a asumir la responsabilidad sobre el menor."
+    },
+    {
+     "id": "S3",
+     "titulo": "Nota del CGPJ: el Supremo confirma que la devolución de menores de Ceuta a Marruecos en 2021 fue ilegal (ECLI:ES:TS:2024:114)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-confirma-que-la-devolucion-de-menores-desde-Ceuta-a-Marruecos-en-agosto-de-2021-fue-ilegal-al-no-seguir-el-procedimiento-previsto-en-la-Ley-de-Extranjeria",
+     "tipo": "jurisprudencia",
+     "dice": "La Administración no ponderó el interés de cada menor ni siguió el procedimiento de la Ley de Extranjería; fue una expulsión colectiva prohibida."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2008/115/CE, de retorno (art. 10)",
+     "url": "https://www.boe.es/doue/2008/348/L00098-00107.pdf",
+     "tipo": "norma",
+     "dice": "Antes de expulsar a un menor no acompañado se comprobará que será entregado a un miembro de su familia, a un tutor o a servicios de acogida adecuados."
+    },
+    {
+     "id": "S5",
+     "titulo": "Reglamento (UE) 2026/2280, por el que se establece un sistema común para el retorno (arts. 15 y 17)",
+     "url": "https://www.boe.es/doue/2026/2280/L00001-00049.pdf",
+     "tipo": "norma",
+     "dice": "El interés superior del niño será consideración primordial; el menor no acompañado será oído y tendrá un representante durante el retorno."
+    }
+   ]
+  },
+  {
+   "id": "o-acabar-con-las-regularizaciones-masivas-de-inmigrantes",
+   "via": "Ley orgánica que reforme el art. 31.3 de la LO 4/2000 y real decreto que modifique el Reglamento de extranjería (RD 1155/2024)",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El derecho de la UE permite, pero no obliga, a regularizar, así que España puede cerrar esa vía por ley. Límites: no revocar con efecto retroactivo las autorizaciones concedidas y respetar las residencias que imponen el derecho europeo e internacional, como el asilo.",
+   "estado": "El RD 316/2026 abrió una regularización extraordinaria (solicitudes del 16-4 al 30-6-2026) sobre el art. 31.3 LOEx. Está recurrido ante el Supremo, que denegó suspenderlo y no ha resuelto el fondo.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Afecta a la versión de Vox («quien entra ilegalmente jamás podrá regularizar»). El TJUE obliga a dar residencia y trabajo al progenitor extranjero que mantiene a un menor español (caso Ruiz Zambrano), y el refugiado reconocido tiene derecho a un permiso de residencia aunque entrara de forma irregular (Reglamento (UE) 2024/1347 y Convención de Ginebra).",
+     "fuentes": [
+      "S4",
+      "S5",
+      "S8"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "La Constitución prohíbe la retroactividad de las normas restrictivas de derechos individuales. Las autorizaciones ya concedidas en 2026 duran un año; una ley nueva puede endurecer su renovación hacia figuras ordinarias, pero no anularlas con efectos hacia atrás.",
+     "fuentes": [
+      "S6",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "El art. 31.3 LOEx tiene carácter orgánico, así que su reforma exige mayoría absoluta en el Congreso, de la que disponen. El detalle del arraigo está en el Reglamento, que el Gobierno puede cambiar solo.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 316/2026, de 14 de abril, que modifica el Reglamento de la LO 4/2000",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8284",
+     "tipo": "norma",
+     "dice": "Autorización de residencia por circunstancias excepcionales (arraigo extraordinario) con base en el art. 31.3 LOEx; vigencia de un año."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros en España (art. 31 y disposición final cuarta)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#a31",
+     "tipo": "norma",
+     "dice": "Art. 31.3: la Administración podrá conceder residencia temporal por arraigo y otras circunstancias excepcionales que se determinen reglamentariamente. El art. 31 tiene naturaleza orgánica."
+    },
+    {
+     "id": "S3",
+     "titulo": "Directiva 2008/115/CE, de retorno (art. 6.4)",
+     "url": "https://www.boe.es/doue/2008/348/L00098-00107.pdf",
+     "tipo": "norma",
+     "dice": "Los Estados podrán, en cualquier momento, conceder a un extranjero en situación irregular un permiso de residencia autónomo por razones humanitarias o de otro tipo."
+    },
+    {
+     "id": "S4",
+     "titulo": "TJUE, asunto C-34/09, Ruiz Zambrano (comunicado de prensa 16/11)",
+     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2011-03/cp110016es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "La ciudadanía de la Unión exige autorizar a residir y trabajar a los progenitores extranjeros de un menor nacional cuando la denegación le obligaría a abandonar la UE."
+    },
+    {
+     "id": "S5",
+     "titulo": "Convención sobre el Estatuto de los Refugiados de 1951 (instrumento de adhesión de España)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-26331",
+     "tipo": "norma",
+     "dice": "Art. 31.1: los Estados no impondrán sanciones penales a los refugiados por causa de su entrada o presencia ilegales."
+    },
+    {
+     "id": "S6",
+     "titulo": "Constitución Española (art. 9.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
+     "tipo": "norma",
+     "dice": "Garantiza la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales y la seguridad jurídica."
+    },
+    {
+     "id": "S7",
+     "titulo": "Nota del CGPJ: el Supremo no plantea cuestión prejudicial sobre el Real Decreto de regularización (8-7-2026)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-acuerda-no-plantear-en-este-momento-procesal-cuestion-prejudicial-al-TJUE-sobre-el-Real-Decreto-de-regularizacion-de-extranjeros",
+     "tipo": "jurisprudencia",
+     "dice": "Deniega la suspensión cautelar del RD 316/2026 pedida por la Generalitat Valenciana y Aragón y no eleva cuestión prejudicial al TJUE en este momento."
+    },
+    {
+     "id": "S8",
+     "titulo": "Reglamento (UE) 2024/1347, sobre requisitos para el reconocimiento de beneficiarios de protección internacional (arts. 24, 31 y 42)",
+     "url": "https://boe.es/doue/2024/1347/L00001-00034.pdf",
+     "tipo": "norma",
+     "dice": "Art. 24.1: los beneficiarios de protección internacional tendrán derecho a un permiso de residencia mientras conserven el estatuto. Aplicable desde el 1-7-2026."
+    }
+   ]
+  },
+  {
+   "id": "m-prohibir-por-ley-las-regularizaciones-masivas",
+   "via": "Ley orgánica que modifique el art. 31.3 de la LO 4/2000 para excluir autorizaciones colectivas o extraordinarias",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Basta una ley orgánica que limite el art. 31.3 de la Ley de Extranjería, base de la regularización de 2026. El derecho de la UE no obliga a regularizar. La prohibición solo vale mientras no la cambie otra ley, y no deshace las autorizaciones ya concedidas.",
+   "estado": "Regularización extraordinaria abierta por el RD 316/2026: 1.174.978 solicitudes hasta el 30-6-2026, según el Ministerio de Inclusión. Recursos pendientes ante el Supremo, sin suspensión cautelar.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Una ley no puede vincular a las Cortes futuras: otra ley podría volver a habilitar regularizaciones. Tampoco puede anular con carácter retroactivo las autorizaciones ya concedidas, por la prohibición de retroactividad de normas restrictivas de derechos.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La ley tendrá que definir qué es una regularización «masiva». El arraigo individual y las autorizaciones por razones humanitarias seguirían existiendo, y el derecho de la UE permite a los Estados conceder permisos individuales a quien está en situación irregular.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 316/2026, de 14 de abril, que modifica el Reglamento de la LO 4/2000",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8284",
+     "tipo": "norma",
+     "dice": "Añade al Reglamento la autorización por arraigo extraordinario, apoyada en el art. 31.3 LOEx, con vigencia de un año."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros en España (art. 31.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#a31",
+     "tipo": "norma",
+     "dice": "La Administración podrá conceder residencia temporal por arraigo, razones humanitarias y otras circunstancias excepcionales que se determinen reglamentariamente."
+    },
+    {
+     "id": "S3",
+     "titulo": "Directiva 2008/115/CE, de retorno (art. 6.4)",
+     "url": "https://www.boe.es/doue/2008/348/L00098-00107.pdf",
+     "tipo": "norma",
+     "dice": "Los Estados miembros podrán, en cualquier momento, conceder un permiso de residencia autónomo a un nacional de un tercer país en situación irregular."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española (art. 9.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
+     "tipo": "norma",
+     "dice": "Irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales; seguridad jurídica."
+    },
+    {
+     "id": "S5",
+     "titulo": "El plazo de presentación para la regularización extraordinaria concluye con 1.174.978 solicitudes recibidas (Ministerio de Inclusión, La Moncloa, 2-7-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2026/020726-balance-regularizacion-extraordinaria.aspx",
+     "tipo": "oficial",
+     "dice": "El proceso, finalizado el 30 de junio, concluyó con 1.174.978 solicitudes registradas; el plazo se abrió el 16 de abril de 2026."
+    }
+   ]
+  },
+  {
+   "id": "m-restringir-el-arraigo-como-via-de-regularizacion",
+   "via": "Real decreto que modifique los arts. 124 a 127 del Reglamento de extranjería; para suprimir el arraigo, ley orgánica que reforme el art. 31.3 LOEx",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Endurecer el arraigo, como propone el PP, lo puede hacer el Gobierno cambiando el Reglamento. Suprimirlo y cerrar toda regularización a quien entró de forma irregular, como propone Vox, choca con derechos de residencia que impone el derecho de la UE y con el asilo.",
+   "estado": "El arraigo (sociolaboral, social, socioformativo, familiar y de segunda oportunidad) exige dos años de estancia desde el RD 1155/2024, en vigor desde el 20-5-2025. El Supremo avaló en 2026 excluir a los solicitantes de asilo.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Versión de Vox: impedir siempre la regularización de quien entró de forma irregular choca con residencias que impone el derecho de la UE: la del progenitor extranjero que mantiene a un menor español (caso Ruiz Zambrano) y la del refugiado reconocido, que tiene derecho a un permiso de residencia (Reglamento 2024/1347). La ley tendría que salvar estos casos.",
+     "fuentes": [
+      "S2",
+      "S3",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Versión del PP: los requisitos del arraigo están en el Reglamento, que el Gobierno puede modificar sin las Cortes. Suprimir la figura exige reformar el art. 31.3 LOEx, que es orgánico.",
+     "fuentes": [
+      "S1",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 1155/2024, Reglamento de la LO 4/2000 (arts. 126 y 127)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+     "tipo": "norma",
+     "dice": "El arraigo exige dos años de permanencia continuada, salvo el familiar, que se limita a progenitores de ciudadanos de otros Estados de la UE; los de menores españoles tienen otra autorización."
+    },
+    {
+     "id": "S2",
+     "titulo": "TJUE, asunto C-34/09, Ruiz Zambrano (comunicado de prensa 16/11)",
+     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2011-03/cp110016es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "El derecho de la Unión se opone a denegar residencia y trabajo al progenitor extranjero que mantiene a sus hijos menores ciudadanos de la Unión."
+    },
+    {
+     "id": "S3",
+     "titulo": "Convención sobre el Estatuto de los Refugiados de 1951 (instrumento de adhesión de España)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-26331",
+     "tipo": "norma",
+     "dice": "Art. 31.1: no se impondrán sanciones penales a los refugiados por causa de su entrada o presencia ilegales."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española (art. 13.4)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13",
+     "tipo": "norma",
+     "dice": "La ley establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de asilo en España."
+    },
+    {
+     "id": "S5",
+     "titulo": "Nota del CGPJ: el Supremo anula varios aspectos del nuevo Reglamento de Extranjería (ECLI:ES:TS:2026:3113)",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-anula-varios-aspectos-del-nuevo-Reglamento-de-Extranjeria--pero-avala-su-estructura-general",
+     "tipo": "jurisprudencia",
+     "dice": "Avala que los solicitantes de asilo no puedan pedir a la vez el arraigo y que ese tiempo no compute para el plazo exigido."
+    },
+    {
+     "id": "S6",
+     "titulo": "Reglamento (UE) 2024/1347, sobre requisitos para el reconocimiento de beneficiarios de protección internacional (arts. 24, 31 y 42)",
+     "url": "https://boe.es/doue/2024/1347/L00001-00034.pdf",
+     "tipo": "norma",
+     "dice": "Art. 24.1: los beneficiarios de protección internacional tendrán derecho a un permiso de residencia mientras conserven el estatuto de refugiado o de protección subsidiaria."
+    }
+   ]
+  },
+  {
+   "id": "o-exigir-mas-para-obtener-y-conservar-la-nacionalidad",
+   "via": "Ley ordinaria que reforme los arts. 17 a 26 del Código Civil (nueva Ley de Nacionalidad)",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "La nacionalidad se regula por ley ordinaria, así que endurecer el acceso está a su alcance. Ampliar la pérdida tiene límites: nunca a españoles de origen, sin dejar apátridas, con examen individual de proporcionalidad y sin aplicarla a hechos anteriores a la ley.",
+   "estado": "Exige diez años de residencia legal (dos para iberoamericanos, Andorra, Filipinas, Guinea Ecuatorial, Portugal y sefardíes) y los exámenes DELE A2 y CCSE. El plazo de la Ley de Memoria Democrática para descendientes de exiliados terminó en octubre de 2025.",
+   "obstaculos": [
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "España se adhirió en 2018 a la Convención de 1961 para reducir la apatridia, que prohíbe retirar la nacionalidad si deja a la persona apátrida. Su declaración solo reservó la pérdida por servir a ejércitos o cargos de otro Estado, no por delitos.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Perder la nacionalidad española supone perder la ciudadanía de la UE. El TJUE exige un examen individual de las consecuencias y de su proporcionalidad, incluida la vida familiar y el interés de los hijos (caso Tjebbes).",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Ningún español de origen puede ser privado de la nacionalidad. Para los demás, la pérdida por delitos no puede aplicarse a hechos anteriores a la ley, por la prohibición de retroactividad de normas restrictivas de derechos.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Medidas de Vox: revisar concesiones fraudulentas exige procesos judiciales caso a caso, que hoy promueve el Fiscal en un plazo de quince años. Suprimir las «pasarelas rápidas» choca con la medida del PP de mantener la preferencia para la Hispanidad, que la Constitución permite mediante tratados de doble nacionalidad.",
+     "fuentes": [
+      "S2",
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 9.3 y 11)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11",
+     "tipo": "norma",
+     "dice": "La nacionalidad se adquiere, conserva y pierde según la ley; ningún español de origen podrá ser privado de ella; cabe concertar tratados de doble nacionalidad con países iberoamericanos."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Civil (arts. 22 y 25)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a25",
+     "tipo": "norma",
+     "dice": "Diez años de residencia, dos para iberoamericanos y otros; la sentencia firme por fraude anula la adquisición, a instancia del Fiscal en quince años."
+    },
+    {
+     "id": "S3",
+     "titulo": "Instrumento de adhesión a la Convención para reducir los casos de apatridia (1961)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-15455",
+     "tipo": "norma",
+     "dice": "Art. 8.1: no se privará de la nacionalidad si ha de convertir en apátrida. España se reservó solo la pérdida por servicio a armas o cargo político extranjero."
+    },
+    {
+     "id": "S4",
+     "titulo": "TJUE, asunto C-221/17, Tjebbes y otros (comunicado de prensa 26/19)",
+     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-03/cp190026es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "La pérdida de la nacionalidad que conlleva la de la ciudadanía de la UE exige un examen individual de proporcionalidad de sus consecuencias."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 20/2022, de Memoria Democrática (disposición adicional octava)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17099",
+     "tipo": "norma",
+     "dice": "Los descendientes de exiliados podían optar a la nacionalidad en dos años desde la entrada en vigor, prorrogables un año por el Consejo de Ministros."
+    },
+    {
+     "id": "S6",
+     "titulo": "El Gobierno amplía un año el plazo para optar a la nacionalidad española de la Ley de Memoria Democrática (Ministerio de Asuntos Exteriores)",
+     "url": "https://exteriores.gob.es/Consulados/riodejaneiro/es/Comunicacion/Noticias/Paginas/Articulos/El-Gobierno-ampl%c3%ada-un-a%c3%b1o-el-plazo-para-optar-a-la-nacionalidad-espa%c3%b1ola-recogido-en-la-Ley-de-Memoria-Democr%c3%a1tica.aspx",
+     "tipo": "oficial",
+     "dice": "El Consejo de Ministros aprobó en julio de 2024 ampliar un año el plazo, que vencía el 22 de octubre de 2024."
+    }
+   ]
+  },
+  {
+   "id": "m-endurecer-los-requisitos-para-adquirir-la-nacionalidad",
+   "via": "Ley ordinaria que reforme el art. 22 del Código Civil y real decreto que modifique el RD 1004/2015 sobre las pruebas",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "La Constitución remite a la ley la adquisición de la nacionalidad, y basta una ley ordinaria. Ya se exigen residencia legal y continuada, español A2 y un examen de Constitución y cultura; endurecerlos no choca con ninguna norma superior si no se aplica a solicitudes ya presentadas.",
+   "estado": "Exige diez años de residencia legal, continuada e inmediatamente anterior (art. 22 CC), buena conducta cívica e integración, acreditada con el DELE A2 y la prueba CCSE del Instituto Cervantes (RD 1004/2015).",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Aplicar los nuevos requisitos a expedientes ya en trámite plantearía problemas de seguridad jurídica. Lo habitual es un régimen transitorio para las solicitudes presentadas.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 9.3 y 11.1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11",
+     "tipo": "norma",
+     "dice": "La nacionalidad española se adquiere, se conserva y se pierde de acuerdo con lo establecido por la ley; garantía de seguridad jurídica."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Civil (art. 22)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
+     "tipo": "norma",
+     "dice": "Diez años de residencia legal, continuada e inmediatamente anterior; buena conducta cívica y suficiente grado de integración en la sociedad española."
+    },
+    {
+     "id": "S3",
+     "titulo": "Real Decreto 1004/2015, Reglamento del procedimiento para la adquisición de la nacionalidad española por residencia",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12047",
+     "tipo": "norma",
+     "dice": "Art. 6: pruebas DELE A2 y CCSE del Instituto Cervantes; dispensados del DELE los nacionales de países hispanohablantes."
+    }
+   ]
+  },
+  {
+   "id": "m-ampliar-la-perdida-de-nacionalidad-de-los-no",
+   "via": "Ley ordinaria que añada supuestos de pérdida por condena firme al art. 25 del Código Civil",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La Constitución permite que la ley regule la pérdida de nacionalidad de quienes no son españoles de origen. Debe evitar la apatridia, como prevé el PP y no menciona Vox, permitir un examen individual de proporcionalidad y aplicarse solo a delitos cometidos tras la reforma.",
+   "estado": "Hoy los no españoles de origen solo la pierden por usar en exclusiva la nacionalidad renunciada durante tres años o servir a armas o cargos extranjeros contra la prohibición del Gobierno; el fraude anula la adquisición (art. 25 CC).",
+   "obstaculos": [
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "La Convención de 1961, vigente para España desde 2018, prohíbe privar de la nacionalidad si deja a la persona apátrida. España solo se reservó la pérdida por servicio militar o cargo político extranjero, no por delitos. La versión de Vox, sin esa salvaguarda, debe incorporarla.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "La pérdida automática por ministerio de la ley sería incompatible con el derecho de la UE si no permite un examen individual de sus consecuencias, incluida la vida familiar y el interés de los hijos.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Solo cabe para quienes no son españoles de origen. Al funcionar como consecuencia de una condena, no puede aplicarse a delitos cometidos antes de la ley, y debe evitarse una discriminación arbitraria entre españoles (art. 14).",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 9.3, 11.2 y 14)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11",
+     "tipo": "norma",
+     "dice": "Ningún español de origen podrá ser privado de su nacionalidad; irretroactividad de las disposiciones restrictivas de derechos individuales."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Civil (art. 25)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a25",
+     "tipo": "norma",
+     "dice": "Pérdida por usar tres años la nacionalidad renunciada o servir a armas o cargo político extranjero contra la prohibición del Gobierno; nulidad por fraude."
+    },
+    {
+     "id": "S3",
+     "titulo": "Instrumento de adhesión a la Convención para reducir los casos de apatridia (1961)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-15455",
+     "tipo": "norma",
+     "dice": "Art. 8.1: los Estados no privarán de su nacionalidad a una persona si esa privación ha de convertirla en apátrida."
+    },
+    {
+     "id": "S4",
+     "titulo": "TJUE, asunto C-221/17, Tjebbes y otros (comunicado de prensa 26/19)",
+     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-03/cp190026es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "La pérdida automática sería incompatible con la proporcionalidad si la ley no permite en ningún momento un examen individual de sus consecuencias."
+    }
+   ]
+  },
+  {
+   "id": "o-exigir-a-los-inmigrantes-integracion-y-respeto-a",
+   "via": "Ley orgánica que reforme el art. 31.7 de la LO 4/2000 y desarrollo reglamentario del compromiso de integración",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Exigir un compromiso de integración para renovar la residencia, como propone el PP, cabe si las pruebas son proporcionadas y accesibles. Deportar a quien «trate de imponer costumbres» incompatibles con la dignidad de la mujer, como propone Vox, carece de definición legal y choca con la legalidad sancionadora y la libertad religiosa.",
+   "estado": "La ley ya valora en las renovaciones el «esfuerzo de integración», acreditado con un informe de la comunidad autónoma sobre la formación recibida (art. 31.7 LOEx). Las conductas como la mutilación genital o el matrimonio forzado ya son delito.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "alto",
+     "texto": "Medida de Vox: una expulsión es una sanción y exige conductas definidas con precisión por la ley (art. 25 CE). «Imponer costumbres o culturas ajenas» no lo está, y podría alcanzar ejercicios de la libertad religiosa e ideológica (art. 16 CE). Las conductas graves contra las mujeres ya son delitos que permiten expulsar tras la condena.",
+     "fuentes": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Medida del PP: el TJUE admite exámenes de integración cívica, pero el nivel exigido, el acceso a cursos, las tasas y las circunstancias personales (edad, analfabetismo) no pueden frustrar los derechos que dan las directivas. A ciudadanos de la UE y residentes de larga duración solo se les expulsa por amenazas graves y personales.",
+     "fuentes": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Los informes y la formación de integración los gestionan las comunidades autónomas o los ayuntamientos. El compromiso del PP necesita su colaboración para ofrecer cursos y acreditar el aprendizaje.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 16 y 25.1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25",
+     "tipo": "norma",
+     "dice": "Nadie puede ser condenado o sancionado por acciones que no constituyan infracción según la legislación vigente; se garantiza la libertad ideológica y religiosa."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros en España (art. 31.7)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#a31",
+     "tipo": "norma",
+     "dice": "En la renovación se valorará el esfuerzo de integración, acreditado con informe positivo de la comunidad autónoma sobre las acciones formativas del art. 2 ter."
+    },
+    {
+     "id": "S3",
+     "titulo": "TJUE, asunto C-579/13, P y S (comunicado de prensa 61/15)",
+     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2015-06/cp150061es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Cabe exigir un examen de integración cívica, pero nivel, acceso a cursos, tasas y circunstancias personales no deben poner en peligro los objetivos de la Directiva."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 10/1995, del Código Penal (art. 89)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a89",
+     "tipo": "norma",
+     "dice": "Las penas de prisión de más de un año impuestas a un extranjero se sustituyen por su expulsión, salvo que resulte desproporcionada."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva 2004/38/CE, sobre el derecho de los ciudadanos de la Unión a circular y residir libremente (art. 27)",
+     "url": "https://www.boe.es/doue/2004/158/L00077-00123.pdf",
+     "tipo": "norma",
+     "dice": "Las medidas de orden público se basan exclusivamente en la conducta personal, que debe ser una amenaza real, actual y suficientemente grave."
+    }
+   ]
+  },
+  {
+   "id": "o-priorizar-el-acceso-a-ayudas-prestaciones-y-servicios",
+   "via": "Leyes estatales y autonómicas de cada prestación (Ley 19/2021 del IMV, vivienda, educación, servicios sociales)",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La prioridad por arraigo del PP cabe si no exige a ciudadanos de la UE ni a residentes de larga duración más residencia de la que permite el derecho europeo. La preferencia por nacionalidad de Vox choca con la igualdad de trato de la UE. Vivienda y servicios sociales son autonómicos.",
+   "estado": "El Ingreso Mínimo Vital exige un año de residencia legal y no la nacionalidad (art. 10 Ley 19/2021). Pactos autonómicos PP-Vox de 2026 recogen la «prioridad nacional» ligada al arraigo y a la legalidad vigente.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "bloquea",
+     "texto": "Versión de Vox: los residentes de larga duración tienen derecho al mismo trato que los españoles en asistencia social y acceso a la vivienda (la directiva solo deja limitarlo a prestaciones básicas, que incluyen la renta mínima), igual que los refugiados y los ciudadanos de la UE. Reservar el IMV o dar preferencia a los españoles exige cambiar el derecho de la UE.",
+     "fuentes": [
+      "S3",
+      "S4",
+      "S5",
+      "S8"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Versión del PP: el TJUE consideró discriminación indirecta exigir diez años de residencia para una renta mínima, aunque el requisito valga también para los nacionales: un Estado no puede alargar los cinco años que dan la igualdad a los residentes de larga duración. Medir el «arraigo duradero» por años de residencia tiene ese riesgo; cabe con plazos moderados o criterios que no los excluyan.",
+     "fuentes": [
+      "S6"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El TC admite que la ley module algunos derechos de los extranjeros, pero no los que derivan de la dignidad, y exige que las condiciones sean proporcionadas a su finalidad. Una preferencia basada solo en la nacionalidad tendría que superar ese control y el del art. 14.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La vivienda, la asistencia social y buena parte de las becas, guarderías y comedores son de las comunidades y los ayuntamientos. El Estado solo puede actuar sobre sus propias prestaciones, como el IMV, o fijar condiciones básicas de igualdad.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 13.1, 14, 148.1.3.ª y 20.ª y 149.1.1.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13",
+     "tipo": "norma",
+     "dice": "Los extranjeros gozan de las libertades del Título I en los términos de tratados y ley; vivienda y asistencia social pueden ser competencia autonómica."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 236/2007, de 7 de noviembre (recurso contra la LO 8/2000)",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/6203",
+     "tipo": "jurisprudencia",
+     "dice": "El legislador puede condicionar derechos de los extranjeros, pero no los imprescindibles para la dignidad, y las condiciones deben ser proporcionadas a la finalidad (FJ 3 y 4)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Directiva 2003/109/CE, relativa al estatuto de los residentes de larga duración (art. 11)",
+     "url": "https://www.boe.es/doue/2004/016/L00044-00053.pdf",
+     "tipo": "norma",
+     "dice": "Art. 11.1: igualdad de trato en seguridad social, asistencia y protección social, becas y acceso a la vivienda. Art. 11.4: solo cabe limitarla a prestaciones básicas; el considerando 13 incluye la renta mínima."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2004/38/CE, sobre el derecho de los ciudadanos de la Unión a circular y residir libremente (art. 24)",
+     "url": "https://www.boe.es/doue/2004/158/L00077-00123.pdf",
+     "tipo": "norma",
+     "dice": "Los ciudadanos de la Unión residentes gozarán de igualdad de trato respecto de los nacionales, con excepciones en los primeros tres meses."
+    },
+    {
+     "id": "S5",
+     "titulo": "Tratado de Funcionamiento de la Unión Europea (art. 18)",
+     "url": "https://www.boe.es/doue/2010/083/Z00047-00199.pdf",
+     "tipo": "norma",
+     "dice": "En el ámbito de aplicación de los Tratados se prohibirá toda discriminación por razón de la nacionalidad."
+    },
+    {
+     "id": "S6",
+     "titulo": "TJUE, asuntos acumulados C-112/22 y C-223/22, CU y ND (comunicado de prensa 115/24)",
+     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-07/cp240115es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "No cabe supeditar la asistencia social de residentes de larga duración a diez años de residencia: es discriminación indirecta."
+    },
+    {
+     "id": "S7",
+     "titulo": "Ley 19/2021, de 20 de diciembre, por la que se establece el ingreso mínimo vital",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+     "tipo": "norma",
+     "dice": "Art. 10.1.a: residencia legal y efectiva en España, continuada e ininterrumpida, durante al menos el año anterior a la solicitud."
+    },
+    {
+     "id": "S8",
+     "titulo": "Reglamento (UE) 2024/1347, sobre requisitos para el reconocimiento de beneficiarios de protección internacional (arts. 24, 31 y 42)",
+     "url": "https://boe.es/doue/2024/1347/L00001-00034.pdf",
+     "tipo": "norma",
+     "dice": "Art. 31.1: los beneficiarios de protección internacional recibirán el mismo trato que los nacionales en seguridad social y asistencia social. Aplicable desde el 1-7-2026."
+    }
+   ]
+  },
+  {
+   "id": "o-defender-la-unidad-de-espana-y-el-orden",
+   "via": "Ley orgánica que reforme el Código Penal (sedición, convocatoria ilegal de referéndum); para ilegalizar partidos, reforma de la LO 6/2002 de Partidos",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Recuperar la sedición y el delito de convocar referéndums ilegales cabe con una ley orgánica a su alcance, solo para hechos futuros. Ilegalizar partidos por atacar la unidad de España, como propone Vox, choca con el TC y el TEDH si se basa en ideas y no en conductas violentas.",
+   "estado": "La sedición se suprimió en 2022 y se reformaron los desórdenes públicos agravados. El delito de convocar referéndums ilegales existió de 2003 a 2005. La Ley de Partidos solo ilegaliza por conductas violentas o de apoyo al terrorismo.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "alto",
+     "texto": "Medida de Vox: el TC dijo que en España no cabe una «democracia militante» que exija adhesión a la Constitución. Cualquier proyecto, incluida la independencia, es compatible con ella si no se defiende con actividades que vulneren principios democráticos o derechos. La Ley de Partidos se salvó porque castiga conductas, no programas ni ideologías.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "alto",
+     "texto": "El TEDH condenó la disolución de un partido acusado de amenazar la integridad territorial: no se puede impedir a un grupo político debatir la situación de parte de la población y buscar soluciones por medios democráticos (STEDH Partido Comunista Unificado de Turquía c. Turquía, 1998).",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Los nuevos delitos de sedición y de convocatoria ilegal de referéndum solo se aplicarían a hechos posteriores a la reforma: la ley penal desfavorable no es retroactiva. Los tipos deben estar definidos con precisión.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 6, 22 y 25.1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6",
+     "tipo": "norma",
+     "dice": "La creación de partidos y su actividad son libres dentro del respeto a la Constitución y la ley; nadie puede ser castigado por actos que no fueran delito cuando se cometieron."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Penal (arts. 2, 506 bis, 544 y 557)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "El art. 506 bis fue añadido por la LO 20/2003 y suprimido por la LO 2/2005; el 544 (sedición) fue suprimido por la LO 14/2022."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 6/2002, de Partidos Políticos (art. 9)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-12756",
+     "tipo": "norma",
+     "dice": "Un partido será ilegal cuando su actividad vulnere los principios democráticos mediante conductas reiteradas y graves: violencia, apoyo al terrorismo o vulneración sistemática de derechos."
+    },
+    {
+     "id": "S4",
+     "titulo": "STC 48/2003, de 12 de marzo (recurso contra la Ley de Partidos)",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/4823",
+     "tipo": "jurisprudencia",
+     "dice": "No cabe una «democracia militante» que imponga la adhesión positiva a la Constitución; cualquier proyecto es compatible si no se defiende vulnerando principios democráticos o derechos fundamentales (FJ 7)."
+    },
+    {
+     "id": "S5",
+     "titulo": "STEDH Partido Comunista Unificado de Turquía y otros c. Turquía (1998)",
+     "url": "https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-58128",
+     "tipo": "jurisprudencia",
+     "dice": "No puede justificarse obstaculizar a un grupo político solo porque busque debatir la situación de parte de la población y soluciones según reglas democráticas (§ 57)."
+    }
+   ]
+  },
+  {
+   "id": "m-recuperar-el-delito-de-sedicion-en-el-codigo",
+   "via": "Ley orgánica que reintroduzca el delito de sedición en el Código Penal (capítulo I del título XXII del libro II)",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "La sedición se suprimió por ley orgánica y otra ley orgánica puede reintroducirla, con la mayoría absoluta de PP y Vox. El nuevo delito solo se aplicaría a hechos posteriores, y los hechos del proceso independentista están además cubiertos por la Ley de Amnistía.",
+   "estado": "Suprimida por la LO 14/2022, que trasladó parte de esas conductas a los desórdenes públicos agravados del art. 557 CP (hasta cinco años de prisión cuando los comete una multitud organizada).",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "La ley penal que perjudica al reo no puede aplicarse a hechos anteriores. El nuevo tipo debe describir con precisión la conducta y coordinarse con los desórdenes públicos del art. 557 para no castigar dos veces lo mismo.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 25.1 y 81.1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25",
+     "tipo": "norma",
+     "dice": "Nadie puede ser condenado por acciones que en el momento de producirse no constituyan delito según la legislación vigente."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Penal (arts. 2, 544 y 557)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a544",
+     "tipo": "norma",
+     "dice": "Art. 544 suprimido por la LO 14/2022; el art. 557.2 castiga con prisión de tres a cinco años los desórdenes de una multitud idónea para afectar gravemente el orden público."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 14/2022, de 22 de diciembre, de transposición de directivas europeas y reforma de los delitos contra la integridad moral, desórdenes públicos y contrabando de armas de doble uso",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-21800",
+     "tipo": "norma",
+     "dice": "Suprime los delitos de sedición (arts. 544 a 549) y modifica el delito de desórdenes públicos del art. 557 del Código Penal."
+    }
+   ]
+  },
+  {
+   "id": "o-restringir-los-indultos-y-la-amnistia",
+   "via": "Ley orgánica que derogue la LO 1/2024 de amnistía y ley ordinaria que sustituya la Ley de indulto de 1870",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "baja",
+   "resumen": "PP y Vox pueden derogar la Ley de Amnistía y aprobar una nueva Ley del Indulto. La derogación no reabre los casos ya amnistiados. Si reactivaría las causas aún pendientes es dudoso y no tiene precedentes. El TC y el TJUE avalaron la ley en lo esencial.",
+   "estado": "La Ley de Amnistía (LO 1/2024) sigue vigente. El TC la avaló en lo sustancial en la STC 137/2025 y el TJUE la declaró compatible con el derecho de la UE el 16-7-2026. La Ley de indulto data de 1870.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "alto",
+     "texto": "Medida del PP: derogar la amnistía solo vale hacia el futuro. Donde ya se aplicó, la causa se cerró con sobreseimiento libre o absolución y la responsabilidad quedó extinguida; una ley desfavorable posterior no puede revivirla (art. 9.3 CE). En las causas pendientes, el art. 2.2 CP obliga a aplicar la ley penal más favorable; que la derogación las reactive es una inferencia sin precedente.",
+     "fuentes": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Prohibir los indultos «como contraprestación política» exige criterios que puedan comprobarse. Hoy el indulto se concede por real decreto del Gobierno sin una lista legal de motivos. Una ley de criterios objetivos es posible, pero probar la finalidad política de un indulto será difícil.",
+     "fuentes": [
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 1/2024, de 10 de junio, de amnistía para la normalización institucional, política y social en Cataluña",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11776",
+     "tipo": "norma",
+     "dice": "Amnistía actos del proceso independentista entre el 1-11-2011 y el 13-11-2023. Art. 11: aplicada en la instrucción, se decreta sobreseimiento libre; en juicio oral, sobreseimiento o sentencia absolutoria."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Penal (arts. 2 y 130)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a130",
+     "tipo": "norma",
+     "dice": "Art. 2.2: las leyes penales que favorezcan al reo tienen efecto retroactivo. Art. 130.1.4.º (redacción de la LO 1/2024): la responsabilidad criminal se extingue por la amnistía o el indulto."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española (arts. 9.3 y 62.i)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62",
+     "tipo": "norma",
+     "dice": "Irretroactividad de las disposiciones sancionadoras no favorables; el Rey ejerce el derecho de gracia con arreglo a la ley, que no podrá autorizar indultos generales."
+    },
+    {
+     "id": "S4",
+     "titulo": "STC 137/2025, de 26 de junio (recurso contra la LO 1/2024 de amnistía)",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/31575",
+     "tipo": "jurisprudencia",
+     "dice": "Estima parcialmente: inconstitucional el art. 1.1 con el alcance del FJ 8.3.5, nulo el art. 1.3 párrafo segundo, interpretación conforme del art. 13.2 y 13.3; desestima lo demás."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley de 18 de junio de 1870, de reglas para el ejercicio de la gracia de indulto",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1870-4759",
+     "tipo": "norma",
+     "dice": "Art. 1: los reos de toda clase de delitos podrán ser indultados. Art. 30: la concesión se hará en real decreto publicado en el BOE."
+    },
+    {
+     "id": "S6",
+     "titulo": "TJUE, asuntos C-523/24, Sociedad Civil Catalana, y C-666/24, ACVOT (comunicado de prensa 112/26, 16-7-2026)",
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260112es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "El Derecho de la Unión no se opone a la ley de amnistía: no afecta a los intereses financieros de la UE y respeta el efecto útil de la Directiva antiterrorista."
+    }
+   ]
+  },
+  {
+   "id": "m-prohibir-los-indultos-por-corrupcion-y-por-delitos",
+   "via": "Ley ordinaria que modifique la Ley de indulto de 1870 (arts. 1 a 3) para excluir determinados delitos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "La Constitución deja el indulto a lo que diga la ley, y ella misma lo excluye para delitos de los miembros del Gobierno (art. 102.3). Una ley ordinaria que reforme la de 1870 puede vetarlo para corrupción, terrorismo o delitos contra la integridad territorial. No afectaría a indultos ya concedidos.",
+   "estado": "La Ley de indulto permite indultar a «reos de toda clase de delitos» y solo excluye a procesados sin sentencia firme, a quienes no estén a disposición del tribunal y, con salvedades, a reincidentes.",
+   "obstaculos": [
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La exclusión tendrá que enumerar los delitos con precisión (malversación, cohecho, terrorismo, rebelión y otros) para no dejar dudas. Los indultos concedidos antes de la reforma seguirán siendo válidos.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 62.i y 102.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62",
+     "tipo": "norma",
+     "dice": "Art. 62.i: el Rey ejerce el derecho de gracia con arreglo a la ley, que no podrá autorizar indultos generales. Art. 102.3: la gracia no se aplica a la responsabilidad penal del Gobierno."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley de 18 de junio de 1870, de reglas para el ejercicio de la gracia de indulto (arts. 1 y 2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1870-4759",
+     "tipo": "norma",
+     "dice": "Los reos de toda clase de delitos podrán ser indultados; se exceptúan los no condenados en firme, los que no estén a disposición del tribunal y los reincidentes."
+    }
+   ]
+  },
+  {
+   "id": "o-acabar-con-el-narcotrafico-y-el-crimen-organizado",
+   "via": "Decisiones del Gobierno y presupuestos; ley orgánica para ampliar la competencia de la Audiencia Nacional (art. 65 LOPJ); ley ordinaria para el Fondo de bienes decomisados",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La seguridad pública es competencia del Estado, y crear unidades, comprar medios o recuperar OCON-Sur depende del Gobierno y del presupuesto. Las reformas legales están a su alcance. Lo condicionan la financiación sostenida y la colaboración de comunidades y ayuntamientos en el plan juvenil.",
+   "estado": "OCON-Sur se integró en otras estructuras en 2022. Está vigente el V Plan Especial de Seguridad del Campo de Gibraltar (2026-2027, seis provincias, 38,2 millones en 2026). Las narcolanchas son género prohibido desde 2018.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Escáneres en cuatro puertos, georradar, nuevas unidades y medios aéreos y marítimos requieren gasto plurianual. Hoy el Plan del Campo de Gibraltar dispone de 38,2 millones anuales. Destinar más bienes decomisados a la policía exige cambiar la ley, que reserva al menos la mitad del fondo a prevención y asistencia.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El plan juvenil de diez años depende de comunidades y ayuntamientos, que gestionan asistencia social, educación y servicios de juventud. La «zona de especial singularidad» es una reivindicación de sindicatos policiales y partidos; ni el programa ni la PNL andaluza de 2026 concretan sus efectos (incentivos, plantillas), que dependerían de Interior.",
+     "fuentes": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La Audiencia Nacional ya juzga el narcotráfico de grupos organizados con efectos en varias provincias. Ampliar su competencia exige reformar la Ley Orgánica del Poder Judicial, al alcance de su mayoría absoluta.",
+     "fuentes": [
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 148.1.20.ª y 149.1.29.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "La seguridad pública es competencia exclusiva del Estado; las comunidades autónomas pueden asumir la asistencia social."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto-ley 16/2018, de 26 de octubre, contra el tráfico ilícito de personas y mercancías en relación con las embarcaciones utilizadas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-14747",
+     "tipo": "norma",
+     "dice": "Declara género prohibido, a efectos de la ley de contrabando, las embarcaciones neumáticas y semirrígidas de más de 8 metros, o menores con 150 kW o más."
+    },
+    {
+     "id": "S3",
+     "titulo": "Interior refuerza con 38,2 millones las plantillas policiales y los medios del V Plan de Seguridad del Campo de Gibraltar (La Moncloa, 16-3-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2026/160326-plan-seguridad-campo-gibraltar.aspx",
+     "tipo": "oficial",
+     "dice": "Vigente desde el 1 de enero hasta el 31-12-2027 en seis provincias andaluzas; 18,8 millones para plantillas y 19,4 para medios materiales y tecnológicos en 2026."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 17/2003, que regula el Fondo de bienes decomisados por tráfico ilícito de drogas (art. 3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10828",
+     "tipo": "norma",
+     "dice": "Los Cuerpos y Fuerzas de Seguridad ya son beneficiarios; al menos el 50% de los recursos no adscritos va a prevención y asistencia a drogodependientes."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley Orgánica 6/1985, del Poder Judicial (art. 65)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666",
+     "tipo": "norma",
+     "dice": "La Audiencia Nacional enjuicia el tráfico de drogas cometido por bandas o grupos organizados que produzca efectos en distintas Audiencias."
+    },
+    {
+     "id": "S6",
+     "titulo": "El Parlamento andaluz respalda reactivar la unidad OCON-Sur contra el narcotráfico (Demócrata, 17-9-2026)",
+     "url": "https://www.democrata.es/actualidad/el-parlamento-andaluz-respalda-reactivar-la-unidad-ocon-sur-contra-el-narcotrafico-con-el-apoyo-de-pp-y-vox/",
+     "tipo": "prensa",
+     "dice": "Una PNL del PP, con votos de PP y Vox, pide recuperar OCON-Sur y declarar el litoral andaluz y el Guadalquivir zona de especial singularidad."
+    },
+    {
+     "id": "S7",
+     "titulo": "OCON-Sur enfrenta al PSOE con Moreno en plena ofensiva contra el narco (ESdiario, 19-9-2026)",
+     "url": "https://www.esdiario.com/andalucia/260919/198154/ocon-sur-enfrenta-psoe-moreno-plena-ofensiva-narco.html",
+     "tipo": "prensa",
+     "dice": "OCON-Sur nació en 2018; en 2022 Interior acabó con su estructura específica e integró sus efectivos y funciones en otros dispositivos."
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-los-medios-contra-el-narcotrafico-y-el",
+   "via": "Ley de Presupuestos Generales del Estado y contratos del Ministerio del Interior para medios y plantillas",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Comprar embarcaciones, helicópteros y drones y ampliar plantillas depende del Gobierno y del presupuesto, que PP y Vox pueden aprobar. No choca con ninguna norma superior. El límite es el coste: hoy el plan especial del Campo de Gibraltar dispone de 38,2 millones anuales.",
+   "estado": "El V Plan Especial de Seguridad del Campo de Gibraltar (2026-2027) dedica 19,4 millones en 2026 a medios materiales y tecnológicos y 18,8 millones a plantillas y refuerzos en seis provincias andaluzas.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Flota, helicópteros y drones exigen inversión y mantenimiento durante varios años, además de personal formado para operarlos. Hoy el plan especial dedica 19,4 millones anuales a medios materiales y tecnológicos.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Interior refuerza con 38,2 millones las plantillas policiales y los medios del V Plan de Seguridad del Campo de Gibraltar (La Moncloa, 16-3-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2026/160326-plan-seguridad-campo-gibraltar.aspx",
+     "tipo": "oficial",
+     "dice": "38,2 millones en 2026: 18,8 millones para cobertura de plantillas y refuerzo operativo y 19,4 millones para medios materiales, tecnológicos y de investigación."
+    },
+    {
+     "id": "S2",
+     "titulo": "Constitución Española (art. 149.1.29.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Seguridad pública, competencia exclusiva del Estado, sin perjuicio de las policías autonómicas previstas en los Estatutos."
+    }
+   ]
+  }
+ ]
+}

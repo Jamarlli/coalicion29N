@@ -1,0 +1,1025 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "bloques": [
+  {
+   "id": "instituciones",
+   "nombre": "Instituciones y modelo de Estado",
+   "subtemas": [
+    {
+     "id": "inst-corrupcion",
+     "nombre": "Corrupción, transparencia e integridad"
+    },
+    {
+     "id": "inst-constitucion",
+     "nombre": "Constitución, Corona y sistema electoral"
+    },
+    {
+     "id": "inst-gobierno-parlamento",
+     "nombre": "Gobierno y Parlamento"
+    },
+    {
+     "id": "inst-territorial",
+     "nombre": "Modelo territorial"
+    },
+    {
+     "id": "inst-financiacion-autonomica",
+     "nombre": "Financiación autonómica"
+    },
+    {
+     "id": "inst-local",
+     "nombre": "Ayuntamientos y financiación local"
+    },
+    {
+     "id": "inst-administracion",
+     "nombre": "Administración pública"
+    },
+    {
+     "id": "inst-medios",
+     "nombre": "Medios de comunicación"
+    },
+    {
+     "id": "inst-ceuta-melilla",
+     "nombre": "Ceuta y Melilla"
+    }
+   ],
+   "extractos": [
+    {
+     "id": "pp-0008",
+     "partido": "pp",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "España no necesita un Estado más grande, sino uno que funcione",
+     "pagina": 12,
+     "texto": "_Un Estado que funcione, que proteja y que sirva_\n\n_Mi compromiso es que las instituciones del Estado cumplan, igual que cumplen cada día los españoles_<sup>‘‘</sup>\n\nEl Estado es la organización política de la Nación y debe estar al servicio de los españoles. Su fortaleza debe garantizar nuestra libertad, nuestra seguridad y la igualdad ante la ley.\n\nHoy España no necesita un Estado más grande, necesita un Estado que funcione. Durante años ha ocurrido lo contrario. Se han multiplicado estructuras, normas y obligaciones mientras la Administración perdía capacidad para cumplir sus funciones más elementales.\n\nEl ciudadano lo sufre cada día. En sus trámites diarios, se le exigen plazos que la Administración no cumple y datos que ya tiene. Los impuestos se cobran a tiempo, pero se devuelven tarde y mal. Además, cuando llega lo importante, como una infraestructura que mantener, una frontera que proteger, una red criminal que combatir o una emergencia que gestionar, demasiadas veces el Estado aparece tarde, descoordinado o sin los medios necesarios.\n\nCuando falla en lo más básico, la decepción con quienes gobiernan acaba convirtiéndose en desconfianza hacia las instituciones. No podemos aceptar que el fracaso de un Gobierno termine desacreditando a la democracia. Recuperar esa confianza es la prioridad de la reconstrucción nacional."
+    },
+    {
+     "id": "pp-0009",
+     "partido": "pp",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "Conocer el gasto real y reducir estructura política y gastos innecesarios",
+     "pagina": 12,
+     "texto": "Este deterioro tiene arreglo, y comienza por conocer la situación real: en qué se ha gastado el dinero de los españoles, cómo se han concedido ayudas, subvenciones y contratos, en qué estado se encuentran los servicios públicos. Por reducir estructura política y gastos innecesarios, asegurar lo esencial y reforzar la presencia del Estado allí donde ha desaparecido.\n\nQueremos un Estado fuerte, ágil y a la altura de los españoles. Que atienda a tiempo, facilite la vida de quien cumple y dé a cada persona la libertad y las oportunidades para llegar tan lejos como su esfuerzo y su talento le permitan. Que acompañe a quien no puede o no llega. Que proteja nuestras fronteras y nuestra seguridad. Que mantenga las infraestructuras y responda rápido ante las emergencias. Que esté para lo importante y se aparte cuando estorba. Este es nuestro compromiso: que lo público vuelva a funcionar al servicio de los españoles."
+    },
+    {
+     "id": "pp-0012",
+     "partido": "pp",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "Menos ministerios, altos cargos y asesores, y fusión de organismos duplicados",
+     "pagina": 13,
+     "texto": "**3 REDUCIREMOS LA ESTRUCTURA POLÍTICA.** Habrá menos ministerios, altos cargos y asesores. Fusionaremos organismos con funciones duplicadas, eliminando estructuras y gastos administrativos innecesarios. Cerraremos los organismos que hayan perdido su finalidad, incluidos los creados para proyectos temporales ya concluidos. Cada nuevo organismo, agencia o fundación del Estado tendrá fecha de caducidad y sólo podrá prorrogarse cuando las Cortes voten mantenerlo. Los gestores de las empresas públicas serán elegidos por su experiencia, mérito y capacidad, no por afinidad política. Revisaremos todas las participaciones empresariales del Estado y venderemos aquellas que no respondan a un interés público o estratégico acreditado."
+    },
+    {
+     "id": "pp-0018",
+     "partido": "pp",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "Garantizar atención presencial, telefónica y digital al ciudadano",
+     "pagina": 14,
+     "texto": "**9 EL CIUDADANO SERÁ ATENDIDO Y DECIDIRÁ CÓMO.** Garantizaremos atención presencial, telefónica y digital. La cita previa servirá para organizar la atención, no para impedirla. Se extenderá la asistencia digital las 24 horas a todos los servicios para resolver las consultas más habituales. Las personas mayores, con discapacidad o sin medios digitales tendrán más ayuda para completar sus gestiones."
+    },
+    {
+     "id": "pp-0019",
+     "partido": "pp",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "Reconocer de oficio ayudas y prestaciones y automatizar procedimientos con IA",
+     "pagina": 14,
+     "texto": "**10 SE LE RECONOCERÁ DE OFICIO LO QUE CORRESPONDE.** Revisaremos uno a uno los procedimientos de la Administración del Estado para suprimir los que no hagan falta y automatizar de principio a fin los repetitivos, con inteligencia artificial y con supervisión humana en toda decisión que afecte a derechos. Cuando la Administración ya tenga los datos, las ayudas y prestaciones a las que un ciudadano tenga derecho se le reconocerán sin que tenga que pedirlas."
+    },
+    {
+     "id": "pp-0020",
+     "partido": "pp",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "Acortar los plazos de devolución de impuestos y unificar expedientes",
+     "pagina": 14,
+     "texto": "**11 Y LA ADMINISTRACIÓN CUMPLIRÁ SUS PLAZOS COMO CUMPLIMOS TODOS.** Acortaremos los plazos legales de devolución de impuestos, optimizaremos la diferencia entre retención y recaudación y agilizaremos el pago de las ayudas reconocidas. El Estado será tan diligente para devolver y pagar como para cobrar. Integraremos en un mismo expediente la tramitación de todas las autorizaciones o informes que necesite un proyecto o prestación (estatales, autonómicos y locales) y los que no dependan unos de otros se solicitarán simultáneamente. Reformaremos las reglas de suspensión para que los informes no vinculantes dejen de paralizar los expedientes cuando llegan tarde."
+    },
+    {
+     "id": "pp-0022",
+     "partido": "pp",
+     "subtema": "inst-ceuta-melilla",
+     "subtema_nombre": "Ceuta y Melilla",
+     "titular": "Plan de Reactivación de Ceuta y devolución de quienes entraron ilegalmente",
+     "pagina": 14,
+     "texto": "**13 RECUPERAREMOS LA NORMALIDAD EN CEUTA Y ASEGURAREMOS SU FUTURO.** Resolver la crisis de Ceuta será una prioridad desde el primer Consejo de Ministros. Procederemos a las devoluciones de quienes entraron ilegalmente y no tengan derecho a permanecer en España. Fortaleceremos físicamente la frontera y reclamaremos la cooperación de Marruecos en las readmisiones. Aprobaremos el Plan de Reactivación de Ceuta para que el respaldo del Estado continúe después de la emergencia. Reforzaremos la plantilla del hospital público e impulsaremos la construcción de nuevas viviendas para atender las necesidades de la población ceutí. Construiremos nuevas dependencias para la Policía Nacional y la Guardia Civil y desarrollaremos una base militar única."
+    },
+    {
+     "id": "pp-0023",
+     "partido": "pp",
+     "subtema": "inst-ceuta-melilla",
+     "subtema_nombre": "Ceuta y Melilla",
+     "titular": "Nuevo modelo de financiación y marco fiscal blindado para Ceuta y Melilla",
+     "pagina": 15,
+     "texto": "**14 DEFENDEREMOS LA ESPAÑOLIDAD DE CEUTA Y MELILLA CON RESPALDO Y RECURSOS.** Aprobaremos un nuevo modelo de financiación para ambas ciudades, blindando su marco fiscal e inversor y las bonificaciones en las cotizaciones de las actividades esenciales. Fortaleceremos los servicios estatales y sus plantillas. Una nueva ley permitirá adaptar la normativa urbanística y de suelo a las necesidades de Ceuta y Melilla. Impulsaremos su incorporación al Comité Europeo de las Regiones, para que las dos ciudades tengan voz propia en Europa."
+    },
+    {
+     "id": "pp-0024",
+     "partido": "pp",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "Plan Nacional de Presencia del Estado tras auditar su implantación territorial",
+     "pagina": 15,
+     "texto": "**15 AUDITAREMOS DÓNDE HA DESAPARECIDO LA ADMINISTRACIÓN GENERAL DEL ESTADO Y RESTABLECEREMOS SU PRESENCIA.** En los primeros seis meses revisaremos oficinas, plantillas e instalaciones por Comunidad Autónoma, provincia, isla y ciudad autónoma, y con ese diagnóstico aprobaremos un Plan Nacional de Presencia del Estado con recursos y calendario. Actuaremos primero donde esa presencia se haya debilitado, con especial atención al País Vasco, Navarra y Cataluña. Cubriremos vacantes, incentivaremos los destinos de difícil cobertura, rehabilitaremos oficinas, comisarías y cuarteles y reforzaremos delegaciones y subdelegaciones del Gobierno."
+    },
+    {
+     "id": "pp-0025",
+     "partido": "pp",
+     "subtema": "inst-territorial",
+     "subtema_nombre": "Modelo territorial",
+     "titular": "El Estado ejercerá sus competencias exclusivas en todo el territorio",
+     "pagina": 15,
+     "texto": "**16 LA ADMINISTRACIÓN GENERAL DEL ESTADO EJERCERÁ SUS COMPETENCIAS EN TODA ESPAÑA.** Defendemos el Estado de las Autonomías y el autogobierno de las Comunidades Autónomas en el marco de la Constitución. Cada Administración debe ejercer sus competencias y responder por ellas. El Estado ejercerá por sí mismo, en todo el territorio, las competencias exclusivas que la Constitución le atribuye. En las competencias que ya gestionan las Comunidades Autónomas, impulsaremos estándares comunes y sistemas digitales que se comuniquen entre sí."
+    },
+    {
+     "id": "pp-0027",
+     "partido": "pp",
+     "subtema": "inst-territorial",
+     "subtema_nombre": "Modelo territorial",
+     "titular": "Blindar la unidad de la Agencia Tributaria y la caja única",
+     "pagina": 15,
+     "texto": "**18 BLINDAREMOS LA UNIDAD DE LA AGENCIA TRIBUTARIA Y LA CAJA ÚNICA DE LA SEGURIDAD SOCIAL.** La gestión de los tributos del Estado no se fragmentará más. Reforzaremos la participación de las Comunidades Autónomas en los órganos de dirección de la Agencia Tributaria para hacer más transparentes sus decisiones, preservando su unidad. Blindaremos legalmente la caja única de la Seguridad Social: las cotizaciones seguirán financiando las pensiones y prestaciones en toda España, sin dividir los recursos por territorios."
+    },
+    {
+     "id": "pp-0065",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Diagnóstico: la democracia ha resistido un embate llegado desde el propio poder",
+     "pagina": 24,
+     "texto": "_El poder tiene límites. Los ciudadanos tienen derechos_\n\n_Mi compromiso es reparar el daño y cambiar las reglas que han permitido los abusos. Gobernar será servir a los españoles, no servirse de ellos_\n\nLa democracia española ha demostrado su fortaleza. En los últimos años, ha tenido que resistir el mayor embate de su historia, que ha llegado desde el propio poder. Se han llevado las instituciones al límite, se han intercambiado apoyos parlamentarios por privilegios impensables y se han debilitado controles que debían proteger a todos. Y, aun así, sigue en pie. Ha llegado la hora de reforzarla, de hacer que el abuso de poder no salga gratis. Porque si forzar las reglas democráticas más allá del límite no tiene consecuencias, quienes gobiernan sin escrúpulos siempre encontrarán motivos para ir un paso más allá.\n\nUna democracia sana exige que quienes gobiernan respondan por sus actos. Acabar con la corrupción y con los mecanismos que la protegen es una condición de la reconstrucción nacional.\n\nEl sistema tiene cinco momentos de debilidad que el poder puede aprovechar para imponer sus intereses: cuando necesita apoyos para una investidura, cuando negocia los presupuestos, cuando elige a quienes deben controlarlo, cuando maneja dinero público sin suficiente transparencia y cuando recurre a vías excepcionales para aprobar leyes."
+    },
+    {
+     "id": "pp-0066",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Reformas en investidura, presupuestos, nombramientos y procedimientos excepcionales",
+     "pagina": 24,
+     "texto": "Ahí concentraremos nuestras reformas. En evitar que la investidura dependa de las imposiciones de unos pocos diputados. En dar estabilidad a los presupuestos para que las cuentas públicas no dependan cada año del regateo partidista. En separar el nombramiento de los órganos independientes de los pactos para formar o sostener un Gobierno. En cerrar los espacios de opacidad y de uso privado del dinero público. Y en acotar la urgencia y los procedimientos excepcionales, reforzando al mismo tiempo la calidad de las leyes, la seguridad jurídica y la capacidad del Parlamento para exigir comparecencias, respuestas y rendición de cuentas.\n\nUn Gobierno debe poder gobernar con estabilidad y responder de sus decisiones. Queremos transformar España y, al mismo tiempo, reforzar las garantías democráticas para que ningún Gobierno vuelva a cometer los abusos que hemos visto estos años. Estas reglas nos obligarán también a nosotros. Por eso las proponemos antes de gobernar, y no después. Esa es la verdadera reconstrucción institucional que proponemos: recuperar la confianza de los españoles en nuestra democracia."
+    },
+    {
+     "id": "pp-0067",
+     "partido": "pp",
+     "subtema": "inst-constitucion",
+     "subtema_nombre": "Constitución, Corona y sistema electoral",
+     "titular": "Reforzar el control del voto por correo en todo su recorrido",
+     "pagina": 24,
+     "texto": "**56 REFORZAREMOS EL CONTROL DEL VOTO POR CORREO EN TODO SU RECORRIDO.** Garantizaremos el ejercicio efectivo y seguro del derecho al voto por correo. La Administración electoral reforzará el control y la supervisión de la recepción, custodia y entrega de los votos por parte de Correos. Reforzaremos la identificación al solicitar y entregar el voto, con garantías para quien no pueda hacerlo personalmente. Y mantendremos la posibilidad de que cada elector pueda hacer seguimiento del sobre electoral y recibir una notificación de que el voto emitido por correo ha sido entregado al presidente de la mesa electoral."
+    },
+    {
+     "id": "pp-0068",
+     "partido": "pp",
+     "subtema": "inst-constitucion",
+     "subtema_nombre": "Constitución, Corona y sistema electoral",
+     "titular": "Inelegibilidad de condenados por terrorismo, corrupción grave y declarados en rebeldía",
+     "pagina": 25,
+     "texto": "**57 LOS CONDENADOS POR TERRORISMO NO TENDRÁN CABIDA EN LAS INSTITUCIONES.** Ampliaremos las incompatibilidades e inelegibilidades aplicables a los condenados por terrorismo, así como a los condenados por corrupción grave, delitos contra la vida o delitos graves contra las instituciones del Estado. También ampliaremos las causas de inelegibilidad para impedir que quienes se sustraigan voluntariamente a la acción de la Justicia y hayan sido declarados en rebeldía por delitos graves puedan presentarse a elecciones u ocupar cargos públicos mientras persista esa situación."
+    },
+    {
+     "id": "pp-0069",
+     "partido": "pp",
+     "subtema": "inst-constitucion",
+     "subtema_nombre": "Constitución, Corona y sistema electoral",
+     "titular": "Reforzar la Junta Electoral Central con medios propios y estables",
+     "pagina": 25,
+     "texto": "**58 LAS DECISIONES DE LA JUNTA ELECTORAL SE HARÁN CUMPLIR.** Reforzaremos la Junta Electoral Central con medios propios y estables, y capacidad efectiva para hacer cumplir sus acuerdos durante la campaña."
+    },
+    {
+     "id": "pp-0070",
+     "partido": "pp",
+     "subtema": "inst-territorial",
+     "subtema_nombre": "Modelo territorial",
+     "titular": "No ceder competencias básicas del Estado a cambio de apoyos de investidura",
+     "pagina": 25,
+     "texto": "**59 LA IGUALDAD DE LOS ESPAÑOLES NO SERÁ EL PRECIO DE UNA INVESTIDURA.** No habrá cesiones en materia de igualdad básica, Hacienda general, Seguridad Social, Defensa y Fuerzas Armadas, política exterior y política migratoria y fronteras a cambio de apoyos para formar o sostener un Gobierno. Preservaremos la capacidad del Estado para cumplir sus responsabilidades y evaluaremos cualquier transferencia por sus efectos sobre la igualdad de los españoles."
+    },
+    {
+     "id": "pp-0072",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Reformar el suplicatorio y limitar los aforamientos",
+     "pagina": 25,
+     "texto": "**61 REFORMAREMOS EL SUPLICATORIO Y REVISAREMOS LOS AFORAMIENTOS.** Evitaremos que el suplicatorio pueda convertirse en un instrumento de impunidad ante la Justicia. Corregiremos la extensión excesiva de los aforamientos para devolverlos a una concepción limitada y justificada, conforme a la Constitución y a los estándares europeos."
+    },
+    {
+     "id": "pp-0073",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Publicar íntegramente los acuerdos de investidura y de legislatura",
+     "pagina": 25,
+     "texto": "**62 NINGÚN PACTO PARA GOBERNAR SE ESCONDERÁ A LOS ESPAÑOLES.** Impulsaremos la obligación de publicar íntegramente los acuerdos de investidura, de legislatura y de apoyo parlamentario que permitan formar o sostener un Gobierno. No habrá anexos reservados ni compromisos políticos ocultos."
+    },
+    {
+     "id": "pp-0074",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Regular un procedimiento formal de traspaso de poderes entre Gobiernos",
+     "pagina": 25,
+     "texto": "**63 EL TRASPASO DE PODERES TENDRÁ CONTENIDO, PLAZOS Y RESPONSABLES.** Regularemos un procedimiento formal de transición entre Gobiernos. Cada ministerio deberá entregar al nuevo Ejecutivo un informe completo y actualizado sobre la situación presupuestaria, las obligaciones económicas asumidas, los contratos y compromisos en vigor, los asuntos pendientes, los riesgos identificados y las decisiones que requieran continuidad inmediata. Se fijarán plazos y responsables del traspaso, y la ocultación deliberada de información o la entrega de datos falsos tendrá consecuencias."
+    },
+    {
+     "id": "pp-0075",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Estatuto institucional para el líder de la oposición",
+     "pagina": 25,
+     "texto": "**64 EL LÍDER DE LA OPOSICIÓN TENDRÁ UN ESTATUTO INSTITUCIONAL.** Consolidaremos la posición institucional del líder de la oposición y sus relaciones con el presidente del Gobierno. Estableceremos cauces obligatorios y regulares de interlocución e información sobre los principales asuntos de Estado, en materia de seguridad nacional, defensa, política exterior y crisis de especial gravedad, con las garantías de confidencialidad necesarias. Los asuntos de Estado volverán a ser de Estado."
+    },
+    {
+     "id": "pp-0076",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Convocar elecciones tras dos prórrogas presupuestarias consecutivas",
+     "pagina": 26,
+     "texto": "**65 DOS PRÓRROGAS PRESUPUESTARIAS OBLIGARÁN A CONVOCAR ELECCIONES.** El Gobierno cumplirá con su obligación constitucional de presentar cada año los Presupuestos Generales del Estado para que las Cortes los debatan. Promoveremos las reformas necesarias para que una segunda prórroga consecutiva provoque la disolución de las Cortes y la convocatoria de elecciones."
+    },
+    {
+     "id": "pp-0077",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "El Senado controlará cada año la ejecución de los presupuestos",
+     "pagina": 26,
+     "texto": "**66 EL SENADO TAMBIÉN CONTROLARÁ CÓMO SE GASTA CADA PRESUPUESTO.** El Senado examinará cada año la ejecución de los Presupuestos Generales del Estado y controlará la ejecución de los fondos europeos y las transferencias a las Comunidades Autónomas."
+    },
+    {
+     "id": "pp-0085",
+     "partido": "pp",
+     "subtema": "inst-corrupcion",
+     "subtema_nombre": "Corrupción, transparencia e integridad",
+     "titular": "La Abogacía del Estado no defenderá intereses particulares de altos cargos",
+     "pagina": 27,
+     "texto": "**74 LA ABOGACÍA DEL ESTADO NO DEFENDERÁ INTERESES PARTICULARES DE LOS ALTOS CARGOS.** Reformaremos su Reglamento para que el ejercicio de acciones judiciales en nombre de un miembro del Gobierno requiera una justificación expresa del interés general y de su relación con las funciones del cargo. La asistencia jurídica pública no podrá utilizarse para pleitos particulares ajenos al ejercicio legítimo de esas funciones."
+    },
+    {
+     "id": "pp-0086",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Refundar el CIS con dirección científica y presidente con mandato propio",
+     "pagina": 27,
+     "texto": "**75 REFUNDAREMOS EL CIS PARA DEVOLVERLE SU INDEPENDENCIA Y SU PRESTIGIO TÉCNICO.**\n\nSu dirección será científica y profesional, reduciremos los puestos de confianza y su presidente tendrá un mandato propio, que no dependerá de quien gobierne. Auditaremos su actividad desde 2018, recuperaremos las series históricas y daremos mayor transparencia a sus métodos, muestras y datos. El CIS concentrará su trabajo en conocer los grandes cambios de la sociedad española —familia, infancia, envejecimiento y movilidad social—. El Congreso de los Diputados podrá requerirle cualquier informe o investigación que se esté realizando o se haya realizado en cualquier momento."
+    },
+    {
+     "id": "pp-0087",
+     "partido": "pp",
+     "subtema": "inst-medios",
+     "subtema_nombre": "Medios de comunicación",
+     "titular": "Iniciar en cien días la reforma de RTVE y EFE",
+     "pagina": 27,
+     "texto": "**76 INICIAREMOS EN LOS PRIMEROS CIEN DÍAS LA REFORMA DE RTVE Y EFE PARA RECUPERAR SU INDEPENDENCIA.** Recuperar la credibilidad de los medios públicos es una cuestión democrática básica. Desde el inicio de la legislatura adoptaremos las medidas necesarias para garantizar una información rigurosa, plural e independiente, una dirección profesional y una verdadera vocación de servicio público."
+    },
+    {
+     "id": "pp-0088",
+     "partido": "pp",
+     "subtema": "inst-medios",
+     "subtema_nombre": "Medios de comunicación",
+     "titular": "Garantizar la libertad de prensa y proteger a periodistas y fuentes",
+     "pagina": 27,
+     "texto": "**77 GARANTIZAREMOS LA LIBERTAD DE PRENSA, EL PLURALISMO INFORMATIVO Y LA INDEPENDENCIA DE LOS MEDIOS DE COMUNICACIÓN FRENTE A CUALQUIER INJERENCIA DEL PODER POLÍTICO.** Reforzaremos la protección de los periodistas, de sus fuentes y del secreto profesional."
+    },
+    {
+     "id": "pp-0089",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Fijar por ley el mandato del presidente del INE",
+     "pagina": 27,
+     "texto": "**78 LAS ESTADÍSTICAS CONTARÁN LA REALIDAD, SIN PRESIONES DEL GOBIERNO.** Fijaremos por ley el mandato del presidente del INE y limitaremos su cese anticipado a causas tasadas. Aseguraremos la independencia de sus métodos, calendarios y publicaciones. El INE servirá para conocer la realidad del país, también cuando los datos incomoden al Gobierno."
+    },
+    {
+     "id": "pp-0090",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Requisitos de independencia para presidir el Consejo de Estado",
+     "pagina": 28,
+     "texto": "**79 EL CONSEJO DE ESTADO SERVIRÁ AL ESTADO, NO A LOS PARTIDOS POLÍTICOS.** Modificaremos los requisitos para nombrar a su presidente: no podrán ser elegidos aquellos candidatos que en los últimos cinco años hayan ocupado puestos como cargo electo, miembro de gobiernos o cargo orgánico en un partido político u organización sindical o empresarial. El candidato a presidente comparecerá en el Congreso de los Diputados con carácter previo a su nombramiento, y se emitirá un dictamen sobre su idoneidad y la ausencia de conflictos de intereses. Además, potenciaremos su papel: el Consejo de Estado dictaminará antes de su aprobación todos los anteproyectos de ley orgánica y publicará sus dictámenes."
+    },
+    {
+     "id": "pp-0091",
+     "partido": "pp",
+     "subtema": "inst-corrupcion",
+     "subtema_nombre": "Corrupción, transparencia e integridad",
+     "titular": "Tribunal de Cuentas con acceso en tiempo real a contratos y subvenciones",
+     "pagina": 28,
+     "texto": "**80 EL TRIBUNAL DE CUENTAS FISCALIZARÁ EN TIEMPO ÚTIL, NO CUANDO YA SEA TARDE.** Afianzaremos su independencia, profesionalidad y capacidad técnica para que pueda detectar irregularidades y exigir responsabilidades con mayor rapidez. Tendrá acceso en tiempo real a los datos de contratación, subvenciones, financiación política y grandes transferencias de fondos públicos. Dotaremos de mayor transparencia y publicidad a sus decisiones."
+    },
+    {
+     "id": "pp-0092",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Marco común de gobernanza para reguladores y autoridades independientes",
+     "pagina": 28,
+     "texto": "**81 LOS ÁRBITROS SERÁN INDEPENDIENTES.** Aprobaremos un marco común de gobernanza para los reguladores y las autoridades independientes, como el Banco de España, la CNMC, la CNMV, la AIReF y la Agencia Española de Protección de Datos. Sus máximos responsables serán elegidos entre profesionales independientes de acreditado prestigio que no hayan ejercido recientemente cargos políticos."
+    },
+    {
+     "id": "pp-0093",
+     "partido": "pp",
+     "subtema": "inst-corrupcion",
+     "subtema_nombre": "Corrupción, transparencia e integridad",
+     "titular": "Restablecer las penas por malversación y recuperar los activos de la corrupción",
+     "pagina": 28,
+     "texto": "**82 LOS CORRUPTOS DEVOLVERÁN LO ROBADO.** Restableceremos las penas por malversación. Reforzaremos la Oficina de Recuperación y Gestión de Activos para localizar y administrar los bienes procedentes de los delitos que se hayan cometido. Incorporaremos sin demora a la legislación española el marco penal europeo contra la corrupción para reforzar la persecución de estos delitos y el castigo a sus responsables."
+    },
+    {
+     "id": "pp-0095",
+     "partido": "pp",
+     "subtema": "inst-corrupcion",
+     "subtema_nombre": "Corrupción, transparencia e integridad",
+     "titular": "Trazabilidad digital única de contratos, subvenciones y transferencias públicas",
+     "pagina": 28,
+     "texto": "**84 NINGÚN EURO PÚBLICO QUEDARÁ FUERA DE CONTROL.** Implantaremos un sistema único e interoperable de trazabilidad digital de los contratos, las subvenciones y las grandes transferencias de fondos públicos de todas las administraciones, que identifique a los beneficiarios reales de las empresas adjudicatarias. Reforzaremos los controles de conflictos de interés, la protección efectiva de los informantes y el cruce de información entre órganos de control para detectar irregularidades con mayor rapidez."
+    },
+    {
+     "id": "pp-0096",
+     "partido": "pp",
+     "subtema": "inst-corrupcion",
+     "subtema_nombre": "Corrupción, transparencia e integridad",
+     "titular": "Convertir el Consejo de Transparencia en una Autoridad Independiente",
+     "pagina": 28,
+     "texto": "**85 LA INFORMACIÓN PÚBLICA NO SE OCULTARÁ SIN JUSTIFICACIÓN.** Transformaremos el Consejo de Transparencia y Buen Gobierno en una Autoridad Independiente de Transparencia y Buen Gobierno, que absorberá también la Oficina de Conflictos de Intereses, con capacidad efectiva para hacer cumplir sus resoluciones y sancionar los incumplimientos. Exigiremos que toda denegación de información esté motivada de forma expresa."
+    },
+    {
+     "id": "pp-0097",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Devolver a las Cortes su posición central frente a la deriva presidencialista",
+     "pagina": 29,
+     "texto": "**86 LA POLÍTICA VOLVERÁ AL PARLAMENTO.** Devolveremos a las Cortes su posición central en la política española, su prestigio y el pleno ejercicio de sus funciones, revirtiendo la deriva presidencialista de los últimos años. Gobernaremos con lealtad institucional y respeto a la división de poderes."
+    },
+    {
+     "id": "pp-0098",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Reformar los Reglamentos de las Cámaras para limitar prórrogas y enmiendas ajenas",
+     "pagina": 29,
+     "texto": "**87 LAS LEYES SE DEBATIRÁN SIN TRAMPAS NI ATAJOS.** Reformaremos los Reglamentos del Congreso y del Senado para limitar las prórrogas sucesivas de los plazos, de modo que sus Mesas no puedan bloquear una ley alargándolos injustificadamente ni vaciar el debate acortándolos a conveniencia. No se admitirán enmiendas ajenas al contenido de las leyes. Cada ley explicará el coste que impone a ciudadanos y empresas. Las que no cumplan su objetivo se corregirán o se derogarán. Las decisiones de las Mesas serán públicas. Reforzaremos los servicios jurídicos de las Cámaras y exigiremos que las Mesas motiven cualquier decisión que se aparte de sus informes. Las solicitudes de reconsideración deberán resolverse antes de la finalización de la tramitación de la ley a la que afecten. Fijaremos, además, plazos máximos para tramitar, debatir y votar en el Congreso las proposiciones de ley remitidas por el Senado."
+    },
+    {
+     "id": "pp-0099",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Reservar el decreto-ley a situaciones extraordinarias y urgentes",
+     "pagina": 29,
+     "texto": "**88 LA EXCEPCIÓN VOLVERÁ A SER SÓLO UNA EXCEPCIÓN.**\n\nReservaremos el decreto-ley a situaciones verdaderamente extraordinarias y urgentes. No podrá aprobarse otro con el contenido sustancial de uno rechazado por el Congreso durante el mismo periodo de sesiones. Limitaremos también el recurso a la urgencia, la lectura única y los procedimientos excepcionales que reducen el debate parlamentario. La falta de apoyos o la conveniencia del Gobierno no justificarán eludir la deliberación de las Cortes."
+    },
+    {
+     "id": "pp-0100",
+     "partido": "pp",
+     "subtema": "inst-gobierno-parlamento",
+     "subtema_nombre": "Gobierno y Parlamento",
+     "titular": "Obligar al Gobierno a atender las comparecencias acordadas por las Cortes",
+     "pagina": 29,
+     "texto": "**89 EL GOBIERNO NO PODRÁ ESQUIVAR EL CONTROL DE LAS CORTES.** Aseguraremos que el presidente y los miembros del Gobierno atiendan sin subterfugios las comparecencias acordadas por el Congreso y el Senado en el plazo que fijen sus Reglamentos. Cualquier imposibilidad de asistencia deberá justificarse con razones concretas, suficientes y debidamente acreditadas. El incumplimiento injustificado tendrá consecuencias parlamentarias expresamente previstas en los Reglamentos. El debate sobre el Estado de la Nación se celebrará en cada año completo de legislatura."
+    },
+    {
+     "id": "pp-0101",
+     "partido": "pp",
+     "subtema": "inst-corrupcion",
+     "subtema_nombre": "Corrupción, transparencia e integridad",
+     "titular": "Registro Nacional público y obligatorio de lobbies",
+     "pagina": 29,
+     "texto": "**90 LAS LEYES SE HARÁN A LA VISTA DE TODOS.** Regularemos la actividad de los lobbies ante el Gobierno y las Cortes. Crearemos un Registro Nacional público y obligatorio, dependiente de la Autoridad Independiente de Transparencia, en el que conste a quién representa cada grupo de interés."
+    },
+    {
+     "id": "pp-0102",
+     "partido": "pp",
+     "subtema": "inst-corrupcion",
+     "subtema_nombre": "Corrupción, transparencia e integridad",
+     "titular": "Sustituir la Ley de Secretos Oficiales de 1968 con plazos de desclasificación",
+     "pagina": 29,
+     "texto": "**91 LOS SECRETOS OFICIALES TENDRÁN LÍMITES Y FECHA DE CADUCIDAD.** Sustituiremos la Ley de Secretos Oficiales de 1968 por una nueva regulación con criterios claros para clasificar información, plazos máximos de desclasificación y control judicial efectivo. La información reservada deberá responder a una necesidad real de protección de la seguridad y los intereses del Estado, no a la conveniencia de quien gobierna."
+    },
+    {
+     "id": "pp-0103",
+     "partido": "pp",
+     "subtema": "inst-territorial",
+     "subtema_nombre": "Modelo territorial",
+     "titular": "Diagnóstico: una Nación dividida por tres fuerzas durante estos años",
+     "pagina": 31,
+     "texto": "_Ningún muro entre españoles_\n\n_Mi compromiso es derribar el muro que han levantado para separarnos y que los protagonistas de nuestra historia volvamos a ser nosotros, los españoles_\n\nLa Nación española ha estado sometida durante estos años a tres fuerzas que la dividen. Se ha negociado la soberanía nacional a cambio de apoyos parlamentarios. Se ha hecho de la confrontación entre españoles una forma de conservar el poder. Y se ha antepuesto la diferencia, territorial o de grupo, a la ciudadanía compartida.\n\nEl resultado es una España más fragmentada, más injusta y más débil. Un país en el que los derechos dependen demasiado del lugar en el que uno vive, en el que las diferencias se convierten con demasiada facilidad en privilegios o agravios y en el que lo que nos hace ciudadanos de un mismo país se ha ido diluyendo."
+    },
+    {
+     "id": "pp-0104",
+     "partido": "pp",
+     "subtema": "inst-territorial",
+     "subtema_nombre": "Modelo territorial",
+     "titular": "Que los derechos valgan lo mismo en toda España",
+     "pagina": 31,
+     "texto": "Nosotros creemos otra cosa. Que una nación es una comunidad de ciudadanos libres e iguales ante la ley y también una comunidad de afectos, vínculos y lealtades compartidas. Que España es plural y esa pluralidad forma parte de lo que somos. No necesitamos estar de acuerdo en todo, pero sí conservar la capacidad de acordar lo importante. Esa cultura del acuerdo, que tiene en el diálogo social su mejor ejemplo, forma parte de lo mejor de nuestro modelo democrático. Porque convivir no consiste en borrar nuestras diferencias, sino en impedir que nos separen.\n\nPor eso vamos a reunir lo que se ha separado: queremos que los derechos valgan lo mismo en cualquier lugar de España, que territorios, generaciones y personas vuelvan a reconocerse como parte de un mismo proyecto, que las infraestructuras funcionen y vertebren de verdad el país, que nuestra historia, nuestra cultura y nuestras tradiciones puedan seguir transmitiéndose como una herencia compartida y que la nacionalidad española recupere todo su valor como vínculo de pertenencia. Los españoles no tenemos que pensar igual para volver a hacer cosas juntos. Es suficiente con que la ley, los derechos y la libertad valgan lo mismo en toda España."
+    },
+    {
+     "id": "pp-0105",
+     "partido": "pp",
+     "subtema": "inst-territorial",
+     "subtema_nombre": "Modelo territorial",
+     "titular": "Mantener prestaciones al cambiar de comunidad y reforzar la Alta Inspección",
+     "pagina": 31,
+     "texto": "**92 LOS DERECHOS SERÁN DE LA PERSONA Y LA ACOMPAÑARÁN A CUALQUIER LUGAR DE ESPAÑA.** Cambiar de Comunidad Autónoma no significará perder prestaciones, empezar de cero un trámite o recibir peor atención. Fortaleceremos la Alta Inspección del Estado para que compruebe que los derechos reconocidos por ley nacional se ejercen en toda España."
+    },
+    {
+     "id": "pp-0113",
+     "partido": "pp",
+     "subtema": "inst-territorial",
+     "subtema_nombre": "Modelo territorial",
+     "titular": "Reconstruir el pacto territorial: diferencia sin privilegio y reglas comunes",
+     "pagina": 33,
+     "texto": "_Reconstruiremos el pacto territorial_\n\nEspaña no es uniforme. Sus territorios son distintos en población, tamaño, historia, necesidades y capacidad económica, y esa pluralidad forma parte de lo que somos. La autonomía existe precisamente para gobernar mejor esas diferencias, pero ni la diferencia puede convertirse en privilegio ni la solidaridad en irresponsabilidad. Reconoceremos sus necesidades reales, exigiremos responsabilidad en sus decisiones y garantizaremos reglas comunes."
+    },
+    {
+     "id": "pp-0114",
+     "partido": "pp",
+     "subtema": "inst-financiacion-autonomica",
+     "subtema_nombre": "Financiación autonómica",
+     "titular": "Nuevo modelo de financiación autonómica multilateral y fondo de nivelación transitorio",
+     "pagina": 33,
+     "texto": "**100 MISMAS REGLAS, CUENTAS CLARAS Y NINGÚN PRIVILEGIO A CAMBIO DE APOYO POLÍTICO.** Convocaremos la Conferencia de Presidentes al inicio de la legislatura para sentar las bases de un nuevo modelo de financiación autonómica, que se acordará de manera multilateral en el Consejo de Política Fiscal y Financiera y se llevará a las Cortes. Se aprobará un fondo de nivelación transitorio, financiado con recursos del Estado, que estará vigente hasta el momento en que entre en vigor el nuevo sistema de financiación. El nuevo sistema ampliará los recursos del conjunto de las Comunidades Autónomas y garantizará recursos suficientes para prestar los servicios públicos en condiciones de igualdad, de forma muy particular en el ámbito de la sanidad. Las autonomías podrán definir sus propias políticas tributarias dentro de sus competencias y responderán de sus gastos. La AIReF y el Ministerio de Hacienda participarán en el análisis del modelo."
+    },
+    {
+     "id": "pp-0115",
+     "partido": "pp",
+     "subtema": "inst-financiacion-autonomica",
+     "subtema_nombre": "Financiación autonómica",
+     "titular": "Ninguna comunidad saldrá del régimen común ni habrá regímenes bilaterales",
+     "pagina": 33,
+     "texto": "**101 NINGUNA COMUNIDAD SALDRÁ DEL SISTEMA COMÚN.** Ninguna de las Comunidades que actualmente integran el régimen común saldrá de él ni habrá nuevos regímenes singulares negociados bilateralmente al margen de este sistema. Lo que es de todos se decidirá entre todos, en los foros multilaterales previstos para ello."
+    },
+    {
+     "id": "pp-0116",
+     "partido": "pp",
+     "subtema": "inst-financiacion-autonomica",
+     "subtema_nombre": "Financiación autonómica",
+     "titular": "Cada comunidad responderá de su deuda, con reestructuración multilateral",
+     "pagina": 33,
+     "texto": "**102 CADA COMUNIDAD AUTÓNOMA RESPONDERÁ DE SU DEUDA** . Cada Comunidad responderá de sus decisiones y de su deuda. Trabajaremos de forma multilateral, en el Consejo de Política Fiscal y Financiera y con las mismas reglas para todas, en una reestructuración de la deuda de las Comunidades Autónomas. Retiraremos de forma gradual los mecanismos extraordinarios de financiación a medida que las Comunidades recuperen su autonomía financiera y vuelvan a acudir a los mercados. Los mecanismos excepcionales para situaciones de crisis tendrán reglas previas, transparentes y comunes para todos. Las Comunidades y Ciudades Autónomas tendrán un tratamiento específico en caso de emergencias o grandes catástrofes, como en el caso de Ceuta o Valencia."
+    },
+    {
+     "id": "pp-0117",
+     "partido": "pp",
+     "subtema": "inst-local",
+     "subtema_nombre": "Ayuntamientos y financiación local",
+     "titular": "Nuevo sistema de financiación local y uso de los ahorros municipales",
+     "pagina": 33,
+     "texto": "**103 LOS AYUNTAMIENTOS TENDRÁN FINANCIACIÓN SUFICIENTE Y PODRÁN USAR SUS AHORROS.** Pondremos en marcha un nuevo sistema de financiación local, estable, equitativo y coordinado con el autonómico. La financiación local premiará a los ayuntamientos que faciliten suelo y vivienda asequible. Revisaremos las transferencias y los tributos locales o cedidos, teniendo en cuenta también la población estacional y la dispersión poblacional. Reformaremos la Ley de Residuos para que los ayuntamientos puedan decidir sobre la tasa. Trabajaremos con los ayuntamientos que se encuentran en una peor situación financiera, estableciendo un nuevo marco para su deuda que les dé un nuevo horizonte de gestión e inversión. Revisaremos las competencias impropias que han ido asumiendo los ayuntamientos, regulándolas y dotándolas de financiación donde resulte necesario."
+    },
+    {
+     "id": "pp-0118",
+     "partido": "pp",
+     "subtema": "inst-local",
+     "subtema_nombre": "Ayuntamientos y financiación local",
+     "titular": "Estatuto de los Pequeños Municipios para reducir su burocracia",
+     "pagina": 33,
+     "texto": "**104 LOS PEQUEÑOS MUNICIPIOS TENDRÁN REGLAS A SU MEDIDA.** Aprobaremos el Estatuto de los Pequeños Municipios para reducir su burocracia, agilizar la contratación y facilitar que compartan personal y servicios. Aumentaremos el apoyo de las diputaciones en la gestión y la prestación de servicios. Ninguna obligación nueva del Estado llegará a un ayuntamiento sin financiación para cumplirla."
+    },
+    {
+     "id": "pp-0144",
+     "partido": "pp",
+     "subtema": "inst-territorial",
+     "subtema_nombre": "Modelo territorial",
+     "titular": "Reforma legal para proteger los símbolos del Estado y de las comunidades",
+     "pagina": 37,
+     "texto": "**128 LOS SÍMBOLOS DE ESPAÑA SERÁN RESPETADOS EN TODO EL TERRITORIO.** Llevaremos a cabo una reforma legal que rehabilite y proteja los símbolos del Estado, incluidos los de las Comunidades Autónomas."
+    },
+    {
+     "id": "pp-0256",
+     "partido": "pp",
+     "subtema": "inst-ceuta-melilla",
+     "subtema_nombre": "Ceuta y Melilla",
+     "titular": "Defender la españolidad de Ceuta, Melilla y Canarias y equilibrio con Marruecos y Argelia",
+     "pagina": 56,
+     "texto": "**237 ESPAÑA DEFENDERÁ SU INTEGRIDAD TERRITORIAL Y SUS INTERESES EN EL MAGREB.** Ceuta, Melilla y Canarias son España, igual que el resto de territorios españoles en el norte de África y nuestras aguas, y defenderemos su españolidad siempre. Volveremos a una política de equilibrio con Marruecos y Argelia, con una agenda que abarque lo político, lo económico, lo energético, lo migratorio y la seguridad."
+    },
+    {
+     "id": "vox-0001",
+     "partido": "vox",
+     "subtema": "inst-ceuta-melilla",
+     "subtema_nombre": "Ceuta y Melilla",
+     "titular": "Recuperar Ceuta: expulsar a los invasores y militarizar la frontera",
+     "pagina": 7,
+     "texto": "1. Recuperar Ceuta para los ceutíes\n\n- Expulsión de todos los invasores con carácter inmediato. Defender la españolidad de Ceuta y Melilla, y a los trabajadores, familias y empresas de estas dos ciudades españolas.\n\n- Militarización de la frontera para repeler cualquier intento futuro de invasión o ataque híbrido. Refuerzo de la protección de las fronteras terrestres de Ceuta y Melilla, sus aguas bajo soberanía española y su espacio aéreo.\n\n- Realizar un plan de inversiones que garantice el futuro y la prosperidad de ambas ciudades y su protección. Garantizar la libertad y seguridad de las familias españolas residentes en territorio nacional atacado y establecer medidas para evitar futuras invasiones así como reparar las consecuencias sociales, económicas y psicológicas de la producida en Ceuta.\n\n- Promover ante la Justicia el procesamiento a Pedro Sánchez y su gobierno por traición y delitos contra la seguridad del Estado por su actuación durante la invasión sufrida en Ceuta.\n\n- Impulsar sanciones, suspender acuerdos internacionales y revisar las relaciones diplomáticas hasta que Marruecos respete las fronteras y la soberanía de España."
+    },
+    {
+     "id": "vox-0025",
+     "partido": "vox",
+     "subtema": "inst-territorial",
+     "subtema_nombre": "Modelo territorial",
+     "titular": "Igualdad de servicios públicos para todos los españoles residan donde residan",
+     "pagina": 20,
+     "texto": "25. Poner en marcha todas las medidas necesarias para garantizar la calidad de los servicios públicos, la igualdad y los derechos de todos los españoles con independencia del lugar de España en el que residan, especialmente en los ámbitos de Educación, Sanidad, Seguridad y Justicia.\n\n**ES SENTIDO COMÚN**\n\n22<br>"
+    },
+    {
+     "id": "vox-0038",
+     "partido": "vox",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "Ventanilla y dato único con un expediente digital centralizado",
+     "pagina": 27,
+     "texto": "38. Instauración de la ventanilla y dato único en la Administración. Creación de un expediente digital único y centralizado que unifique la gestión de trámites para ciudadanos y empresas, obligando a las diferentes administraciones a compartir los datos entre sí."
+    },
+    {
+     "id": "vox-0039",
+     "partido": "vox",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "Fin de la cita previa en las oficinas públicas",
+     "pagina": 27,
+     "texto": "39. Fin de la cita previa. Derecho a ser atendido presencialmente en cualquier oficina pública de forma inmediata sin necesidad de solicitar turno por internet."
+    },
+    {
+     "id": "vox-0106",
+     "partido": "vox",
+     "subtema": "inst-corrupcion",
+     "subtema_nombre": "Corrupción, transparencia e integridad",
+     "titular": "Más medios a juzgados y unidades policiales contra la corrupción",
+     "pagina": 56,
+     "texto": "106. Revertir y poner fin a la gravísima degradación institucional promovida desde el Gobierno de Sánchez, la cual amenaza con romper la unidad y la igualdad de los españoles y quebrar nuestro Estado de Derecho. Máximo respeto por la actuación de todos los servidores públicos en su lucha contra la corrupción. Mayores medios y recursos a los juzgados y las unidades de la Guardia Civil y del Cuerpo Nacional de Policía especializadas en la lucha contra la corrupción."
+    },
+    {
+     "id": "vox-0107",
+     "partido": "vox",
+     "subtema": "inst-corrupcion",
+     "subtema_nombre": "Corrupción, transparencia e integridad",
+     "titular": "Auditoría integral de las Administraciones y responsabilidad patrimonial de corruptos",
+     "pagina": 57,
+     "texto": "107. Lucha contra la corrupción. Auditoría integral de todas las Administraciones con el fin destapar cualquier indicio de corrupción y llevarlo ante la Justicia. Reforzaremos la responsabilidad patrimonial personal de los cargos públicos condenados por delitos de corrupción, garantizando que respondan con todos sus bienes presentes y futuros por la totalidad del perjuicio económico causado a las arcas públicas, hasta su completa recuperación de los fondos públicos desviados."
+    },
+    {
+     "id": "vox-0108",
+     "partido": "vox",
+     "subtema": "inst-administracion",
+     "subtema_nombre": "Administración pública",
+     "titular": "Auditar el patrimonio inmobiliario del Estado y plan nacional de rehabilitación",
+     "pagina": 57,
+     "texto": "108. Auditoría del patrimonio inmobiliario del Estado. Los bienes inmuebles del Estado han de estar al servicio de las necesidades de la vivienda o de la mejor y más eficiente prestación de los servicios públicos de los españoles. No se ha de permitir por más tiempo que se conviertan en saunas de corrupción, se cedan gratuitamente para la ubicación de inmigrantes ilegales o se mantengan en estado de ruina. Plan Nacional de Rehabilitación del Patrimonio Inmobiliario para la revitalización y creación de empleo."
+    },
+    {
+     "id": "vox-0110",
+     "partido": "vox",
+     "subtema": "inst-medios",
+     "subtema_nombre": "Medios de comunicación",
+     "titular": "Limpiar RTVE de comisarios políticos y reformarla integralmente",
+     "pagina": 58,
+     "texto": "110. Limpiar RTVE de comisarios políticos, acabar con el despilfarro y ponerla al servicio de los españoles. Reforma integral de la Radio y la Televisión pública para que preste un verdadero servicio público informando con objetividad y pluralidad. Garantizar el derecho a comunicar o recibir libremente información veraz."
+    }
+   ]
+  },
+  {
+   "id": "digital",
+   "nombre": "Tecnología y entorno digital",
+   "subtemas": [
+    {
+     "id": "dig-ia",
+     "nombre": "Inteligencia artificial"
+    },
+    {
+     "id": "dig-plataformas",
+     "nombre": "Plataformas, redes sociales y menores"
+    },
+    {
+     "id": "dig-datos",
+     "nombre": "Datos, privacidad y soberanía digital"
+    }
+   ],
+   "extractos": [
+    {
+     "id": "pp-0187",
+     "partido": "pp",
+     "subtema": "dig-plataformas",
+     "subtema_nombre": "Plataformas, redes sociales y menores",
+     "titular": "Prohibir cuentas en redes sociales a menores de 14 y autorización parental hasta 16",
+     "pagina": 45,
+     "texto": "**168 NINGÚN MENOR DE 14 AÑOS PODRÁ TENER UNA CUENTA EN REDES SOCIALES, Y HASTA LOS 16 NECESITARÁ AUTORIZACIÓN DE SUS PADRES.** Los controles parentales y la verificación de edad serán obligatorios. El acceso a contenidos para adultos y a apuestas estará prohibido en todo caso. Las plataformas que incumplan estas obligaciones responderán con sanciones proporcionales a su facturación. Además, completaremos el Código Penal para que lo que es delito en la calle sea delito en el mundo digital. Reforzaremos la prevención y garantizaremos el descanso digital en periodo nocturno, los límites al scroll infinito y la posibilidad de fijar tiempos máximos de uso, así como el etiquetado obligatorio de contenidos. Se establecerán canales efectivos de denuncia y se aprobarán medidas de apoyo a víctimas. La formación y la prevención de la adicción a las pantallas serán esenciales."
+    },
+    {
+     "id": "pp-0209",
+     "partido": "pp",
+     "subtema": "dig-ia",
+     "subtema_nombre": "Inteligencia artificial",
+     "titular": "Apoyar la aplicación de la IA en las empresas con entornos de prueba",
+     "pagina": 48,
+     "texto": "**190 ESPAÑA SERÁ UN CENTRO DE APLICACIONES DE INTELIGENCIA ARTIFICIAL PARA LA ECONOMÍA REAL.** Apoyaremos a las empresas que lleven la IA del laboratorio a la fábrica. Las pymes tendrán aplicaciones listas para usar, con asesoramiento, formación y ayuda para protegerse frente a ciberataques. Habrá entornos de prueba seguros, sin cargas nacionales añadidas al marco europeo, y respuesta a los trámites en treinta días. La Agencia Española de Supervisión de Inteligencia Artificial (AESIA) acompañará a las empresas en el cumplimiento de las nuevas reglas, y no se limitará a vigilarlas."
+    },
+    {
+     "id": "vox-0037",
+     "partido": "vox",
+     "subtema": "dig-ia",
+     "subtema_nombre": "Inteligencia artificial",
+     "titular": "Impulsar la inteligencia artificial en la economía y en las administraciones",
+     "pagina": 27,
+     "texto": "37. Sumar a España a la carrera de la Inteligencia Artificial. Impulsar la investigación, el desarrollo y la aplicación de la inteligencia artificial como motor de desarrollo de la economía nacional, que aumente la productividad, contribuya a crear empleos de calidad y a mejorar la vida de los españoles. Facilitar su implantación en nuestras empresas, especialmente pymes y autónomos, y promover la formación de trabajadores y jóvenes para aprovechar las nuevas oportunidades presentes y futuras. Implantarla en las administraciones para reducir la burocracia y mejorar los servicios públicos, garantizando siempre la atención presencial."
+    },
+    {
+     "id": "vox-0097",
+     "partido": "vox",
+     "subtema": "dig-plataformas",
+     "subtema_nombre": "Plataformas, redes sociales y menores",
+     "titular": "Proteger a los menores de riesgos digitales como el juego o la pornografía",
+     "pagina": 52,
+     "texto": "97. Protección de los menores y la infancia. Preservar la inocencia de los menores y protegerlos frente a los riesgos presentes en los entornos digitales, tales como la adicción al juego o la pornografía o la mayor vulnerabilidad ante ciertos delitos."
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "nombre": "España en el mundo",
+   "subtemas": [
+    {
+     "id": "ext-ue",
+     "nombre": "Unión Europea"
+    },
+    {
+     "id": "ext-politica",
+     "nombre": "Política exterior y multilateralismo"
+    },
+    {
+     "id": "ext-conflictos",
+     "nombre": "Conflictos internacionales"
+    },
+    {
+     "id": "ext-cooperacion",
+     "nombre": "Cooperación al desarrollo"
+    },
+    {
+     "id": "ext-exterior-ciudadania",
+     "nombre": "Españoles en el exterior"
+    }
+   ],
+   "extractos": [
+    {
+     "id": "pp-0154",
+     "partido": "pp",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Promoción exterior de la cultura con el español como eje diplomático",
+     "pagina": 38,
+     "texto": "**138 PROYECTAREMOS AL MUNDO LO MEJOR DE ESPAÑA.** Impulsaremos la promoción exterior de nuestra cultura, nuestro patrimonio, el turismo, las universidades, la gastronomía y el deporte para aumentar la presencia y la influencia de España en el mundo. El español será el eje de nuestra diplomacia cultural: reforzaremos su enseñanza y la proyección internacional de nuestras industrias culturales y de entretenimiento. Promoveremos también las lenguas cooficiales como parte del patrimonio cultural común de España."
+    },
+    {
+     "id": "pp-0253",
+     "partido": "pp",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Política exterior de Estado y autorización de las Cortes en acuerdos de soberanía",
+     "pagina": 55,
+     "texto": "**234 LA POLÍTICA EXTERIOR VOLVERÁ A SER DE ESTADO: DEFENDERÁ EL INTERÉS NACIONAL, PROTEGERÁ A LOS ESPAÑOLES Y ABRIRÁ MERCADOS A NUESTRAS EMPRESAS.** Buscaremos consensos en la política exterior española y la orientaremos a proteger a los españoles, defender a nuestras empresas y abrir mercados. Los objetivos nacionales no cambiarán al ritmo de la conveniencia de un presidente, y la política exterior no volverá a utilizarse como instrumento electoral. Ningún cambio de posición sobre nuestros intereses esenciales se adoptará sin informar antes al Parlamento. No firmaremos ningún acuerdo que afecte a la soberanía o a las fronteras sin la autorización de las Cortes. Actuaremos con firmeza, previsibilidad y lealtad a nuestros aliados. Al inicio de la legislatura presentaremos en las Cortes una Estrategia de Acción Exterior."
+    },
+    {
+     "id": "pp-0254",
+     "partido": "pp",
+     "subtema": "ext-ue",
+     "subtema_nombre": "Unión Europea",
+     "titular": "Situar a España en el centro de las decisiones de la Unión Europea",
+     "pagina": 55,
+     "texto": "**235 ESPAÑA VOLVERÁ A ESTAR DONDE SE DECIDE EUROPA** . Hace cuarenta años, España se incorporó al proyecto europeo con una democracia recién estrenada y una economía que llegaba tarde a casi todo. Desde entonces hemos vivido el periodo más largo de paz, libertad y prosperidad de nuestra historia. Pero Europa está hoy ante la decisión más seria desde su fundación. Tiene una guerra en su frontera, compite con potencias que no comparten sus valores y depende de otros para la energía, la tecnología y la defensa. Puede seguir siendo una potencia o resignarse a ser un museo. Nosotros queremos que decida, y queremos que España, la cuarta economía de la Unión, esté sentada en la mesa donde se decide. Por eso, trabajaremos para que la Unión reúna la fuerza política, económica y militar que necesita para defender sus valores y garantizar la seguridad y la prosperidad de las próximas generaciones, con un mercado único sin barreras, interconexiones energéticas, compras conjuntas de defensa y tecnología propia. Defenderemos la libertad, el Estado de derecho y la integridad territorial de cada país europeo, y apoyaremos la ampliación sólo cuando los candidatos cumplan los requisitos y su entrada haga más fuerte a la Unión. España ha ganado mucho con Europa. Ha llegado la hora de que Europa gane con España."
+    },
+    {
+     "id": "pp-0255",
+     "partido": "pp",
+     "subtema": "ext-ue",
+     "subtema_nombre": "Unión Europea",
+     "titular": "Defender la PAC y la cohesión sin recortes en el presupuesto europeo 2028-2034",
+     "pagina": 56,
+     "texto": "**236 NO NOS LEVANTAREMOS DE LA MESA SIN UN BUEN ACUERDO PARA ESPAÑA EN EL PRÓXIMO PRESUPUESTO EUROPEO.** La Unión está negociando su presupuesto para 2028-2034. Será el primero sin los fondos de recuperación y el primero en el que Europa empieza a devolver la deuda común de la pandemia. La Comisión propone fundir la PAC y los fondos de cohesión en un único plan por país, y España es uno de los Estados que más recibe de las dos. Defenderemos que la PAC y la cohesión sigan siendo políticas propias, con fondos propios y sin recortes para España, que el nuevo fondo de competitividad llegue a la industria y a la ciencia españolas y que la defensa europea se financie con compras conjuntas. Iremos a Bruselas a defender cada euro de los agricultores, de las regiones y de la industria españoles, y volveremos con lo que nuestro país merece."
+    },
+    {
+     "id": "pp-0258",
+     "partido": "pp",
+     "subtema": "ext-conflictos",
+     "subtema_nombre": "Conflictos internacionales",
+     "titular": "Apoyar los esfuerzos de la ONU para una solución en el Sáhara Occidental",
+     "pagina": 56,
+     "texto": "**239 UNA SOLUCIÓN PARA EL SÁHARA OCCIDENTAL** . Apoyaremos los esfuerzos de Naciones Unidas en el Sáhara Occidental para alcanzar una solución política justa, duradera y mutuamente aceptable para las partes. Lo haremos desde el respeto al derecho internacional y con transparencia ante las Cortes."
+    },
+    {
+     "id": "pp-0259",
+     "partido": "pp",
+     "subtema": "ext-conflictos",
+     "subtema_nombre": "Conflictos internacionales",
+     "titular": "Mantener el apoyo a Ucrania y las sanciones contra Rusia",
+     "pagina": 56,
+     "texto": "**240 ESTAREMOS SIEMPRE CON UCRANIA FRENTE A RUSIA.** Hoy Ucrania resiste una agresión que afecta a toda Europa. Mantendremos el apoyo político, económico, militar y humanitario a Ucrania y las sanciones contra Rusia mientras dure su agresión. Respaldaremos el derecho de Ucrania a decidir su futuro y a avanzar hacia la Unión Europea conforme a los procedimientos establecidos."
+    },
+    {
+     "id": "pp-0260",
+     "partido": "pp",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Diálogo con el Reino Unido sobre Gibraltar y reivindicar la soberanía",
+     "pagina": 56,
+     "texto": "**241 GIBRALTAR ES UNA CUESTIÓN DE ESTADO.** Retomaremos un diálogo responsable con el Reino Unido para revisar las consecuencias del acuerdo entre la Unión Europea y el Reino Unido, que no ha sido refrendado por el Parlamento español. Seguiremos reivindicando nuestra soberanía, nuestros intereses y la prosperidad en el Campo de Gibraltar."
+    },
+    {
+     "id": "pp-0261",
+     "partido": "pp",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Relación equilibrada con Estados Unidos que evite una guerra comercial",
+     "pagina": 56,
+     "texto": "**242 RECUPERAREMOS EL VÍNCULO TRANSATLÁNTICO.** Alinearemos intereses y trabajaremos por una relación equilibrada y fuerte entre Estados Unidos y España en el marco de la Unión Europea, una relación que evite una guerra comercial que perjudicaría a ambas partes. El atlantismo es una comunidad fundamental de valores y prosperidad compartida imprescindible para que Europa tenga un papel relevante en el mundo."
+    },
+    {
+     "id": "pp-0262",
+     "partido": "pp",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Iberoamérica como socio prioritario y cooperación contra el narcotráfico",
+     "pagina": 56,
+     "texto": "**243 IBEROAMÉRICA, UNA PRIORIDAD DE ESPAÑA Y DE EUROPA** . Haremos de Iberoamérica un socio prioritario de España y de la Unión Europea, con una política de Estado y no de partido, y una relación entre iguales. Defenderemos los intereses de los españoles y las empresas españolas en la región y cooperaremos en cuestiones de seguridad, especialmente en la lucha contra el narcotráfico. Ampliaremos la cooperación educativa, cultural y científica, intensificaremos la relación con las comunidades hispanas de Estados Unidos y daremos a conocer allí el legado de España."
+    },
+    {
+     "id": "pp-0263",
+     "partido": "pp",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Exigir la libertad de los presos políticos en Cuba, Nicaragua y Venezuela",
+     "pagina": 57,
+     "texto": "**244 EXIGIREMOS LA LIBERTAD DE LOS PRESOS POLÍTICOS Y APOYAREMOS LA TRANSICIÓN A LA DEMOCRACIA, PARTICULARMENTE EN CUBA, NICARAGUA Y VENEZUELA.** Condenamos las dictaduras de Cuba, Nicaragua y Venezuela y apoyaremos su transición a la democracia. Venezuela necesita un calendario electoral ya. Exigiremos la liberación de todos los presos políticos y apoyaremos a los disidentes. Respaldaremos a la líder de la oposición, María Corina Machado."
+    },
+    {
+     "id": "pp-0264",
+     "partido": "pp",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Identificar dependencias, diversificar suministros y proteger a las empresas de competencia desleal",
+     "pagina": 57,
+     "texto": "**245 ESPAÑA REDUCIRÁ SUS DEPENDENCIAS Y DEFENDERÁ SUS INTERESES ECONÓMICOS EN EL MUNDO.** Identificaremos de qué países y proveedores dependemos en tecnologías, materias primas, medicamentos, energía y componentes esenciales. Diversificaremos suministros, potenciaremos nuestra capacidad industrial y defenderemos en Europa una política comercial que abra nuevos mercados y proteja a las empresas españolas frente a la competencia desleal. La política exterior estará también al servicio del empleo, la inversión y la seguridad económica de España. China es un socio, un competidor y un rival sistémico: sus políticas pueden desafiar nuestros intereses, nuestra seguridad y nuestros valores. Tenemos que utilizar todos los instrumentos para evitar distorsiones provocadas por malas prácticas, en colaboración con nuestros socios europeos."
+    },
+    {
+     "id": "pp-0265",
+     "partido": "pp",
+     "subtema": "ext-conflictos",
+     "subtema_nombre": "Conflictos internacionales",
+     "titular": "Soluciones diplomáticas en Oriente Medio y protección de la población de Gaza",
+     "pagina": 57,
+     "texto": "**246 UN COMPROMISO CON LA PAZ EN ORIENTE MEDIO.** Es una región clave en la que se originan desafíos como la seguridad energética, las migraciones, el terrorismo o la intolerancia religiosa. La masacre es insostenible y la población civil debe ser protegida, especialmente en Gaza. Impulsaremos soluciones diplomáticas para la resolución de conflictos, con socios clave, como Israel y los países árabes de la región. El régimen iraní es el principal elemento desestabilizador, oprime a sus ciudadanos y amenaza la estabilidad de la región."
+    },
+    {
+     "id": "pp-0266",
+     "partido": "pp",
+     "subtema": "ext-cooperacion",
+     "subtema_nombre": "Cooperación al desarrollo",
+     "titular": "Auditar y redirigir la cooperación al desarrollo hacia programas eficaces",
+     "pagina": 57,
+     "texto": "**247 VAMOS A CAMBIAR EL MODELO DE COOPERACIÓN AL DESARROLLO.** Haremos una cooperación eficaz que no responda a motivos ideológicos. Es un pilar de nuestra acción exterior que debe concentrar esfuerzos geográficos y temáticos. No tiene sentido mantener programas de cooperación ineficaces. Auditaremos y redirigiremos estos gastos para que cada euro contribuya al bienestar y desarrollo donde verdaderamente sea necesario. La cooperación al desarrollo debe ser un instrumento de estabilización de los países que contribuya a disminuir la inmigración irregular."
+    },
+    {
+     "id": "pp-0267",
+     "partido": "pp",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Una diplomacia profesionalizada, cultural y económica",
+     "pagina": 57,
+     "texto": "**248 UNA DIPLOMACIA A LA ALTURA DE ESPAÑA.** Nuestra diplomacia puede y debe ir más allá de la representación institucional para convertirse en una herramienta efectiva de influencia, prestigio y defensa de los intereses nacionales. Haremos una diplomacia profesionalizada y moderna, cultural y económica, capaz de proyectar una imagen ambiciosa de España, incrementar nuestra influencia geopolítica y beneficiar a las empresas españolas en el exterior."
+    },
+    {
+     "id": "pp-0268",
+     "partido": "pp",
+     "subtema": "ext-exterior-ciudadania",
+     "subtema_nombre": "Españoles en el exterior",
+     "titular": "Plan inmediato de refuerzo consular con centralita de emergencia 24 horas",
+     "pagina": 57,
+     "texto": "**249 LLEVAREMOS A CABO DE FORMA INMEDIATA UN PLAN DE REFUERZO CONSULAR.** Es imprescindible que los medios de la Red Consular estén en consonancia con las tareas que se le exigen. Ampliaremos plantilla y mejoraremos los medios, incluyendo la digitalización del registro civil consular y el aumento de los procedimientos telemáticos. Revisaremos todos los contratos de externalización de servicios existentes. Fortaleceremos la Unidad de Emergencia Consular del Ministerio de Asuntos Exteriores, mediante la creación de una centralita operativa las 24 horas con número único para canalizar llamadas de emergencia consular desde cualquier lugar del mundo."
+    },
+    {
+     "id": "vox-0023",
+     "partido": "vox",
+     "subtema": "ext-exterior-ciudadania",
+     "subtema_nombre": "Españoles en el exterior",
+     "titular": "Plan de retorno para los españoles que emigraron por falta de oportunidades",
+     "pagina": 19,
+     "texto": "23. Plan de retorno a nuestra Nación para los españoles que tuvieron que abandonar España en los últimos años por falta de oportunidades y deseen volver."
+    },
+    {
+     "id": "vox-0092",
+     "partido": "vox",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Defender la soberanía ante injerencias extranjeras",
+     "pagina": 47,
+     "texto": "92. Defender nuestra soberanía ante injerencias extranjeras y recuperar una posición internacional que priorice la defensa de los intereses reales de los españoles y de la Unidad Nacional. Uno de los legados más siniestros de Pedro Sánchez es la sumisión constante del interés nacional a los planes de organizaciones y potencias extranjeras, ajenas a la realidad y necesidades de nuestros compatriotas."
+    },
+    {
+     "id": "vox-0093",
+     "partido": "vox",
+     "subtema": "ext-politica",
+     "subtema_nombre": "Política exterior y multilateralismo",
+     "titular": "Presión internacional para recuperar la soberanía sobre Gibraltar",
+     "pagina": 48,
+     "texto": "93. Aplicación de toda la presión internacional necesaria para la recuperación de la soberanía española sobre el Peñón de Gibraltar. Desmantelamiento de las redes de piratería, narcotráfico, contrabando y blanqueo de capitales que se originan en la colonia y afectan a España. Recuperación del control de las aguas españolas. Plan de inversiones para recuperar la prosperidad del Campo de Gibraltar."
+    }
+   ]
+  },
+  {
+   "id": "presentacion",
+   "nombre": "Presentación y visión general",
+   "subtemas": [
+    {
+     "id": "pres-diagnostico",
+     "nombre": "Diagnóstico y propósito del programa"
+    },
+    {
+     "id": "pres-por-anunciar",
+     "nombre": "Medidas por anunciar"
+    }
+   ],
+   "extractos": [
+    {
+     "id": "pp-0001",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Presentación: compromisos concretos para abrir una nueva etapa en España",
+     "pagina": 3,
+     "texto": "_El programa del cambio necesario para España_\n\nEspaña vive un momento decisivo. Y los momentos decisivos exigen decisiones a su altura. Este documento no nace con el objetivo de desarrollar todas y cada una de las acciones que corresponden a un Gobierno. Nace para exponer ante los españoles lo que hará, sí o sí, un Gobierno del Partido Popular para reparar el daño ocasionado a la Nación en los últimos ocho años, impedir que se repita y abrir una nueva etapa en la historia de España.\n\nLo urgente es responder al deterioro que vamos a encontrarnos, pero nuestra ambición va mucho más allá. Vamos a acometer las reformas que llevan décadas aplazándose: las decisiones para que el Estado cumpla con sus obligaciones y los españoles podamos hacer, con libertad, todo lo demás.\n\nCreemos que esta es la forma más honesta de presentarnos ante los españoles en unas elecciones tan determinantes como las del próximo 29 de noviembre. Diciendo la verdad y con compromisos concretos a cumplir en una legislatura, prioridades marcadas y un proyecto claro para la España de las próximas décadas."
+    },
+    {
+     "id": "pp-0002",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Diagnóstico: España necesita abrir una nueva etapa como hace cincuenta años",
+     "pagina": 8,
+     "texto": "Hace cincuenta años, los españoles recuperamos la primera persona del plural. «Nosotros, los españoles» fue el sujeto de una obra común que hizo posible la democracia, la reconciliación, la Constitución, la monarquía parlamentaria, el Estado de las Autonomías y nuestra entrada en Europa. No fue una época fácil, fue una época de ambición en la que supimos anteponer lo que nos unía a lo que nos separaba.\n\nMedio siglo después España necesita una ambición semejante. No empezar de cero, pero sí recuperar aquella forma de hacer política: mirar de frente un momento difícil, acordar lo esencial y abrir una etapa nueva. ¿Y por qué hace falta abrir una nueva etapa? Porque no vivimos solo las consecuencias de un mal político, una mala forma de gobernar o un problema que pueda resolverse con unos cuantos retoques. La situación es urgente. Se han debilitado a la vez los cuatro elementos que sostienen un país: el Estado ha perdido capacidad, el poder ha forzado los límites de la democracia, la Nación común se ha utilizado para enfrentar y negociar, y a los españoles nos han acostumbrado a vivir por debajo de nuestras posibilidades.\n\nSí, el Estado sigue en pie, pero ha perdido buena parte de su capacidad al mismo ritmo que crecía sin control."
+    },
+    {
+     "id": "pp-0003",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Diagnóstico: un Estado hinchado donde estorba y débil donde importa",
+     "pagina": 8,
+     "texto": "Para quien trabaja, emprende, construye o simplemente intenta resolver un trámite, relacionarse con la Administración se ha vuelto más difícil. A quien cumple se le exige más, se le mira con sospecha y se le presta un peor servicio. Pagamos más y recibimos menos. El empobrecimiento de los españoles hace que ese esfuerzo pese todavía más. Y, luego, cuando sólo el Estado puede actuar, llega tarde o no llega. Le cuesta hacer cumplir la ley, proteger una frontera, mantener una infraestructura o responder ante una catástrofe. Eso no es un Estado fuerte. Es un Estado hinchado donde estorba y débil donde importa."
+    },
+    {
+     "id": "pp-0004",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Diagnóstico: colonización de las instituciones y degradación de la democracia",
+     "pagina": 8,
+     "texto": "Y con la democracia ha pasado algo parecido. Durante estos años se han colonizado las instituciones, sorteado controles y convertido en habitual lo que antes era un abuso. Los medios públicos y los datos oficiales se han puesto al servicio de la propaganda partidista. Y cuando tocaba responder, se ha preferido aguantar y señalar a otro. Las reglas siguen ahí, pero ninguna regla puede hacer sola el trabajo que corresponde a la política. Respetar los límites, preservar la neutralidad de las instituciones y asumir responsabilidades dependen de quienes ejercen el poder. Cuando eso falla, la democracia se degrada, lo excepcional se vuelve ordinario, los controles llegan tarde y el abuso deja de tener coste. Esa es la grieta que tenemos que cerrar."
+    },
+    {
+     "id": "pp-0005",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Diagnóstico: debilitamiento de la Nación y declive de la clase media",
+     "pagina": 8,
+     "texto": "La Nación también se ha debilitado. Se ha aceptado que la igualdad pueda negociarse, que las competencias exclusivas del Estado entren en intercambios parlamentarios y que las identidades pesen más que la ciudadanía compartida. El enfrentamiento entre españoles se ha utilizado como una forma de alcanzar el poder y gobernar. Y eso nos ha alejado de nuestras instituciones, pero también unos de otros. No porque hayamos dejado de creer en nosotros mismos ni de querer hacer cosas juntos, sino porque durante todos estos años se ha utilizado demasiado lo que nos separa y demasiado poco todo lo que compartimos. Y todo esto ha tenido una consecuencia más honda: España ha empezado a esperar menos de sí misma.\n\nNos hemos acostumbrado a que demasiadas cosas funcionen peor, al declive de la clase media, a que muchos jóvenes no puedan hacer a su edad lo que hicieron sus padres, a que el esfuerzo encuentre más obstáculos que reconocimiento y a que nuestro país tenga menos voz de la que le corresponde. No porque falten talento, iniciativa o ganas. Al contrario. Es que la política lleva demasiado tiempo administrando nuestras limitaciones en vez de ampliar nuestras posibilidades."
+    },
+    {
+     "id": "pp-0006",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Objetivos: reparar el Estado, regenerar la democracia y reunir a la Nación",
+     "pagina": 9,
+     "texto": "El problema no son España ni los españoles. Son decisiones políticas concretas y las vamos a cambiar. Por eso presentamos un proyecto con cuatro objetivos muy claros. Y ninguno puede esperar:\n\n■ Reparar el Estado, para que vuelva a proteger nuestras fronteras, mantener las infraestructuras, garantizar la seguridad en las calles y responder ante una catástrofe; y, también, para que deje de poner trabas y tratar como sospechoso a quien trabaja, emprende o cumple.\n\n■ Regenerar la democracia, para que ningún Gobierno pueda secuestrar las instituciones en favor de un partido, actuar al margen del Parlamento, o utilizar lo público para protegerse. El poder también tiene límites y es el primero que debe estar sometido a las reglas.\n\n■ Reunir a la Nación, para que la igualdad y la convivencia entre españoles no vuelvan a ser objeto de negociación y se deje de gobernar enfrentando a jóvenes con mayores, al campo con la ciudad, a hombres con mujeres o a trabajadores con empresarios. Los españoles no tenemos que pensar igual para volver a hacer cosas juntos."
+    },
+    {
+     "id": "pp-0007",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Objetivo: recuperar la ambición y la autoestima del país",
+     "pagina": 9,
+     "texto": "■ Recuperar la ambición y la autoestima, para dejar de funcionar por debajo de lo que somos capaces de hacer. España tiene talento, empresas, trabajadores, científicos, creadores y emprendedores para aspirar a mucho más. La política tiene que dejar de administrar la resignación y volver a responder ante los ciudadanos con resultados a la altura del país al que sirve.\n\nHa llegado el momento. Debemos hablar de lo urgente, pero también de lo imprescindible para dar un giro al rumbo de la Nación y del Estado. Saber lo que hará un Gobierno del Partido Popular es sencillo: vamos a reparar lo que se ha dañado, vamos a conservar lo que funciona y vamos a sentar las bases para construir el país que nos merecemos todos los españoles. Los próximos años no están escritos. Hay mucho que reconstruir. Y vamos a hacerlo. Entre todos."
+    },
+    {
+     "id": "pp-0094",
+     "partido": "pp",
+     "subtema": "pres-por-anunciar",
+     "subtema_nombre": "Medidas por anunciar",
+     "titular": "Medida pendiente de anunciar durante la campaña",
+     "pagina": 28,
+     "texto": "**83** _Permanezca atento a la campaña para conocer esta nueva medida._"
+    },
+    {
+     "id": "pp-0121",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Reconstruir el pacto entre generaciones",
+     "pagina": 34,
+     "texto": "_Reconstruiremos el pacto entre generaciones_\n\nUna sociedad no puede sostenerse si cada generación mira únicamente por sí misma. Gobernar es proteger a quienes han contribuido durante toda su vida, abrir oportunidades a quienes empiezan y asumir que las decisiones de hoy condicionarán durante décadas a quienes vienen detrás."
+    },
+    {
+     "id": "pp-0124",
+     "partido": "pp",
+     "subtema": "pres-por-anunciar",
+     "subtema_nombre": "Medidas por anunciar",
+     "titular": "Medida pendiente de anunciar durante la campaña",
+     "pagina": 34,
+     "texto": "**109** _Permanezca atento a la campaña para conocer esta nueva medida._"
+    },
+    {
+     "id": "pp-0148",
+     "partido": "pp",
+     "subtema": "pres-por-anunciar",
+     "subtema_nombre": "Medidas por anunciar",
+     "titular": "Medida pendiente de anunciar durante la campaña",
+     "pagina": 38,
+     "texto": "**132** _Permanezca atento a la campaña para conocer esta nueva medida._"
+    },
+    {
+     "id": "pp-0160",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Diagnóstico: el Gobierno pide a los españoles que se conformen",
+     "pagina": 41,
+     "texto": "_Libertad para hacer, capacidad propia y ambición nacional_\n\n_Mi compromiso es dejar de administrar nuestras limitaciones para atrevernos, otra vez, con las grandes ambiciones que hicieron grande a España_\n\nLa autoestima de una nación la construyen sus ciudadanos cada vez que comprueban que su esfuerzo sirve para algo. Pero el Gobierno lleva años diciéndonos a los españoles que nos conformemos. El salario mínimo se ha convertido en el salario más común. Un joven con trabajo sigue viviendo en casa de sus padres. El autónomo empieza el mes trabajando para pagar la cuota, la empresa decide quedarse pequeña para que crecer no le cueste más de lo que le da, y el esfuerzo de quien madruga se diluye entre la nómina y la declaración. Nos han repetido que eso es lo que hay. Nosotros pensamos que es, exactamente, lo que vamos a cambiar."
+    },
+    {
+     "id": "pp-0161",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Visión: un Estado que acompaña el esfuerzo y una clase media fuerte",
+     "pagina": 41,
+     "texto": "Creemos en la ambición porque creemos en la gente. La prosperidad de un país la crean las personas que trabajan, ahorran, contratan, inventan y arriesgan, y la crean cuando se las deja. El papel del Gobierno es poner reglas claras que duren más que una legislatura, quitarse de en medio donde estorba y estar donde hace falta: en la escuela, en el centro de salud y en la carretera que une una comarca. Libertad para elegir, libertad para hacer, y un Estado que acompaña el esfuerzo en lugar de penalizarlo. Y una sociedad que se hace cargo de quien lo necesita, porque quien necesita ayuda tiene que encontrarla a tiempo y sin pedir favores. Un país con una clase media fuerte, donde a quien se esfuerza le va mejor, y donde a quien tropieza le ayudan a levantarse."
+    },
+    {
+     "id": "pp-0162",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Diez objetivos medibles para recuperar la ambición y la autoestima",
+     "pagina": 41,
+     "texto": "Por eso las ambiciones de este bloque tienen número y fecha. Que vivir en España vuelva a ser posible, con casa y con familia. Que prosperar vuelva a ser normal, trabajando y emprendiendo, con una fiscalidad que premie el esfuerzo. Que ser agricultor, ganadero o pescador vuelva a ser una elección de futuro. Que los servicios que sostienen la igualdad de oportunidades, la escuela y la sanidad, vuelvan a estar entre los mejores. Y que España sea una potencia energética y vuelva a contar en el mundo. Diez objetivos que se pueden medir, y por los que se nos podrá pedir cuentas.\n\nQueremos que ese joven pueda marcharse de casa de sus padres porque puede, que ese autónomo trabaje para sí mismo antes que para pagar la cuota y que esa empresa crezca sin pedir perdón. Cuando eso ocurra, España habrá recuperado algo más que la ambición. Habrá recuperado la autoestima. Volveremos a ser una Nación que deja de preguntarse hasta dónde puede aguantar, y decidiremos, juntos, hasta dónde queremos llegar."
+    },
+    {
+     "id": "pp-0183",
+     "partido": "pp",
+     "subtema": "pres-por-anunciar",
+     "subtema_nombre": "Medidas por anunciar",
+     "titular": "Medida pendiente de anunciar durante la campaña",
+     "pagina": 44,
+     "texto": "**164** _Permanezca atento a la campaña para conocer esta nueva medida._"
+    },
+    {
+     "id": "pp-0186",
+     "partido": "pp",
+     "subtema": "pres-por-anunciar",
+     "subtema_nombre": "Medidas por anunciar",
+     "titular": "Medida pendiente de anunciar durante la campaña",
+     "pagina": 45,
+     "texto": "**167** _Permanezca atento a la campaña para conocer esta nueva medida._"
+    },
+    {
+     "id": "pp-0192",
+     "partido": "pp",
+     "subtema": "pres-por-anunciar",
+     "subtema_nombre": "Medidas por anunciar",
+     "titular": "Medida pendiente de anunciar durante la campaña",
+     "pagina": 46,
+     "texto": "**173** _Permanezca atento a la campaña para conocer esta nueva medida._"
+    },
+    {
+     "id": "pp-0219",
+     "partido": "pp",
+     "subtema": "pres-por-anunciar",
+     "subtema_nombre": "Medidas por anunciar",
+     "titular": "Medida pendiente de anunciar durante la campaña",
+     "pagina": 50,
+     "texto": "**200** _Permanezca atento a la campaña para conocer esta nueva medida._"
+    },
+    {
+     "id": "pp-0229",
+     "partido": "pp",
+     "subtema": "pres-por-anunciar",
+     "subtema_nombre": "Medidas por anunciar",
+     "titular": "Medida pendiente de anunciar durante la campaña",
+     "pagina": 51,
+     "texto": "**210** _Permanezca atento a la campaña para conocer esta nueva medida._"
+    },
+    {
+     "id": "pp-0269",
+     "partido": "pp",
+     "subtema": "pres-diagnostico",
+     "subtema_nombre": "Diagnóstico y propósito del programa",
+     "titular": "Cierre: el programa del cambio necesario para España",
+     "pagina": 64,
+     "texto": "_El programa del cambio necesario para España_"
+    }
+   ]
+  }
+ ]
+}

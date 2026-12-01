@@ -1,0 +1,1236 @@
+{
+ "evaluaciones": [
+  {
+   "id": "m-eliminar-las-barreras-de-accesibilidad-para-las-personas",
+   "via": "Ley ordinaria y programas de ayudas en los presupuestos que desarrollen el texto refundido de derechos de las personas con discapacidad (RDL 1/2013), reformado por la Ley 4/2026",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La base legal ya existe y se acaba de reforzar con la Ley 4/2026. Eliminar barreras en calles, edificios y viviendas depende sobre todo de comunidades, ayuntamientos y propietarios, y de que haya dinero para las obras.",
+   "estado": "El RDL 1/2013 fijó el 4-12-2017 como plazo para adaptar los espacios y edificios existentes que admitan ajustes razonables. La Ley 4/2026, en vigor desde el 23-10-2026, configura la accesibilidad universal como derecho y reserva un 4 % de vivienda protegida accesible.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Urbanismo, vivienda y asistencia social son competencias de las comunidades (art. 148.1 CE). El Estado solo fija las condiciones básicas de igualdad (art. 149.1.1.ª). La propia Ley 4/2026 reconoce las competencias autonómicas en servicios sociales y dependencia. Quién ejecuta las obras y las inspecciona depende de comunidades y ayuntamientos.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Adaptar edificios existentes exige obras que pagan propietarios y administraciones. La Ley 4/2026 obliga a las administraciones a habilitar «créditos suficientes» para programas de accesibilidad, pero no cuantifica el coste.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Los plazos legales para adaptar espacios y edificios existentes vencieron en 2017. Más que aprobar obligaciones nuevas, la medida consiste en hacer cumplir las que ya existen.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 148.1 y 149.1.1.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades pueden asumir «ordenación del territorio, urbanismo y vivienda» y «asistencia social»; el Estado regula las condiciones básicas que garanticen la igualdad (art. 149.1.1.ª)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto Legislativo 1/2013, texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632",
+     "tipo": "norma",
+     "dice": "Su disposición adicional tercera fija el 4 de diciembre de 2017 como plazo para que espacios y edificaciones existentes susceptibles de ajustes razonables cumplan las condiciones básicas de accesibilidad."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 4/2026, de 1 de octubre, que modifica el RDL 1/2013 y la Ley 39/2006 de dependencia",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528",
+     "tipo": "norma",
+     "dice": "Configura la accesibilidad universal como derecho, reserva al menos un 4 % de vivienda protegida accesible, obliga a habilitar créditos suficientes y reconoce las competencias autonómicas en servicios sociales."
+    }
+   ]
+  },
+  {
+   "id": "o-eliminar-los-obstaculos-a-la-carrera-profesional-de",
+   "via": "Programas del Gobierno y leyes ordinarias: plan nacional de mujer rural y del mar, reforma de la Ley 35/2011 si hace falta y medidas de empleo y conciliación",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El objetivo se puede perseguir con leyes ordinarias y programas de gasto. Las ventajas reservadas a mujeres deben ser acciones positivas proporcionadas, las ayudas a explotaciones respetan topes europeos y el empleo lo gestionan las comunidades.",
+   "estado": "La Ley 35/2011 de titularidad compartida de las explotaciones agrarias está en vigor desde 2012 y el BOE no recoge modificaciones.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Las ventajas fiscales o ayudas solo para mujeres son acciones positivas. La LO 3/2007 las admite si son «razonables y proporcionadas» y mientras dure la desigualdad que corrigen. Sin esa justificación chocarían con la igualdad ante la ley (art. 14 CE).",
+     "fuentes": [
+      "S2",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Las ayudas a explotaciones agrarias de mujeres son ayudas de Estado. Sin notificarlas a Bruselas, cada explotación puede recibir como mucho 50.000 euros en tres años por la vía de minimis agrícola.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Las políticas activas de empleo que facilitarían la reincorporación de las madres (propuesta de Vox) las desarrollan y ejecutan las comunidades (art. 7.2 de la Ley 3/2023). La vivienda del programa de mujer rural del PP también es competencia autonómica.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 35/2011, de 4 de octubre, sobre titularidad compartida de las explotaciones agrarias",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15625",
+     "tipo": "norma",
+     "dice": "Regula la titularidad compartida para promover la igualdad real de las mujeres en el medio rural; el texto consolidado no recoge modificaciones."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres (art. 11)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115",
+     "tipo": "norma",
+     "dice": "Los poderes públicos pueden adoptar medidas específicas a favor de las mujeres, que deben ser «razonables y proporcionadas» y aplicarse mientras subsistan las situaciones que las justifican."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ministerio de Agricultura: ayudas de minimis en el sector agrícola",
+     "url": "https://www.mapa.gob.es/en/ministerio/servicios/analisis-y-prospectiva/ayudas-estado-agricultura-pesca/compatibilidad-ayudas-estado/ayudas-minimis/minimis-agricola",
+     "tipo": "oficial",
+     "dice": "Tras el Reglamento 2024/3118, el tope sube «hasta 50.000 euros concedidos a una única empresa» en los tres años anteriores a cada ayuda."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 3/2023, de 28 de febrero, de Empleo",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365",
+     "tipo": "norma",
+     "dice": "Corresponde a las comunidades autónomas el desarrollo de la política de empleo y la ejecución de la legislación laboral y de los programas transferidos (art. 7.2)."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española (arts. 14 y 148.1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14",
+     "tipo": "norma",
+     "dice": "Los españoles son iguales ante la ley sin discriminación por razón de sexo (art. 14); las comunidades pueden asumir urbanismo y vivienda (art. 148.1.3.ª)."
+    }
+   ]
+  },
+  {
+   "id": "o-proteger-a-las-mujeres-frente-a-la-violencia",
+   "via": "Real decreto de estructura (pulseras a Interior), convenios con comunidades y ayuntamientos para VioGén y ley orgánica integral contra la trata",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Casi todo depende del Gobierno y de leyes que PP y Vox pueden aprobar. Integrar servicios en VioGén exige convenios con comunidades y ayuntamientos, y sustituir las leyes de género (Vox) obliga a mantener lo que exigen el Convenio de Estambul y la Directiva 2024/1385.",
+   "estado": "El sistema Cometa de pulseras depende del Ministerio de Igualdad, que tramitó en 2026 un nuevo contrato de tres años. La ley de trata no llegó al Congreso y la Directiva 2024/1712 debía estar transpuesta el 15-7-2026.",
+   "obstaculos": [
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "Vox propone derogar las leyes de género y aprobar otras. Cabe con mayoría absoluta, pero las nuevas deben mantener lo que exige el Convenio de Estambul (valorar el riesgo, castigar el matrimonio forzado y la mutilación genital) y la Directiva (UE) 2024/1385, que hay que transponer antes del 14-6-2027.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Cataluña y País Vasco tienen sistemas propios conectados con VioGén, y la policía local solo accede en los municipios con convenio (792 en 2025). Integrar los servicios asistenciales autonómicos y municipales exige convenios con cada administración.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "La Directiva (UE) 2024/1712 sobre trata debía estar transpuesta el 15-7-2026 y el anteproyecto de ley decayó sin llegar al Congreso. España llega tarde y se expone a un procedimiento de infracción; la ley integral debería cubrir los contenidos de la directiva.",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Los «criterios comunes» contra la mutilación genital tocan sanidad y servicios sociales, que gestionan las comunidades. El Estado puede fijar bases y coordinación sanitaria (art. 149.1.16.ª CE), pero aplicarlos depende de ellas. La mutilación ya es delito (art. 149.2 del Código Penal).",
+     "fuentes": [
+      "S8",
+      "S9"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Pasar las pulseras a Interior no exige ley: la LO 1/2004 adscribe la Delegación contra la Violencia de Género a Igualdad «o al departamento con competencias» y deja sus funciones al reglamento. Basta un real decreto, pero el contrato de tres años tramitado por Igualdad en 2026 habría que transferirlo sin interrumpir la vigilancia.",
+     "fuentes": [
+      "S10",
+      "S7"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Instrumento de ratificación del Convenio del Consejo de Europa sobre prevención y lucha contra la violencia contra la mujer y la violencia doméstica (Estambul, 2011)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-5947",
+     "tipo": "norma",
+     "dice": "Obliga a tipificar los matrimonios forzosos (art. 37) y la mutilación genital femenina (art. 38) y a valorar el riesgo de letalidad y reincidencia (art. 51)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva (UE) 2024/1385, sobre la lucha contra la violencia contra las mujeres y la violencia doméstica",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80770",
+     "tipo": "norma",
+     "dice": "Exige evaluar individualmente las necesidades de protección y prevé órdenes urgentes de alejamiento; los Estados deben transponerla «a más tardar el 14 de junio de 2027» (art. 49)."
+    },
+    {
+     "id": "S3",
+     "titulo": "La Moncloa: Interior diseña un nuevo modelo de respuesta policial a la violencia de género (VioGén 2), 15-1-2025",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2025/150125-marlaska-redondo-sistema-viogen-2.aspx",
+     "tipo": "oficial",
+     "dice": "VioGén 2 se conecta con el Sistema Integral de Atención a Víctimas de Cataluña y con el Sistema de Protección de Mujeres (EBA) del País Vasco."
+    },
+    {
+     "id": "S4",
+     "titulo": "El Independiente: Solo una minoría de ayuntamientos está en VioGén, 18-4-2025",
+     "url": "https://www.elindependiente.com/espana/2025/04/18/solo-114-ayuntamientos-sistema-viogen-clave-lucha-contra-violencia-machista/",
+     "tipo": "prensa",
+     "dice": "792 consistorios forman parte de VioGén; en los municipios con convenio la Policía Local accede directamente; Cataluña y País Vasco tienen sistemas propios."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva (UE) 2024/1712, que modifica la Directiva 2011/36/UE sobre trata de seres humanos",
+     "url": "https://www.boe.es/doue/2024/1712/L00001-00013.pdf",
+     "tipo": "norma",
+     "dice": "Los Estados pondrán en vigor las disposiciones necesarias para cumplirla «a más tardar el 15 de julio de 2026»."
+    },
+    {
+     "id": "S6",
+     "titulo": "Artículo 14: Las reformas que quedan sin aprobar por el adelanto electoral, 6-10-2026",
+     "url": "https://www.articulo14.es/016-ni-una-mas/violencia-vicaria-trata-lopivi-aborto-y-acceso-al-porno-las-reformas-que-quedan-sin-aprobar-por-el-adelanto-electoral-20261006.html",
+     "tipo": "prensa",
+     "dice": "La ley de trata seguía en fase de anteproyecto en el Gobierno y nunca llegó al Congreso antes de la disolución de las Cortes."
+    },
+    {
+     "id": "S7",
+     "titulo": "Xataka Móvil: Igualdad repite adjudicación de las pulseras antimaltrato, 15-5-2026",
+     "url": "https://www.xatakamovil.com/movil-y-sociedad/pulseras-antimaltrato-igualdad-repiten-adjudicacion-se-lleva-vodafone-encima-orange",
+     "tipo": "prensa",
+     "dice": "El Ministerio de Igualdad propuso adjudicar a Vodafone y Securitas el nuevo contrato del sistema Cometa, de tres años y prorrogable dos más."
+    },
+    {
+     "id": "S8",
+     "titulo": "Constitución Española (arts. 148.1.21.ª y 149.1.16.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Las comunidades pueden asumir «sanidad e higiene»; el Estado tiene las «bases y coordinación general de la sanidad»."
+    },
+    {
+     "id": "S9",
+     "titulo": "Código Penal (art. 149.2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a149",
+     "tipo": "norma",
+     "dice": "«El que causara a otro una mutilación genital en cualquiera de sus manifestaciones será castigado con la pena de prisión de seis a 12 años»."
+    },
+    {
+     "id": "S10",
+     "titulo": "Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género (art. 29)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760",
+     "tipo": "norma",
+     "dice": "La Delegación del Gobierno contra la Violencia de Género se adscribe al Ministerio de Igualdad «o al departamento con competencias en la materia»; sus funciones concretas se fijan reglamentariamente."
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-la-proteccion-policial-y-judicial-de-las",
+   "via": "Más medios en los presupuestos, plantillas de Policía Nacional y Guardia Civil y reales decretos que refuercen las secciones de violencia sobre la mujer",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Depende de presupuestos y decisiones del Gobierno, que PP y Vox controlan. No choca con normas superiores: el derecho europeo pide valorar el riesgo y proteger a las víctimas. Donde hay policías autonómicas, el refuerzo policial depende también de esas comunidades.",
+   "estado": "Desde abril de 2025, la LO 1/2025 organiza los antiguos juzgados como secciones de violencia sobre la mujer de los tribunales de instancia, que también instruyen delitos sexuales contra mujeres, mutilación genital y matrimonio forzado.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La seguridad pública es del Estado, pero las comunidades pueden crear policías propias (art. 149.1.29.ª CE). En Cataluña y País Vasco la protección policial depende de sus gobiernos, que usan sistemas propios conectados con VioGén.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 1/2025, de medidas en materia de eficiencia del Servicio Público de Justicia",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-76",
+     "tipo": "norma",
+     "dice": "Crea secciones de violencia sobre la mujer en los tribunales de instancia, con competencia también en delitos contra la libertad sexual, mutilación genital y matrimonio forzado; en vigor desde el 3-4-2025."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva (UE) 2024/1385, sobre la lucha contra la violencia contra las mujeres y la violencia doméstica",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80770",
+     "tipo": "norma",
+     "dice": "Exige evaluar individualmente las necesidades de protección de las víctimas y prevé órdenes urgentes de alejamiento ante un peligro inmediato."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española (art. 149.1.29.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Es competencia del Estado la «seguridad pública, sin perjuicio de la posibilidad de creación de policías por las Comunidades Autónomas»."
+    },
+    {
+     "id": "S4",
+     "titulo": "La Moncloa: Interior diseña un nuevo modelo de respuesta policial a la violencia de género (VioGén 2), 15-1-2025",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2025/150125-marlaska-redondo-sistema-viogen-2.aspx",
+     "tipo": "oficial",
+     "dice": "VioGén 2 se conecta con el sistema catalán de atención a víctimas y con el Sistema de Protección de Mujeres (EBA) del País Vasco."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-los-cuidados-paliativos-hasta-el-final-de",
+   "via": "Ley estatal de cuidados paliativos (ordinaria, sobre las bases de la sanidad del art. 149.1.16.ª CE) y ampliación de la cartera común del Sistema Nacional de Salud",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "PP y Vox pueden aprobar una ley estatal de paliativos. Los cuidados ya están en la cartera común; prestarlos corresponde a las comunidades, que gestionan la sanidad. Si la ley condicionara el acceso a la eutanasia, chocaría con la doctrina del Constitucional.",
+   "estado": "La atención paliativa figura en la cartera común del Sistema Nacional de Salud (RD 1030/2006). No hay ley estatal específica. El TC avaló la ley de eutanasia en la STC 19/2023. Vox solo propone «potenciar» los paliativos, sin concretar cómo.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La sanidad es competencia de las comunidades (art. 148.1.21.ª CE); el Estado fija bases y coordinación (art. 149.1.16.ª). Una ley estatal puede garantizar mínimos y derechos, pero los equipos, la atención domiciliaria y los paliativos pediátricos los organizan y pagan las comunidades.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "La STC 19/2023 reconoce «el derecho de autodeterminación respecto de la propia muerte en contextos eutanásicos». Una ley de paliativos que añadiera requisitos para acceder a la eutanasia, como pasar antes por paliativos, podría ser recurrida. Si solo amplía la oferta de cuidados, no hay choque.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 148.1.21.ª y 149.1.16.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Las comunidades pueden asumir «sanidad e higiene»; el Estado tiene las «bases y coordinación general de la sanidad»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto 1030/2006, cartera de servicios comunes del Sistema Nacional de Salud (anexos II y III)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212",
+     "tipo": "norma",
+     "dice": "Incluye la atención paliativa a enfermos terminales en atención primaria y especializada, con plan de cuidados, control de síntomas y apoyo al paciente y al cuidador."
+    },
+    {
+     "id": "S3",
+     "titulo": "STC 19/2023, de 22 de marzo (recurso 4057-2021 contra la LO 3/2021 de eutanasia)",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/29280",
+     "tipo": "jurisprudencia",
+     "dice": "Reconoce «el derecho de autodeterminación respecto de la propia muerte en contextos eutanásicos» y descarta la inconstitucionalidad sustantiva de la ley."
+    }
+   ]
+  },
+  {
+   "id": "o-acabar-con-la-censura-y-garantizar-la-libertad",
+   "via": "Criterios de las convocatorias de ayudas y premios del Estado y nombramientos de jurados y consejos culturales; no exige ley",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "media",
+   "resumen": "Las medidas del PP son decisiones del Gobierno sobre sus propias ayudas, jurados y consejos, y la ley de subvenciones ya exige objetividad y no discriminación. Vox no concreta qué normas cambiaría para «garantizar la libertad de expresión».",
+   "estado": "",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La cultura es competencia compartida: el Estado tiene el servicio de la cultura como deber (art. 149.2 CE) y las comunidades fomentan la suya (art. 148.1.17.ª). Las medidas solo alcanzan a las ayudas y organismos del Estado, no a los de comunidades y ayuntamientos.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "La libertad de cátedra ya está en la Constitución (art. 20.1.c) y en la LO 2/2023 del Sistema Universitario, que la liga a la autonomía universitaria. El Gobierno no puede imponer contenidos a las universidades; protegerla depende sobre todo de ellas y de los tribunales.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "No excluir a creadores por sus ideas ya es una obligación legal: la Ley 38/2003 exige objetividad, igualdad y no discriminación en las subvenciones. La medida consiste en aplicar y vigilar esa regla.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 20, 148.1.17.ª y 149.2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20",
+     "tipo": "norma",
+     "dice": "Reconoce la libertad de cátedra y prohíbe la censura previa (art. 20); el Estado considera la cultura «deber y atribución esencial» sin perjuicio de las competencias autonómicas."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones (art. 8.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977",
+     "tipo": "norma",
+     "dice": "La gestión de subvenciones se rige por los principios de «publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario (art. 3.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7500",
+     "tipo": "norma",
+     "dice": "«La autonomía universitaria garantiza la libertad de cátedra del profesorado», que se manifiesta en la docencia, la investigación y el estudio."
+    }
+   ]
+  },
+  {
+   "id": "o-restringir-practicas-islamicas-y-programas-extranjeros-en-los",
+   "via": "Ley orgánica para el burka; reforma o denuncia del Acuerdo con la Comisión Islámica (Ley 26/1992) y del Convenio cultural con Marruecos de 1980",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "PP y Vox suman la mayoría necesaria, pero las dos medidas de Vox chocan con compromisos vigentes. Los menús halal están previstos en el Acuerdo de 1992 con la Comisión Islámica y el programa de árabe en un convenio con Marruecos; habría que modificarlos o denunciarlos.",
+   "estado": "Madrid, Murcia, Aragón, Extremadura y Andalucía (esta, progresivamente hasta 2027-28) han suprimido el programa de Lengua Árabe y Cultura Marroquí. Los profesores los contrata y paga Marruecos.",
+   "obstaculos": [
+    {
+     "tipo": "tratados",
+     "nivel": "alto",
+     "texto": "Afecta a la medida de Vox sobre el programa de árabe. El Convenio cultural de 1980 obliga al Gobierno a facilitar la enseñanza del árabe a alumnos marroquíes (art. IV). Dura periodos de cinco años que se renuevan salvo denuncia seis meses antes de que acabe el periodo en curso (art. XXXVIII), así que denunciarlo no surte efecto inmediato. Se denuncia como se aprobó (art. 96.2 CE).",
+     "fuentes": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "alto",
+     "texto": "Afecta a la medida de Vox sobre los menús halal. La Ley 26/1992 dice que la alimentación de los alumnos musulmanes de centros públicos y concertados que lo pidan «se procurará adecuar» a sus preceptos. Suprimirla exige revisar el Acuerdo con la Comisión Islámica que esa ley aprueba, o denunciarlo entero con seis meses de preaviso.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Los comedores escolares y la cesión de aulas para el programa de árabe los deciden las comunidades. Varias ya han eliminado el programa; en las demás, la medida depende de ellas o de que el Estado denuncie el convenio.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "La Constitución garantiza la libertad religiosa, obliga a cooperar con las confesiones (art. 16) y prohíbe discriminar por religión (art. 14). Suprimir solo para los alumnos musulmanes una adaptación que la ley les reconoce podría recurrirse por discriminación. El burka se analiza en la medida específica.",
+     "fuentes": [
+      "S2",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 26/1992, Acuerdo de Cooperación del Estado con la Comisión Islámica de España",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24855",
+     "tipo": "norma",
+     "dice": "La alimentación de los alumnos musulmanes que lo soliciten «se procurará adecuar a los preceptos religiosos islámicos» (art. 14.4); el Acuerdo puede denunciarse con seis meses de preaviso (DA 2.ª)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 7/1980, de Libertad Religiosa",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-15955",
+     "tipo": "norma",
+     "dice": "Los acuerdos de cooperación con las confesiones «se aprobarán por Ley de las Cortes Generales» (art. 7.1)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Convenio de Cooperación Cultural entre España y Marruecos (Rabat, 14-10-1980), BOE de 10-10-1985",
+     "url": "https://www.boe.es/boe/dias/1985/10/10/pdfs/A31958-31961.pdf",
+     "tipo": "norma",
+     "dice": "España facilitará la enseñanza del árabe a alumnos marroquíes con profesores pagados por Marruecos (art. IV); periodos de cinco años renovables salvo denuncia seis meses antes (art. XXXVIII); en vigor desde el 12-9-1985."
+    },
+    {
+     "id": "S4",
+     "titulo": "El Español: Radiografía del programa de árabe y cultura marroquí, 24-9-2026",
+     "url": "https://www.elespanol.com/observatorio-educacion/20260924/radiografia-programa-arabe-cultura-marroqui-da-centros-publicos-eliminado-ccaa/1003744394645_0.html",
+     "tipo": "prensa",
+     "dice": "Cinco comunidades han eliminado el programa; Marruecos contrata y paga a los profesores y cada comunidad decide si cede sus centros."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española (arts. 14, 16 y 96)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16",
+     "tipo": "norma",
+     "dice": "Prohíbe la discriminación por religión (art. 14), garantiza la libertad religiosa y la cooperación con las confesiones (art. 16); la denuncia de tratados sigue el procedimiento de su aprobación (art. 96.2)."
+    }
+   ]
+  },
+  {
+   "id": "m-prohibir-el-burka-y-el-niqab-en-los",
+   "via": "Ley orgánica que prohíba ocultar el rostro en espacios públicos, con sanciones administrativas proporcionadas",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "PP y Vox suman la mayoría absoluta que exige una ley orgánica. El Tribunal Europeo de Derechos Humanos ha avalado prohibiciones generales de ocultar el rostro. El riesgo está en el diseño: una ley que nombre solo prendas religiosas o imponga sanciones duras sería más fácil de anular.",
+   "estado": "En febrero de 2026 el Congreso rechazó tomar en consideración una proposición de Vox para prohibir el burka; solo la apoyó el PP. El Supremo anuló en 2013 una ordenanza de Lleida porque solo una ley puede limitar la libertad religiosa.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Limitar una manifestación de la libertad religiosa (art. 16 CE) exige ley, según el Supremo, y probablemente orgánica. Una norma que prohíba solo el burka y el niqab, y no cualquier ocultación del rostro, puede recurrirse por discriminación religiosa (art. 14 CE).",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "El TEDH avaló las leyes de Francia (S.A.S., 2014) y Bélgica (2017) con un amplio margen de apreciación. Eran prohibiciones generales de ocultar el rostro, y en el caso belga pesó que las sanciones fueran proporcionadas. Una ley más restrictiva no tiene ese aval.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Abogacía Española: el Supremo anula la ordenanza de Lleida que prohibía el burka (STS de 14-2-2013)",
+     "url": "https://www.abogacia.es/actualidad/noticias/el-ts-anula-la-ordenanza-del-ayuntamiento-de-lleida-que-prohibia-el-uso-del-burka/",
+     "tipo": "jurisprudencia",
+     "dice": "Para limitar la libertad religiosa «es necesaria la previa existencia de una ley»; la sentencia no prejuzga que el legislador regule este asunto."
+    },
+    {
+     "id": "S2",
+     "titulo": "Constitución Española (arts. 14, 16 y 81)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16",
+     "tipo": "norma",
+     "dice": "Garantiza la igualdad sin discriminación por religión y la libertad religiosa; el desarrollo de los derechos fundamentales se hace por ley orgánica."
+    },
+    {
+     "id": "S3",
+     "titulo": "TEDH, ficha temática «Religious symbols and clothing»",
+     "url": "https://www.echr.coe.int/documents/d/echr/fs_religious_symbols_eng",
+     "tipo": "jurisprudencia",
+     "dice": "En S.A.S. c. Francia (2014) y Belcacemi y Oussar c. Bélgica (2017) no hubo violación del Convenio; se reconoce un amplio margen de apreciación al Estado."
+    },
+    {
+     "id": "S4",
+     "titulo": "El Español: el Congreso rechaza la iniciativa de Vox para prohibir el burka, 17-2-2026",
+     "url": "https://www.elespanol.com/espana/politica/20260217/psoe-abre-negociar-junts-prohibicion-burka-tumbar-iniciativa-similar-vox-racista/1003744134409_0.html",
+     "tipo": "prensa",
+     "dice": "El Congreso rechazó la toma en consideración de la proposición de Vox contra el burka; solo la apoyó el PP."
+    }
+   ]
+  },
+  {
+   "id": "o-promover-la-concordia-y-la-reconciliacion-entre-espanoles",
+   "via": "Ley ordinaria que derogue la Ley 20/2022 y apruebe una ley de concordia que mantenga la búsqueda e identificación de desaparecidos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Una ley ordinaria basta y PP y Vox tienen mayoría. La condición es mantener la búsqueda de desaparecidos y los derechos de las víctimas que exigen los tratados. La ley de concordia valenciana, recurrida por el Gobierno, muestra que estas normas acaban en el Constitucional.",
+   "estado": "La Ley 20/2022 de Memoria Democrática está en vigor. El Gobierno recurrió la Ley 5/2024 de Concordia valenciana; el TC la suspendió en mayo de 2025 y en el ATC 88/2025 mantuvo la suspensión salvo en el art. 1.3. No hay sentencia.",
+   "obstaculos": [
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "España es parte de la Convención contra las desapariciones forzadas, que reconoce a las víctimas el derecho a conocer la verdad y obliga a buscar a los desaparecidos y restituir sus restos. La ley de concordia del PP prevé mantener la búsqueda; si la recortara, incumpliría el tratado.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El Gobierno recurrió la ley valenciana alegando los arts. 10 y 15 CE. El TC mantuvo la suspensión para tutelar «el estatuto de las víctimas de graves vulneraciones de derechos humanos», sin anticipar la sentencia. Una ley estatal no tendría suspensión automática (art. 161.2 CE solo la prevé contra normas autonómicas), pero cincuenta diputados podrían recurrirla.",
+     "fuentes": [
+      "S4",
+      "S3",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 20/2022, de 19 de octubre, de Memoria Democrática",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17099",
+     "tipo": "norma",
+     "dice": "Es ley ordinaria; atribuye a la Administración General del Estado la búsqueda de personas desaparecidas durante la Guerra y la Dictadura (art. 16.1)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Convención Internacional para la protección de todas las personas contra las desapariciones forzadas (BOE 2011)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-3164",
+     "tipo": "norma",
+     "dice": "Reconoce el derecho a conocer la verdad y obliga a adoptar todas las medidas apropiadas para buscar a las personas desaparecidas y restituir sus restos (art. 24)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Legal Today: el TC admite el recurso del Gobierno contra la ley de concordia valenciana y suspende varios artículos, 28-5-2025",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-tc-admite-el-recurso-de-inconstitucionalidad-del-gobierno-a-la-ley-de-concordia-valenciana-y-suspende-varios-articulos-2025-05-28/",
+     "tipo": "prensa",
+     "dice": "El TC suspendió artículos de la Ley 5/2024 de Concordia valenciana; el Gobierno invoca los arts. 10 y 15 CE y competencias estatales del art. 149.1."
+    },
+    {
+     "id": "S4",
+     "titulo": "ATC 88/2025, de 9 de septiembre (recurso de inconstitucionalidad 3112-2025, Ley 5/2024 de concordia de la Comunitat Valenciana)",
+     "url": "https://www.boe.es/boe/dias/2025/10/10/pdfs/BOE-A-2025-20269.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Mantiene la suspensión de los arts. 2 y 3 (en parte), la DT 2.ª y la derogatoria de la Ley 5/2024, para tutelar el estatuto de las víctimas; levanta la del art. 1.3."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española (arts. 161 y 162)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161",
+     "tipo": "norma",
+     "dice": "La impugnación por el Gobierno de disposiciones autonómicas suspende su vigencia (art. 161.2); cincuenta diputados pueden interponer recurso de inconstitucionalidad (art. 162.1.a)."
+    }
+   ]
+  },
+  {
+   "id": "m-derogar-la-ley-de-memoria-democratica",
+   "via": "Ley ordinaria que derogue la Ley 20/2022; el PP la sustituye por una ley de concordia y Vox no concreta la norma que la reemplazaría",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La Ley 20/2022 es ordinaria y se deroga por mayoría simple, que PP y Vox tienen. La condición es conservar la búsqueda de desaparecidos que exige la Convención sobre desapariciones forzadas. Las leyes autonómicas de memoria seguirían en vigor.",
+   "estado": "La Ley 20/2022 está en vigor y fue modificada por el Real Decreto-ley 6/2026. Vox la recurrió ante el Constitucional (recurso 193-2023, admitido en febrero de 2023); no consta sentencia a noviembre de 2026.",
+   "obstaculos": [
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "La Convención contra las desapariciones forzadas obliga a buscar a los desaparecidos y restituir sus restos. La propuesta del PP mantiene la búsqueda; la de Vox no dice qué pasaría con ella. Derogar sin sustituir esas funciones dejaría al Estado sin cauce para cumplir el tratado.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "La derogación solo afecta a la ley estatal: las comunidades con leyes propias de memoria las mantienen. Cuando la Comunitat Valenciana derogó la suya con la Ley 5/2024, el TC suspendió esa derogación a petición del Gobierno (ATC 88/2025).",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 20/2022, de 19 de octubre, de Memoria Democrática",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17099",
+     "tipo": "norma",
+     "dice": "Es ley ordinaria, no orgánica; atribuye al Estado la búsqueda de desaparecidos (art. 16.1); modificada por el Real Decreto-ley 6/2026, de 3 de marzo."
+    },
+    {
+     "id": "S2",
+     "titulo": "Convención Internacional para la protección de todas las personas contra las desapariciones forzadas (BOE 2011)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-3164",
+     "tipo": "norma",
+     "dice": "Obliga a adoptar todas las medidas apropiadas para buscar y localizar a las personas desaparecidas y, si han fallecido, restituir sus restos (art. 24.3)."
+    },
+    {
+     "id": "S3",
+     "titulo": "ATC 88/2025, de 9 de septiembre (recurso de inconstitucionalidad 3112-2025, Ley 5/2024 de concordia de la Comunitat Valenciana)",
+     "url": "https://www.boe.es/boe/dias/2025/10/10/pdfs/BOE-A-2025-20269.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Mantiene suspendida la disposición derogatoria de la Ley 5/2024, que sustituía el régimen de la Ley valenciana 14/2017 de memoria democrática."
+    },
+    {
+     "id": "S4",
+     "titulo": "INAP, La Administración al Día: recurso de inconstitucionalidad 193-2023",
+     "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1230505",
+     "tipo": "oficial",
+     "dice": "El Pleno del TC admitió el 7-2-2023 el recurso de más de cincuenta diputados de Vox contra la Ley 20/2022."
+    }
+   ]
+  },
+  {
+   "id": "o-conocer-el-efecto-de-la-inmigracion-en-los",
+   "via": "Informes del Gobierno con datos de empleo, Seguridad Social y del Sistema de Información Sanitaria; no exige ley",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Publicar informes y auditorías es una decisión del Gobierno, sin necesidad de ley. La única dificultad práctica es que muchos datos de sanidad y servicios sociales los generan las comunidades y deben transmitirlos al Ministerio.",
+   "estado": "",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El Sistema de Información Sanitaria lo gestiona el Ministerio, pero se nutre de los datos que aportan las comunidades. Calcular el coste sanitario de la inmigración depende de que esos datos permitan distinguir a la población extranjera.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud (art. 53)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715",
+     "tipo": "norma",
+     "dice": "El Ministerio establece el sistema de información sanitaria, con datos de población protegida, actividad y financiación, a partir de los datos que aportan las comunidades."
+    }
+   ]
+  },
+  {
+   "id": "m-evaluar-publicamente-el-impacto-de-la-inmigracion",
+   "via": "Informe anual del Gobierno (PP) y auditoría del gasto sanitario (Vox), con datos de la Seguridad Social y del Sistema de Información Sanitaria",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "El Gobierno puede encargar y publicar estos informes sin pasar por las Cortes. La auditoría sanitaria de Vox depende de datos que gestionan las comunidades. El valor del informe dependerá del método, no de la vía jurídica.",
+   "estado": "",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "La sanidad la prestan las comunidades y sus datos llegan al Ministerio a través del Sistema de Información Sanitaria. Para auditar el coste por población extranjera hacen falta datos homogéneos de todas ellas.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud (arts. 3 y 53)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715",
+     "tipo": "norma",
+     "dice": "Las comunidades aportan los datos del sistema de información sanitaria (art. 53); los extranjeros con residencia legal tienen derecho a la asistencia con fondos públicos (art. 3)."
+    }
+   ]
+  },
+  {
+   "id": "o-reforzar-la-proteccion-de-las-fronteras",
+   "via": "Presupuestos y decisiones del Gobierno para medios y vallas; reforma de la disposición adicional 10.ª de la Ley de Extranjería para el rechazo de entradas a nado",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Más agentes, vallas, drones y patrulleras dependen del Gobierno y del presupuesto. Extender el rechazo en frontera a quienes entran a nado (PP) exige reformar una disposición orgánica y choca con la doctrina del TEDH, que avaló el rechazo en la valla por entrar en grupo y por la fuerza.",
+   "estado": "En julio de 2026 el Supremo resolvió que la ley no permite rechazar en frontera a quienes entran a nado en Ceuta y Melilla, porque no superan elementos de contención; drones y cámaras no lo son.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "alto",
+     "texto": "Afecta a la medida del PP sobre entradas a nado. El TEDH avaló en N.D. y N.T. c. España (2020) el rechazo en la valla de Melilla porque se cruzó en grupo numeroso, por la fuerza y por un lugar no autorizado, sin usar las vías legales. Quien llega a nado sin forzar ninguna valla no encaja necesariamente; cada rechazo puede llegar a Estrasburgo.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El TC avaló la disposición adicional 10.ª (STC 172/2020) con condiciones: control judicial de cada caso y especial atención a menores, embarazadas y otras personas vulnerables. Ampliarla a las entradas a nado la sometería a las mismas condiciones.",
+     "fuentes": [
+      "S6",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Desde el 12-6-2026, el Reglamento (UE) 2024/1356 obliga a hacer el triaje en siete días a quien sea aprehendido tras cruzar sin autorización, también por mar. Excluye a quien se devuelve al lugar de procedencia (art. 22.1 del Reglamento Eurodac), así que no prohíbe por sí solo el rechazo; es nivel medio. A quien no se rechace hay que hacerle el triaje.",
+     "fuentes": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "La disposición adicional 10.ª tiene rango orgánico (DF 4.ª de la Ley de Extranjería): ampliarla exige mayoría absoluta, que PP y Vox tienen. El Supremo apunta otra salida: la ley ya se aplicaría si se instalan elementos de contención en el mar, en la línea de la modernización de espigones del PP.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros (disposición adicional 10.ª y disposición final 4.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "tipo": "norma",
+     "dice": "Permite rechazar en Ceuta y Melilla a quienes intenten superar los elementos de contención fronterizos; la disposición final 4.ª da carácter orgánico a la adicional 10.ª."
+    },
+    {
+     "id": "S2",
+     "titulo": "CGPJ: el Supremo confirma que la ley no permite las devoluciones en caliente de quienes entran a nado en Ceuta y Melilla (STS ECLI:ES:TS:2026:2965; nota de 8-7-2026)",
+     "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Judicial-News/El-Tribunal-Supremo-confirma-que-la-ley-no-permite-las--devoluciones-en-caliente--de-los-migrantes-que-pretenden-entrar-a-nado-en-Ceuta-y-Melilla",
+     "tipo": "jurisprudencia",
+     "dice": "Drones y cámaras no son elementos de contención; nada impediría aplicar el rechazo si se establecieran elementos de contención en el mar."
+    },
+    {
+     "id": "S3",
+     "titulo": "Reglamento (UE) 2024/1356, de triaje de nacionales de terceros países en las fronteras exteriores",
+     "url": "https://www.boe.es/doue/2024/1356/L00001-00028.pdf",
+     "tipo": "norma",
+     "dice": "El triaje se aplica a quien sea aprehendido tras cruzar sin autorización por tierra, mar o aire, salvo a quien no deba registrarse en Eurodac (art. 5.1); dura siete días (art. 8.3); aplicable desde el 12-6-2026."
+    },
+    {
+     "id": "S4",
+     "titulo": "TEDH, ficha temática «Collective expulsions of aliens» (octubre de 2024)",
+     "url": "https://www.echr.coe.int/documents/d/echr/fs_collective_expulsions_eng",
+     "tipo": "jurisprudencia",
+     "dice": "En N.D. y N.T. c. España (2020) no hubo violación porque los demandantes cruzaron la valla en grupo numeroso, usando la fuerza y sin usar las vías legales."
+    },
+    {
+     "id": "S5",
+     "titulo": "Reglamento (UE) 2024/1358, sobre el sistema Eurodac (art. 22.1)",
+     "url": "https://boe.es/doue/2024/1358/L00001-00069.pdf",
+     "tipo": "norma",
+     "dice": "Obliga a tomar datos biométricos a quienes sean aprehendidos al cruzar irregularmente la frontera exterior «a los que no se devuelva al lugar de procedencia»."
+    },
+    {
+     "id": "S6",
+     "titulo": "STC 172/2020, de 19 de noviembre (Ley Orgánica 4/2015 de seguridad ciudadana)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-16819",
+     "tipo": "jurisprudencia",
+     "dice": "Declara conforme la disposición adicional 10.ª interpretada con control judicial de cada caso y especial atención a menores, embarazadas y personas vulnerables (FJ 8 C)."
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-de-forma-permanente-la-vigilancia-de-las",
+   "via": "Presupuestos y decisiones del Gobierno: plantillas de Guardia Civil y Policía Nacional, infraestructuras y planes operativos con Frontex",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Reforzar plantillas, medios e infraestructuras depende del presupuesto y del Gobierno, que tienen mayoría para aprobarlo. Las fronteras son competencia exclusiva del Estado. La presencia estable de Frontex exige acordar planes operativos con la agencia, que suele aceptarlos.",
+   "estado": "",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Los Estados son los principales responsables de sus fronteras exteriores. La presencia de Frontex se pacta en un plan operativo entre su director ejecutivo y el Estado de acogida, y depende de los medios que la agencia tenga disponibles.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad (art. 12)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859",
+     "tipo": "norma",
+     "dice": "La Policía Nacional controla la entrada y salida de españoles y extranjeros; la Guardia Civil custodia costas, fronteras, puertos y aeropuertos."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (UE) 2019/1896, sobre la Guardia Europea de Fronteras y Costas (Frontex)",
+     "url": "https://www.boe.es/doue/2019/295/L00001-00131.pdf",
+     "tipo": "norma",
+     "dice": "Los Estados son los principales responsables de sus fronteras exteriores (art. 7); el plan operativo lo acuerdan el director ejecutivo y el Estado de acogida (art. 38.2)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española (art. 149.1.2.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "El Estado tiene competencia exclusiva sobre «nacionalidad, inmigración, emigración, extranjería y derecho de asilo»."
+    }
+   ]
+  },
+  {
+   "id": "m-implicar-a-las-fuerzas-armadas-en-la-proteccion",
+   "via": "Apoyo puntual con la Ley de Seguridad Nacional y la Ley Orgánica de la Defensa Nacional; un papel permanente exige reformar esta última y la de Fuerzas y Cuerpos de Seguridad",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El apoyo cuando lo exija la seguridad nacional (PP) cabe en las leyes actuales. Un modelo permanente con militares en la frontera (Vox) choca con el reparto de funciones de la Constitución y exige reformar dos leyes orgánicas, para lo que PP y Vox suman mayoría.",
+   "estado": "Las Fuerzas Armadas ya vigilan los espacios marítimos como contribución a la acción del Estado en la mar (art. 16 de la Ley Orgánica 5/2005).",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "La Constitución encarga a las Fuerzas Armadas la soberanía y la integridad territorial (art. 8) y a la Policía y la Guardia Civil la seguridad ciudadana (art. 104). El control de entradas es función policial por ley. Un papel permanente de los militares en esas tareas sería discutible y tendría que limitarse al apoyo.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "Un papel estable exigiría reformar la Ley Orgánica 5/2005 y la Ley Orgánica 2/1986, por mayoría absoluta. Sin reforma, el apoyo cabe al declarar una situación de interés para la seguridad nacional, que es temporal y no permite suspender derechos.",
+     "fuentes": [
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española (arts. 8 y 104)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a8",
+     "tipo": "norma",
+     "dice": "Las Fuerzas Armadas garantizan la soberanía e independencia de España; las Fuerzas y Cuerpos de Seguridad protegen los derechos y garantizan la seguridad ciudadana."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 5/2005, de la Defensa Nacional (arts. 15 y 16)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-18933",
+     "tipo": "norma",
+     "dice": "Prevé la vigilancia de los espacios marítimos y la colaboración con otras instituciones en supuestos de grave riesgo, catástrofe u otras necesidades públicas."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad (art. 12)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859",
+     "tipo": "norma",
+     "dice": "Atribuye a la Policía Nacional el control de entrada y salida del territorio y a la Guardia Civil la custodia de costas, fronteras, puertos y aeropuertos."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 36/2015, de Seguridad Nacional (arts. 23 y 24)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10389",
+     "tipo": "norma",
+     "dice": "La situación de interés para la seguridad nacional se declara por real decreto y obliga a aportar recursos; no puede suspender derechos fundamentales."
+    }
+   ]
+  },
+  {
+   "id": "o-responder-al-uso-de-la-inmigracion-como-arma",
+   "via": "Petición del Gobierno en el Consejo y ante la Comisión Europea (PP) y propuesta de sanciones en la política exterior de la UE (Vox)",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Gobierno puede pedir y proponer, pero el resultado depende de la UE. La petición del PP para Ceuta y Melilla se negocia en la política de cohesión y el próximo marco financiero. Las sanciones que propone Vox exigen unanimidad de los Veintisiete.",
+   "estado": "En agosto de 2025 la Comisión inició los trabajos para un pacto con las regiones fronterizas orientales, vinculados a la cohesión y al marco financiero 2028-2034. Desde 2024, el Código de Fronteras Schengen prevé medidas ante la instrumentalización de migrantes.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Afecta a la medida de Vox, no a la del PP. Las sanciones de la UE exigen una decisión de política exterior por unanimidad del Consejo (art. 31 TUE) y después el reglamento por mayoría cualificada (art. 215 TFUE): cualquier Estado puede vetarlas. España no puede imponer sanciones comerciales por su cuenta, porque el comercio es competencia exclusiva de la Unión.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Afecta a la petición del PP. El apoyo a las regiones fronterizas orientales se canaliza con la política de cohesión y el marco financiero 2028-2034. Extenderlo a Ceuta y Melilla depende de la Comisión y de una negociación entre los Estados miembros.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "El derecho europeo ya da herramientas ante la instrumentalización: el Código de Fronteras reformado en 2024 permite limitar o cerrar temporalmente pasos fronterizos, garantizando el acceso al asilo y la no devolución.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Tratado de la Unión Europea y Tratado de Funcionamiento de la UE, versiones consolidadas (art. 31 TUE; arts. 3 y 215 TFUE)",
+     "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf",
+     "tipo": "norma",
+     "dice": "Las decisiones de política exterior se adoptan por unanimidad (art. 31 TUE); las medidas restrictivas las aprueba el Consejo tras esa decisión (art. 215 TFUE)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Comisión Europea: medidas para las regiones de la frontera oriental de la UE (agosto de 2025)",
+     "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/08-11-2025-commission-takes-steps-to-address-challenges-in-eu-eastern-border-regions_en",
+     "tipo": "oficial",
+     "dice": "Abre una consulta para un pacto con las regiones fronterizas orientales, vinculado a la revisión de la cohesión y al marco financiero 2028-2034."
+    },
+    {
+     "id": "S3",
+     "titulo": "Reglamento (UE) 2024/1717, que modifica el Código de Fronteras Schengen",
+     "url": "https://boe.es/doue/2024/1717/L00001-00024.pdf",
+     "tipo": "norma",
+     "dice": "Ante la instrumentalización de migrantes, permite limitar o cerrar temporalmente pasos fronterizos, garantizando el acceso a la protección internacional y la no devolución."
+    }
+   ]
+  },
+  {
+   "id": "o-acabar-con-las-redes-que-facilitan-la-inmigracion",
+   "via": "Acuerdos policiales con países de origen y tránsito, reforma del Código Penal (orgánica) y de las sanciones de extranjería, y criterios de subvenciones",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas penales y de inspección del PP son viables con su mayoría. Los equipos en el extranjero necesitan el permiso de cada país. Retirar ayudas a entidades que sostengan «indirectamente» la inmigración ilegal (Vox) exige definir el criterio para respetar la exención humanitaria y el sistema de acogida.",
+   "estado": "España tiene desplegados guardias civiles y policías en Senegal con patrullas conjuntas desde hace casi dos décadas. Contratar sin autorización ya es infracción muy grave, con multas de 10.001 a 100.000 euros por trabajador.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Afecta a la medida de Vox. El sistema estatal de acogida de solicitantes de asilo se gestiona en buena parte mediante entidades sin ánimo de lucro, por contratos, acción concertada o subvenciones. Un criterio tan amplio como «indirectamente» podría alcanzarlas. Es nivel medio porque depende de cómo se defina: los solicitantes de asilo no están en situación irregular.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "El Código Penal no castiga ayudar a un extranjero cuando el fin es «únicamente prestar ayuda humanitaria». La ley de subvenciones exige objetividad y no discriminación. Excluir entidades por actividades lícitas sería recurrible; excluir a las condenadas por colaborar con mafias, no.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "tratados",
+     "nivel": "medio",
+     "texto": "Los equipos policiales conjuntos en terceros países solo funcionan con un acuerdo con cada uno. Hay precedente en Senegal, pero cada nuevo país negocia sus condiciones, y las operaciones de Frontex fuera de la UE también requieren su acuerdo.",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros (arts. 54 y 55)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "tipo": "norma",
+     "dice": "Contratar a extranjeros sin autorización de trabajo es infracción muy grave, sancionada con multa de 10.001 a 100.000 euros por cada trabajador."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Penal (art. 318 bis)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a318bis",
+     "tipo": "norma",
+     "dice": "«Los hechos no serán punibles cuando el objetivo perseguido por el autor fuere únicamente prestar ayuda humanitaria a la persona de que se trate»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 38/2003, General de Subvenciones (art. 8.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977",
+     "tipo": "norma",
+     "dice": "Las subvenciones se rigen por los principios de publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto 220/2022, Reglamento del sistema de acogida en materia de protección internacional",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4978",
+     "tipo": "norma",
+     "dice": "Prevé la gestión indirecta del sistema mediante fórmulas contractuales, acción concertada o subvenciones a entidades (arts. 7 y 25)."
+    },
+    {
+     "id": "S5",
+     "titulo": "La Moncloa: Interior y Senegal refuerzan su cooperación migratoria, 21-3-2025",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2025/210325-marlaska-senegal-cooperacion-migratoria.aspx",
+     "tipo": "oficial",
+     "dice": "En Senegal hay desplegados 33 guardias civiles y 3 policías nacionales, con patrullas conjuntas desde hace casi dos décadas."
+    },
+    {
+     "id": "S6",
+     "titulo": "Reglamento (UE) 2019/1896, sobre la Guardia Europea de Fronteras y Costas (art. 74)",
+     "url": "https://www.boe.es/doue/2019/295/L00001-00131.pdf",
+     "tipo": "norma",
+     "dice": "Las acciones de la Agencia en el territorio de un tercer país requieren el acuerdo de ese país."
+    }
+   ]
+  },
+  {
+   "id": "o-aumentar-el-retorno-de-inmigrantes-a-sus-paises",
+   "via": "Reforma orgánica de la Ley de Extranjería para adaptarla al Reglamento europeo de retorno, acuerdos con terceros países y programas de retorno voluntario con la OIM",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El nuevo Reglamento europeo de retorno permite internamientos más largos y centros de retorno en terceros países, y PP y Vox pueden adaptar la ley. El límite real es que los países de origen acepten a sus nacionales. La remigración de Vox cabe como retorno voluntario, no como expulsión.",
+   "estado": "El Reglamento (UE) 2026/2280, publicado el 15-10-2026, sustituye a la directiva de retorno: algunos artículos se aplican desde el 16-10-2026 y el resto desde el 17-10-2027. El triaje en siete días lo impone el Reglamento 2024/1356 desde junio de 2026.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "alto",
+     "texto": "Afecta a la medida del PP de crear centros de retorno. El Reglamento 2026/2280 los permite desde el 16-10-2026 (art. 14), pero exigen un acuerdo con un tercer país dispuesto a acogerlos que respete los derechos humanos y la no devolución.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Afecta al plan de remigración de Vox. Sus citas hablan de «facilitar» y «promover» el retorno, que cabe como programa voluntario; por eso es nivel medio. Hacerlo forzoso chocaría: quien cobra el IMV reside legalmente y, si es residente de larga duración, la Directiva 2003/109 prohíbe expulsarlo «por razones de orden económico».",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "Hoy el internamiento dura como máximo 60 días (art. 62 de la Ley de Extranjería, de rango orgánico). Ampliarlo exige ley orgánica, que PP y Vox pueden aprobar. Desde el 17-10-2027 el techo europeo es de 12 meses, prorrogables hasta 24 y, excepcionalmente, seis meses más (art. 30).",
+     "fuentes": [
+      "S2",
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Reglamento (UE) 2026/2280, de 7 de octubre de 2026, sistema común de retorno (DOUE de 15-10-2026)",
+     "url": "https://www.boe.es/doue/2026/2280/L00001-00049.pdf",
+     "tipo": "norma",
+     "dice": "Internamiento de hasta 12 meses, prorrogable hasta 24 y luego hasta seis meses más (art. 30); retorno a un tercer país solo con acuerdo que respete la no devolución (art. 14)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros (art. 62 y DF 4.ª)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "tipo": "norma",
+     "dice": "El internamiento no puede exceder de 60 días; los arts. 57 a 64 tienen carácter orgánico."
+    },
+    {
+     "id": "S3",
+     "titulo": "INAP, La Administración al Día: Reglamento (UE) 2026/2280, sistema común para el retorno",
+     "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1270206",
+     "tipo": "oficial",
+     "dice": "Reglamento de 7-10-2026, publicado en el DOUE el 15-10-2026; deroga la Directiva 2008/115 y sus disposiciones sustitutivas se aplican desde el 17-10-2027."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2003/109/CE, relativa al estatuto de los residentes de larga duración (art. 12)",
+     "url": "https://www.boe.es/doue/2004/016/L00044-00053.pdf",
+     "tipo": "norma",
+     "dice": "La expulsión de un residente de larga duración solo procede ante una amenaza real y suficientemente grave para el orden o la seguridad pública y «no podrá justificarse por razones de orden económico» (art. 12)."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 19/2021, del Ingreso Mínimo Vital (art. 10)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+     "tipo": "norma",
+     "dice": "Para cobrarlo hay que tener residencia legal y efectiva en España, de forma continuada, durante al menos el año anterior a la solicitud."
+    }
+   ]
+  },
+  {
+   "id": "m-repatriar-a-los-inmigrantes-en-situacion-ilegal",
+   "via": "Aplicación del Reglamento (UE) 2026/2280, reforma orgánica de la Ley de Extranjería, más medios y acuerdos de readmisión con los países de origen",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "media",
+   "resumen": "La base jurídica existe y se refuerza con el nuevo Reglamento europeo, que PP y Vox pueden desarrollar. La dificultad es ejecutar las órdenes: depende de que los países de origen identifiquen y readmitan a sus nacionales. En la UE se ejecuta menos de un tercio de las órdenes de salida.",
+   "estado": "En el cuarto trimestre de 2025 España dictó 12.380 órdenes de salida; en toda la UE hubo 117.545 órdenes y 33.860 retornos. El Reglamento 2026/2280 se aplica de forma general desde el 17-10-2027.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "alto",
+     "texto": "Ejecutar una expulsión exige que el país de origen identifique a la persona y la acepte. En toda la UE, por cada tres órdenes de salida se ejecuta menos de un retorno. Más medios propios no resuelven la falta de cooperación de terceros países.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "Cada repatriación exige un procedimiento individual con garantías: el Convenio Europeo prohíbe las expulsiones colectivas y la devolución a países con riesgo de malos tratos. El TEDH solo ha admitido excepciones ante entradas en grupo y por la fuerza.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "Hasta que se reforme la Ley de Extranjería, el internamiento para asegurar la expulsión dura como máximo 60 días, y pasado ese plazo no puede prolongarse. Ampliarlo exige ley orgánica.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Eurostat: órdenes de salida y retornos en el cuarto trimestre de 2025 (31-3-2026)",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260331-1",
+     "tipo": "oficial",
+     "dice": "En el cuarto trimestre de 2025 la UE dictó 117.545 órdenes de salida y retornó a 33.860 personas; España dictó 12.380 órdenes."
+    },
+    {
+     "id": "S2",
+     "titulo": "TEDH, ficha temática «Collective expulsions of aliens» (octubre de 2024)",
+     "url": "https://www.echr.coe.int/documents/d/echr/fs_collective_expulsions_eng",
+     "tipo": "jurisprudencia",
+     "dice": "El art. 4 del Protocolo 4 prohíbe las expulsiones colectivas; en N.D. y N.T. c. España se admitió una excepción por la conducta de los demandantes."
+    },
+    {
+     "id": "S3",
+     "titulo": "Reglamento (UE) 2026/2280, de 7 de octubre de 2026, sistema común de retorno (DOUE de 15-10-2026)",
+     "url": "https://www.boe.es/doue/2026/2280/L00001-00049.pdf",
+     "tipo": "norma",
+     "dice": "Regula decisiones de retorno individuales con respeto a la no devolución y los derechos fundamentales (art. 4) y fija el internamiento en 12 meses, prorrogables hasta 24 (art. 30)."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros (art. 62)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "tipo": "norma",
+     "dice": "El internamiento de extranjeros no puede exceder de 60 días; el precepto tiene carácter orgánico."
+    }
+   ]
+  }
+ ]
+}

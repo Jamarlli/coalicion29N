@@ -1,0 +1,697 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "o-mejorar-la-atencion-a-la-salud-mental",
+   "tipo": "objetivo",
+   "bloque": "Sanidad",
+   "titulo": "Mejorar la atención a la salud mental",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Reforzar la planificación nacional de la salud mental"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Aumentar los profesionales de salud mental y el acceso desde Atención Primaria",
+     "citas": [
+      {
+       "pagina": 53,
+       "extracto": "pp-0242",
+       "cita": "Aumentaremos el número de profesionales dedicados a la salud mental y mejoraremos la prevención, la detección precoz y el acceso a la atención psicológica y psiquiátrica desde Atención Primaria"
+      }
+     ]
+    },
+    {
+     "titulo": "Impulsar una estrategia integral frente a las adicciones",
+     "citas": [
+      {
+       "pagina": 53,
+       "extracto": "pp-0242",
+       "cita": "Impulsaremos una estrategia integral frente a las adicciones, con especial atención a los jóvenes"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-reforzar-la-planificacion-nacional-de-la-salud-mental",
+   "tipo": "medida",
+   "bloque": "Sanidad",
+   "objetivo": "Mejorar la atención a la salud mental",
+   "titulo": "Reforzar la planificación nacional de la salud mental",
+   "grado": "parecida",
+   "matiz": "El PP aprueba un Plan Nacional de Salud Mental 2027-2037 con financiación garantizada; Vox refuerza la Estrategia Nacional de Salud Mental.",
+   "pp": [
+    {
+     "pagina": 53,
+     "extracto": "pp-0242",
+     "cita": "Aprobaremos un Plan Nacional de Salud Mental 2027-2037, con financiación garantizada, para que deje de ser una asignatura pendiente de nuestro Estado del bienestar."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 38,
+     "extracto": "vox-0065",
+     "cita": "Refuerzo de la Estrategia Nacional de Salud Mental."
+    }
+   ]
+  },
+  {
+   "id": "o-reforzar-la-prevencion-y-el-diagnostico-precoz",
+   "tipo": "objetivo",
+   "bloque": "Sanidad",
+   "titulo": "Reforzar la prevención y el diagnóstico precoz",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Acordar una estrategia de servicios preventivos comunes en toda España",
+     "citas": [
+      {
+       "pagina": 53,
+       "extracto": "pp-0241",
+       "cita": "acordaremos con las Comunidades Autónomas una estrategia que garantice servicios preventivos comunes en toda España y refuerce la vacunación, los cribados, el diagnóstico precoz, los hábitos saludables y el envejecimiento activo."
+      }
+     ]
+    },
+    {
+     "titulo": "Fortalecer la Agencia Estatal de Salud Pública",
+     "citas": [
+      {
+       "pagina": 53,
+       "extracto": "pp-0241",
+       "cita": "Fortaleceremos la Agencia Estatal de Salud Pública para anticipar amenazas sanitarias y responder con rapidez."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Reforzar el diagnóstico precoz del cáncer de mama y ginecológico",
+     "citas": [
+      {
+       "pagina": 38,
+       "extracto": "vox-0064",
+       "cita": "Reforzar la prevención y el diagnóstico precoz del cáncer de mama y de los cánceres ginecológicos, mejorar el diagnóstico y tratamiento de las enfermedades que afectan especialmente a las mujeres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-acelerar-el-acceso-a-nuevos-tratamientos-e-impulsar",
+   "tipo": "objetivo",
+   "bloque": "Sanidad",
+   "titulo": "Acelerar el acceso a nuevos tratamientos e impulsar la investigación",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 38,
+      "extracto": "vox-0065",
+      "cita": "Promover la investigación médica con independencia de la rentabilidad comercial (enfermedades raras, enfermedades crónicas, y neurodegenerativas)."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Crear un Fondo Estatal de Innovación en Enfermedades Raras y Terapias Avanzadas",
+     "citas": [
+      {
+       "pagina": 53,
+       "extracto": "pp-0243",
+       "cita": "Crearemos un Fondo Estatal de Innovación en Enfermedades Raras y Terapias Avanzadas."
+      }
+     ]
+    },
+    {
+     "titulo": "Agilizar la evaluación, la financiación y el precio de los nuevos medicamentos",
+     "citas": [
+      {
+       "pagina": 53,
+       "extracto": "pp-0243",
+       "cita": "Agilizaremos la evaluación de los nuevos medicamentos y acortaremos los plazos para decidir su financiación y precio, acercándolos a los de los países de nuestro entorno."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-igualar-las-oportunidades-educativas-en-toda-espana",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Igualar las oportunidades educativas en toda España",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 32,
+      "extracto": "pp-0108",
+      "cita": "con el fin de garantizar la igualdad de oportunidades."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Implantar una prueba de acceso a la universidad única en toda España"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": [
+    {
+     "titulo": "Unificar currículo, evaluaciones nacionales e inspección, con reválidas",
+     "citas": [
+      {
+       "pagina": 41,
+       "extracto": "vox-0066",
+       "cita": "Igualar las oportunidades para todos los alumnos españoles: unificar currículo, evaluaciones nacionales e inspección. Reválidas y EVAU única."
+      },
+      {
+       "pagina": 41,
+       "extracto": "vox-0066",
+       "cita": "Fin a las diferencias en los contenidos curriculares e impulso de la exigencia académica."
+      }
+     ]
+    },
+    {
+     "titulo": "Revisar las homologaciones de títulos extranjeros",
+     "citas": [
+      {
+       "pagina": 41,
+       "extracto": "vox-0066",
+       "cita": "Revisión de las homologaciones de títulos extranjeros."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-implantar-una-prueba-de-acceso-a-la-universidad",
+   "tipo": "medida",
+   "bloque": "Educación, cultura y deporte",
+   "objetivo": "Igualar las oportunidades educativas en toda España",
+   "titulo": "Implantar una prueba de acceso a la universidad única en toda España",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 32,
+     "extracto": "pp-0108",
+     "cita": "IMPLANTAREMOS UNA PRUEBA DE ACCESO A LA UNIVERSIDAD (PAU) COMÚN. Se aplicará en todo el territorio nacional."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 41,
+     "extracto": "vox-0066",
+     "cita": "evaluaciones nacionales e inspección. Reválidas y EVAU única."
+    }
+   ]
+  },
+  {
+   "id": "o-recuperar-la-exigencia-y-el-esfuerzo-en-la",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Recuperar la exigencia y el esfuerzo en la enseñanza",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Derogar y sustituir la LOMLOE"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Pasar de curso en la ESO con las asignaturas aprobadas",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0234",
+       "cita": "RECUPERAREMOS LA EXIGENCIA PARA PASAR DE ETAPA, Y QUIEN TENGA DIFICULTADES TENDRÁ APOYO. En la ESO volverá a pasarse de curso con las asignaturas aprobadas. El alumno que vaya mal tendrá refuerzo obligatorio antes de tener que repetir."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Eliminar los contenidos ideológicos ajenos a las materias académicas",
+     "citas": [
+      {
+       "pagina": 41,
+       "extracto": "vox-0069",
+       "cita": "Eliminación de contenidos ideológicos ajenos a las materias académicas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-derogar-y-sustituir-la-lomloe",
+   "tipo": "medida",
+   "bloque": "Educación, cultura y deporte",
+   "objetivo": "Recuperar la exigencia y el esfuerzo en la enseñanza",
+   "titulo": "Derogar y sustituir la LOMLOE",
+   "grado": "parecida",
+   "matiz": "El PP la sustituirá por un nuevo marco educativo acordado con docentes, inspectores, expertos y familias; Vox propone su derogación y una enseñanza basada en el esfuerzo, el mérito y la disciplina.",
+   "pp": [
+    {
+     "pagina": 51,
+     "extracto": "pp-0228",
+     "cita": "Acordaremos con docentes, inspectores, expertos y familias un nuevo marco educativo que sustituya a la LOMLOE."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 41,
+     "extracto": "vox-0069",
+     "cita": "Derogación de la LOMLOE y recuperación de una enseñanza basada en el esfuerzo, el saber, el mérito, la exigencia, la disciplina y la responsabilidad personal."
+    }
+   ]
+  },
+  {
+   "id": "o-mejorar-el-dominio-de-la-lectura-y-las",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Mejorar el dominio de la lectura y las matemáticas",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 51,
+      "extracto": "pp-0228",
+      "cita": "NINGÚN ALUMNO SE QUEDARÁ ATRÁS: TODOS SALDRÁN DE PRIMARIA LEYENDO Y CALCULANDO BIEN."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Detectar a tiempo las dificultades de lectura y cálculo con refuerzo en el mismo curso",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "pp-0228",
+       "cita": "Detectaremos a tiempo las dificultades de lectura y cálculo y cada alumno que las tenga recibirá refuerzo específico en ese mismo curso dentro del horario escolar."
+      }
+     ]
+    },
+    {
+     "titulo": "Dar un plan de mejora con recursos a los centros con más dificultades",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "pp-0228",
+       "cita": "Los centros con más dificultades tendrán un plan de mejora con recursos."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Potenciar las matemáticas, la lectura, las humanidades y las ciencias",
+     "citas": [
+      {
+       "pagina": 41,
+       "extracto": "vox-0069",
+       "cita": "Potenciación de las matemáticas, la lectura, las humanidades y las ciencias."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-acabar-con-el-acoso-escolar",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Acabar con el acoso escolar",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Aprobar un plan nacional contra el acoso escolar y el ciberacoso"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Sancionar al acosador con contenido educativo sin que la víctima cambie de centro",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0233",
+       "cita": "Acabaremos con las expulsiones vacías. Quien acose tendrá una sanción con contenido educativo y reparador, y la víctima no tendrá que cambiar de centro por haber sido acosada."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-aprobar-un-plan-nacional-contra-el-acoso-escolar",
+   "tipo": "medida",
+   "bloque": "Educación, cultura y deporte",
+   "objetivo": "Acabar con el acoso escolar",
+   "titulo": "Aprobar un plan nacional contra el acoso escolar y el ciberacoso",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 52,
+     "extracto": "pp-0233",
+     "cita": "Acordaremos con las Comunidades Autónomas un protocolo nacional contra el acoso escolar que obligue a detectarlo a tiempo, también en la red, y a responder a la vez desde el centro, la sanidad y los servicios sociales."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 41,
+     "extracto": "vox-0069",
+     "cita": "plan nacional contra el acoso escolar y el ciberacoso."
+    }
+   ]
+  },
+  {
+   "id": "o-recuperar-el-respeto-y-la-autoridad-en-las",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Recuperar el respeto y la autoridad en las aulas",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 51,
+      "extracto": "pp-0230",
+      "cita": "SER PROFESOR SERÁ UNA CARRERA DE PRESTIGIO, CON AUTORIDAD EN EL AULA."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 41,
+      "extracto": "vox-0069",
+      "cita": "Fin de los móviles en clase, refuerzo de la autoridad del profesor"
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Defender jurídicamente al docente agredido",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "pp-0230",
+       "cita": "la Administración defenderá jurídicamente al docente que sea agredido."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Prohibir los móviles en clase",
+     "citas": [
+      {
+       "pagina": 41,
+       "extracto": "vox-0069",
+       "cita": "Respeto en las aulas. Fin de los móviles en clase"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-libre-eleccion-de-centro-educativo",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Garantizar la libre elección de centro educativo",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Permitir a las familias elegir libremente centro educativo"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Fijar conciertos de al menos seis años con módulos que cubran el coste real",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "pp-0231",
+       "cita": "NINGÚN CONCIERTO EDUCATIVO SE ELIMINARÁ DONDE HAYA DEMANDA SUFICIENTE."
+      },
+      {
+       "pagina": 51,
+       "extracto": "pp-0231",
+       "cita": "Los conciertos durarán al menos seis años en todas las etapas, con módulos que cubran el coste real, para que la plaza concertada sea gratuita de verdad."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Implantar el distrito único y la libre elección de centro",
+     "citas": [
+      {
+       "pagina": 42,
+       "extracto": "vox-0074",
+       "cita": "Distrito único y libre elección de centro escolar para los padres. Apuesta decidida por la Formación Profesional."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-permitir-a-las-familias-elegir-libremente-centro-educativo",
+   "tipo": "medida",
+   "bloque": "Educación, cultura y deporte",
+   "objetivo": "Garantizar la libre elección de centro educativo",
+   "titulo": "Permitir a las familias elegir libremente centro educativo",
+   "grado": "parecida",
+   "matiz": "El PP permite elegir centro en todo el municipio de residencia y programa las plazas según la demanda; Vox garantiza la libre elección en todos los niveles sin que la situación económica o social lo impida.",
+   "pp": [
+    {
+     "pagina": 51,
+     "extracto": "pp-0231",
+     "cita": "La demanda de las familias volverá a contar para programar las plazas, y se podrá elegir centro en todo el municipio de residencia, con criterios públicos."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 41,
+     "extracto": "vox-0067",
+     "cita": "Garantizar la libre elección de centro educativo en todos los niveles para que las familias elijan libremente el modelo educativo que desean, sin que su situación económica o social sea un impedimento para ello."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-el-uso-del-castellano-como-lengua-comun",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Garantizar el uso del castellano como lengua común",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 32,
+      "extracto": "pp-0109",
+      "cita": "El castellano es la lengua común de los españoles, que tienen el deber constitucional de conocerla y el derecho a usarla."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Garantizar la enseñanza en castellano en toda España"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Atender al ciudadano en la lengua oficial o cooficial que elija",
+     "citas": [
+      {
+       "pagina": 32,
+       "extracto": "pp-0110",
+       "cita": "Aseguraremos que las Administraciones de los territorios con cooficialidad se dirijan a los ciudadanos en la lengua oficial o en la cooficial, a elección del ciudadano."
+      }
+     ]
+    },
+    {
+     "titulo": "Hacer del castellano la lengua de trabajo del Congreso y la cooperación autonómica",
+     "citas": [
+      {
+       "pagina": 37,
+       "extracto": "pp-0143",
+       "cita": "Propondremos la reforma del Reglamento de la Cámara para que los debates parlamentarios se desarrollen en la lengua común de todos los españoles."
+      },
+      {
+       "pagina": 37,
+       "extracto": "pp-0143",
+       "cita": "el castellano será la lengua de trabajo en los órganos de máximo nivel de cooperación entre el Gobierno de España y las Comunidades Autónomas"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Evitar que el desconocimiento de lenguas regionales impida acceder a plazas sanitarias",
+     "citas": [
+      {
+       "pagina": 37,
+       "extracto": "vox-0060",
+       "cita": "Garantizar que el desconocimiento de las lenguas regionales no sea en ningún caso impedimento para el acceso por oposición a plazas de personal sanitario ni un perjuicio para los pacientes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-garantizar-la-ensenanza-en-castellano-en-toda-espana",
+   "tipo": "medida",
+   "bloque": "Educación, cultura y deporte",
+   "objetivo": "Garantizar el uso del castellano como lengua común",
+   "titulo": "Garantizar la enseñanza en castellano en toda España",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 32,
+     "extracto": "pp-0109",
+     "cita": "Garantizaremos el derecho constitucional de recibir enseñanza en castellano en todas las etapas del sistema educativo y en toda la Nación"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 41,
+     "extracto": "vox-0066",
+     "cita": "Se garantizará la educación en español en todo el territorio nacional."
+    }
+   ]
+  },
+  {
+   "id": "o-hacer-de-la-fp-una-primera-opcion-con",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Hacer de la FP una primera opción con plazas donde hay empleo",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 42,
+      "extracto": "vox-0074",
+      "cita": "Apuesta decidida por la Formación Profesional."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Ampliar las plazas de FP en los ciclos con más empleo según un Mapa Nacional",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0235",
+       "cita": "Ampliaremos con las Comunidades Autónomas las plazas de FP en los ciclos que más empleo generan, guiados por un Mapa Nacional de la FP, también en los oficios que hoy faltan, como los de la construcción."
+      }
+     ]
+    },
+    {
+     "titulo": "Dar a la FP dual reglas comunes e incentivos fiscales a las empresas formadoras",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0235",
+       "cita": "La FP dual tendrá las mismas reglas en toda España y llegará a todo el tejido empresarial, con independencia del tamaño de cada empresa; la formación se diseñará con cada sector y las empresas que formen alumnos tendrán incentivos fiscales."
+      }
+     ]
+    },
+    {
+     "titulo": "Ofrecer una FP modular y flexible para formarse toda la vida",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0235",
+       "cita": "La oferta será modular y flexible, para formarse a lo largo de toda la vida con un itinerario de formación continuada."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-garantizar-que-estudiar-dependa-del-esfuerzo-y-no",
+   "tipo": "objetivo",
+   "bloque": "Educación, cultura y deporte",
+   "titulo": "Garantizar que estudiar dependa del esfuerzo y no de la renta",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 52,
+      "extracto": "pp-0237",
+      "cita": "ESTUDIAR DEPENDERÁ DEL TALENTO Y EL ESFUERZO, NO DE LA RENTA."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 41,
+      "extracto": "vox-0068",
+      "cita": "Ningún español debe quedarse sin poder estudiar por falta de recursos económicos."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Reforzar el sistema de becas universitarias y preuniversitarias"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Eximir de matrícula los ciclos de FP de alta demanda de empleo",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0237",
+       "cita": "Quien elija un ciclo de FP de alta demanda de empleo no pagará matrícula."
+      }
+     ]
+    },
+    {
+     "titulo": "Crear becas de excelencia para los mejores expedientes",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0237",
+       "cita": "Los mejores expedientes tendrán una beca de excelencia, y los jóvenes con más talento tendrán facilidades para estudiar en la universidad que deseen."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-reforzar-el-sistema-de-becas-universitarias-y-preuniversitarias",
+   "tipo": "medida",
+   "bloque": "Educación, cultura y deporte",
+   "objetivo": "Garantizar que estudiar dependa del esfuerzo y no de la renta",
+   "titulo": "Reforzar el sistema de becas universitarias y preuniversitarias",
+   "grado": "parecida",
+   "matiz": "El PP hace de la beca un derecho por ley para quien la necesite y apruebe, con los mismos umbrales en universidad y FP; Vox propone mejorar las becas universitarias y preuniversitarias.",
+   "pp": [
+    {
+     "pagina": 52,
+     "extracto": "pp-0237",
+     "cita": "La beca será un derecho por ley para quien la necesite y apruebe, con los mismos umbrales en la universidad que en la FP."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 41,
+     "extracto": "vox-0068",
+     "cita": "Mejorar el sistema de becas en las etapas universitaria y preuniversitaria para que la educación sea un verdadero ascensor social"
+    }
+   ]
+  }
+ ]
+}

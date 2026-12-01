@@ -1,0 +1,1267 @@
+{
+ "evaluaciones": [
+  {
+   "id": "o-mejorar-la-atencion-a-la-salud-mental",
+   "via": "Acuerdos del Consejo Interterritorial del SNS, más plazas de formación sanitaria especializada y dotación en los Presupuestos",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Estado puede fijar planes comunes y ampliar las plazas de formación de psiquiatras y psicólogos clínicos. Pero contratar profesionales y organizar la atención primaria corresponde a las comunidades, y el gasto añadido choca con la senda fiscal pactada con la UE, que la AIReF prevé que España incumpla desde 2026.",
+   "estado": "Rige la Estrategia de Salud Mental 2022-2026 y su Plan de Acción 2025-2027. La oferta de formación especializada para 2027 incluye 293 plazas de Psicología Clínica. La nueva Estrategia Nacional sobre Adicciones, sucesora de la de 2017-2024, seguía en elaboración en julio de 2026.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La gestión sanitaria es de las comunidades (art. 148.1.21.ª CE); el Estado solo fija las bases y la coordinación (art. 149.1.16.ª). Contratar psicólogos y psiquiatras en atención primaria depende de cada servicio autonómico. Los planes del Consejo Interterritorial son recomendaciones que se aprueban por consenso.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Más profesionales supone gasto estable en personal, sobre todo autonómico. La AIReF prevé que España supere la senda de gasto neto comprometida con la UE desde 2026 y considera necesarias medidas para cumplirla, lo que reduce el margen para gasto nuevo.",
+     "fuentes": [
+      "S7"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El número de especialistas depende de las plazas de formación que aprueba cada año la Comisión de Recursos Humanos del SNS a partir de las propuestas de las comunidades. Aumentarlas exige unidades docentes que puedan formarlos, y el efecto no es inmediato.",
+     "fuentes": [
+      "S4",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "La estrategia frente a las adicciones la aprueba el Consejo de Ministros, con informe favorable de la Conferencia Sectorial del Plan Nacional sobre Drogas (RD 740/2021). La sucesora de la de 2017-2024 ya estaba en elaboración. Los programas los gestionan las comunidades con fondos que reparte el Estado.",
+     "fuentes": [
+      "S8",
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, arts. 148 y 149",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "El art. 149.1.16.ª reserva al Estado las «Bases y coordinación general de la sanidad»; el art. 148.1.21.ª permite a las comunidades asumir «Sanidad e higiene»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715",
+     "tipo": "norma",
+     "dice": "Art. 73.2: los acuerdos del Consejo Interterritorial «se plasmarán a través de recomendaciones que se aprobarán, en su caso, por consenso»."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Consejo Interterritorial del Sistema Nacional de Salud aprueba el Plan de Acción de Salud Mental 2025-2027 (Ministerio de Sanidad, 4-4-2025)",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6650",
+     "tipo": "oficial",
+     "dice": "El plan se enmarca en la Estrategia de Salud Mental 2022-2026; su primera línea es el refuerzo de recursos humanos y aumentar el número de profesionales."
+    },
+    {
+     "id": "S4",
+     "titulo": "Sanidad oferta 12.850 plazas de Formación Sanitaria Especializada para 2027 (Ministerio de Sanidad, 14-7-2026)",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6963",
+     "tipo": "oficial",
+     "dice": "La Comisión de Recursos Humanos del SNS aprobó 12.850 plazas para 2027, 293 de Psicología Clínica, elaboradas a partir de las propuestas de las comunidades."
+    },
+    {
+     "id": "S5",
+     "titulo": "Consejo de Ministros: Estrategia Nacional de Adicciones 2017-2024 (La Moncloa, 9-2-2018)",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlaces/090218-enlaceadicciones.aspx",
+     "tipo": "oficial",
+     "dice": "«El Consejo de Ministros ha aprobado la primera Estrategia Nacional de Adicciones 2017-2024», con el consenso de las instancias del Plan Nacional sobre Drogas, entre ellas las comunidades."
+    },
+    {
+     "id": "S6",
+     "titulo": "Sanidad formaliza el reparto de 21,2 millones de euros a las comunidades autónomas para programas de atención a las adicciones (Ministerio de Sanidad, 14-7-2026)",
+     "url": "https://pnsd.sanidad.gob.es/noticiasEventos/notas/2026/PDF/20260717_NP_Sanidad_ConferenciaSectorial.pdf",
+     "tipo": "oficial",
+     "dice": "Reparte 21.281.080 euros a las comunidades; la delegada presentó «las principales líneas de trabajo que se están desarrollando para la elaboración de la nueva Estrategia Nacional sobre Adicciones»."
+    },
+    {
+     "id": "S7",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 pese a los mecanismos de flexibilidad (4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé un crecimiento del gasto neto del 5,7 % anual en 2026-2028 frente al 3,2 % comprometido: «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."
+    },
+    {
+     "id": "S8",
+     "titulo": "Real Decreto 740/2021, de 24 de agosto, por el que se regulan la Estrategia Nacional sobre Adicciones y sus planes de acción",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-14167",
+     "tipo": "norma",
+     "dice": "Art. 2.3: «La Estrategia será aprobada por acuerdo del Consejo de Ministros», previo informe favorable de la Conferencia Sectorial del Plan Nacional sobre Drogas."
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-la-planificacion-nacional-de-la-salud-mental",
+   "via": "Acuerdo del Consejo Interterritorial del SNS que apruebe un nuevo plan o estrategia de salud mental, con dotación en cada ley de Presupuestos",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Aprobar un plan o reforzar la Estrategia no necesita ley: se acuerda en el Consejo Interterritorial con las comunidades, que lo aplican. La «financiación garantizada» hasta 2037 que propone el PP no se asegura con el plan: depende de cada ley de Presupuestos y de las reglas de gasto.",
+   "estado": "La Estrategia de Salud Mental 2022-2026, aprobada por unanimidad en el Consejo Interterritorial, termina este año. Su Plan de Acción 2025-2027 sigue vigente. No consta aprobada una estrategia posterior.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Un plan no obliga a gastar: los Presupuestos son anuales (art. 134.2 CE) y deben respetar la estabilidad presupuestaria (art. 135 CE). Garantizar fondos durante diez años exige reservarlos en cada Presupuesto, y la AIReF ya prevé que España supere la senda de gasto pactada con la UE.",
+     "fuentes": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El plan fija criterios y estándares comunes, pero cada comunidad organiza sus servicios según sus necesidades (art. 64.3 de la Ley 16/2003), y los acuerdos del Consejo Interterritorial son recomendaciones que se aprueban por consenso (art. 73.2).",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, arts. 134 y 135",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134",
+     "tipo": "norma",
+     "dice": "Art. 134.2: «Los Presupuestos Generales del Estado tendrán carácter anual». Art. 135.1: todas las Administraciones se adecuarán «al principio de estabilidad presupuestaria»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715",
+     "tipo": "norma",
+     "dice": "Art. 64: Ministerio y comunidades elaboran en el Consejo Interterritorial planes integrales; fijados los estándares, las comunidades organizan sus servicios según «sus peculiaridades y necesidades»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Sanidad presenta la nueva Estrategia de Salud Mental del Sistema Nacional de Salud para el periodo 2022-2026 (Ministerio de Sanidad, 2021)",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=5590",
+     "tipo": "oficial",
+     "dice": "La Estrategia de Salud Mental 2022-2026 «resultó aprobada por unanimidad por el Consejo Interterritorial del Sistema Nacional de Salud»."
+    },
+    {
+     "id": "S4",
+     "titulo": "El Consejo Interterritorial del Sistema Nacional de Salud aprueba el Plan de Acción de Salud Mental 2025-2027 (Ministerio de Sanidad, 4-4-2025)",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6650",
+     "tipo": "oficial",
+     "dice": "El Consejo Interterritorial aprobó el 4-4-2025 el Plan de Acción de Salud Mental 2025-2027, enmarcado en la Estrategia de Salud Mental 2022-2026."
+    },
+    {
+     "id": "S5",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 pese a los mecanismos de flexibilidad (4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé un crecimiento del gasto neto del 5,7 % anual en 2026-2028 frente al 3,2 % comprometido, y considera necesarias medidas para cumplir los compromisos fiscales europeos."
+    }
+   ]
+  },
+  {
+   "id": "o-reforzar-la-prevencion-y-el-diagnostico-precoz",
+   "via": "Acuerdos del Consejo Interterritorial y órdenes que actualicen la cartera común de servicios del SNS; desarrollo de la Agencia Estatal de Salud Pública ya creada",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El Estado puede ampliar cribados y prevención en la cartera común, con acuerdo previo del Consejo Interterritorial, y reforzar la Agencia Estatal de Salud Pública. Pero quienes hacen los cribados y vacunan son las comunidades, y el despliegue lleva años.",
+   "estado": "La Agencia Estatal de Salud Pública existe por la Ley 7/2025; su Estatuto se aprobó el 17-11-2026 y debe constituirse en tres meses. En octubre de 2026 el Consejo Interterritorial aprobó el proyecto de orden que amplía el cribado de mama a 45-74 años.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La cartera común la fija el Estado con acuerdo previo del Consejo Interterritorial (art. 20 de la Ley 16/2003), pero la aplican las comunidades. La orden que amplía el cribado de mama les da tres años para empezar y seis para acercarse al 100 % de invitaciones.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "La Agencia aún no está constituida. Reforzarla depende de su personal, su presupuesto y su contrato de gestión, y la ley le obliga a actuar sin perjuicio de las competencias de las comunidades, que le deben dar los datos.",
+     "fuentes": [
+      "S1",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 7/2025, de 28 de julio, por la que se crea la Agencia Estatal de Salud Pública y se modifica la Ley 33/2011, General de Salud Pública",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15652",
+     "tipo": "norma",
+     "dice": "Crea la Agencia para «reforzar las capacidades del Estado para mejorar la salud de la población», sin perjuicio de las competencias autonómicas y con representantes de las comunidades en su Consejo Rector."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715",
+     "tipo": "norma",
+     "dice": "Art. 20.1: «El contenido de la cartera común de servicios del Sistema Nacional de Salud se determinará por acuerdo del Consejo Interterritorial»."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Consejo Interterritorial aprueba ampliar el cribado de cáncer de mama a las mujeres de 45 a 74 años (Ministerio de Sanidad, 23-10-2026)",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6990",
+     "tipo": "oficial",
+     "dice": "Aprueba el proyecto de orden; las comunidades «deberán haber iniciado la modificación del programa en los tres años siguientes a la entrada en vigor de la orden»."
+    },
+    {
+     "id": "S4",
+     "titulo": "El Gobierno aprueba el Estatuto de la Agencia Estatal de Salud Pública (Ministerio de Sanidad, 17-11-2026)",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=7005",
+     "tipo": "oficial",
+     "dice": "El Estatuto entra en vigor al día siguiente de publicarse; el Consejo Rector «deberá celebrarse en un plazo máximo de tres meses» y la Agencia tendrá un contrato de gestión de cuatro años."
+    }
+   ]
+  },
+  {
+   "id": "o-acelerar-el-acceso-a-nuevos-tratamientos-e-impulsar",
+   "via": "Ley de medicamentos y real decreto de financiación y precios; Presupuestos o ley que creen y doten el Fondo Estatal de enfermedades raras",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La legislación sobre medicamentos es del Estado, que puede acortar por ley o reglamento los plazos de evaluación, precio y financiación. El Fondo de enfermedades raras y la investigación sin fin comercial dependen de dinero en los Presupuestos, con poco margen fiscal según la AIReF.",
+   "estado": "El Real Decreto 415/2026 regula la evaluación de tecnologías sanitarias desde el 18-6-2026, con informes clínicos en 70 días. El proyecto de Ley de los Medicamentos aprobado en julio de 2026 decayó al disolverse las Cortes.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Un fondo nuevo y más financiación pública de fármacos innovadores suponen gasto adicional. La AIReF prevé que el gasto neto crezca muy por encima de lo comprometido con la UE y considera necesarias medidas de ajuste.",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La reforma de la ley de medicamentos habría que presentarla de nuevo: al disolverse el Congreso caducan todos los asuntos pendientes (art. 207 de su Reglamento), incluido el proyecto aprobado por el Gobierno en julio de 2026.",
+     "fuentes": [
+      "S4",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "Los plazos nacionales deben encajar con la evaluación clínica conjunta europea del Reglamento (UE) 2021/2282. El Real Decreto 415/2026 ya lo hace: si hay informe europeo, el español debe terminarse 15 días después de su publicación.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, art. 149.1",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Art. 149.1.16.ª: competencia exclusiva del Estado sobre «Legislación sobre productos farmacéuticos»; art. 149.1.15.ª: «Fomento y coordinación general de la investigación científica y técnica»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto 415/2026, de 27 de mayo, por el que se regula la evaluación de tecnologías sanitarias",
+     "url": "https://www.boe.es/eli/es/rd/2026/05/27/415",
+     "tipo": "norma",
+     "dice": "Art. 14: informe clínico en 70 días; si hay publicación de la Comisión Europea, como máximo 15 días después. Debe ser coherente con el Reglamento (UE) 2021/2282."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Gobierno aprueba el proyecto de ley del medicamento (Ministerio de Sanidad, 21-7-2026)",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6969",
+     "tipo": "oficial",
+     "dice": "El proyecto «sustituye al marco normativo vigente desde 2015» y permite que medicamentos innovadores «se incorporen de forma temprana a la prestación pública»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento del Congreso de los Diputados, de 10 de febrero de 1982",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196",
+     "tipo": "norma",
+     "dice": "Art. 207: «Disuelto el Congreso o expirado su mandato, quedarán caducados todos los asuntos pendientes de examen y resolución por la Cámara»."
+    },
+    {
+     "id": "S5",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 pese a los mecanismos de flexibilidad (4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé un crecimiento del gasto neto del 5,7 % anual en 2026-2028 frente al 3,2 % comprometido, y considera necesarias medidas para cumplir los compromisos fiscales europeos."
+    }
+   ]
+  },
+  {
+   "id": "o-igualar-las-oportunidades-educativas-en-toda-espana",
+   "via": "Reforma de la LOE (ley orgánica en sus partes orgánicas) y reales decretos de enseñanzas mínimas, evaluación y homologación de títulos",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Estado puede fijar las enseñanzas mínimas, crear reválidas ligadas a los títulos y endurecer la homologación de títulos extranjeros. No puede unificar del todo currículo e inspección: el Tribunal Constitucional atribuye a las comunidades desarrollar el currículo e inspeccionar los centros.",
+   "estado": "Las enseñanzas mínimas ocupan el 50 % del horario donde hay lengua cooficial y el 60 % en el resto. El Real Decreto 1074/2026, publicado el 28-11-2026, regula de nuevo la homologación de títulos universitarios extranjeros y deroga el de 2022 desde enero de 2027.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "alto",
+     "texto": "Unificar currículo e inspección choca con el reparto de competencias. El Estado fija los aspectos básicos del currículo y las comunidades los desarrollan y completan; la inspección ordinaria es autonómica y el Estado solo tiene la alta inspección (STC 34/2023, FJ 10 y 16). Ampliar las enseñanzas mínimas cabe, pero dejando margen a las comunidades.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Endurecer los requisitos de homologación para el futuro basta con un real decreto. «Revisar» las ya concedidas es otra cosa: anular un acto favorable exige un motivo de nulidad con dictamen del Consejo de Estado, o declararlo lesivo en cuatro años (arts. 106 y 107 de la Ley 39/2015). El reconocimiento profesional de títulos de la UE sigue su propio régimen europeo.",
+     "fuentes": [
+      "S6",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Las reválidas son viables: el TC encuadró las evaluaciones finales que condicionan la obtención del título en la competencia exclusiva del Estado (STC 14/2018, FJ 6 y 7). Exigen reformar la LOE, que hoy solo prevé evaluaciones de diagnóstico sin efectos académicos.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "STC 34/2023, de 18 de abril (recurso contra la LOMLOE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12076",
+     "tipo": "jurisprudencia",
+     "dice": "El Estado fija los aspectos básicos del currículo y las comunidades los desarrollan (FJ 10); la inspección técnica es autonómica y el Estado conserva la alta inspección (FJ 16)."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 14/2018, de 20 de febrero (recurso contra la LOMCE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-4146",
+     "tipo": "jurisprudencia",
+     "dice": "Las evaluaciones finales de ESO y Bachillerato, requisito para el título, entran en la competencia estatal sobre «condiciones de obtención, expedición y homologación de títulos académicos» (FJ 6)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 6.4: «Las enseñanzas mínimas requerirán el 50 por ciento de los horarios escolares» con lengua cooficial y el 60 % sin ella. Art. 144: evaluación de 4.º de primaria con finalidad «diagnóstica»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto 1074/2026, de 26 de noviembre, de reconocimiento académico y profesional de titulaciones universitarias extranjeras",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25029",
+     "tipo": "norma",
+     "dice": "Exige título oficial, contenidos equivalentes, español B2 e informe vinculante de ANECA para profesiones reguladas; puede condicionar la homologación a pruebas o prácticas."
+    },
+    {
+     "id": "S5",
+     "titulo": "Real Decreto 889/2022, de 18 de octubre, de homologación, equivalencia y convalidación de estudios extranjeros",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17045",
+     "tipo": "norma",
+     "dice": "Art. 3.4 excluye el reconocimiento profesional de la normativa europea (Directiva 2005/36/CE). Derogado con efectos de 17-1-2027 por el Real Decreto 1074/2026."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+     "tipo": "norma",
+     "dice": "Art. 106: nulidad de oficio con dictamen favorable del Consejo de Estado. Art. 107.2: «La declaración de lesividad no podrá adoptarse una vez transcurridos cuatro años»."
+    }
+   ]
+  },
+  {
+   "id": "m-implantar-una-prueba-de-acceso-a-la-universidad",
+   "via": "Reforma del art. 38 de la LOE, de carácter orgánico, y del Real Decreto 534/2024 sobre la prueba de acceso",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Con mayoría absoluta pueden reformar la LOE para exigir una prueba común en estructura, contenidos, criterios y fecha. Una prueba idéntica organizada solo por el Estado chocaría con el Tribunal Constitucional, que atribuye a comunidades y universidades organizarla y concretar sus contenidos.",
+   "estado": "La PAU se rige por el Real Decreto 534/2024: el Estado fija sus características básicas y cada comunidad la organiza con sus universidades. La proposición de ley orgánica de Vox para una prueba única (junio de 2026) caducó con la disolución.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "alto",
+     "texto": "El TC admite que el Estado imponga una prueba con estructura y parámetros comunes, pero su organización corresponde a comunidades y universidades, que pueden adaptarla; anuló detalles estatales sobre cómo hacer los ejercicios (STC 207/2012). Una prueba común pactada con las comunidades encaja; una gestionada solo por el Estado tiene alto riesgo de anulación.",
+     "fuentes": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Una prueba simultánea exige coordinar a todas las comisiones organizadoras y universidades públicas. La CRUE ya acordó una estructura común y armonizó criterios en 30 de las 35 materias, lo que facilita el acuerdo.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "El art. 38 de la LOE tiene carácter orgánico, así que su reforma exige mayoría absoluta del Congreso, que PP y Vox tienen. La iniciativa anterior hay que presentarla de nuevo porque los asuntos pendientes caducan al disolverse las Cortes.",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "STC 207/2012, de 14 de noviembre (prueba de acceso a la universidad)",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/23155",
+     "tipo": "jurisprudencia",
+     "dice": "Homogeneidad «mediante el diseño de una prueba con una estructura común» (FJ 4); organizar y realizar las pruebas toca a comunidades y universidades (FJ 6). Anula incisos del RD 1640/1999."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto 534/2024, de 11 de junio, requisitos de acceso a las enseñanzas universitarias de Grado y características básicas de la prueba",
+     "url": "https://www.boe.es/eli/es/rd/2024/06/11/534",
+     "tipo": "norma",
+     "dice": "La estructura común «no conlleva la identidad absoluta de las características y los contenidos de la prueba, cuya concreción corresponde a las comunidades autónomas». Art. 17: la organizan administraciones educativas y universidades."
+    },
+    {
+     "id": "S3",
+     "titulo": "STC 34/2023, de 18 de abril (recurso contra la LOMLOE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12076",
+     "tipo": "jurisprudencia",
+     "dice": "Encuadra la prueba de acceso (art. 38 LOE) en las normas básicas del art. 149.1.30.ª CE y recuerda que la autonomía universitaria limita el alcance estatal."
+    },
+    {
+     "id": "S4",
+     "titulo": "Proposición de Ley Orgánica para la implantación de una prueba única de acceso a la universidad (BOCG, Congreso, serie B, núm. 348-1, 3-7-2026)",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-348-1.PDF",
+     "tipo": "oficial",
+     "dice": "Presentada por el Grupo Vox; propone que el Gobierno organice la prueba con una comisión estatal. Cita que la CRUE armonizó 30 de las 35 materias."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley Orgánica 2/2006, de Educación, disposición final séptima",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "La disposición final séptima incluye el art. 38 (prueba de acceso a la universidad) entre los preceptos con carácter de ley orgánica."
+    },
+    {
+     "id": "S6",
+     "titulo": "Reglamento del Congreso de los Diputados, de 10 de febrero de 1982",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196",
+     "tipo": "norma",
+     "dice": "Art. 207: «Disuelto el Congreso o expirado su mandato, quedarán caducados todos los asuntos pendientes de examen y resolución por la Cámara»."
+    }
+   ]
+  },
+  {
+   "id": "o-recuperar-la-exigencia-y-el-esfuerzo-en-la",
+   "via": "Ley orgánica que sustituya la LOMLOE y nuevos reales decretos de enseñanzas mínimas y evaluación",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Cambiar la promoción en la ESO está al alcance del Estado reformando la LOE. «Eliminar contenidos ideológicos» no dice qué contenidos: el Estado solo decide las enseñanzas mínimas, y la Constitución exige que la educación forme en los principios democráticos y los derechos fundamentales.",
+   "estado": "En la ESO se promociona por decisión colegiada del equipo docente y, en todo caso, con una o dos materias suspensas (art. 28 LOE, redacción de la LOMLOE). El TC avaló la LOMLOE (SSTC 34/2023 y 49/2023).",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado fija los aspectos básicos del currículo y las comunidades lo completan; por eso solo puede retirar contenidos de las enseñanzas mínimas, no de los currículos autonómicos. Si detecta adoctrinamiento concreto, puede actuar a través de la alta inspección (STC 34/2023, FJ 10 y 16).",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "La medida de Vox es vaga: la Constitución fija como objeto de la educación el pleno desarrollo de la personalidad «en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales» (art. 27.2 CE). Retirar esa formación sería impugnable; quitar otros contenidos concretos depende de cuáles sean.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 28.3: «En todo caso promocionarán quienes hayan alcanzado los objetivos de las materias o ámbitos cursados o tengan evaluación negativa en una o dos materias»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 34/2023, de 18 de abril (recurso contra la LOMLOE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12076",
+     "tipo": "jurisprudencia",
+     "dice": "Desestima el recurso. Las comunidades desarrollan el currículo básico estatal; frente a adoctrinamiento concreto, el Estado debe actuar mediante la alta inspección (FJ 10 y 16)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española, art. 27",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27",
+     "tipo": "norma",
+     "dice": "Art. 27.2: la educación tendrá por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales."
+    },
+    {
+     "id": "S4",
+     "titulo": "STC 49/2023, de 10 de mayo (recurso del Grupo Popular contra la LOMLOE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-13960",
+     "tipo": "jurisprudencia",
+     "dice": "Desestima el recurso de ochenta y ocho diputados del Grupo Popular contra la LO 3/2020, con remisión a la STC 34/2023."
+    }
+   ]
+  },
+  {
+   "id": "m-derogar-y-sustituir-la-lomloe",
+   "via": "Ley orgánica que derogue la LO 3/2020 y dé nueva redacción a la LOE, más nuevos reales decretos de enseñanzas mínimas",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "PP y Vox suman la mayoría absoluta que exige una ley orgánica. La condición es de diseño: hace falta un texto nuevo, no solo derogar, y la nueva ley debe limitarse a las bases y dejar a las comunidades su desarrollo y ejecución.",
+   "estado": "La LO 3/2020 (LOMLOE) reformó la LOE y está en vigor desde enero de 2021. El TC desestimó los recursos de Vox (STC 34/2023) y del PP (STC 49/2023).",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La nueva ley solo puede fijar las bases: el currículo lo completan las comunidades y la inspección ordinaria es suya (STC 34/2023, FJ 10 y 16). El TC anuló en 2018 un mecanismo de la LOMCE por el que el Estado asumía la ejecución (STC 14/2018, FJ 11). Una sustitución que invada ese margen sería recurrible, y aplicarla lleva varios cursos.",
+     "fuentes": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "La LOMLOE modificó la LOE artículo por artículo. Derogarla sin más dejaría huecos, porque derogar una ley no devuelve la vigencia a las que ella derogó (art. 2.2 del Código Civil). La versión de Vox, que solo habla de derogación, necesita también un texto que la sustituya, como plantea el PP.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "STC 34/2023, de 18 de abril (recurso de Vox contra la LOMLOE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12076",
+     "tipo": "jurisprudencia",
+     "dice": "Fallo: «ha decidido desestimar el presente recurso de inconstitucionalidad»; el Estado fija los aspectos básicos del currículo y las comunidades los desarrollan (FJ 10); la inspección ordinaria es autonómica (FJ 16)."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 49/2023, de 10 de mayo (recurso del Grupo Popular contra la LOMLOE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-13960",
+     "tipo": "jurisprudencia",
+     "dice": "Desestima el recurso del Grupo Popular contra la LO 3/2020, con remisión a la STC 34/2023."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "La redacción vigente procede de la LO 3/2020, en vigor desde el 19-1-2021, con un calendario de implantación propio; la disposición final séptima fija qué artículos son orgánicos."
+    },
+    {
+     "id": "S4",
+     "titulo": "Código Civil, art. 2.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763",
+     "tipo": "norma",
+     "dice": "«Por la simple derogación de una ley no recobran vigencia las que ésta hubiere derogado»."
+    },
+    {
+     "id": "S5",
+     "titulo": "STC 14/2018, de 20 de febrero (recurso contra la LOMCE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-4146",
+     "tipo": "jurisprudencia",
+     "dice": "Anula los párrafos 3 a 5 de la disposición adicional 38.4 c) LOE: la intervención directa de la alta inspección «desborda de modo manifiesto la función de comprobación» (FJ 11)."
+    }
+   ]
+  },
+  {
+   "id": "o-mejorar-el-dominio-de-la-lectura-y-las",
+   "via": "Programas de cooperación territorial acordados en la Conferencia Sectorial de Educación y, si se quiere obligar, reforma de la LOE",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El Estado puede financiar programas de refuerzo y fijar en las enseñanzas mínimas más peso para lectura y matemáticas. Pero organizar el refuerzo en el horario y dotar a los centros de profesores depende de las comunidades, y más dinero choca con el poco margen fiscal.",
+   "estado": "En junio de 2026 se repartieron a las comunidades 120,6 millones para matemáticas, 56,2 para lectura y 105,9 para el PROA+, a ejecutar en el curso 2026-2027. La LOE ya prevé una evaluación de diagnóstico en 4.º de primaria.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado fija los aspectos básicos del currículo (art. 6 LOE) y financia programas que se reparten con acuerdo de la Conferencia Sectorial, pero el refuerzo dentro del horario y los planes de mejora de cada centro los organizan las comunidades.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Generalizar el refuerzo a todo alumno que lo necesite exige más profesorado, sobre todo autonómico. La AIReF prevé que España supere la senda de gasto comprometida con la UE y ve necesarias medidas de ajuste.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 6.3: el Gobierno fija los aspectos básicos del currículo; art. 144.1: evaluación en 4.º de primaria de comunicación lingüística y matemáticas, con finalidad «diagnóstica»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Educación reparte 329,2 millones entre las comunidades autónomas para el impulso de seis programas de apoyo educativo (La Moncloa, 3-6-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/Paginas/2026/030626-cooperacion-territorial-educativa.aspx",
+     "tipo": "oficial",
+     "dice": "La Conferencia Sectorial reparte 120,6 millones para competencia matemática, 56,2 para lectora y 105,9 para el PROA+."
+    },
+    {
+     "id": "S3",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 pese a los mecanismos de flexibilidad (4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé un crecimiento del gasto neto del 5,7 % anual en 2026-2028 frente al 3,2 % comprometido, y considera necesarias medidas para cumplir los compromisos fiscales europeos."
+    }
+   ]
+  },
+  {
+   "id": "o-acabar-con-el-acoso-escolar",
+   "via": "Plan o protocolo común acordado con las comunidades y reforma del art. 124 de la LOE para cambiar las medidas correctoras",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El Estado puede cambiar por ley las medidas correctoras de la LOE, para que el acoso tenga una sanción educativa y no obligue a la víctima a irse. Pero los protocolos contra el acoso los regulan y aplican las comunidades, así que un plan común depende de su acuerdo.",
+   "estado": "La LOE califica el acoso discriminatorio como falta muy grave con expulsión temporal o definitiva. En abril de 2026 el Ministerio presentó un protocolo marco estatal, de referencia para las comunidades.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La LOE y la LO 8/2021 encargan a las administraciones educativas, es decir, a las comunidades, regular los protocolos frente al acoso y el ciberacoso. El protocolo estatal de 2026 solo sirve de referencia.",
+     "fuentes": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Cambiar las medidas correctoras exige reformar el art. 124.2 de la LOE, que no figura entre sus preceptos orgánicos: basta una ley ordinaria. Las comunidades tendrían que adaptar sus decretos de convivencia.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 124.2: el acoso discriminatorio es falta muy grave y lleva «la expulsión, temporal o definitiva, del centro». Art. 124.5: las administraciones educativas regulan los protocolos frente al acoso."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347",
+     "tipo": "norma",
+     "dice": "Art. 34.1: «Las administraciones educativas regularán los protocolos de actuación contra el abuso y el maltrato, el acoso escolar, ciberacoso…», aplicables en todos los centros."
+    },
+    {
+     "id": "S3",
+     "titulo": "Protocolo marco contra el acoso y el ciberacoso escolar (La Moncloa, 15-4-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/paginas/2026/150426-protocolo-acoso-ciberacoso-escolar.aspx",
+     "tipo": "oficial",
+     "dice": "El protocolo marco «puede servir de referencia a las comunidades autónomas»; fija avisos en 24 horas y plan de intervención en 10 días."
+    }
+   ]
+  },
+  {
+   "id": "m-aprobar-un-plan-nacional-contra-el-acoso-escolar",
+   "via": "Acuerdo de la Conferencia Sectorial de Educación sobre un plan y protocolo comunes; para hacerlo obligatorio, reforma de la LOE",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Aprobar un plan nacional no necesita ley, pero los protocolos contra el acoso los regulan las comunidades. Para que el plan obligue a detectar y responder de forma coordinada, como propone el PP, hace falta su acuerdo o fijar bases comunes por ley.",
+   "estado": "En abril de 2026 el Ministerio presentó un protocolo marco estatal contra el acoso y el ciberacoso, de referencia para las comunidades, y en agosto una guía para diseñar protocolos. El programa de bienestar y protección pasó de 5 a 10 millones.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La LOE (art. 124.5) y la LO 8/2021 (art. 34) atribuyen a las administraciones educativas regular los protocolos contra el acoso. Un plan estatal solo obliga si se pacta con las comunidades o si una ley fija bases comunes que ellas desarrollen.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Responder a la vez desde el centro, la sanidad y los servicios sociales exige coordinar servicios que gestionan las comunidades. La LO 8/2021 ya obliga a coordinar los protocolos con los ámbitos sanitario, policial y judicial.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 124.5: «Las Administraciones educativas regularán los protocolos de actuación frente a indicios de acoso escolar, ciberacoso…» y las funciones del coordinador de bienestar."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347",
+     "tipo": "norma",
+     "dice": "Art. 34: las administraciones educativas regulan los protocolos; su coordinación «deberá establecerse también con los ámbitos sanitario, de las Fuerzas y Cuerpos de Seguridad del Estado y judicial»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Protocolo marco contra el acoso y el ciberacoso escolar (La Moncloa, 15-4-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/paginas/2026/150426-protocolo-acoso-ciberacoso-escolar.aspx",
+     "tipo": "oficial",
+     "dice": "Presentado al Observatorio Estatal de la Convivencia Escolar; «puede servir de referencia a las comunidades autónomas»; el programa de Bienestar Emocional pasa de 5 a 10 millones."
+    },
+    {
+     "id": "S4",
+     "titulo": "Educación publica la guía para el diseño de protocolos contra el acoso y el ciberacoso escolar (La Moncloa, 17-8-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/Paginas/2026/170826-guia-protocolos-acoso-ciberacoso.aspx",
+     "tipo": "oficial",
+     "dice": "Guía con criterios y pautas comunes para que los centros actúen frente al acoso; pretende «servir de referencia para las comunidades autónomas»."
+    }
+   ]
+  },
+  {
+   "id": "o-recuperar-el-respeto-y-la-autoridad-en-las",
+   "via": "Normas autonómicas o acuerdo en la Conferencia Sectorial sobre móviles; para una regla estatal, reforma de la LOE",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Los profesores ya son autoridad pública y la LOE ya obliga a las administraciones educativas a darles asistencia jurídica en los centros públicos. La mayoría de comunidades ya limitan los móviles; una prohibición estatal exigiría reformar la LOE como norma básica.",
+   "estado": "La LOE considera autoridad pública a profesores y equipos directivos (art. 124.3). En 2024 el Ministerio propuso a las comunidades «uso cero» del móvil en Infantil y Primaria; varias ya tenían o aprobaron normas propias.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La organización y la convivencia en los centros las regulan las comunidades dentro de las bases estatales. En 2024 el Ministerio solo pudo proponer un «consenso de mínimos» sobre móviles, que cada comunidad aplicó con sus propias instrucciones.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "La defensa jurídica ya está prevista: la LOE obliga a las administraciones educativas a garantizar «la debida protección y asistencia jurídica» al profesorado de centros públicos (art. 105.1), y el EBEP la reconoce a todo empleado público (art. 14 f). La prestan sobre todo las comunidades; el art. 105.1 no alcanza a los docentes de la concertada.",
+     "fuentes": [
+      "S1",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 124.3: los profesores «serán considerados autoridad pública». Art. 105.1: las administraciones educativas garantizarán al profesorado de centros públicos «la debida protección y asistencia jurídica»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reunión del Ministerio de Educación con las comunidades autónomas sobre el uso del móvil en los centros (La Moncloa, 31-1-2024)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/paginas/2024/310124-alegria-ministerio-ccaa-moviles.aspx",
+     "tipo": "oficial",
+     "dice": "Propone «uso cero del móvil en Infantil y Primaria» como «consenso de mínimos» que cada comunidad concreta; siete territorios ya habían aprobado normas propias."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española, art. 149.1.30.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Reserva al Estado la «Regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales» y las normas básicas para desarrollar el art. 27."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto Legislativo 5/2015, texto refundido del Estatuto Básico del Empleado Público, art. 14",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+     "tipo": "norma",
+     "dice": "Art. 14 f): derecho «a la defensa jurídica y protección de la Administración Pública» en los procedimientos derivados del ejercicio legítimo de sus funciones."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-libre-eleccion-de-centro-educativo",
+   "via": "Reforma de los arts. 84, 86, 109 y 116 de la LOE (en parte orgánicos) y de las normas autonómicas de admisión",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Estado puede cambiar por ley orgánica los criterios básicos de admisión y alargar los conciertos. Pero las comunidades aplican la admisión y programan las plazas, la Constitución no obliga a financiar cualquier centro elegido, y pagar módulos al coste real supone más gasto.",
+   "estado": "La LOE garantiza la libertad de elección de centro con criterios de hermanos, proximidad y renta, y fija conciertos de al menos seis años en primaria y cuatro en el resto. El TC avaló este modelo (STC 34/2023).",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Las comunidades regulan la admisión, fijan las áreas de influencia y programan las plazas (arts. 84, 86 y 109 LOE). El distrito único que propone Vox depende de ellas, o de que una ley orgánica estatal cambie esos criterios básicos para que luego ellas los apliquen.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "El módulo de concierto se fija cada año en los Presupuestos del Estado y de las comunidades (art. 117 LOE). Subirlo hasta el coste real de la plaza supone más gasto, cuando la AIReF ya prevé que España supere su senda de gasto comprometida con la UE.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "La Constitución no da derecho a estudiar gratis en cualquier centro privado ni a recibir subvención (STC 34/2023, FJ 4 y 5, citando la STC 86/1985). Ampliar la financiación de la elección es una opción del legislador, igual que programar plazas públicas suficientes.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 116.3: concierto con «duración mínima de seis años» en primaria y cuatro en el resto. Art. 117.2: el módulo «se fijará anualmente en los Presupuestos Generales del Estado»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 34/2023, de 18 de abril (recurso contra la LOMLOE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12076",
+     "tipo": "jurisprudencia",
+     "dice": "El derecho a la educación «no comprende el derecho a la gratuidad educativa en cualesquiera centros privados» (FJ 5); programar plazas públicas suficientes es «un fin constitucionalmente legítimo» (FJ 3)."
+    },
+    {
+     "id": "S3",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 pese a los mecanismos de flexibilidad (4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé un crecimiento del gasto neto del 5,7 % anual en 2026-2028 frente al 3,2 % comprometido, y considera necesarias medidas para cumplir los compromisos fiscales europeos."
+    }
+   ]
+  },
+  {
+   "id": "m-permitir-a-las-familias-elegir-libremente-centro-educativo",
+   "via": "Ley orgánica que reforme los arts. 84, 86 y 109 de la LOE sobre criterios de admisión, áreas de influencia y programación de plazas",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Con mayoría absoluta pueden reformar los artículos orgánicos de la LOE para ampliar la elección a todo el municipio y contar la demanda al programar plazas, como propone el PP. La admisión la aplican las comunidades. La versión de Vox, sin barreras económicas, exige financiar plazas y su coste depende del diseño.",
+   "estado": "Las comunidades fijan áreas de influencia con prioridad por hermanos, proximidad y renta, y deben garantizar plazas públicas suficientes (arts. 84, 86 y 109 LOE). El TC consideró legítima esta programación (STC 34/2023).",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La LOE encarga a las administraciones educativas regular la admisión y fijar las áreas de influencia, oídos los ayuntamientos (arts. 84.1 y 86.1). Una ley estatal puede cambiar los criterios básicos, pero aplicarlos y programar las plazas sigue correspondiendo a las comunidades.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Garantizar la elección «sin que su situación económica o social sea un impedimento», como dice Vox, implica financiar más plazas concertadas o ayudas para centros privados. La Constitución no lo exige (STC 34/2023, citando la STC 86/1985) y el coste, sin cuantificar, choca con el poco margen fiscal.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Los arts. 84, 86 y 109 de la LOE tienen carácter orgánico, así que la reforma necesita mayoría absoluta del Congreso, que PP y Vox suman.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 84.1: la admisión garantiza «la libertad de elección de centro»; art. 86.1: las áreas de influencia priorizan la proximidad. La disposición final séptima declara orgánicos los arts. 84, 86 y 109."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 34/2023, de 18 de abril (recurso contra la LOMLOE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12076",
+     "tipo": "jurisprudencia",
+     "dice": "El derecho a la educación «no comprende el derecho a la gratuidad educativa en cualesquiera centros privados» (FJ 5, citando la STC 86/1985); la programación de plazas públicas es legítima (FJ 3)."
+    },
+    {
+     "id": "S3",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 pese a los mecanismos de flexibilidad (4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé un crecimiento del gasto neto del 5,7 % anual en 2026-2028 frente al 3,2 % comprometido, y considera necesarias medidas para cumplir los compromisos fiscales europeos."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-el-uso-del-castellano-como-lengua-comun",
+   "via": "Reforma del Reglamento del Congreso por mayoría absoluta y leyes estatales básicas sobre enseñanza, procedimiento y empleo público",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Cambiar el Reglamento del Congreso para debatir en castellano exige mayoría absoluta, que tienen. Imponer a las comunidades la lengua en que atienden o prohibirles exigir su lengua en las oposiciones sanitarias choca con sus competencias: el Estado solo fija bases y cada comunidad regula sus procedimientos y su función pública.",
+   "estado": "Desde 2023 el Reglamento del Congreso permite las lenguas cooficiales. Baleares convirtió el catalán en mérito para sanitarios; la STC 118/2025 solo examinó los límites del decreto-ley y declaró perdido el resto. La ley autonómica fija la lengua de sus procedimientos.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "alto",
+     "texto": "La lengua de los procedimientos de comunidades y ayuntamientos la decide la ley autonómica (art. 15.2 de la Ley 39/2015). El TC admite exigir un nivel de lengua cooficial proporcionado a la plaza (STC 46/1991). Una ley estatal que prohíba a todas las comunidades exigirlo en sanidad tendría que apoyarse en las bases del empleo público y tiene alto riesgo de recurso.",
+     "fuentes": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La reforma del Reglamento del Congreso necesita una votación final de totalidad por mayoría absoluta (art. 72.1 CE), que PP y Vox suman. Deshace la reforma de 2023 que permitió las lenguas cooficiales en la actividad parlamentaria.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común, art. 15",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+     "tipo": "norma",
+     "dice": "Art. 15.2: en los procedimientos de comunidades y entidades locales «el uso de la lengua se ajustará a lo previsto en la legislación autonómica correspondiente»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 46/1991, de 28 de febrero (conocimiento del catalán en la función pública de Cataluña)",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/1685",
+     "tipo": "jurisprudencia",
+     "dice": "«resulta constitucionalmente licito exigir, en todo caso, un cierto nivel de conocimiento de la lengua catalana» (FJ 3), pero no uno sin relación con la capacidad requerida (FJ 4)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Real Decreto Legislativo 5/2015, texto refundido del Estatuto Básico del Empleado Público, art. 56.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+     "tipo": "norma",
+     "dice": "Las Administraciones, «en el ámbito de sus competencias, deberán prever la selección de empleados públicos debidamente capacitados» para los puestos en comunidades con dos lenguas oficiales."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española, art. 72.1",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72",
+     "tipo": "norma",
+     "dice": "«Los Reglamentos y su reforma serán sometidos a una votación final sobre su totalidad, que requerirá la mayoría absoluta»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Reforma del Reglamento del Congreso de los Diputados (BOE de 25-9-2023)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-19919",
+     "tipo": "norma",
+     "dice": "Añade un apartado 3 al art. 6: los diputados «tendrán el derecho de usar en todos los ámbitos de la actividad parlamentaria» cualquier lengua oficial en una comunidad."
+    },
+    {
+     "id": "S6",
+     "titulo": "STC 118/2025, de 14 de mayo (requisito del catalán en la sanidad balear)",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/31524",
+     "tipo": "jurisprudencia",
+     "dice": "Sobre el Decreto-ley balear 5/2023 (catalán de requisito a mérito en sanidad): declara perdido el objeto de las quejas lingüísticas tras la Ley balear 7/2024 y desestima lo demás."
+    }
+   ]
+  },
+  {
+   "id": "m-garantizar-la-ensenanza-en-castellano-en-toda-espana",
+   "via": "Ley que refuerce la disposición adicional 38.ª de la LOE con una presencia mínima del castellano como lengua vehicular y su control por la alta inspección",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El TC exige que el castellano sea también lengua vehicular y el Estado puede fijarlo como norma básica. Pero no puede sustituir a las comunidades: en 2018 el TC anuló el mecanismo de la LOMCE que escolarizaba en castellano a su costa. El cumplimiento dependerá de comunidades y tribunales.",
+   "estado": "La LOE garantiza el derecho a recibir enseñanza en castellano y en las cooficiales, sin porcentaje. Están pendientes ante el TC la Ley catalana 8/2022 y el Decreto-ley 6/2022, aprobados tras la sentencia judicial del 25 % de castellano.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "alto",
+     "texto": "La ejecución es autonómica. El TC anuló el sistema de la LOMCE por el que el Estado escolarizaba en centros privados a costa de la comunidad: «desborda de modo manifiesto» la función de la alta inspección (STC 14/2018, FJ 11). El Estado puede fijar la regla y vigilarla, pero hacerla cumplir depende de las comunidades y de los tribunales.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "La Constitución no impone un porcentaje (STC 34/2023, FJ 8), pero el castellano «no puede dejar de ser también lengua vehicular» y la cooficial tampoco es la única (STC 31/2010, FJ 14). Un mínimo estatal razonable encaja en esa doctrina; uno que impida usar la cooficial como lengua vehicular sería impugnable.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "El TC aún no ha resuelto el recurso de PP y Ciudadanos contra la Ley catalana 8/2022 y el Decreto-ley 6/2022. Su sentencia marcará el margen de una ley estatal.",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/2006, de Educación, disposición adicional 38.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Las administraciones educativas «garantizarán el derecho de los alumnos y las alumnas a recibir enseñanzas en castellano y en las demás lenguas cooficiales en sus respectivos territorios»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 14/2018, de 20 de febrero (recurso contra la LOMCE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-4146",
+     "tipo": "jurisprudencia",
+     "dice": "Anula los párrafos 3 a 5 de la disposición adicional 38.4 c) LOE: la intervención directa de la alta inspección «desborda de modo manifiesto la función de comprobación, fiscalización o verificación» (FJ 11)."
+    },
+    {
+     "id": "S3",
+     "titulo": "STC 31/2010, de 28 de junio (Estatuto de Autonomía de Cataluña)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-11409",
+     "tipo": "jurisprudencia",
+     "dice": "FJ 14 a): «como principio, el castellano no puede dejar de ser también lengua vehicular y de aprendizaje en la enseñanza»; el catalán lo es, «pero no la única»."
+    },
+    {
+     "id": "S4",
+     "titulo": "STC 34/2023, de 18 de abril (recurso contra la LOMLOE)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12076",
+     "tipo": "jurisprudencia",
+     "dice": "Suprimir la «proporción razonable» no es inconstitucional, aunque hace falta «una presencia razonable» de ambas lenguas vehiculares; la alta inspección vela por los derechos lingüísticos (FJ 8)."
+    },
+    {
+     "id": "S5",
+     "titulo": "Providencia del TC de 13-9-2022: recurso de inconstitucionalidad 5630-2022",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-15356",
+     "tipo": "oficial",
+     "dice": "Admite el recurso de más de cincuenta diputados de PP y Ciudadanos contra el Decreto-ley catalán 6/2022 y la Ley 8/2022 sobre lenguas en la enseñanza no universitaria."
+    },
+    {
+     "id": "S6",
+     "titulo": "La justicia europea descarta que el 25 % de castellano vulnere derechos de partidarios de la inmersión en catalán (elDiario.es, 18-6-2026)",
+     "url": "https://www.eldiario.es/catalunya/justicia-europea-descarta-25-castellano-vulnere-derechos-partidarios-inmersion-catalan_1_13314846.html",
+     "tipo": "prensa",
+     "dice": "El TEDH archiva la demanda de 21 padres de Canet de Mar contra el 25 % de castellano; la normativa lingüística catalana sigue pendiente de sentencia en el Constitucional."
+    }
+   ]
+  },
+  {
+   "id": "o-hacer-de-la-fp-una-primera-opcion-con",
+   "via": "Acuerdos con las comunidades para ampliar plazas, desarrollo de la LO 3/2022 e incentivos fiscales por ley ordinaria",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Buena parte ya existe: la LO 3/2022 hace dual toda la FP, la organiza en módulos acumulables y prevé un Mapa de la FP. Ampliar plazas depende de las comunidades. Los incentivos fiscales caben por ley ordinaria, aunque en el País Vasco el impuesto de sociedades se regula con normativa propia.",
+   "estado": "La LO 3/2022 establece que toda la FP de los grados C y D es dual (art. 55), con oferta modular acreditable, y que el Gobierno garantizará un Mapa de la Formación Profesional (art. 95.3).",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado fija las condiciones básicas de la FP dual, previa consulta a las comunidades, pero quienes la desarrollan y crean los ciclos y plazas son las administraciones educativas autonómicas (art. 42 bis LOE). Por eso el PP plantea ampliar plazas «con las Comunidades Autónomas».",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Más plazas y bonificaciones fiscales a las empresas formadoras suponen más gasto o menos ingresos. La AIReF prevé que España supere la senda de gasto comprometida con la UE y ve necesarias medidas de ajuste.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Un incentivo en el impuesto de sociedades estatal no se aplicaría a las empresas con domicilio fiscal en el País Vasco, donde ese impuesto es de normativa autónoma (Concierto Económico); las diputaciones forales tendrían que adoptarlo.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5139",
+     "tipo": "norma",
+     "dice": "Art. 55: la oferta de los grados C y D «tendrá carácter dual». Art. 95.3: el Gobierno, con las administraciones competentes, «garantizará la existencia de un Mapa de la Formación Profesional»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 2/2006, de Educación, art. 42 bis",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "«El Gobierno, previa consulta a las Comunidades Autónomas, regulará las condiciones y requisitos básicos» para que las administraciones educativas desarrollen la FP dual."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 12/2002, de 23 de mayo, por la que se aprueba el Concierto Económico con la Comunidad Autónoma del País Vasco",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9969",
+     "tipo": "norma",
+     "dice": "Art. 14: «El Impuesto sobre Sociedades es un tributo concertado de normativa autónoma para los sujetos pasivos que tengan su domicilio fiscal en el País Vasco»."
+    },
+    {
+     "id": "S4",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 pese a los mecanismos de flexibilidad (4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé un crecimiento del gasto neto del 5,7 % anual en 2026-2028 frente al 3,2 % comprometido, y considera necesarias medidas para cumplir los compromisos fiscales europeos."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-que-estudiar-dependa-del-esfuerzo-y-no",
+   "via": "Reales decretos de umbrales y cuantías de becas con dotación en los Presupuestos; ley o acuerdo con las comunidades para la matrícula gratuita en FP",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las becas generales, sus umbrales y cuantías las fija el Gobierno por real decreto, y caben becas de excelencia. Eximir de matrícula los ciclos de FP de alta demanda afecta a centros que gestionan las comunidades, y todo ello supone gasto con poco margen fiscal.",
+   "estado": "La LOE ya reconoce un derecho subjetivo a la beca a quien cumpla los requisitos, sin límite de número (art. 83.5). El Real Decreto 179/2026 fija para 2026-2027 una cuantía ligada a la renta de 1.700 euros y otra de residencia de 2.700.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Más becas, becas de excelencia y matrícula gratuita en FP suponen gasto adicional, que debe figurar cada año en los Presupuestos. La AIReF prevé que España supere la senda de gasto comprometida con la UE y ve necesarias medidas de ajuste.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La LOE solo declara gratuitos la enseñanza básica, el segundo ciclo de infantil y los ciclos de grado básico (art. 3.10). Eximir de matrícula otros ciclos exige reformar la LOE por ley orgánica o pactarlo con las comunidades, que gestionan los centros públicos y pueden tener becas propias (art. 83.6).",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 179/2026, de 11 de marzo, umbrales de renta y patrimonio familiar y cuantías de las becas para el curso 2026-2027",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-5713",
+     "tipo": "norma",
+     "dice": "Convocatorias con cargo a los Presupuestos «sin número determinado de personas beneficiarias»; cuantía fija ligada a la renta de 1.700 euros y de residencia de 2.700."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 83.5: las convocatorias respetarán «el derecho subjetivo a recibirlas» sin límite de número. Art. 3.10: los ciclos de FP Básica son de «carácter gratuito»; el art. 3 es orgánico."
+    },
+    {
+     "id": "S3",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 pese a los mecanismos de flexibilidad (4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé un crecimiento del gasto neto del 5,7 % anual en 2026-2028 frente al 3,2 % comprometido, y considera necesarias medidas para cumplir los compromisos fiscales europeos."
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-el-sistema-de-becas-universitarias-y-preuniversitarias",
+   "via": "Real decreto anual de umbrales y cuantías y dotación en los Presupuestos; reforma del art. 83 de la LOE, que es orgánico, solo para ampliar el derecho",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Lo esencial de la propuesta del PP ya existe: la LOE reconoce un derecho subjetivo a la beca sin límite de número, y la convocatoria general aplica los mismos umbrales de renta a universidad y FP. Mejorar las becas lo decide el Gobierno con los Presupuestos; el límite es el gasto.",
+   "estado": "El Real Decreto 179/2026 fija los umbrales y cuantías de 2026-2027 en una convocatoria general única para bachillerato, FP de grado medio y superior y grados y másteres universitarios.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Subir cuantías o umbrales aumenta el gasto del Estado, porque las becas se conceden sin límite de beneficiarios a quien cumpla los requisitos. La AIReF prevé que España supere la senda de gasto comprometida con la UE.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 179/2026, de 11 de marzo, umbrales de renta y patrimonio familiar y cuantías de las becas para el curso 2026-2027",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-5713",
+     "tipo": "norma",
+     "dice": "Art. 2.1: una convocatoria general para bachillerato, FP de grado medio y superior y grados y másteres; art. 8: una misma tabla de umbrales de renta para todas ellas."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación, art. 83",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Art. 83.5: las convocatorias del sistema general respetarán «el derecho subjetivo a recibirlas» por quienes cumplan las condiciones, «sin que se pueda establecer un límite al número de las mismas»."
+    },
+    {
+     "id": "S3",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 pese a los mecanismos de flexibilidad (4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé un crecimiento del gasto neto del 5,7 % anual en 2026-2028 frente al 3,2 % comprometido, y considera necesarias medidas para cumplir los compromisos fiscales europeos."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "evaluaciones": [
+  {
+   "id": "o-auditar-y-recortar-el-gasto-publico-innecesario",
+   "via": "Actos del Gobierno (encargos a la IGAE y la AIReF, reales decretos de estructura y fusión) y leyes para suprimir organismos o subvenciones",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Gobierno puede auditar y recortar el gasto del Estado por sí solo o con leyes que PP y Vox pueden aprobar. El límite es el alcance: casi dos tercios del empleo público son autonómicos y los funcionarios de carrera tienen derecho a la inamovilidad.",
+   "estado": "La AIReF hace por encargo el Spending Review 2022-2026; su fase III se formalizó en abril de 2026. La LO 8/2007 sigue obligando al Estado a subvencionar a los partidos con escaños.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "El Estado solo controla su parte. En enero de 2026 el 62,84 % de los empleados públicos trabajaba en las comunidades y el 19,37 % en la Administración local; el Estado tenía el 17,79 %. Recortar estructuras autonómicas o locales depende de esas administraciones, que tienen autonomía (art. 137 CE).",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Los funcionarios de carrera tienen derecho a la inamovilidad (art. 14 EBEP) y son más del 78 % del personal del sector público estatal. Reducir plantilla depende sobre todo de no cubrir las jubilaciones, lo que lleva años.",
+     "fuentes": ["S3", "S1"]},
+    {"tipo": "rango", "nivel": "bajo",
+     "texto": "Suprimir la subvención anual a los partidos (medida de Vox) exige reformar la LO 8/2007, que obliga al Estado a darla: hace falta mayoría absoluta, que PP y Vox tienen. Las subvenciones autonómicas a partidos las deciden las comunidades. La caducidad de organismos del PP encaja con que se creen por ley.",
+     "fuentes": ["S4", "S5"]},
+    {"tipo": "rango", "nivel": "bajo",
+     "texto": "Evaluar las subvenciones antes de prorrogarlas encaja en la Ley General de Subvenciones, que ya exige un plan estratégico con objetivos, costes y plazos. Fusionar organismos estatales puede hacerse por reglamento.",
+     "fuentes": ["S6", "S7"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Estadística del personal al servicio de las Administraciones Públicas (EPSAP), enero de 2026: nota de prensa", "url": "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/notaepsap/Noticia_EPSAP_Enero_26.pdf", "tipo": "oficial", "dice": "Las comunidades tienen el 62,84 % de los efectivos públicos, la Administración local el 19,37 % y el Estado el 17,79 %. Los funcionarios de carrera superan el 78 % en el sector estatal."},
+    {"id": "S2", "titulo": "Constitución Española, art. 137", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137", "tipo": "norma", "dice": "Municipios, provincias y comunidades autónomas «gozan de autonomía para la gestión de sus respectivos intereses»."},
+    {"id": "S3", "titulo": "Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público, art. 14", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a14", "tipo": "norma", "dice": "Los empleados públicos tienen derecho «a la inamovilidad en la condición de funcionario de carrera»."},
+    {"id": "S4", "titulo": "Ley Orgánica 8/2007, sobre financiación de los partidos políticos, art. 3", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13022#a3", "tipo": "norma", "dice": "«El Estado otorgará a los partidos políticos con representación en el Congreso de los Diputados, subvenciones anuales no condicionadas»; las comunidades «podrán» otorgar las suyas."},
+    {"id": "S5", "titulo": "Ley 40/2015, de Régimen Jurídico del Sector Público, art. 91", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a91", "tipo": "norma", "dice": "«La creación de los organismos públicos se efectuará por Ley», que fija su tipo, fines y recursos."},
+    {"id": "S6", "titulo": "Ley 38/2003, General de Subvenciones, art. 8", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a8", "tipo": "norma", "dice": "Quien proponga una subvención debe concretar antes, en un plan estratégico, sus objetivos, el plazo, los costes previsibles y sus fuentes de financiación."},
+    {"id": "S7", "titulo": "Ley 40/2015, de Régimen Jurídico del Sector Público, art. 94", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a94", "tipo": "norma", "dice": "La fusión de organismos públicos estatales «se llevará a cabo mediante norma reglamentaria, aunque suponga modificación de la Ley de creación»."},
+    {"id": "S8", "titulo": "Ministerio de Hacienda: el Consejo de Ministros formaliza la fase III del Spending Review 2022-2026 (21-4-2026)", "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20260421-NP-CM-SPENDING-REVIEW.aspx", "tipo": "oficial", "dice": "El Consejo de Ministros formaliza la tercera fase de la revisión del gasto de la AIReF, sobre políticas de empleo y fondos FEDER, ligada al Plan de Recuperación."}
+   ]
+  },
+  {
+   "id": "m-reducir-el-tamano-de-la-estructura-administrativa-del",
+   "via": "Real decreto del presidente para reducir ministerios y secretarías de Estado; reales decretos de estructura y de fusión de organismos (art. 94 Ley 40/2015)",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "La parte del PP (menos ministerios, altos cargos y asesores, fusión de organismos) la decide el Gobierno por real decreto. La de Vox, reducir toda la Administración, choca con que la mayor parte del empleo público es autonómico y local, y con la inamovilidad de los funcionarios.",
+   "estado": "En enero de 2026 había 3.071.725 empleados públicos. El número de ministerios y secretarías de Estado lo fija el presidente por real decreto.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La versión de Vox abarca toda la Administración Pública, pero el Estado solo tiene el 17,79 % de los empleados públicos. Las comunidades tienen autonomía para organizarse, y el Estado solo fija las bases del régimen jurídico de las administraciones (art. 149.1.18.ª CE).",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Los funcionarios de carrera tienen derecho a la inamovilidad y son más del 78 % del personal estatal. Reducir plantilla exige no reponer bajas, con efecto lento.",
+     "fuentes": ["S4", "S1"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Estadística del personal al servicio de las Administraciones Públicas (EPSAP), enero de 2026: nota de prensa", "url": "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/notaepsap/Noticia_EPSAP_Enero_26.pdf", "tipo": "oficial", "dice": "En enero de 2026 había 3.071.725 efectivos: el 62,84 % en comunidades, el 19,37 % en la Administración local y el 17,79 % en el Estado."},
+    {"id": "S2", "titulo": "Constitución Española, art. 137", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137", "tipo": "norma", "dice": "Municipios, provincias y comunidades autónomas «gozan de autonomía para la gestión de sus respectivos intereses»."},
+    {"id": "S3", "titulo": "Constitución Española, art. 149.1.18.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "El Estado tiene competencia sobre «las bases del régimen jurídico de las Administraciones públicas y del régimen estatutario de sus funcionarios»."},
+    {"id": "S4", "titulo": "Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público, art. 14", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a14", "tipo": "norma", "dice": "Los empleados públicos tienen derecho «a la inamovilidad en la condición de funcionario de carrera»."},
+    {"id": "S5", "titulo": "Ley 50/1997, del Gobierno, art. 2.2.j)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a2", "tipo": "norma", "dice": "Corresponde al presidente «crear, modificar y suprimir, por Real Decreto, los Departamentos Ministeriales, así como las Secretarías de Estado»."},
+    {"id": "S6", "titulo": "Ley 40/2015, de Régimen Jurídico del Sector Público, art. 94", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a94", "tipo": "norma", "dice": "La fusión de organismos públicos estatales «se llevará a cabo mediante norma reglamentaria, aunque suponga modificación de la Ley de creación»."},
+    {"id": "S7", "titulo": "Real Decreto Legislativo 5/2015, Estatuto Básico del Empleado Público, art. 12", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12", "tipo": "norma", "dice": "El número máximo de personal eventual (asesores de confianza) «se establecerá por los respectivos órganos de gobierno» y será público."}
+   ]
+  },
+  {
+   "id": "m-auditar-el-gasto-de-las-administraciones-publicas",
+   "via": "Acuerdo del Consejo de Ministros que encargue la auditoría a la IGAE y a la AIReF; para otras administraciones, programa del Tribunal de Cuentas pedido por las Cortes",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Auditar el gasto del Estado, sus organismos y empresas no necesita ley nueva: la IGAE ya supervisa el sector público estatal y la AIReF revisa programas de gasto por encargo. Para comunidades y ayuntamientos, la vía es el Tribunal de Cuentas, que depende de las Cortes.",
+   "estado": "La IGAE supervisa de forma continua el sector público estatal (art. 85 Ley 40/2015). La AIReF hace el Spending Review 2022-2026; su fase III se encargó en abril de 2026.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "bajo",
+     "texto": "La versión de Vox abarca todas las administraciones. El Gobierno no puede auditar por sí solo a comunidades y ayuntamientos, que tienen autonomía; sí puede hacerlo el Tribunal de Cuentas, que fiscaliza todo el sector público y depende de las Cortes.",
+     "fuentes": ["S3", "S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 40/2015, de Régimen Jurídico del Sector Público, art. 85", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a85", "tipo": "norma", "dice": "Las entidades del sector público estatal están sujetas a la supervisión continua de Hacienda, a través de la IGAE, que verifica la subsistencia de las circunstancias que justificaron su creación."},
+    {"id": "S2", "titulo": "Ministerio de Hacienda: el Consejo de Ministros formaliza la fase III del Spending Review 2022-2026 (21-4-2026)", "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20260421-NP-CM-SPENDING-REVIEW.aspx", "tipo": "oficial", "dice": "La revisión del gasto la hace la AIReF por áreas y fases; la fase II, sobre prestaciones, entregó sus informes en febrero de 2026."},
+    {"id": "S3", "titulo": "Constitución Española, art. 136", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136", "tipo": "norma", "dice": "El Tribunal de Cuentas es «el supremo órgano fiscalizador de las cuentas y de la gestión económica del Estado, así como del sector público» y depende de las Cortes."},
+    {"id": "S4", "titulo": "Constitución Española, art. 137", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137", "tipo": "norma", "dice": "Municipios, provincias y comunidades autónomas «gozan de autonomía para la gestión de sus respectivos intereses»."}
+   ]
+  },
+  {
+   "id": "o-bajar-la-carga-fiscal-de-familias-y-empresas",
+   "via": "Leyes ordinarias tributarias (IRPF, IVA, Sociedades, Ley 22/2009 de cesión de tributos) o la ley de presupuestos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Bajar impuestos estatales solo exige leyes ordinarias. El límite es fiscal: la ley de estabilidad obliga a recortar gasto por lo que se deje de recaudar, y la regla europea cuenta las rebajas como gasto. La AIReF ya prevé incumplir la senda europea desde 2026 sin rebajas.",
+   "estado": "En noviembre de 2026 la AIReF elevó al 7,3 % el crecimiento previsto del gasto primario neto en 2026 y estimó un 5,7 % anual en 2026-2028, frente al 3,2 % comprometido. El impuesto de grandes fortunas se sigue aplicando.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "alto",
+     "texto": "La LO 2/2012 obliga a bajar el gasto computable en la misma cuantía que la recaudación perdida por cambios normativos. La regla europea mide el gasto neto de medidas discrecionales de ingresos, así que una rebaja fiscal cuenta como más gasto. La AIReF ya prevé que el gasto supere desde 2026 la senda comprometida, aun con la flexibilidad europea.",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Las comunidades no pueden hoy bajar sus tributos cedidos «cuanto quieran»: la Ley 22/2009 les exige una escala de IRPF progresiva y limita al 10 % los cambios de los mínimos. Darles libertad total exige reformar esa ley y el impuesto estatal de grandes fortunas, que el TC avaló (STC 149/2023).",
+     "fuentes": ["S4", "S5", "S6"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "La rebaja de Vox de «todos los impuestos y tasas» tiene suelos europeos: por ejemplo, el tipo general del IVA no puede bajar del 15 %. Además, muchas tasas son de comunidades y ayuntamientos, que las establecen con arreglo a sus leyes.",
+     "fuentes": ["S7", "S8"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12", "tipo": "norma", "dice": "«Cuando se aprueben cambios normativos que supongan disminuciones de la recaudación, el nivel de gasto computable [...] deberá disminuirse en la cuantía equivalente»."},
+    {"id": "S2", "titulo": "Reglamento (UE) 2024/1263, sobre la coordinación eficaz de las políticas económicas y la supervisión presupuestaria multilateral, art. 2", "url": "https://www.boe.es/doue/2024/1263/L00001-00021.pdf", "tipo": "norma", "dice": "Define «gasto neto» como el gasto público neto, entre otros conceptos, de «las medidas discrecionales relativas a los ingresos» y de las medidas puntuales y temporales."},
+    {"id": "S3", "titulo": "AIReF: La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026, pese a los mecanismos de flexibilidad (nota del Informe sobre las líneas fundamentales de presupuestos 2027, 4-11-2026)", "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/", "tipo": "oficial", "dice": "Eleva al 7,3 % el crecimiento del gasto primario neto en 2026 y estima un 5,7 % anual en 2026-2028, frente al 3,2 % comprometido; harían falta medidas para cumplir con Europa."},
+    {"id": "S4", "titulo": "Ley 22/2009, del sistema de financiación de las comunidades autónomas de régimen común, art. 46", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375#a46", "tipo": "norma", "dice": "Las comunidades pueden variar los mínimos del IRPF «con el límite del 10 por ciento» y fijar su escala autonómica, cuya estructura «deberá ser progresiva»."},
+    {"id": "S5", "titulo": "STC 149/2023, de 7 de noviembre (impuesto temporal de solidaridad de las grandes fortunas)", "url": "https://hj.tribunalconstitucional.es/HJ/docs/BOE/BOE-A-2023-25631.pdf", "tipo": "jurisprudencia", "dice": "Declara la constitucionalidad del precepto que crea el impuesto temporal sobre grandes fortunas, complementario del impuesto sobre el patrimonio, frente al recurso de la Comunidad de Madrid."},
+    {"id": "S6", "titulo": "Orden HAC/652/2026, de 26 de junio, que modifica el modelo 718", "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14011", "tipo": "norma", "dice": "Actualiza el modelo 718 del impuesto de grandes fortunas, aplicable por primera vez a la declaración del ejercicio 2025, presentada desde julio de 2026."},
+    {"id": "S7", "titulo": "Comisión Europea: VAT rates", "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-rates_en", "tipo": "oficial", "dice": "El tipo general del IVA «must be no less than 15%, but there is no maximum»."},
+    {"id": "S8", "titulo": "Constitución Española, art. 133", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a133", "tipo": "norma", "dice": "Las comunidades autónomas y las corporaciones locales «podrán establecer y exigir tributos, de acuerdo con la Constitución y las leyes»."}
+   ]
+  },
+  {
+   "id": "o-reducir-el-irpf-de-los-trabajadores-y-las",
+   "via": "Ley ordinaria que modifique la Ley 35/2006 del IRPF (mínimos, escala estatal, reducciones y deducciones), o la ley de presupuestos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Todas las medidas caben en una ley ordinaria que reforme la Ley 35/2006. Hay dos condiciones: el Estado solo controla su mitad del impuesto, porque la escala autonómica la fija cada comunidad, y cada rebaja debe compensarse con menos gasto según las reglas fiscales.",
+   "estado": "El mínimo del contribuyente (5.550 euros) no cambia desde 2015 y la escala estatal desde 2021. El RDL 5/2026 elevó a 591 euros la deducción que deja exento el SMI de 2026, con una cuantía fija.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "alto",
+     "texto": "Cada rebaja reduce la recaudación, y la LO 2/2012 obliga a recortar el gasto computable en la misma cuantía. La regla europea cuenta las rebajas de ingresos como gasto neto, y la AIReF ya prevé que el gasto supere desde 2026 la senda comprometida con Bruselas.",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La escala autonómica del IRPF la aprueba cada comunidad. Una bajada de la escala estatal solo alcanza al tramo estatal; subir los mínimos personales y familiares sí afecta a los dos tramos, aunque cada comunidad puede variarlos un 10 %. La rebaja de Vox por hijos solo puede aplicarse en la parte estatal.",
+     "fuentes": ["S4", "S5"]},
+    {"tipo": "practico", "nivel": "bajo",
+     "texto": "Hoy el SMI queda exento mediante una deducción que se aplica en la declaración: durante el año siguen las retenciones. Ligar por ley el umbral al SMI, como propone el PP, exige ajustar también las retenciones.",
+     "fuentes": ["S6", "S7"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12", "tipo": "norma", "dice": "«Cuando se aprueben cambios normativos que supongan disminuciones de la recaudación, el nivel de gasto computable [...] deberá disminuirse en la cuantía equivalente»."},
+    {"id": "S2", "titulo": "Reglamento (UE) 2024/1263, sobre la coordinación eficaz de las políticas económicas y la supervisión presupuestaria multilateral, art. 2", "url": "https://www.boe.es/doue/2024/1263/L00001-00021.pdf", "tipo": "norma", "dice": "Define «gasto neto» como el gasto público neto, entre otros conceptos, de «las medidas discrecionales relativas a los ingresos» y de las medidas puntuales y temporales."},
+    {"id": "S3", "titulo": "AIReF: La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026, pese a los mecanismos de flexibilidad (nota del Informe sobre las líneas fundamentales de presupuestos 2027, 4-11-2026)", "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/", "tipo": "oficial", "dice": "Eleva al 7,3 % el crecimiento del gasto primario neto en 2026 y estima un 5,7 % anual en 2026-2028, frente al 3,2 % comprometido; harían falta medidas para cumplir con Europa."},
+    {"id": "S4", "titulo": "Ley 22/2009, del sistema de financiación de las comunidades autónomas de régimen común, art. 46", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375#a46", "tipo": "norma", "dice": "Las comunidades pueden variar los mínimos de los arts. 57 a 60 de la Ley 35/2006 «con el límite del 10 por ciento» y aprobar su escala autonómica."},
+    {"id": "S5", "titulo": "Ley 35/2006, del Impuesto sobre la Renta de las Personas Físicas, arts. 57 y 63", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a57", "tipo": "norma", "dice": "El mínimo del contribuyente es de 5.550 euros (redacción de 2015); la escala general estatal va del 9,5 % al 24,5 % (redacción de 2021)."},
+    {"id": "S6", "titulo": "Ministerio de Hacienda: nueva rebaja fiscal para rentas bajas por la subida del SMI (17-2-2026)", "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20260217-NP-CM-SMI-DEDUCCION-2026.aspx", "tipo": "oficial", "dice": "La deducción para rentas bajas «pasará de 340 euros a 591 euros» para acompasarla al SMI de 2026, de 17.094 euros anuales."},
+    {"id": "S7", "titulo": "Idealista: El Congreso avala la exención fiscal del salario mínimo interprofesional (18-3-2026)", "url": "https://www.idealista.com/news/node/889414", "tipo": "prensa", "dice": "El Congreso convalidó el RDL 5/2026; la deducción llega a 590,89 euros y los trabajadores seguirán viendo retenciones en nómina, que se ajustan en la declaración."}
+   ]
+  },
+  {
+   "id": "m-bajar-el-irpf",
+   "via": "Ley ordinaria que modifique la Ley 35/2006 del IRPF (escala estatal, mínimos y deducciones)",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Bajar el IRPF estatal solo exige una ley ordinaria, que PP y Vox pueden aprobar. La condición es fiscal: la ley de estabilidad y la regla europea obligan a compensar la recaudación perdida con menos gasto. Además, la mitad autonómica del impuesto la deciden las comunidades.",
+   "estado": "La escala estatal no cambia desde 2021 y el mínimo del contribuyente desde 2015. El RDL 5/2026 elevó la deducción para rentas bajas a 591 euros.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "alto",
+     "texto": "La LO 2/2012 obliga a recortar el gasto computable en la misma cuantía que la recaudación perdida. La regla europea cuenta las rebajas de ingresos como gasto neto, y la AIReF ya prevé que el gasto supere desde 2026 la senda comprometida. Una bajada general, como la de Vox, cuesta más que una centrada en rentas medias y bajas.",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Cada comunidad aprueba su escala autonómica del IRPF. El Estado solo puede bajar la escala estatal; los mínimos estatales afectan a los dos tramos, aunque las comunidades pueden variarlos un 10 %.",
+     "fuentes": ["S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12", "tipo": "norma", "dice": "«Cuando se aprueben cambios normativos que supongan disminuciones de la recaudación, el nivel de gasto computable [...] deberá disminuirse en la cuantía equivalente»."},
+    {"id": "S2", "titulo": "Reglamento (UE) 2024/1263, sobre la coordinación eficaz de las políticas económicas y la supervisión presupuestaria multilateral, art. 2", "url": "https://www.boe.es/doue/2024/1263/L00001-00021.pdf", "tipo": "norma", "dice": "Define «gasto neto» como el gasto público neto, entre otros conceptos, de «las medidas discrecionales relativas a los ingresos» y de las medidas puntuales y temporales."},
+    {"id": "S3", "titulo": "AIReF: La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026, pese a los mecanismos de flexibilidad (nota del Informe sobre las líneas fundamentales de presupuestos 2027, 4-11-2026)", "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/", "tipo": "oficial", "dice": "Eleva al 7,3 % el crecimiento del gasto primario neto en 2026 y estima un 5,7 % anual en 2026-2028, frente al 3,2 % comprometido; harían falta medidas para cumplir con Europa."},
+    {"id": "S4", "titulo": "Ley 22/2009, del sistema de financiación de las comunidades autónomas de régimen común, art. 46", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375#a46", "tipo": "norma", "dice": "Las comunidades pueden variar los mínimos del IRPF «con el límite del 10 por ciento» y aprobar la escala autonómica, que «deberá ser progresiva»."},
+    {"id": "S5", "titulo": "Ley 35/2006, del Impuesto sobre la Renta de las Personas Físicas, art. 63", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a63", "tipo": "norma", "dice": "La escala general estatal va del 9,5 % hasta 12.450 euros al 24,5 % a partir de 300.000 euros; su última modificación es de la Ley 11/2020."},
+    {"id": "S6", "titulo": "Ministerio de Hacienda: nueva rebaja fiscal para rentas bajas por la subida del SMI (17-2-2026)", "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20260217-NP-CM-SMI-DEDUCCION-2026.aspx", "tipo": "oficial", "dice": "La deducción para rentas bajas «pasará de 340 euros a 591 euros» para acompasarla al SMI de 2026."}
+   ]
+  },
+  {
+   "id": "o-bajar-el-iva-de-los-productos-basicos",
+   "via": "Ley ordinaria o real decreto-ley que modifique los artículos 90 y 91 de la Ley 37/1992 del IVA",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "La Directiva del IVA permite un tipo del 0 % para los alimentos y un tipo general de hasta el 15 %, así que la rebaja cabe en el derecho europeo. El límite es el coste: la rebaja de 2023 costó 1.703 millones, y la mitad del IVA corresponde a las comunidades.",
+   "estado": "Los alimentos más básicos tributan al 4 % y el resto al 10 %; el tipo general es del 21 %. El 0 % aplicado desde 2023 ya no está en vigor.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "alto",
+     "texto": "La rebaja de 2023 (0 % para los alimentos que estaban al 4 % y 5 % para aceites y pastas) costó 1.703 millones ese año. La LO 2/2012 obliga a compensar la recaudación perdida con menos gasto, y la regla europea cuenta las rebajas fiscales como gasto neto.",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "El 50 % de la recaudación del IVA está cedido a las comunidades de régimen común. Una rebaja estatal reduce también sus ingresos, lo que afecta a la financiación autonómica.",
+     "fuentes": ["S4"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "La directiva permite el 0 % o un tipo inferior al 5 % en un máximo de siete puntos del anexo III, entre ellos los alimentos (punto 1). El límite se cuenta por puntos y los alimentos ya tributan al 4 %, así que pasar más alimentos al 0 % no usaría un punto nuevo (inferencia propia del texto del art. 98.2).",
+     "fuentes": ["S5", "S6"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Agencia Tributaria: Memoria 2023, recaudación tributaria líquida", "url": "https://sede.agenciatributaria.gob.es/Sede/eu_es/informacion-institucional/memorias/memoria-2023/3-recaudacion-tributaria-gestionada-agencia-tributaria/3_2-recaudacion-tributaria-liquida.html", "tipo": "oficial", "dice": "«El mayor coste (1.703 millones) se produjo con la rebaja de tipos, desde el 1 de enero, en la alimentación»: 0 % para lo que tributaba al 4 % y 5 % para aceites y pastas."},
+    {"id": "S2", "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12", "tipo": "norma", "dice": "«Cuando se aprueben cambios normativos que supongan disminuciones de la recaudación, el nivel de gasto computable [...] deberá disminuirse en la cuantía equivalente»."},
+    {"id": "S3", "titulo": "Reglamento (UE) 2024/1263, sobre la coordinación eficaz de las políticas económicas y la supervisión presupuestaria multilateral, art. 2", "url": "https://www.boe.es/doue/2024/1263/L00001-00021.pdf", "tipo": "norma", "dice": "Define «gasto neto» como el gasto público neto, entre otros conceptos, de «las medidas discrecionales relativas a los ingresos» y de las medidas puntuales y temporales."},
+    {"id": "S4", "titulo": "Ley 22/2009, del sistema de financiación de las comunidades autónomas de régimen común, art. 35", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375#a35", "tipo": "norma", "dice": "«Se cede a la Comunidad Autónoma el 50 por ciento del rendimiento del Impuesto sobre el Valor Añadido producido en su territorio»."},
+    {"id": "S5", "titulo": "Directiva (UE) 2022/542 del Consejo, que modifica la Directiva 2006/112/CE en lo relativo a los tipos del IVA, art. 1 (nuevo art. 98)", "url": "https://www.boe.es/doue/2022/107/L00001-00012.pdf", "tipo": "norma", "dice": "Permite un tipo inferior al 5 % y una exención con derecho a deducción en un máximo de siete puntos del anexo III, elegidos entre los puntos 1 a 6 y 10 quater."},
+    {"id": "S6", "titulo": "Ley 37/1992, del Impuesto sobre el Valor Añadido, arts. 90 y 91", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a91", "tipo": "norma", "dice": "El tipo general es del 21 %. Pan, harinas, leche, quesos, huevos, frutas, verduras, legumbres, cereales y aceite de oliva tributan al 4 %; los demás alimentos, al 10 %."}
+   ]
+  },
+  {
+   "id": "m-rebajar-el-iva-de-los-alimentos-y-productos",
+   "via": "Ley ordinaria o real decreto-ley que modifique los artículos 90 y 91 de la Ley 37/1992 del IVA",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Las dos versiones caben en la Directiva del IVA: el 0 % para alimentos del PP está permitido, y la rebaja de Vox también mientras el tipo general no baje del 15 % ni los reducidos del 5 %. La condición es financiar la pérdida de recaudación, compartida con las comunidades.",
+   "estado": "Tipos vigentes: 4 % para pan, leche, huevos, frutas o aceite de oliva; 10 % para carne, pescado y demás alimentos; 21 % general. El 0 % aplicado desde 2023 ya no está en vigor.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "alto",
+     "texto": "El 0 % de 2023, limitado a los alimentos del 4 %, costó 1.703 millones ese año; la versión del PP añade carne, pescado y conservas, hoy al 10 %. Bajar el tipo general, como propone Vox, afecta a casi todo el consumo. La LO 2/2012 obliga a compensar con menos gasto; la regla europea solo excluye las medidas puntuales y temporales.",
+     "fuentes": ["S1", "S2", "S3", "S6"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "El 50 % del IVA está cedido a las comunidades de régimen común, de modo que la rebaja reduce también sus ingresos.",
+     "fuentes": ["S4"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "La directiva exige un tipo general de al menos el 15 % y tipos reducidos no inferiores al 5 %, salvo el tipo superreducido o el 0 % en un máximo de siete categorías básicas, entre ellas los alimentos. España tiene margen: su tipo general es del 21 %.",
+     "fuentes": ["S5", "S7"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Agencia Tributaria: Memoria 2023, recaudación tributaria líquida", "url": "https://sede.agenciatributaria.gob.es/Sede/eu_es/informacion-institucional/memorias/memoria-2023/3-recaudacion-tributaria-gestionada-agencia-tributaria/3_2-recaudacion-tributaria-liquida.html", "tipo": "oficial", "dice": "«El mayor coste (1.703 millones) se produjo con la rebaja de tipos, desde el 1 de enero, en la alimentación»."},
+    {"id": "S2", "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12", "tipo": "norma", "dice": "«Cuando se aprueben cambios normativos que supongan disminuciones de la recaudación, el nivel de gasto computable [...] deberá disminuirse en la cuantía equivalente»."},
+    {"id": "S3", "titulo": "Reglamento (UE) 2024/1263, sobre la coordinación eficaz de las políticas económicas y la supervisión presupuestaria multilateral, art. 2", "url": "https://www.boe.es/doue/2024/1263/L00001-00021.pdf", "tipo": "norma", "dice": "Define «gasto neto» como el gasto público neto, entre otros conceptos, de «las medidas discrecionales relativas a los ingresos» y de las medidas puntuales y temporales."},
+    {"id": "S4", "titulo": "Ley 22/2009, del sistema de financiación de las comunidades autónomas de régimen común, art. 35", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375#a35", "tipo": "norma", "dice": "«Se cede a la Comunidad Autónoma el 50 por ciento del rendimiento del Impuesto sobre el Valor Añadido producido en su territorio»."},
+    {"id": "S5", "titulo": "Comisión Europea: VAT rates", "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-rates_en", "tipo": "oficial", "dice": "El tipo general «must be no less than 15%»; caben hasta dos tipos reducidos de al menos el 5 % y, para necesidades básicas, un tipo inferior al 5 % y un tipo cero."},
+    {"id": "S6", "titulo": "Ley 37/1992, del Impuesto sobre el Valor Añadido, arts. 90 y 91", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a91", "tipo": "norma", "dice": "El tipo general es del 21 %. Pan, harinas, leche, quesos, huevos, frutas, verduras, legumbres, cereales y aceite de oliva tributan al 4 %; los demás alimentos, al 10 %."},
+    {"id": "S7", "titulo": "Directiva (UE) 2022/542 del Consejo, que modifica la Directiva 2006/112/CE en lo relativo a los tipos del IVA, art. 1 (nuevo art. 98)", "url": "https://www.boe.es/doue/2022/107/L00001-00012.pdf", "tipo": "norma", "dice": "Los tipos reducidos no podrán ser inferiores al 5 %, salvo un tipo inferior y una exención con derecho a deducción en un máximo de siete puntos del anexo III."}
+   ]
+  },
+  {
+   "id": "o-reducir-el-impuesto-sobre-sociedades",
+   "via": "Ley ordinaria que modifique la Ley 27/2014 del Impuesto sobre Sociedades (tipo del art. 29, amortizaciones y deducciones)",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Bajar el tipo o ampliar la libertad de amortización solo exige una ley ordinaria. Pero los grupos con ingresos de 750 millones o más seguirán pagando al menos un 15 % efectivo por el impuesto mínimo global europeo, y los incentivos limitados a ciertas empresas pueden ser ayudas de Estado.",
+   "estado": "El tipo general es del 25 %; las empresas con menos de 1 millón de facturación pagan el 17 % y el 20 %. La Ley 7/2024 creó el Impuesto Complementario del mínimo global.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "La Directiva (UE) 2022/2523, aplicada en España por la Ley 7/2024, garantiza un nivel mínimo de imposición para los grupos con ingresos de 750 millones o más. Si la rebaja de Vox deja su tributación efectiva por debajo de ese mínimo, el impuesto complementario recupera la diferencia. La tributación mínima nacional del 15 % (art. 30 bis) sí puede derogarse.",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "La rebaja reduce la recaudación y la LO 2/2012 obliga a compensarla con menos gasto computable; la regla europea la cuenta como gasto neto.",
+     "fuentes": ["S4", "S5"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "Un incentivo abierto a todas las empresas no es ayuda de Estado. El adelanto del incentivo a startups e innovadoras del PP favorece a determinadas empresas y debe diseñarse dentro de las normas de ayudas de Estado. La ley ya permite cobrar en efectivo parte de la deducción por I+D.",
+     "fuentes": ["S6", "S7"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Directiva (UE) 2022/2523 del Consejo, relativa a la garantía de un nivel mínimo global de imposición, art. 2", "url": "https://www.boe.es/doue/2022/328/L00001-00058.pdf", "tipo": "norma", "dice": "Se aplica a las entidades de grupos con «unos ingresos anuales iguales o superiores a 750 000 000 EUR» en al menos dos de los cuatro ejercicios anteriores."},
+    {"id": "S2", "titulo": "Ley 7/2024, que establece un Impuesto Complementario para garantizar un nivel mínimo global de imposición, art. 1", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-26694", "tipo": "norma", "dice": "El Impuesto Complementario grava las rentas de grupos que radiquen en una jurisdicción con un tipo impositivo efectivo «inferior al tipo impositivo mínimo»."},
+    {"id": "S3", "titulo": "Ley 27/2014, del Impuesto sobre Sociedades, arts. 29 y 30 bis", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328#a29", "tipo": "norma", "dice": "El tipo general es del 25 %. Con 20 millones o más de facturación, o en consolidación fiscal, la cuota líquida no puede ser inferior al 15 % de la base imponible."},
+    {"id": "S4", "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12", "tipo": "norma", "dice": "«Cuando se aprueben cambios normativos que supongan disminuciones de la recaudación, el nivel de gasto computable [...] deberá disminuirse en la cuantía equivalente»."},
+    {"id": "S5", "titulo": "Reglamento (UE) 2024/1263, sobre la coordinación eficaz de las políticas económicas y la supervisión presupuestaria multilateral, art. 2", "url": "https://www.boe.es/doue/2024/1263/L00001-00021.pdf", "tipo": "norma", "dice": "Define «gasto neto» como el gasto público neto, entre otros conceptos, de «las medidas discrecionales relativas a los ingresos» y de las medidas puntuales y temporales."},
+    {"id": "S6", "titulo": "Tratado de Funcionamiento de la Unión Europea, art. 107", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:12016E107", "tipo": "norma", "dice": "Son incompatibles con el mercado interior las ayudas estatales, «bajo cualquier forma», que falseen la competencia «favoreciendo a determinadas empresas o producciones»."},
+    {"id": "S7", "titulo": "Ley 27/2014, del Impuesto sobre Sociedades, art. 39.2", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328#a39", "tipo": "norma", "dice": "Las deducciones por I+D e innovación tecnológica pueden aplicarse con un descuento del 20 % y, si falta cuota, «se podrá solicitar su abono a la Administración tributaria»."}
+   ]
+  },
+  {
+   "id": "o-garantizar-las-pensiones-y-su-sostenibilidad",
+   "via": "Mantener el art. 58 de la LGSS (revalorización con el IPC); ley ordinaria para la deducción por jubilación activa en el IRPF",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La subida anual con el IPC ya es ley (art. 58 LGSS), así que garantizarla no exige cambios. El límite es la sostenibilidad: la AIReF ve tensiones por el envejecimiento y, con políticas constantes, una deuda del 123 % del PIB en 2050. Vox no concreta medidas.",
+   "estado": "El art. 58 LGSS obliga a revalorizar con el IPC medio de los doce meses previos a diciembre. En mayo de 2026 la AIReF concluyó que la regla de gasto en pensiones se cumple formalmente.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "La subida con el IPC ya es ley y está en las previsiones de la AIReF, que calcula un gasto bruto en pensiones del 14,6 % del PIB de media hasta 2050 y avisa de tensiones de sostenibilidad. No es un límite jurídico inmediato, pero compite con las rebajas fiscales dentro de una senda europea que la AIReF ya ve superada desde 2026.",
+     "fuentes": ["S2", "S3", "S4"]},
+    {"tipo": "coste", "nivel": "bajo",
+     "texto": "Las deducciones en el IRPF por jubilación activa del PP caben en una ley ordinaria, pero reducen ingresos que la LO 2/2012 obliga a compensar.",
+     "fuentes": ["S5"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Real Decreto Legislativo 8/2015, Ley General de la Seguridad Social, art. 58", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a58", "tipo": "norma", "dice": "Las pensiones contributivas «se revalorizarán al comienzo de cada año» según el valor medio de las tasas interanuales del IPC de los doce meses previos a diciembre."},
+    {"id": "S2", "titulo": "AIReF: La AIReF ratifica el resultado de 2025: la regla de gasto de pensiones se cumple formalmente, pero no garantiza la sostenibilidad (29-5-2026)", "url": "https://www.airef.es/es/noticias/la-airef-ratifica-el-resultado-de-2025-la-regla-de-gasto-de-pensiones-se-cumple-formalmente-pero-no-garantiza-la-sostenibilidad/", "tipo": "oficial", "dice": "«El cumplimiento formal de la regla de gasto de pensiones no implica que desaparezcan las tensiones»; gasto bruto del 14,6 % del PIB y deuda del 123 % en 2050."},
+    {"id": "S3", "titulo": "Reglamento (UE) 2024/1263, sobre la coordinación eficaz de las políticas económicas y la supervisión presupuestaria multilateral, art. 2", "url": "https://www.boe.es/doue/2024/1263/L00001-00021.pdf", "tipo": "norma", "dice": "La regla europea se aplica sobre el «gasto neto»: el gasto público neto de intereses, de medidas discrecionales de ingresos y de otras partidas tasadas."},
+    {"id": "S4", "titulo": "AIReF: La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026, pese a los mecanismos de flexibilidad (nota del Informe sobre las líneas fundamentales de presupuestos 2027, 4-11-2026)", "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/", "tipo": "oficial", "dice": "Eleva al 7,3 % el crecimiento del gasto primario neto en 2026 y estima un 5,7 % anual en 2026-2028, frente al 3,2 % comprometido; harían falta medidas para cumplir con Europa."},
+    {"id": "S5", "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12", "tipo": "norma", "dice": "«Cuando se aprueben cambios normativos que supongan disminuciones de la recaudación, el nivel de gasto computable [...] deberá disminuirse en la cuantía equivalente»."}
+   ]
+  },
+  {
+   "id": "o-fomentar-el-empleo-estable-y-reducir-la-precariedad",
+   "via": "Ley de presupuestos o ley ordinaria que modifique la LGSS para las cotizaciones; decisión del Ministerio de Trabajo para la estadística; real decreto-ley o ley para la reforma laboral",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas del PP caben en leyes ordinarias y en decisiones del Gobierno. La derogación de la reforma laboral que pide Vox no concreta qué normas ni qué las sustituye; si revoca hitos ya cobrados del Plan de Recuperación, la Comisión puede reducir el último pago.",
+   "estado": "Rige la reforma laboral del RDL 32/2021. El anuario de 2025 del Ministerio de Trabajo dejó de publicar los fijos discontinuos inactivos: 687.884 de media mensual en 2024.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "La reforma laboral fue un hito del segundo desembolso del Plan de Recuperación. El Reglamento 2021/241 condiciona cada pago a que el Estado no haya revocado medidas de hitos ya cumplidos. La séptima y última solicitud (25.861 millones, 148 hitos) se presentó el 30-9-2026 y la Comisión tiene hasta el 31-12-2026 para pagarla. Derogar la reforma antes de ese pago pondría en riesgo parte del importe.",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "La propuesta de Vox de derogar «la legislación laboral de Sánchez» no dice qué normas ni con qué regulación se sustituyen. Sin ese detalle no puede evaluarse su efecto sobre la temporalidad.",
+     "fuentes": ["S4"]},
+    {"tipo": "coste", "nivel": "bajo",
+     "texto": "Rebajar la cotización por desempleo a empresas con plantilla estable reduce ingresos de la Seguridad Social. Los tipos de cotización se fijan cada año en la ley de presupuestos, de modo que la medida cabe por esa vía. Publicar la estadística mensual de fijos discontinuos es una decisión administrativa.",
+     "fuentes": ["S5", "S6"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Reglamento (UE) 2021/241, por el que se establece el Mecanismo de Recuperación y Resiliencia, art. 24.3", "url": "https://www.boe.es/doue/2021/057/L00017-00075.pdf", "tipo": "norma", "dice": "El cumplimiento satisfactorio presupone que el Estado «no haya revocado medidas relacionadas con hitos y objetivos anteriormente cumplidos satisfactoriamente»."},
+    {"id": "S2", "titulo": "Ministerio de Hacienda: valoración de la Comisión Europea del segundo desembolso del Plan de Recuperación (27-6-2022)", "url": "https://www.hacienda.gob.es/GabineteMinistro/Notas%20Prensa/2022/S.E.PRESUPUESTOS-Y-GASTOS/27-06-22-NP-Segundo-desembolso-valoracion-UE-del-PRTR.pdf", "tipo": "oficial", "dice": "La solicitud del segundo desembolso, de 12.000 millones, incluye «la reforma laboral» y la reforma del sistema público de pensiones entre sus hitos más destacados."},
+    {"id": "S3", "titulo": "Ministerio de Hacienda: España presenta la séptima y última solicitud de desembolso del Plan de Recuperación (30-9-2026)", "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20260930-NP-SOLICITUD-SEPTIMO-DESEMBOLSO-PRTR.aspx", "tipo": "oficial", "dice": "La séptima y última solicitud pide 25.861 millones por 148 hitos y objetivos; los hitos vencían el 31-8-2026 y la Comisión tiene hasta el 31-12-2026 para pagar."},
+    {"id": "S4", "titulo": "Real Decreto-ley 32/2021, de medidas urgentes para la reforma laboral", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21788", "tipo": "norma", "dice": "Reforma la contratación temporal, los fijos discontinuos, los ERTE y la negociación colectiva en el Estatuto de los Trabajadores."},
+    {"id": "S5", "titulo": "Real Decreto Legislativo 8/2015, Ley General de la Seguridad Social, art. 19", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a19", "tipo": "norma", "dice": "Las bases y los tipos de cotización a la Seguridad Social y por desempleo se establecerán cada año en la Ley de Presupuestos Generales del Estado."},
+    {"id": "S6", "titulo": "El Independiente: Los fijos discontinuos que el Gobierno eliminó de la estadística oficial (3-6-2026)", "url": "https://www.elindependiente.com/economia/2026/06/03/fijos-discontinuos-gobierno-elimino-estadistica-oficial-llevarian-paro-94-12/amp/", "tipo": "prensa", "dice": "El Ministerio de Trabajo dejó de publicar en el anuario de 2025 los fijos discontinuos inactivos; en 2024 la media mensual fue de 687.884."}
+   ]
+  },
+  {
+   "id": "o-formar-a-los-trabajadores-ante-la-inteligencia-artificial",
+   "via": "Ley ordinaria que modifique la Ley 30/2015 del sistema de formación profesional para el empleo; gestión por los servicios autonómicos de empleo",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Estado puede regular la formación de los trabajadores con una ley ordinaria, pero su gestión corresponde a las comunidades, como fijó el TC en la STC 71/2018. Un bono de formación estatal tendría que gestionarse por los servicios autonómicos de empleo. La propuesta de Vox no concreta medidas.",
+   "estado": "La Ley 30/2015 ya prevé un «cheque formación» para trabajadores desempleados, que entregan los servicios públicos de empleo competentes. No existe un bono general para los ocupados.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La formación para el empleo se encuadra en la legislación laboral (art. 149.1.7.ª CE): el Estado legisla y las comunidades ejecutan. La STC 71/2018 anuló facultades ejecutivas estatales en este ámbito. El bono del PP debe diseñarse para que lo gestionen las comunidades.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "coste", "nivel": "bajo",
+     "texto": "El PP lo financia con la cotización por formación profesional, que ya financia el sistema. Destinar esa recaudación a un bono individual reduce lo disponible para otros programas formativos.",
+     "fuentes": ["S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Constitución Española, art. 149.1.7.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "Es competencia exclusiva del Estado la «legislación laboral; sin perjuicio de su ejecución por los órganos de las Comunidades Autónomas»."},
+    {"id": "S2", "titulo": "STC 71/2018, de 21 de junio (conflicto positivo de competencia sobre el Real Decreto 694/2017, de formación profesional para el empleo)", "url": "https://www.boe.es/boe/dias/2018/07/25/pdfs/BOE-A-2018-10513.pdf", "tipo": "jurisprudencia", "dice": "Anula, por invadir la ejecución autonómica, la gestión estatal de la formación de empresas con centros en varias comunidades; desestima el conflicto en lo demás."},
+    {"id": "S3", "titulo": "Ley 30/2015, del Sistema de Formación Profesional para el empleo en el ámbito laboral, art. 6", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-9734#a6", "tipo": "norma", "dice": "El sistema se financia con la cuota de formación profesional; los servicios públicos de empleo competentes «podrán» dar un «cheque formación» a los trabajadores desempleados."}
+   ]
+  },
+  {
+   "id": "m-formar-a-los-trabajadores-en-inteligencia-artificial",
+   "via": "Ley ordinaria que modifique la Ley 30/2015 y crea el bono; convocatorias de formación gestionadas por los servicios autonómicos de empleo",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Formar en inteligencia artificial cabe en el sistema de formación para el empleo y en una ley ordinaria. La condición es competencial: la ejecución corresponde a las comunidades (STC 71/2018), así que el bono portable del PP tendría que gestionarse con ellas.",
+   "estado": "Existe un «cheque formación» solo para desempleados (art. 6 Ley 30/2015). La formación se financia con la cuota de formación profesional.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "El Estado legisla en materia laboral y las comunidades ejecutan (art. 149.1.7.ª CE). La STC 71/2018 anuló facultades ejecutivas estatales en formación para el empleo. Un bono estatal gestionado desde el Ministerio podría invadir esa ejecución.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "coste", "nivel": "bajo",
+     "texto": "Financiar el bono con la cuota de formación profesional, como propone el PP, resta fondos a los demás programas que ya paga esa cuota.",
+     "fuentes": ["S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Constitución Española, art. 149.1.7.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "Es competencia exclusiva del Estado la «legislación laboral; sin perjuicio de su ejecución por los órganos de las Comunidades Autónomas»."},
+    {"id": "S2", "titulo": "STC 71/2018, de 21 de junio (conflicto positivo de competencia sobre el Real Decreto 694/2017, de formación profesional para el empleo)", "url": "https://www.boe.es/boe/dias/2018/07/25/pdfs/BOE-A-2018-10513.pdf", "tipo": "jurisprudencia", "dice": "Anula, por invadir la ejecución autonómica, la gestión estatal de la formación de empresas con centros en varias comunidades; desestima el conflicto en lo demás."},
+    {"id": "S3", "titulo": "Ley 30/2015, del Sistema de Formación Profesional para el empleo en el ámbito laboral, art. 6", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-9734#a6", "tipo": "norma", "dice": "El sistema se financia con la cuota de formación profesional; los servicios públicos de empleo competentes «podrán» dar un «cheque formación» a los trabajadores desempleados."}
+   ]
+  },
+  {
+   "id": "o-reducir-la-burocracia-y-la-carga-regulatoria",
+   "via": "Ley ordinaria o real decreto-ley de simplificación para las cargas fijadas por ley; real decreto para las reglamentarias; posición del Gobierno en el Consejo de la UE",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Reducir cargas es posible, pero un decreto no puede modificar leyes: buena parte del recorte exige una ley o un decreto-ley. La pausa regulatoria europea no depende de España, que no firmó la petición de 13 Estados. El test de productividad y la justificación de cada actuación ya existen en parte.",
+   "estado": "Toda norma estatal lleva ya una memoria de impacto que mide cargas administrativas, competencia, unidad de mercado y efecto en pymes. En septiembre de 2026, 13 Estados pidieron un año europeo de implantación y consolidación de normas; España no firmó.",
+   "obstaculos": [
+    {"tipo": "rango", "nivel": "medio",
+     "texto": "Los reglamentos no pueden vulnerar las leyes (art. 128.2 Ley 39/2015). Las cargas previstas en leyes solo pueden suprimirse con otra ley o con un real decreto-ley, que debe justificar la urgencia. PP y Vox tienen mayoría para aprobar esa ley.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Sumarse a la petición de pausa regulatoria lo decide el Gobierno, pero la pausa depende de las instituciones europeas. La petición de 13 Estados solo pide un año de implantación y consolidación de normas; no hay pausa acordada.",
+     "fuentes": ["S3", "S4"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Muchas cargas sobre empresas proceden de normas autonómicas y locales, que el Estado no puede suprimir. La meta del 25 % (35 % para pymes) solo es medible sobre las cargas estatales salvo acuerdo con comunidades y ayuntamientos.",
+     "fuentes": ["S5"]},
+    {"tipo": "rango", "nivel": "bajo",
+     "texto": "La memoria de impacto ya obliga a analizar competencia, unidad de mercado, cargas y el test pyme, y la Ley 39/2015 exige justificar la necesidad y la proporcionalidad de cada norma. El test de productividad del PP y el principio de Vox ampliarían requisitos que ya existen.",
+     "fuentes": ["S6", "S7"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 39/2015, del Procedimiento Administrativo Común, art. 128.2", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a128", "tipo": "norma", "dice": "«Los reglamentos y disposiciones administrativas no podrán vulnerar la Constitución o las leyes»."},
+    {"id": "S2", "titulo": "Constitución Española, art. 86", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86", "tipo": "norma", "dice": "El Gobierno puede dictar decretos-leyes solo «en caso de extraordinaria y urgente necesidad», y el Congreso debe convalidarlos en treinta días."},
+    {"id": "S3", "titulo": "Euronews: 13 EU countries call for deep cleaning of European laws (21-9-2026)", "url": "https://www.euronews.com/2026/09/21/13-eu-countries-call-for-deep-cleaning-of-european-laws", "tipo": "prensa", "dice": "Trece Estados, entre ellos Alemania, Italia y Polonia, piden un «European Implementation and Consolidation Year»; España no figura entre los firmantes."},
+    {"id": "S4", "titulo": "Expats.cz: Czechia joins push to pause new EU rules for a year (22-9-2026)", "url": "https://www.expats.cz/czech-news/article/czechia-joins-push-to-pause-new-eu-rules-for-a-year", "tipo": "prensa", "dice": "Chequia se une a la iniciativa austriaca de pausar doce meses las nuevas normas europeas; es una petición dirigida a la Comisión."},
+    {"id": "S5", "titulo": "Constitución Española, art. 137", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137", "tipo": "norma", "dice": "Municipios, provincias y comunidades autónomas «gozan de autonomía para la gestión de sus respectivos intereses»."},
+    {"id": "S6", "titulo": "Ley 50/1997, del Gobierno, art. 26.3", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26", "tipo": "norma", "dice": "La memoria de impacto normativo evalúa el efecto sobre la competencia, la unidad de mercado y la competitividad, incluye el test pyme y cuantifica las cargas administrativas."},
+    {"id": "S7", "titulo": "Ley 39/2015, del Procedimiento Administrativo Común, art. 129", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a129", "tipo": "norma", "dice": "Las administraciones deben actuar con los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, y justificarlo en cada norma."}
+   ]
+  },
+  {
+   "id": "m-suprimir-tres-normas-vigentes-por-cada-norma-nueva",
+   "via": "Ley ordinaria que modifique la Ley 50/1997 para las iniciativas del Gobierno; reforma del Reglamento del Congreso (mayoría absoluta) para las proposiciones de ley",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La regla puede aplicarse a los proyectos y reglamentos del Gobierno con una ley ordinaria. Extenderla a las Cortes exige reformar el Reglamento del Congreso por mayoría absoluta. Pero no vincula a futuras leyes, que pueden apartarse de ella, y solo alcanza a normas estatales.",
+   "estado": "La memoria de impacto normativo ya debe incluir la lista de normas que quedarán derogadas, pero no hay una proporción obligatoria entre normas nuevas y derogadas.",
+   "obstaculos": [
+    {"tipo": "rango", "nivel": "medio",
+     "texto": "Una ley ordinaria no puede impedir que otra ley posterior se apruebe sin derogar tres normas: las leyes solo se derogan por otras posteriores. La versión de Vox, que obliga a cada ley a citar las tres en su texto, depende de que cada mayoría futura la cumpla. Incluirla en el Reglamento del Congreso exige mayoría absoluta.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "El Estado solo puede derogar sus propias normas. Las de las comunidades y los ayuntamientos quedan fuera, aunque generan buena parte de la regulación que afecta a empresas y ciudadanos.",
+     "fuentes": ["S3"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "Las normas que trasponen directivas europeas no pueden derogarse sin sustituirlas: España debe mantener la trasposición. Es un límite para elegir qué normas se suprimen, no para la regla, que habla de normas innecesarias, obsoletas o duplicadas.",
+     "fuentes": ["S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Código Civil, art. 2.2", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art2", "tipo": "norma", "dice": "«Las leyes sólo se derogan por otras posteriores. La derogación tendrá el alcance que expresamente se disponga»."},
+    {"id": "S2", "titulo": "Constitución Española, art. 72.1", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72", "tipo": "norma", "dice": "«Los Reglamentos y su reforma serán sometidos a una votación final sobre su totalidad, que requerirá la mayoría absoluta»."},
+    {"id": "S3", "titulo": "Constitución Española, art. 137", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137", "tipo": "norma", "dice": "Municipios, provincias y comunidades autónomas «gozan de autonomía para la gestión de sus respectivos intereses»."},
+    {"id": "S4", "titulo": "KPMG: CJEU referral of Spain for failure to transpose two VAT directives (11-3-2026)", "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/03/tnf-eu-cjeu-referral-of-spain-for-failure-to-transpose-two-vat-directives.html", "tipo": "estudio", "dice": "La Comisión Europea llevó a España ante el TJUE, pidiendo sanciones económicas, por no trasponer las Directivas 2020/285 y 2022/542 del IVA."},
+    {"id": "S5", "titulo": "Ley 50/1997, del Gobierno, art. 26.3.b)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26", "tipo": "norma", "dice": "La memoria de impacto normativo incluirá «el listado pormenorizado de las normas que quedarán derogadas como consecuencia de la entrada en vigor de la norma»."}
+   ]
+  },
+  {
+   "id": "m-extender-el-silencio-administrativo-positivo-y-la-declaracion",
+   "via": "Ley ordinaria que modifique las leyes sectoriales estatales con silencio negativo; para urbanismo y licencias locales, normas de comunidades y ayuntamientos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El silencio positivo ya es la regla general (art. 24 Ley 39/2015). Ampliarlo exige cambiar las leyes que fijan silencio negativo, lo que PP y Vox pueden hacer en el ámbito estatal. Quedan fuera las excepciones impuestas por el derecho europeo y el urbanismo, que es autonómico.",
+   "estado": "La Ley 39/2015 fija el silencio positivo salvo que una ley, el derecho de la UE o el internacional digan lo contrario. Es negativo en el dominio público, el medio ambiente y la responsabilidad patrimonial.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Las licencias urbanísticas y muchas actividades las regulan comunidades y ayuntamientos. El Estado fijó silencio negativo para ciertos actos urbanísticos, pero el TC declaró nula parte de esa regla (STC 143/2017). La versión del PP, de acuerdo con comunidades y entidades locales, encaja mejor que una ley estatal general.",
+     "fuentes": ["S2", "S3"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "La propia Ley 39/2015 excepciona los casos en que el derecho europeo o internacional exige otro régimen. Una ley estatal no puede imponer silencio positivo donde una norma europea exige resolución expresa.",
+     "fuentes": ["S1"]},
+    {"tipo": "constitucion", "nivel": "bajo",
+     "texto": "Hoy el silencio es negativo para actividades que puedan dañar el medio ambiente y para el dominio público. La ley del suelo impide adquirir por silencio facultades contrarias a la ordenación urbanística. Ampliar el silencio positivo a esos ámbitos choca con estas garantías.",
+     "fuentes": ["S1", "S2"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 39/2015, del Procedimiento Administrativo Común, art. 24.1", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24", "tipo": "norma", "dice": "El silencio es estimatorio salvo que una ley, el derecho de la UE o el internacional dispongan lo contrario; es desestimatorio en dominio público, medio ambiente y responsabilidad patrimonial."},
+    {"id": "S2", "titulo": "Real Decreto Legislativo 7/2015, Ley de Suelo y Rehabilitación Urbana, art. 11", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11723#a11", "tipo": "norma", "dice": "«En ningún caso podrán entenderse adquiridas por silencio administrativo facultades o derechos que contravengan la ordenación territorial o urbanística»."},
+    {"id": "S3", "titulo": "Real Decreto Legislativo 7/2015, Ley de Suelo y Rehabilitación Urbana, art. 11.4 (nota sobre la STC 143/2017)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11723#a11", "tipo": "jurisprudencia", "dice": "La STC 143/2017 declaró inconstitucionales y nulos incisos de las letras a) y d) del art. 11.4, que imponían silencio negativo a ciertos actos urbanísticos."},
+    {"id": "S4", "titulo": "Ley 39/2015, del Procedimiento Administrativo Común, art. 69", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a69", "tipo": "norma", "dice": "Regula la declaración responsable, con la que el interesado manifiesta que cumple los requisitos y puede iniciar la actividad desde su presentación."}
+   ]
+  },
+  {
+   "id": "o-garantizar-la-unidad-de-mercado-en-toda-espana",
+   "via": "Ley ordinaria que reforme la Ley 20/2013 de unidad de mercado y acuerdos con las comunidades sobre requisitos comunes o equivalentes",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El objetivo es alcanzable si se basa en requisitos comunes o equivalentes, como propone el PP. La versión de Vox, que da validez nacional a cualquier licencia autonómica sin más trámites, coincide con la regla que el TC anuló en 2017.",
+   "estado": "La STC 79/2017 anuló el principio de eficacia nacional de la Ley 20/2013. El RDL 43/2026 da eficacia nacional a las declaraciones responsables industriales cuando las normas autonómicas sean equivalentes. Madrid, Murcia, Comunidad Valenciana y Cantabria tienen leyes de mercado abierto.",
+   "obstaculos": [
+    {"tipo": "constitucion", "nivel": "alto",
+     "texto": "El TC anuló el art. 19 de la Ley 20/2013, que daba validez en toda España a los permisos de una comunidad. Solo admite ese efecto si las normas de origen y destino protegen de forma equivalente el mismo objetivo. La versión de Vox repetiría la regla anulada.",
+     "fuentes": ["S1", "S2", "S4"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Los requisitos sectoriales los fijan muchas veces las comunidades en su ámbito. Los requisitos comunes del PP necesitan su acuerdo o una legislación básica estatal en cada sector.",
+     "fuentes": ["S1", "S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "STC 79/2017, de 22 de junio (Ley 20/2013, de garantía de la unidad de mercado)", "url": "https://hj.tribunalconstitucional.es/es/Resolucion/GetDocumentResolucion/25387", "tipo": "jurisprudencia", "dice": "Anula los arts. 19 y 20 y parte del 18.2 de la Ley 20/2013. El efecto extraterritorial solo cabe si hay normas estatales comunes o una protección equivalente del objetivo."},
+    {"id": "S2", "titulo": "Ley 20/2013, de garantía de la unidad de mercado, art. 19", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a19", "tipo": "norma", "dice": "El art. 19, sobre la libre iniciativa económica en todo el territorio nacional, figura como anulado por la STC 79/2017."},
+    {"id": "S3", "titulo": "Bolsamanía (Europa Press): Fedea aboga por universalizar las leyes autonómicas de mercado abierto (23-3-2026)", "url": "https://www.bolsamania.com/noticias_amp/economia/economia--fedea-aboga-por-universalizar-leyes-autonomicas-de-mercado-abierto-para-reducir-la-fragmentacion-regulatoria--22128494.html", "tipo": "prensa", "dice": "Madrid, Murcia, Comunidad Valenciana y Cantabria tienen leyes de mercado abierto; Aragón y La Rioja las tramitan. El TC anuló el principio de eficacia nacional."},
+    {"id": "S4", "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, de medidas tributarias para autónomos y urgentes para el impulso de la competitividad económica, art. 9", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701", "tipo": "norma", "dice": "Las declaraciones responsables y comunicaciones industriales surten efecto en toda España aunque haya requisitos autonómicos adicionales, si las normativas fijan «estándares equivalentes»."}
+   ]
+  },
+  {
+   "id": "m-validar-en-toda-espana-las-licencias-obtenidas-en",
+   "via": "Ley ordinaria que reforme la Ley 20/2013 y acuerdos sectoriales con las comunidades para fijar requisitos comunes",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "La validez nacional de licencias cabe si los requisitos son comunes o equivalentes entre comunidades, como plantea el PP. La versión de Vox, sin trámites adicionales para cualquier operador legal en una comunidad, choca con la STC 79/2017.",
+   "estado": "El art. 19 de la Ley 20/2013 fue anulado en 2017. El RDL 43/2026, de noviembre, da eficacia nacional a las declaraciones responsables industriales si las normas autonómicas son equivalentes. Cuatro comunidades tienen leyes propias de mercado abierto.",
+   "obstaculos": [
+    {"tipo": "constitucion", "nivel": "alto",
+     "texto": "El TC anuló el reconocimiento automático de permisos de otra comunidad (STC 79/2017). Solo admite ese efecto cuando hay normas comunes o una protección equivalente del mismo objetivo. Validar cualquier licencia sin más trámites, como propone Vox, repetiría la regla anulada.",
+     "fuentes": ["S1", "S2", "S4"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Fijar requisitos comunes por sector, como propone el PP, exige el acuerdo de las comunidades o una ley básica estatal en cada sector donde el Estado tenga competencia.",
+     "fuentes": ["S1", "S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "STC 79/2017, de 22 de junio (Ley 20/2013, de garantía de la unidad de mercado)", "url": "https://hj.tribunalconstitucional.es/es/Resolucion/GetDocumentResolucion/25387", "tipo": "jurisprudencia", "dice": "Anula los arts. 19 y 20 y parte del 18.2 de la Ley 20/2013. El efecto extraterritorial solo cabe si hay normas estatales comunes o una protección equivalente del objetivo."},
+    {"id": "S2", "titulo": "Ley 20/2013, de garantía de la unidad de mercado, art. 19", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a19", "tipo": "norma", "dice": "El art. 19, sobre la libre iniciativa económica en todo el territorio nacional, figura como anulado por la STC 79/2017."},
+    {"id": "S3", "titulo": "Bolsamanía (Europa Press): Fedea aboga por universalizar las leyes autonómicas de mercado abierto (23-3-2026)", "url": "https://www.bolsamania.com/noticias_amp/economia/economia--fedea-aboga-por-universalizar-leyes-autonomicas-de-mercado-abierto-para-reducir-la-fragmentacion-regulatoria--22128494.html", "tipo": "prensa", "dice": "Madrid, Murcia, Comunidad Valenciana y Cantabria tienen leyes de mercado abierto; Aragón y La Rioja las tramitan. El TC anuló el principio de eficacia nacional."},
+    {"id": "S4", "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, de medidas tributarias para autónomos y urgentes para el impulso de la competitividad económica, art. 9", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701", "tipo": "norma", "dice": "Las declaraciones responsables y comunicaciones industriales surten efecto en toda España aunque haya requisitos autonómicos adicionales, si las normativas fijan «estándares equivalentes»."}
+   ]
+  },
+  {
+   "id": "o-facilitar-el-emprendimiento-y-aliviar-las-cargas-de",
+   "via": "Leyes ordinarias que modifiquen la Ley del IVA, la Ley 14/2013, el texto refundido de la Ley Concursal y la LGSS; bonificaciones en la ley de presupuestos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas del PP caben en leyes ordinarias y en el derecho europeo: la UE permite eximir del IVA hasta 85.000 euros de facturación. La condición principal es el coste: exenciones, bonificaciones y prestaciones reducen ingresos o aumentan gasto, y las reglas fiscales obligan a compensarlo.",
+   "estado": "España no ha traspuesto la directiva que permite la franquicia de IVA hasta 85.000 euros. El RDL 43/2026 crea desde 2027 una declaración anual de IVA para quienes no superen esa cifra. La vivienda del emprendedor ya puede protegerse hasta 300.000 euros.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "La franquicia de IVA, las bonificaciones por contratar, la ampliación del cese de actividad y la mayor exoneración de deudas públicas reducen ingresos o aumentan gasto, sin estimación oficial de su coste. La LO 2/2012 obliga a compensar las rebajas normativas de ingresos, y la AIReF ya prevé desvíos de la regla de gasto nacional en 2026.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "rango", "nivel": "medio",
+     "texto": "Proteger por defecto la vivienda exige reformar la Ley 14/2013: hoy solo se protege la vivienda de hasta 300.000 euros, con inscripción en el Registro Mercantil. Ampliar la segunda oportunidad exige reformar el art. 489 de la Ley Concursal, que limita a 10.000 euros la exoneración de deudas con Hacienda y otro tanto con la Seguridad Social.",
+     "fuentes": ["S3", "S4"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "La directiva permite eximir a pequeñas empresas con un umbral de hasta 85.000 euros, y el TJUE admite que los Estados excluyan o incluyan créditos públicos en la exoneración si lo justifican. Las bonificaciones abiertas a todos los autónomos no son selectivas; limitarlas a ciertos sectores podría ser ayuda de Estado.",
+     "fuentes": ["S5", "S6", "S7"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12", "tipo": "norma", "dice": "«Cuando se aprueben cambios normativos que supongan disminuciones de la recaudación, el nivel de gasto computable [...] deberá disminuirse en la cuantía equivalente»."},
+    {"id": "S2", "titulo": "AIReF: La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026, pese a los mecanismos de flexibilidad (nota del Informe sobre las líneas fundamentales de presupuestos 2027, 4-11-2026)", "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/", "tipo": "oficial", "dice": "Con la regla de gasto nacional, las desviaciones de la Administración central y casi todas las comunidades «alcanzarían el 0,9% del PIB en 2026»."},
+    {"id": "S3", "titulo": "Ley 14/2013, de apoyo a los emprendedores y su internacionalización, art. 8", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074#a8", "tipo": "norma", "dice": "El emprendedor de responsabilidad limitada puede proteger su vivienda habitual de hasta 300.000 euros (coeficiente 1,5 en ciudades de más de un millón) si lo inscribe en el Registro Mercantil."},
+    {"id": "S4", "titulo": "Real Decreto Legislativo 1/2020, texto refundido de la Ley Concursal, art. 489", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#a4-101", "tipo": "norma", "dice": "Las deudas de derecho público no se exoneran, salvo hasta 10.000 euros de las gestionadas por la Agencia Tributaria y otros 10.000 de la Seguridad Social."},
+    {"id": "S5", "titulo": "Directiva (UE) 2020/285 del Consejo, sobre el régimen especial de las pequeñas empresas, art. 1 (nuevo art. 284)", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32020L0285", "tipo": "norma", "dice": "Los Estados podrán eximir del IVA a las pequeñas empresas cuyo volumen de negocios anual no supere un umbral que no podrá exceder de 85 000 EUR."},
+    {"id": "S6", "titulo": "Agencia Tributaria: sentencia del TJUE C-687/22 sobre exoneración de deudas públicas", "url": "https://sede.agenciatributaria.gob.es/Sede/informacion-institucional/puede-interesar/analisis/2025/enero/30/sentencia-tribunal-justicia-union-europea-deudas.html", "tipo": "jurisprudencia", "dice": "El TJUE admite que los Estados excluyan créditos públicos de la exoneración si está debidamente justificado; la lista del art. 23.4 de la Directiva 2019/1023 no es exhaustiva."},
+    {"id": "S7", "titulo": "Tratado de Funcionamiento de la Unión Europea, art. 107", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:12016E107", "tipo": "norma", "dice": "Son incompatibles con el mercado interior las ayudas estatales que falseen la competencia «favoreciendo a determinadas empresas o producciones»."},
+    {"id": "S8", "titulo": "KPMG: CJEU referral of Spain for failure to transpose two VAT directives (11-3-2026)", "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/03/tnf-eu-cjeu-referral-of-spain-for-failure-to-transpose-two-vat-directives.html", "tipo": "estudio", "dice": "La Comisión llevó a España ante el TJUE por no trasponer la Directiva 2020/285, sobre pequeñas empresas; su franquicia es opcional para los Estados."},
+    {"id": "S9", "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, de medidas tributarias para autónomos y urgentes para el impulso de la competitividad económica, art. 3", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701", "tipo": "norma", "dice": "Crea desde 2027 un régimen especial de declaración anual del IVA, con tres pagos a cuenta, para personas físicas con un volumen de operaciones de hasta 85.000 euros."}
+   ]
+  }
+ ]
+}

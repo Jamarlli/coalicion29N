@@ -1,0 +1,24 @@
+[
+ {
+  "id": "pp",
+  "corto": "PP",
+  "nombre": "Partido Popular (PP)",
+  "titulo": "Reconstrucción Nacional",
+  "fuente": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+  "tipoFuente": "oficial (pp.es)",
+  "paginas": 64,
+  "descarga": "2026-11-17",
+  "color": "#21599e"
+ },
+ {
+  "id": "vox",
+  "corto": "Vox",
+  "nombre": "VOX",
+  "titulo": "Es sentido común",
+  "fuente": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf",
+  "tipoFuente": "oficial (voxespana.es)",
+  "paginas": 66,
+  "descarga": "2026-11-17",
+  "color": "#5ac035"
+ }
+]

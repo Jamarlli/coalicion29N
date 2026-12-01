@@ -1,0 +1,506 @@
+{
+ "evaluaciones": [
+  {
+   "id": "m-renovar-y-modernizar-la-flota-pesquera",
+   "via": "Real decreto de ordenación de la flota y ayudas nacionales o del FEMPA; subvencionar barcos nuevos exigiría reformar el derecho de la UE",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El Gobierno puede apoyar la modernización (motores, seguridad, eficiencia) con real decreto y fondos. Pero la UE no deja subvencionar la construcción de barcos nuevos, ni con el FEMPA ni, salvo casos previstos, con ayudas nacionales, ni superar el techo de capacidad pesquera de España.",
+   "estado": "En agosto de 2026 el Gobierno flexibilizó el Real Decreto 1044/2022 para facilitar la renovación. En septiembre España pidió en Bruselas que la reforma del FEMPA permita ayudas públicas a buques nuevos.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "El Reglamento (UE) 2021/1139 (FEMPA) no financia construir, comprar o importar buques ni aumentar su capacidad (art. 13). Solo admite que un pescador de hasta 40 años compre su primer buque, usado y de hasta 24 metros (art. 17), y cambiar el motor sin más potencia (art. 18). Subvencionar barcos nuevos exige que la UE cambie esas reglas, como pide España.",
+     "fuentes": ["S1", "S5"]},
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "Con dinero solo nacional se aplican las Directrices de ayudas de Estado a la pesca de 2023: las ayudas para construir, adquirir o importar buques se consideran en principio perjudiciales y es poco probable que la Comisión las autorice (punto 135). No es una prohibición absoluta, pero cierra en la práctica la vía nacional.",
+     "fuentes": ["S2"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Cada Estado tiene un techo de capacidad pesquera en arqueo y potencia. Toda capacidad nueva debe compensarse con la retirada previa de otra equivalente (Reglamento (UE) 1380/2013). Renovar es posible; ampliar la flota, no.",
+     "fuentes": ["S3", "S4"]},
+    {"tipo": "competencias", "nivel": "bajo",
+     "texto": "La pesca marítima es del Estado, pero la ordenación del sector puede corresponder a las comunidades (art. 149.1.19.ª CE), con las que hay que coordinarse.",
+     "fuentes": ["S6"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Reglamento (UE) 2021/1139, por el que se establece el Fondo Europeo Marítimo, de Pesca y de Acuicultura (DOUE L 247, copia en el BOE)", "url": "https://www.boe.es/doue/2021/247/L00001-00049.pdf", "tipo": "norma", "dice": "Art. 13: no subvencionable «la construcción y la adquisición de buques de pesca o la importación de buques de pesca», salvo el art. 17: primera adquisición, hasta 24 metros, inscrito al menos tres o cinco años."},
+    {"id": "S2", "titulo": "Directrices aplicables a las ayudas estatales en el sector de la pesca y la acuicultura (2023/C 107/01)", "url": "https://aragon.es/documents/d/guest/directrices-ayudas-estatales-sector-pesca-y-acuicultura-1-pdf", "tipo": "norma", "dice": "Punto 135: salvo las ayudas previstas en las Directrices, «es poco probable que la prueba de sopesamiento sea positiva» para ayudas «para la construcción, adquisición o importación de buques de pesca»."},
+    {"id": "S3", "titulo": "Reglamento (UE) 1380/2013, sobre la Política Pesquera Común (DOUE L 354, copia en el BOE)", "url": "https://www.boe.es/doue/2013/354/L00022-00061.pdf", "tipo": "norma", "dice": "Art. 23.1: la entrada de nueva capacidad sin ayuda pública debe verse compensada por la retirada previa de capacidad equivalente."},
+    {"id": "S4", "titulo": "MAPA: El Gobierno flexibiliza la gestión de la capacidad pesquera para facilitar la modernización de la flota (25-8-2026)", "url": "https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2026/26-08-25-cm-flexibilizac-on-capacidad-pesquera.pdf", "tipo": "oficial", "dice": "Modifica el Real Decreto 1044/2022 para gestionar la capacidad con más flexibilidad, siempre dentro de los límites de la normativa de la UE."},
+    {"id": "S5", "titulo": "MAPA: España defiende una pesca rentable y con posibilidades de futuro (29-9-2026)", "url": "https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2026/26-09-29-l-planas-pesca-agrifish.pdf", "tipo": "oficial", "dice": "España «defiende que las nuevas reglas permitan apoyar con fondos públicos la construcción de nuevos buques» y eliminar restricciones a los de más de 24 metros."},
+    {"id": "S6", "titulo": "Constitución Española, art. 149.1.19.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "Competencia exclusiva del Estado: «Pesca marítima, sin perjuicio de las competencias que en la ordenación del sector se atribuyan a las Comunidades Autónomas»."}
+   ]
+  },
+  {
+   "id": "o-defender-la-caza-y-su-papel-en-el",
+   "via": "Leyes autonómicas de caza; el Estado solo fija el mínimo de protección de especies (Ley 42/2007 y listado de especies protegidas)",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La caza es competencia de las comunidades; el Estado solo actúa sobre la protección básica de especies. Rebajar esa protección exige respetar las directivas europeas de Hábitats y Aves. La medida del PP no concreta qué trabas quitaría.",
+   "estado": "El lobo al norte del Duero salió del listado de protección especial por la Ley 1/2025, de desperdicio alimentario, recurrida por el Defensor del Pueblo ante el TC (pendiente). La UE rebajó la protección del lobo en 2025.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La caza es de las comunidades (art. 148.1.11.ª CE). El Estado solo dicta la legislación básica de medio ambiente (art. 149.1.23.ª), que funciona como un mínimo: las comunidades pueden proteger más, nunca menos (STC 99/2022).",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "La Directiva (UE) 2025/1237 pasa el lobo al anexo V de la Directiva de Hábitats, con la protección del artículo 14, y permite a los Estados mantenerlo como estrictamente protegido. España debe transponerla antes del 15 de enero de 2027.",
+     "fuentes": ["S3"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Aplicando la jurisprudencia europea sobre la Directiva de Hábitats, el Tribunal Supremo exige que matar lobos sea la única solución para evitar daños al ganado y que se estudie su estado de conservación.",
+     "fuentes": ["S4"]},
+    {"tipo": "constitucion", "nivel": "medio",
+     "texto": "El Defensor del Pueblo recurrió ante el TC las disposiciones de la Ley 1/2025 que desprotegen al lobo, por vulnerar el art. 45 CE (medio ambiente) y el 24.1. El TC lo admitió en julio de 2025 y no consta sentencia. Varias comunidades del norte defienden la ley. Una sentencia contraria limitaría otras rebajas por ley.",
+     "fuentes": ["S5", "S6", "S7"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Constitución Española, arts. 148.1.11.ª y 149.1.23.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148", "tipo": "norma", "dice": "Las comunidades pueden asumir «la caza y la pesca fluvial»; el Estado tiene la «legislación básica sobre protección del medio ambiente»."},
+    {"id": "S2", "titulo": "STC 99/2022, de 13 de julio (Ley de caza de Castilla y León)", "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/29058", "tipo": "jurisprudencia", "dice": "Anula los preceptos que declaraban cazable al lobo al norte del Duero: la norma básica estatal permite a las comunidades «establecer niveles de protección más altos, pero nunca reducirlos»."},
+    {"id": "S3", "titulo": "Directiva (UE) 2025/1237, que modifica la Directiva 92/43/CEE en lo que respecta al estatuto de protección del lobo", "url": "https://boe.es/doue/2025/1237/L00001-00002.pdf", "tipo": "norma", "dice": "Suprime el lobo del anexo IV y lo incluye en el anexo V; los Estados siguen libres de mantener la protección estricta. Transposición antes del 15-1-2027."},
+    {"id": "S4", "titulo": "CGPJ: El Tribunal Supremo fija los criterios sobre la caza del lobo (16-2-2026)", "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-fija-los-criterios-sobre-la-caza-del-lobo-con-la-finalidad-de-evitar-danos-al-ganado", "tipo": "jurisprudencia", "dice": "«La autorización de la muerte del lobo solo es posible cuando constituya la única solución para evitar daños al ganado»."},
+    {"id": "S5", "titulo": "Defensor del Pueblo: Recurso de inconstitucionalidad contra la Ley 1/2025, de prevención de las pérdidas y el desperdicio alimentario (2025)", "url": "https://www.defensordelpueblo.es/wp-content/uploads/2025/07/14-RI-Ley_1_2025_desperdicio-alimentario.pdf", "tipo": "oficial", "dice": "Recurre la disposición adicional octava, la transitoria única y la final decimonovena de la Ley 1/2025 por vulnerar los arts. 45 y 24.1 CE."},
+    {"id": "S6", "titulo": "Xunta de Galicia: Galicia se une al resto de comunidades y se personará ante el Constitucional para defender la ley (30-1-2026)", "url": "https://www.xunta.gal/notas-de-prensa/-/nova/020952/galicia-une-resto-comunidades-personara-ante-constitucional-para-defender-ley", "tipo": "oficial", "dice": "Galicia anuncia que se personará, como otras comunidades del norte, en el recurso del Defensor del Pueblo contra la disposición que saca al lobo del listado de protección especial."},
+    {"id": "S7", "titulo": "El Derecho: El Constitucional admite a trámite el recurso del Defensor del Pueblo contra la caza del lobo (22-7-2025)", "url": "https://elderecho.com/el-constitucional-admite-a-tramite-el-recurso-del-defensor-del-pueblo-contra-la-caza-del-lobo", "tipo": "prensa", "dice": "El Pleno del TC admitió a trámite el recurso el 22 de julio de 2025; el Defensor no pidió medidas cautelares, por lo que el TC no se pronunció sobre ellas."}
+   ]
+  },
+  {
+   "id": "o-defender-y-promover-la-tauromaquia",
+   "via": "Orden del Ministerio de Cultura que modifique la Orden de 22 de junio de 1995 de Premios Nacionales; fomento con presupuesto",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Restituir el premio basta con una orden ministerial, porque se suprimió por orden en 2024. Promover la tauromaquia encaja en la Ley 18/2013, que obliga a los poderes públicos a conservarla y fomentarla. No hay obstáculo jurídico relevante.",
+   "estado": "Premio suprimido por la Orden CLT/928/2024. La Ley 18/2013 sigue sin cambios: en octubre de 2025 el Congreso rechazó tramitar una iniciativa popular para derogarla.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "bajo",
+     "texto": "Las comunidades regulan espectáculos y protección animal y pueden limitar algunos aspectos de las corridas. Pero el TC ha dicho que no pueden impedir ni menoscabar la competencia del Estado sobre la tauromaquia como patrimonio cultural común (STC 134/2018).",
+     "fuentes": ["S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Orden CLT/928/2024, de 3 de septiembre, por la que se modifica la Orden de 22 de junio de 1995, por la que se regulan los Premios Nacionales del Ministerio de Cultura", "url": "https://www.boe.es/eli/es/o/2024/09/03/clt928", "tipo": "norma", "dice": "El preámbulo considera oportuna «la supresión del Premio Nacional de Tauromaquia», que desaparece de la lista de premios."},
+    {"id": "S2", "titulo": "Ley 18/2013, de 12 de noviembre, para la regulación de la Tauromaquia como patrimonio cultural", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11837", "tipo": "norma", "dice": "Art. 3: «los poderes públicos garantizarán la conservación de la Tauromaquia y promoverán su enriquecimiento». Art. 5: la Administración del Estado debe conservarla y promoverla."},
+    {"id": "S3", "titulo": "El Debate: La abstención del PSOE impide tramitar la ley contra la tauromaquia (7-10-2025)", "url": "https://www.eldebate.com/espana/20251007/cisma-gobierno-toros-abstencion-psoe-impide-tramitar-ley-contra-tauromaquia_342268.html", "tipo": "prensa", "dice": "El Congreso rechazó tomar en consideración la ILP que pretendía derogar la Ley 18/2013: 169 votos en contra, 57 a favor y 118 abstenciones."},
+    {"id": "S4", "titulo": "STC 134/2018, de 13 de diciembre (Ley balear 9/2017 de corridas de toros)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-459", "tipo": "jurisprudencia", "dice": "Anula preceptos autonómicos: las comunidades pueden regular espectáculos y protección animal, pero no menoscabar la competencia estatal de preservar la tauromaquia como patrimonio cultural."},
+    {"id": "S5", "titulo": "El Derecho: El Supremo anula la exclusión de los espectáculos taurinos del Bono Cultural Joven (7-2-2023)", "url": "https://www.elderecho.com/?p=381816", "tipo": "prensa", "dice": "El Supremo anuló la exclusión de los toros del Bono Cultural Joven porque la Ley 18/2013 impone a los poderes públicos una obligación de promoción."}
+   ]
+  },
+  {
+   "id": "o-aumentar-la-inversion-en-infraestructuras-para-vertebrar-el",
+   "via": "Presupuestos Generales del Estado y planificación del Ministerio de Transportes, dentro de la senda de gasto pactada con la UE",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Más inversión depende de los presupuestos, que PP y Vox pueden aprobar. El límite es fiscal: la AIReF prevé que el gasto crezca muy por encima de lo pactado con Bruselas, así que invertir más exige recortar otros gastos, subir ingresos, usar fondos europeos o pactar un plan fiscal nuevo.",
+   "estado": "El 4-11-2026 la AIReF previó que el gasto primario neto crezca de media un 5,7 % anual en 2026-2028, frente al 3,2 % comprometido con la UE, y que hagan falta medidas para cumplir.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "alto",
+     "texto": "El Reglamento (UE) 2024/1263 limita el crecimiento del gasto neto. La AIReF prevé un desvío que supera los márgenes de flexibilidad europeos y recomienda no aprobar gasto estructural sin financiación permanente. Más inversión debe compensarse con otros recortes o ingresos.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "España ya tiene el plazo de ajuste ampliado a siete años (2025-2031). Quedan dos vías: el gasto nacional que cofinancia programas de la UE no cuenta como gasto neto, y un Gobierno recién nombrado puede pedir presentar un plan fiscal revisado (art. 15.2), que Bruselas debe aprobar.",
+     "fuentes": ["S2", "S4"]},
+    {"tipo": "coste", "nivel": "bajo",
+     "texto": "La regla de gasto española (art. 12 de la LO 2/2012) también limita el crecimiento del gasto computable al del PIB de medio plazo.",
+     "fuentes": ["S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."},
+    {"id": "S2", "titulo": "Reglamento (UE) 2024/1263, relativo a la coordinación eficaz de las políticas económicas y a la supervisión presupuestaria multilateral", "url": "https://www.hacienda.gob.es/DocLeyes/REPOSITORIO%20NORMATIVA/87039.htm", "tipo": "norma", "dice": "El gasto neto excluye el gasto nacional en cofinanciación de programas de la Unión; ampliación del ajuste hasta tres años (art. 14); plan revisado si hay un Gobierno recién nombrado (art. 15.2)."},
+    {"id": "S3", "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12", "tipo": "norma", "dice": "La variación del gasto computable «no podrá superar la tasa de referencia de crecimiento del Producto Interior Bruto de medio plazo»."},
+    {"id": "S4", "titulo": "Recomendación del Consejo, de 21 de enero de 2025, por la que se aprueba el plan fiscal-estructural nacional a medio plazo de España (DOUE, copia en el BOE)", "url": "https://www.boe.es/doue/2025/643/Z00001-00020.pdf", "tipo": "norma", "dice": "Aprueba el plan de España, con reformas e inversiones que sustentan ampliar el período de ajuste a siete años (2025-2031)."}
+   ]
+  },
+  {
+   "id": "m-aprobar-un-plan-nacional-de-infraestructuras-con-mas",
+   "via": "Plan aprobado por el Gobierno, financiado en los presupuestos anuales y con concesiones o colaboración público-privada (Ley 9/2017 de Contratos del Sector Público)",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Aprobar el plan es un acto del Gobierno; financiarlo, cosa de los presupuestos. Los más de 300.000 millones en 15 años del PP chocan con el poco margen de la senda de gasto europea, salvo que el capital privado asuma el riesgo y no compute como gasto público.",
+   "estado": "En noviembre de 2026 la AIReF señaló poco margen fiscal y reconoció que su última evaluación de infraestructuras, de 2020, está desactualizada.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "alto",
+     "texto": "La cifra del PP supone unos 20.000 millones al año, públicos y privados. La AIReF prevé que el gasto ya supere lo pactado con Bruselas. La parte pública solo cabe recortando otros gastos, subiendo ingresos o con fondos europeos. Vox no fija cifra.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Para atraer capital privado sin que cuente como gasto público, la concesión debe trasladar al privado el riesgo operacional (Ley 9/2017), y las reglas estadísticas europeas deciden si la obra computa en el balance del Estado.",
+     "fuentes": ["S3", "S4"]},
+    {"tipo": "competencias", "nivel": "bajo",
+     "texto": "El Estado puede hacer las obras públicas de interés general o que afecten a más de una comunidad (art. 149.1.24.ª CE). Las demás requieren acuerdos con las comunidades.",
+     "fuentes": ["S5"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."},
+    {"id": "S2", "titulo": "Reglamento (UE) 2024/1263, relativo a la coordinación eficaz de las políticas económicas y a la supervisión presupuestaria multilateral", "url": "https://www.hacienda.gob.es/DocLeyes/REPOSITORIO%20NORMATIVA/87039.htm", "tipo": "norma", "dice": "Define el gasto neto que limita la senda y excluye la cofinanciación nacional de programas de la Unión; un Gobierno recién nombrado puede pedir presentar un plan revisado (art. 15.2)."},
+    {"id": "S3", "titulo": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902", "tipo": "norma", "dice": "Preámbulo: en las concesiones de obras y servicios «necesariamente debe haber una transferencia del riesgo operacional de la Administración al concesionario»."},
+    {"id": "S4", "titulo": "BEI-EPEC: A Guide to the Statistical Treatment of PPPs", "url": "https://www.eib.org/en/publications/epec-a-guide-to-the-statistical-treatment-of-ppps", "tipo": "oficial", "dice": "Explica si y cómo las características de los contratos de colaboración público-privada determinan que computen dentro o fuera del balance público."},
+    {"id": "S5", "titulo": "Constitución Española, art. 149.1.24.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "Competencia exclusiva del Estado: «Obras públicas de interés general o cuya realización afecte a más de una Comunidad Autónoma»."},
+    {"id": "S6", "titulo": "Artículo 14: La AIReF advierte del escaso margen para invertir en infraestructuras (4-11-2026)", "url": "https://www.articulo14.es/economia/la-airef-advierte-del-escaso-margen-para-invertir-en-infraestructuras-20261104.html", "tipo": "prensa", "dice": "La presidenta de la AIReF: «Mucho margen fiscal, a políticas constantes, no parece haber»; su último informe de evaluación de infraestructuras es de 2020 y está desactualizado."}
+   ]
+  },
+  {
+   "id": "o-recuperar-la-seguridad-y-la-fiabilidad-del-ferrocarril",
+   "via": "Gestión de ADIF y Renfe, inversión en presupuestos y cumplimiento del Reglamento (UE) 2021/782 de derechos de los viajeros",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Casi todo depende del Gobierno, porque ADIF y Renfe son públicas. Los límites son el dinero y el tiempo, con más de mil limitaciones temporales de velocidad. Las indemnizaciones por retraso y la asistencia en trenes detenidos ya las exige el reglamento europeo.",
+   "estado": "Tras el accidente de Adamuz (enero de 2026), ADIF mantenía en junio 1.069 limitaciones temporales de velocidad. Renfe e Iryo dejaron de indemnizar esos retrasos desde finales de enero; según la prensa, la Comisión sostiene que no eximen si no estaban en el horario vendido.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Renovar vías y trenes y eliminar limitaciones de velocidad exige inversión de varios años, dentro de una senda de gasto con poco margen según la AIReF.",
+     "fuentes": ["S5"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Las mejoras son graduales y las obras reducen capacidad mientras duran. La causa del accidente de Adamuz seguía en investigación: la CIAF apuntaba de forma preliminar a una rotura de carril en un tramo renovado en 2025.",
+     "fuentes": ["S3", "S4"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "El Reglamento (UE) 2021/782 ya obliga a indemnizar el 25 % del billete por 60-119 minutos y el 50 % desde 120, y su art. 19.10 no exime los retrasos causados por el administrador de infraestructuras. No hay retraso indemnizable si el horario vendido ya incluye el tiempo extra o se avisó antes de la compra (art. 19.9). También obliga a llevar a los viajeros si el tren queda bloqueado.",
+     "fuentes": ["S1", "S2", "S6"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Reglamento (UE) 2021/782, sobre los derechos y las obligaciones de los viajeros de ferrocarril", "url": "https://www.boe.es/doue/2021/172/L00001-00052.pdf", "tipo": "norma", "dice": "Art. 19: 25 % (60-119 minutos) y 50 % (120 o más); sin indemnización si se informa del retraso antes de comprar (19.9); la exención no cubre a los administradores de infraestructuras (19.10). Art. 20.2.c): tren bloqueado."},
+    {"id": "S2", "titulo": "The Objective: Renfe e Iryo dejan de indemnizar retrasos por los límites de velocidad (30-1-2026)", "url": "https://theobjective.com/economia/transporte/2026-01-30/renfe-iryo-no-indemnizan-retrasos-limites-velocidad/", "tipo": "prensa", "dice": "Los billetes de Renfe comprados desde el 31 de enero «no generarán derecho a indemnización» si el retraso se debe a las limitaciones de velocidad de ADIF."},
+    {"id": "S3", "titulo": "La Moncloa: Óscar Puente detalla las obras, revisiones e inspecciones realizadas en el tramo de vía de Adamuz (23-1-2026)", "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/230126-obras-inspecciones-adamuz-accidente.aspx", "tipo": "oficial", "dice": "El tramo se renovó en 2025; el informe preliminar de la CIAF apunta a una posible rotura de carril como causa más probable."},
+    {"id": "S4", "titulo": "El Español: Las averías en la red de Adif superan las mil cinco meses después de Adamuz (18-6-2026)", "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20260618/averias-red-adif-superan-meses-despues-adamuz-pese-reduccion-roturas/1003744287517_0.html", "tipo": "prensa", "dice": "ADIF tiene activas «1.069 limitaciones temporales de velocidad en 108 líneas» de la red convencional, cifra similar a la de marzo."},
+    {"id": "S6", "titulo": "Merca2: Bruselas exige una indemnización por los retrasos de Renfe e Iryo tras los accidentes de Adamuz y Gelida (29-5-2026)", "url": "https://www.merca2.es/2026/05/29/bruselas-exige-indemnizacion-retrasos-renfe-iryo-2386325/", "tipo": "prensa", "dice": "En respuesta escrita, el comisario Tzitzikostas considera que las limitaciones no son fuerza mayor; si el horario vendido ya incluye el tiempo adicional, «no corresponde a un retraso»."},
+    {"id": "S5", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."}
+   ]
+  },
+  {
+   "id": "m-priorizar-la-seguridad-y-el-mantenimiento-de-la",
+   "via": "Decisiones del Gobierno sobre ADIF y Renfe y partidas de mantenimiento en los Presupuestos Generales del Estado",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Priorizar el mantenimiento es una decisión de gestión y de presupuesto que el Gobierno controla a través de ADIF, que administra y mantiene la red estatal. No choca con ninguna norma; el límite es el coste y que las mejoras serán graduales.",
+   "estado": "El tramo de Adamuz, en el corredor Madrid-Andalucía, se renovó en 2025; la CIAF apunta a una rotura de carril. En junio de 2026 había 1.069 limitaciones temporales de velocidad en la red convencional.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Renovar vías y trenes antiguos y reforzar el mantenimiento preventivo cuesta dinero cada año; con poco margen fiscal, según la AIReF, exige quitarlo de otras partidas.",
+     "fuentes": ["S4"]},
+    {"tipo": "practico", "nivel": "bajo",
+     "texto": "Reducir averías y retrasos es progresivo: las obras limitan la circulación mientras duran y el volumen de limitaciones pendientes es alto.",
+     "fuentes": ["S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 38/2015, de 29 de septiembre, del sector ferroviario", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10440", "tipo": "norma", "dice": "Art. 19.1: la administración de las infraestructuras ferroviarias «tiene por objeto el mantenimiento, la explotación y renovación de aquellas»."},
+    {"id": "S2", "titulo": "La Moncloa: Óscar Puente detalla las obras, revisiones e inspecciones realizadas en el tramo de vía de Adamuz (23-1-2026)", "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/230126-obras-inspecciones-adamuz-accidente.aspx", "tipo": "oficial", "dice": "La renovación del tramo Guadalmez-Córdoba terminó en 2025; la CIAF apunta a una posible rotura de carril como causa más probable."},
+    {"id": "S3", "titulo": "El Español: Las averías en la red de Adif superan las mil cinco meses después de Adamuz (18-6-2026)", "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20260618/averias-red-adif-superan-meses-despues-adamuz-pese-reduccion-roturas/1003744287517_0.html", "tipo": "prensa", "dice": "ADIF tiene activas 1.069 limitaciones temporales de velocidad en 108 líneas; las roturas de vía han disminuido."},
+    {"id": "S4", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."}
+   ]
+  },
+  {
+   "id": "m-mejorar-los-servicios-de-cercanias",
+   "via": "Inversión de ADIF y Renfe; en Cataluña, acuerdo con la Generalitat a través de la empresa Rodalies de Catalunya",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Fuera de Cataluña, Cercanías depende de Renfe y ADIF, que controla el Gobierno. En Rodalies, que menciona el PP, la gestión pasó en 2026 a una empresa mixta donde la Generalitat nombra a la mayoría del consejo, así que actuar allí exige acordarlo con ella.",
+   "estado": "Rodalies de Catalunya SME, SA, de Renfe y la Generalitat, se constituyó en enero de 2026. El traspaso de la infraestructura es progresivo y empieza por la línea del Maresme.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Los ferrocarriles que pasan por más de una comunidad son del Estado; los que van íntegramente por una pueden ser autonómicos (arts. 148.1.5.ª y 149.1.21.ª CE). En la empresa de Rodalies la Generalitat designa 5 de los 9 consejeros.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Renovar vías, trenes y equipos y reforzar frecuencias exige inversión y contratos de servicio público plurianuales, con poco margen fiscal según la AIReF.",
+     "fuentes": ["S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Constitución Española, arts. 148.1.5.ª y 149.1.21.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148", "tipo": "norma", "dice": "Las comunidades pueden asumir los ferrocarriles «cuyo itinerario se desarrolle íntegramente» en su territorio; el Estado, los que transcurran por más de una."},
+    {"id": "S2", "titulo": "La Moncloa: Óscar Puente: «Con la empresa de Rodalies de Catalunya acercamos la gestión a las personas y al territorio» (12-1-2026)", "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/120126-puente-rodalies-catalunya.aspx", "tipo": "oficial", "dice": "La nueva sociedad gestionará Rodalies; su consejo tiene cinco miembros de la Generalitat y cuatro de Renfe; el traspaso de la infraestructura sigue pendiente."},
+    {"id": "S3", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."}
+   ]
+  },
+  {
+   "id": "m-auditar-el-estado-de-la-red",
+   "via": "Encargo del Ministerio de Transportes a ADIF o a auditores externos; no necesita ley",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Auditar la red y analizar las limitaciones de velocidad son actos del Gobierno sobre ADIF, que administra y mantiene la red estatal. No necesitan ley ni chocan con ninguna norma.",
+   "estado": "En junio de 2026 ADIF tenía 1.069 limitaciones temporales de velocidad en 108 líneas convencionales. La CIAF investigaba el accidente de Adamuz de enero de 2026.",
+   "obstaculos": [
+    {"tipo": "practico", "nivel": "bajo",
+     "texto": "Revisar más de mil limitaciones de velocidad exige tiempo y técnicos. Cuantificar las inversiones no asegura que luego haya presupuesto para hacerlas.",
+     "fuentes": ["S2"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 38/2015, de 29 de septiembre, del sector ferroviario", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10440", "tipo": "norma", "dice": "Art. 19.1: la administración de la infraestructura ferroviaria tiene por objeto su mantenimiento, explotación y renovación; ADIF depende del Ministerio de Transportes."},
+    {"id": "S2", "titulo": "El Español: Las averías en la red de Adif superan las mil cinco meses después de Adamuz (18-6-2026)", "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20260618/averias-red-adif-superan-meses-despues-adamuz-pese-reduccion-roturas/1003744287517_0.html", "tipo": "prensa", "dice": "ADIF mantiene 1.069 limitaciones temporales de velocidad en 108 líneas, frente a 878 una semana después del accidente."},
+    {"id": "S3", "titulo": "La Moncloa: Óscar Puente detalla las obras, revisiones e inspecciones realizadas en el tramo de vía de Adamuz (23-1-2026)", "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/230126-obras-inspecciones-adamuz-accidente.aspx", "tipo": "oficial", "dice": "Detalla las inspecciones del tramo y el informe preliminar de la CIAF, que apunta a una posible rotura de carril."}
+   ]
+  },
+  {
+   "id": "m-modernizar-las-lineas-ferroviarias-convencionales",
+   "via": "Inversión de ADIF en la Red Ferroviaria de Interés General, en los presupuestos y en la planificación de la red transeuropea de transporte",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Modernizar y electrificar líneas es inversión de ADIF que decide el Gobierno, sin choque jurídico. Depende de financiación de varios años y de plazos largos. Las líneas de la red transeuropea tienen plazos obligatorios; las demás dependen solo del presupuesto nacional.",
+   "estado": "La red convencional acumulaba 1.069 limitaciones temporales de velocidad en junio de 2026.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Electrificar y modernizar líneas hacia ciudades pequeñas y zonas rurales, como propone Vox, es caro y plurianual. Con poco margen fiscal, según la AIReF, exige priorizar.",
+     "fuentes": ["S3"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "El Reglamento (UE) 2024/1679 obliga a completar la red básica transeuropea en 2030, la básica ampliada en 2040 y la global en 2050, con estándares como 160 km/h para pasajeros. Marca plazos para las líneas incluidas.",
+     "fuentes": ["S2"]},
+    {"tipo": "competencias", "nivel": "bajo",
+     "texto": "Las líneas que van íntegramente por una comunidad pueden ser autonómicas (art. 148.1.5.ª CE); el Estado actúa sobre la Red Ferroviaria de Interés General.",
+     "fuentes": ["S1", "S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 38/2015, de 29 de septiembre, del sector ferroviario", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10440", "tipo": "norma", "dice": "Art. 4.1: «La Red Ferroviaria de Interés General está integrada por las infraestructuras ferroviarias» esenciales para el sistema común de transporte."},
+    {"id": "S2", "titulo": "EUR-Lex, resumen del Reglamento (UE) 2024/1679 sobre orientaciones para la red transeuropea de transporte", "url": "https://eur-lex.europa.eu/ES/legal-content/summary/eu-guidelines-for-developing-the-trans-european-transport-network.html", "tipo": "oficial", "dice": "Red básica terminada el 31-12-2030, básica ampliada el 31-12-2040 y global el 31-12-2050; velocidad mínima de 160 km/h para trenes de pasajeros."},
+    {"id": "S3", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."},
+    {"id": "S4", "titulo": "Constitución Española, art. 148.1.5.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148", "tipo": "norma", "dice": "Las comunidades pueden asumir los ferrocarriles y carreteras «cuyo itinerario se desarrolle íntegramente en el territorio de la Comunidad Autónoma»."},
+    {"id": "S5", "titulo": "El Español: Las averías en la red de Adif superan las mil cinco meses después de Adamuz (18-6-2026)", "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20260618/averias-red-adif-superan-meses-despues-adamuz-pese-reduccion-roturas/1003744287517_0.html", "tipo": "prensa", "dice": "Las 1.069 limitaciones temporales de velocidad afectan a la red convencional: Cercanías, Media y Larga Distancia y Mercancías."}
+   ]
+  },
+  {
+   "id": "o-garantizar-la-igualdad-de-acceso-a-la-sanidad",
+   "via": "Coordinación estatal (art. 149.1.16.ª CE) mediante la Ley 16/2003 y el Consejo Interterritorial; nuevo sistema de financiación autonómica por ley orgánica",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Estado fija las bases y coordina, pero las comunidades gestionan la sanidad. La igualdad de acceso depende de acuerdos en el Consejo Interterritorial, que decide por consenso, y de un nuevo sistema de financiación autonómica, que exige ley orgánica y negociar con las comunidades.",
+   "estado": "En enero de 2026 Hacienda propuso un nuevo modelo de financiación autonómica, con unos 21.000 millones más para las comunidades en 2027, que debe aprobarse por ley orgánica.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "El Estado solo dicta las bases y la coordinación general de la sanidad (art. 149.1.16.ª CE); la gestión es autonómica. El Consejo Interterritorial aprueba recomendaciones por consenso (art. 73.2 Ley 16/2003), así que no puede imponer planes de gestión.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Un sistema de financiación con más recursos para la sanidad, como plantea el PP, se aprueba por ley orgánica, que PP y Vox pueden sacar, pero choca con el poco margen fiscal que señala la AIReF.",
+     "fuentes": ["S3", "S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Constitución Española, art. 149.1.16.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "Competencia exclusiva del Estado: «Sanidad exterior. Bases y coordinación general de la sanidad. Legislación sobre productos farmacéuticos»."},
+    {"id": "S2", "titulo": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715", "tipo": "norma", "dice": "Art. 73.2: «Los acuerdos del Consejo se plasmarán a través de recomendaciones que se aprobarán, en su caso, por consenso»."},
+    {"id": "S3", "titulo": "La Moncloa: Montero presenta el nuevo modelo de financiación autonómica (14-1-2026)", "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/hacienda/Paginas/2026/140126-montero-financiacion-autonomica.aspx", "tipo": "oficial", "dice": "El modelo aportaría 20.975 millones más en 2027; «se discute en el CPFF y se vota en el Congreso, porque es una ley orgánica»."},
+    {"id": "S4", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."}
+   ]
+  },
+  {
+   "id": "m-crear-una-tarjeta-sanitaria-unica-con-historia-clinica",
+   "via": "Reforma de los arts. 56 y 57 de la Ley 16/2003 y acuerdos técnicos con las comunidades en el Consejo Interterritorial",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Ya hay datos comunes de tarjeta e historia clínica digital compartida, pero cada comunidad gestiona sus tarjetas y aporta los datos. Una tarjeta única cabe si el Estado fija formato y datos comunes; quitar la gestión autonómica chocaría con sus competencias. La UE exigirá interoperabilidad desde 2029.",
+   "estado": "La Historia Clínica Digital del SNS permite consultar informes de otras comunidades; las comunidades la alimentan y el Ministerio coordina. El Espacio Europeo de Datos de Salud aplica obligaciones sobre historias resumidas desde marzo de 2029.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La Ley 16/2003 atribuye la gestión de la tarjeta a cada comunidad, con datos básicos comunes legibles en todo el Estado. El Estado puede normalizar formato y datos (bases y coordinación, art. 149.1.16.ª CE), pero no asumir la gestión.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "La historia compartida depende de que cada comunidad adapte sus sistemas; el Ministerio coordina pero no responde de los datos clínicos. La interoperabilidad entre comunidades y con la sanidad privada sigue siendo un reto.",
+     "fuentes": ["S3", "S4"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "El acceso a la historia debe limitarse a lo estrictamente necesario y respetar la protección de datos. El Reglamento (UE) 2025/327 exige interoperabilidad, en la misma dirección que la medida.",
+     "fuentes": ["S1", "S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715", "tipo": "norma", "dice": "Art. 57: la tarjeta sanitaria individual la gestiona cada comunidad, con datos básicos normalizados legibles en todo el Estado. Art. 56: acceso a la historia solo en lo estrictamente necesario."},
+    {"id": "S2", "titulo": "Constitución Española, art. 149.1.16.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "El Estado tiene la competencia sobre «Bases y coordinación general de la sanidad»."},
+    {"id": "S3", "titulo": "La Moncloa: Historia Clínica Digital del Sistema Nacional de Salud, ¿qué es y cuáles son sus objetivos?", "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/asuntos-economicos/Paginas/2023/130723-carpeta-ciudadana-historia-clinica.aspx", "tipo": "oficial", "dice": "Permite a las comunidades «compartir información clínica relevante de sus ciudadanos»; ellas implantan los requisitos y el Ministerio coordina sin responder de los datos."},
+    {"id": "S4", "titulo": "datos.gob.es: España ante el Espacio Europeo de Datos de Salud (5-8-2026)", "url": "https://datos.gob.es/es/blog/espana-ante-el-espacio-europeo-de-datos-de-salud-una-vision-para-la-transformacion-sanitaria", "tipo": "oficial", "dice": "El Reglamento (UE) 2025/327 aplicará desde marzo de 2029 las obligaciones sobre historias clínicas resumidas; reto: que el intercambio funcione entre comunidades."}
+   ]
+  },
+  {
+   "id": "o-reducir-las-listas-de-espera",
+   "via": "Planes acordados con las comunidades, que gestionan la sanidad; el Estado fija tiempos máximos de referencia (Real Decreto 1039/2011)",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Reducir las listas depende sobre todo de las comunidades, que gestionan los hospitales y fijan sus tiempos máximos. El Estado puede fijar criterios y financiar. La colaboración público-privada de Vox es legal hoy, y el Ministerio ya publica indicadores de listas de espera.",
+   "estado": "El Ministerio publica el sistema de información de listas de espera (último corte, diciembre de 2025). El proyecto de ley de gestión pública del SNS, que hacía excepcional la gestión privada, decayó sin aprobarse al disolverse las Cortes en octubre de 2026.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Los servicios de salud autonómicos concretan los tiempos máximos tomando como referencia los estatales, como 180 días para cataratas o prótesis de cadera (Real Decreto 1039/2011). El Estado no gestiona los quirófanos.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Más actividad quirúrgica y diagnóstica choca con la falta de especialistas: el Ministerio estimó un déficit global de 5.874 médicos en 2023.",
+     "fuentes": ["S5"]},
+    {"tipo": "rango", "nivel": "bajo",
+     "texto": "Hoy ninguna ley impide la colaboración privada que propone Vox. El proyecto del Gobierno saliente la habría hecho «estrictamente excepcional», pero los asuntos pendientes caducan al disolverse el Congreso.",
+     "fuentes": ["S3", "S4", "S6"]}
+   ],
+   "fuentes": [
+    {"id": "S6", "titulo": "Diario de León: La reforma del Estatuto Marco y la ley que prohibiría fumar en terrazas decaen tras la convocatoria de elecciones (5-10-2026)", "url": "https://www.diariodeleon.es/nacional/261005/2099356/29n-reforma-estatuto-marco-ley-prohibiria-fumar-terrazas-decaen-convocatoria-elecciones.html", "tipo": "prensa", "dice": "Con la disolución decaen el Estatuto Marco y el proyecto que limitaba la colaboración público-privada y derogaba la Ley 15/1997; «deberán volver a empezar» con el nuevo Gobierno."},
+    {"id": "S1", "titulo": "Real Decreto 1039/2011, de 15 de julio, criterios marco para garantizar un tiempo máximo de acceso a las prestaciones sanitarias del SNS", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-14190", "tipo": "norma", "dice": "Art. 4.2: las comunidades «concretarán en su ámbito territorial las garantías previstas»; el anexo fija 180 días para cinco intervenciones."},
+    {"id": "S2", "titulo": "Ministerio de Sanidad: Sistema de Información sobre Listas de Espera del SNS", "url": "https://www.sanidad.gob.es/estadEstudios/estadisticas/inforRecopilaciones/listaEspera.htm", "tipo": "oficial", "dice": "Publica informes de situación de las listas de espera del SNS, con indicadores resumen y datos por comunidades; último corte, diciembre de 2025."},
+    {"id": "S3", "titulo": "Ministerio de Sanidad: Aprobado el Proyecto de Ley de Gestión Pública e Integridad del Sistema Nacional de Salud (12-5-2026)", "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6906", "tipo": "oficial", "dice": "El proyecto hacía la gestión indirecta «estrictamente excepcional» y derogaba la Ley 15/1997; entraría en vigor tras su aprobación por las Cortes."},
+    {"id": "S4", "titulo": "Reglamento del Congreso de los Diputados, art. 207", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a207", "tipo": "norma", "dice": "Disuelto el Congreso, «quedarán caducados todos los asuntos pendientes de examen y resolución por la Cámara»."},
+    {"id": "S5", "titulo": "Ministerio de Sanidad: Oferta y necesidad de médicos especialistas en España 2023-2035", "url": "https://www.sanidad.gob.es/areas/profesionesSanitarias/profesiones/necesidadEspecialistas/docs/Oferta_y_necesidad_de_medicos_especialistas_en_Espana_2023-2035.pdf", "tipo": "oficial", "dice": "Para el año inicial, 2023, el modelo estima un déficit global del 3,0 % (5.874 médicos), que se reduciría paulatinamente."}
+   ]
+  },
+  {
+   "id": "m-aprobar-un-plan-nacional-de-reduccion-de-listas",
+   "via": "Plan acordado en el Consejo Interterritorial con financiación estatal; posible reforma del Real Decreto 1039/2011 de tiempos máximos",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Gobierno puede aprobar y financiar un plan, pero quien opera, diagnostica y deriva pacientes son las comunidades. El plan funciona si ellas lo aceptan: el Consejo Interterritorial decide por consenso. El PP ya lo plantea «de acuerdo con las comunidades».",
+   "estado": "",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La gestión sanitaria es autonómica; el Estado solo fija bases y coordinación (art. 149.1.16.ª CE). Los acuerdos del Consejo Interterritorial son recomendaciones por consenso y los tiempos máximos los concreta cada comunidad.",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Aumentar la capacidad diagnóstica y quirúrgica, como propone Vox, choca con la falta de especialistas: el Ministerio estimó un déficit de 5.874 médicos en 2023.",
+     "fuentes": ["S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Constitución Española, art. 149.1.16.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "Competencia exclusiva del Estado: «Bases y coordinación general de la sanidad»."},
+    {"id": "S2", "titulo": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715", "tipo": "norma", "dice": "Art. 73.2: los acuerdos del Consejo Interterritorial se plasman en recomendaciones aprobadas, en su caso, por consenso."},
+    {"id": "S3", "titulo": "Real Decreto 1039/2011, de 15 de julio, criterios marco para garantizar un tiempo máximo de acceso a las prestaciones sanitarias del SNS", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-14190", "tipo": "norma", "dice": "Los servicios de salud autonómicos «concretarán en su ámbito territorial las garantías previstas en este real decreto»."},
+    {"id": "S4", "titulo": "Ministerio de Sanidad: Oferta y necesidad de médicos especialistas en España 2023-2035", "url": "https://www.sanidad.gob.es/areas/profesionesSanitarias/profesiones/necesidadEspecialistas/docs/Oferta_y_necesidad_de_medicos_especialistas_en_Espana_2023-2035.pdf", "tipo": "oficial", "dice": "En 2023 el modelo estima un déficit global de 5.874 médicos especialistas."}
+   ]
+  },
+  {
+   "id": "o-reforzar-la-atencion-primaria",
+   "via": "Más plazas de formación en Medicina Familiar y financiación a las comunidades, que contratan a los médicos de Atención Primaria",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las comunidades contratan a los médicos; el Estado puede ampliar plazas de formación y financiar. Los 4.500 médicos más del PP coinciden con el déficit que estima el propio Ministerio, que crecerá hasta 2029, y formar médicos de familia lleva años, así que esa cifra es difícil de alcanzar en una legislatura.",
+   "estado": "La convocatoria de formación especializada para 2027 ofrece 12.850 plazas, 9.676 de Medicina. El Ministerio estimó un déficit de 4.502 médicos de familia en 2023, que llegaría a 5.496 en 2029.",
+   "obstaculos": [
+    {"tipo": "practico", "nivel": "alto",
+     "texto": "Faltan médicos de familia a corto plazo: el déficit estimado pasa de 4.502 en 2023 a 5.496 en 2029, por las jubilaciones, y en 2023 quedaron 131 plazas MIR de Medicina Familiar sin cubrir. Sumar 4.500 médicos en una legislatura exige atraer o retener médicos además de formarlos; es un límite de ritmo, no jurídico.",
+     "fuentes": ["S1"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La contratación y la organización de la Atención Primaria son autonómicas; el Estado solo fija bases y coordinación (art. 149.1.16.ª CE) y debe acordar con las comunidades.",
+     "fuentes": ["S3"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Pagar más plazas y plantillas exige financiación estable para las comunidades, con poco margen fiscal según la AIReF.",
+     "fuentes": ["S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ministerio de Sanidad: Oferta y necesidad de médicos especialistas en España 2023-2035", "url": "https://www.sanidad.gob.es/areas/profesionesSanitarias/profesiones/necesidadEspecialistas/docs/Oferta_y_necesidad_de_medicos_especialistas_en_Espana_2023-2035.pdf", "tipo": "oficial", "dice": "Déficit de médicos de familia de 4.502 en 2023 hasta 5.496 en 2029; en 2023 quedaron 131 plazas MIR de Medicina Familiar sin cubrir tras el segundo llamamiento."},
+    {"id": "S2", "titulo": "Ministerio de Sanidad: Sanidad oferta 12.850 plazas de Formación Sanitaria Especializada para 2027 (10-8-2026)", "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6972", "tipo": "oficial", "dice": "12.850 plazas convocadas, 484 más que el año anterior; 9.676 son de Medicina."},
+    {"id": "S3", "titulo": "Constitución Española, art. 149.1.16.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "El Estado tiene la competencia sobre «Bases y coordinación general de la sanidad»."},
+    {"id": "S4", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."}
+   ]
+  },
+  {
+   "id": "o-mejorar-las-condiciones-y-plantillas-de-los-profesionales",
+   "via": "Nuevo Estatuto Marco por ley ordinaria que sustituya a la Ley 55/2003, y acuerdos con las comunidades, que pagan y organizan a su personal",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Un nuevo Estatuto Marco es una ley ordinaria que PP y Vox pueden aprobar. Pero las comunidades fijan complementos, plantillas y guardias, y reducir guardias sin perder cobertura exige más personal, que falta. El ámbito de negociación propio de los médicos exige cambiar la ley.",
+   "estado": "El proyecto de Estatuto Marco del Gobierno saliente (guardias de 17 horas, 45 horas semanales) llegó al Congreso en septiembre de 2026 y caducó con la disolución. Los sindicatos médicos lo rechazaban y pedían una norma propia.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Los complementos retributivos se fijan en cada servicio de salud (art. 43 de la Ley 55/2003), y las comunidades aplican jornada y plantillas mediante su propia negociación colectiva. Sin ellas, la mejora estatal se queda en el marco.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Acortar guardias manteniendo la atención exige más plantilla, en un contexto de déficit de especialistas. La Directiva 2003/88/CE, que exige 11 horas de descanso diario y una media máxima de 48 horas semanales, va en la misma dirección que la medida.",
+     "fuentes": ["S3", "S4"]},
+    {"tipo": "rango", "nivel": "bajo",
+     "texto": "Un ámbito de negociación propio para los médicos, como propone el PP, requiere modificar el Estatuto Marco por ley; el proyecto de 2026, pactado con los sindicatos generales, no lo incluía y decayó con la disolución de las Cortes.",
+     "fuentes": ["S2", "S5", "S6", "S7"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a43", "tipo": "norma", "dice": "Art. 43.1: las retribuciones complementarias fijan sus conceptos, cuantías y criterios «en el ámbito de cada servicio de salud»."},
+    {"id": "S2", "titulo": "Ministerio de Sanidad: El Consejo de Ministros avanza en la tramitación del Estatuto Marco que elimina las guardias de 24 horas (2-6-2026)", "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6925", "tipo": "oficial", "dice": "«El límite máximo de la guardia es de 17 horas de trabajo efectivo»; las comunidades lo desarrollarán con políticas de recursos humanos y negociación colectiva."},
+    {"id": "S3", "titulo": "Directiva 2003/88/CE, relativa a determinados aspectos de la ordenación del tiempo de trabajo", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2003-81852", "tipo": "norma", "dice": "Art. 3: descanso de «11 horas consecutivas»; art. 6 b): «la duración media del trabajo no exceda de 48 horas, incluidas las horas extraordinarias»."},
+    {"id": "S4", "titulo": "Ministerio de Sanidad: Oferta y necesidad de médicos especialistas en España 2023-2035", "url": "https://www.sanidad.gob.es/areas/profesionesSanitarias/profesiones/necesidadEspecialistas/docs/Oferta_y_necesidad_de_medicos_especialistas_en_Espana_2023-2035.pdf", "tipo": "oficial", "dice": "En 2023 el modelo estima un déficit global de 5.874 médicos especialistas, mayor en Medicina Familiar."},
+    {"id": "S5", "titulo": "LegalToday: El Consejo de Ministros aprueba la tramitación parlamentaria del nuevo Estatuto Marco (1-9-2026)", "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-consejo-de-ministros-aprueba-la-tramitacion-parlamentaria-del-nuevo-estatuto-marco-para-el-personal-sanitario-2026-09-01/", "tipo": "prensa", "dice": "El proyecto se remite a las Cortes; pactado con SATSE, CCOO, UGT y CSIF; los sindicatos médicos lo rechazan y exigen una norma propia."},
+    {"id": "S6", "titulo": "Reglamento del Congreso de los Diputados, art. 207", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a207", "tipo": "norma", "dice": "Disuelto el Congreso, «quedarán caducados todos los asuntos pendientes de examen y resolución por la Cámara»."},
+    {"id": "S7", "titulo": "Diario de León: La reforma del Estatuto Marco y la ley que prohibiría fumar en terrazas decaen tras la convocatoria de elecciones (5-10-2026)", "url": "https://www.diariodeleon.es/nacional/261005/2099356/29n-reforma-estatuto-marco-ley-prohibiria-fumar-terrazas-decaen-convocatoria-elecciones.html", "tipo": "prensa", "dice": "Con la convocatoria de elecciones decae el proyecto de Estatuto Marco; los proyectos en tramitación «deberán volver a empezar» cuando se forme el nuevo Gobierno."}
+   ]
+  },
+  {
+   "id": "m-reforzar-las-plantillas-de-medicos-enfermeras-y-demas",
+   "via": "Ofertas de empleo de los servicios de salud autonómicos y más plazas de formación del Estado, con financiación en presupuestos",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Contratar personal sanitario corresponde a cada servicio de salud autonómico. El Estado puede ampliar la formación, financiar y fijar el marco de gasto de personal. El cuello de botella es la falta de especialistas, sobre todo médicos de familia, y el margen fiscal.",
+   "estado": "Para 2027 se convocaron 12.850 plazas de formación sanitaria especializada, 484 más que el año anterior.",
+   "obstaculos": [
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "No basta con presupuesto si faltan profesionales: el Ministerio estimó un déficit de 5.874 médicos especialistas en 2023, de ellos 4.502 de familia, y formar un especialista lleva años. Limita el ritmo y la cifra de médicos, no la medida, que no fija número e incluye enfermería y personal administrativo.",
+     "fuentes": ["S1"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Las plantillas son de los servicios de salud autonómicos. El Estado fija bases (art. 149.1.16.ª y 18.ª CE) y debe coordinarse con las comunidades, como prevé el propio PP.",
+     "fuentes": ["S3"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Los aumentos de masa salarial no pueden superar los límites que fija cada año la Ley de Presupuestos, y la AIReF ve poco margen fiscal.",
+     "fuentes": ["S4", "S5"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ministerio de Sanidad: Oferta y necesidad de médicos especialistas en España 2023-2035", "url": "https://www.sanidad.gob.es/areas/profesionesSanitarias/profesiones/necesidadEspecialistas/docs/Oferta_y_necesidad_de_medicos_especialistas_en_Espana_2023-2035.pdf", "tipo": "oficial", "dice": "Déficit global de 5.874 médicos en 2023; en Medicina Familiar, 4.502, que subiría a 5.496 en 2029."},
+    {"id": "S2", "titulo": "Ministerio de Sanidad: Sanidad oferta 12.850 plazas de Formación Sanitaria Especializada para 2027 (10-8-2026)", "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6972", "tipo": "oficial", "dice": "12.850 plazas convocadas para 2027, 484 más que el año anterior."},
+    {"id": "S3", "titulo": "Constitución Española, art. 149.1.16.ª y 18.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "El Estado fija las «Bases y coordinación general de la sanidad» y las bases «del régimen estatutario de sus funcionarios»."},
+    {"id": "S4", "titulo": "Real Decreto Legislativo 5/2015, texto refundido del Estatuto Básico del Empleado Público, art. 21", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a21", "tipo": "norma", "dice": "No podrán acordarse incrementos que supongan una masa salarial «superior a los límites fijados anualmente en la Ley de Presupuestos Generales del Estado»."},
+    {"id": "S5", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."}
+   ]
+  },
+  {
+   "id": "m-mejorar-las-retribuciones-y-condiciones-laborales-de-los",
+   "via": "Ley de Presupuestos para las retribuciones básicas y el límite de masa salarial; acuerdos de cada comunidad para los complementos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "El Estado fija cada año en los presupuestos el sueldo base y los trienios, iguales en todos los servicios de salud, y el tope de subida de la masa salarial. Los complementos, guardias incluidas, los decide cada comunidad. La mejora depende de ellas y del margen fiscal.",
+   "estado": "",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Las retribuciones complementarias se fijan en cada servicio de salud (art. 43 Ley 55/2003). El Estado puede subir el sueldo base y permitir más masa salarial, pero no imponer complementos.",
+     "fuentes": ["S1"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Las subidas no pueden superar los límites que fija la Ley de Presupuestos (art. 21 TREBEP), y la AIReF ve poco margen fiscal para nuevos gastos.",
+     "fuentes": ["S2", "S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a43", "tipo": "norma", "dice": "Art. 42.2: sueldo y trienios «serán iguales en todos los servicios de salud»; art. 43.1: los complementos se fijan en cada servicio de salud."},
+    {"id": "S2", "titulo": "Real Decreto Legislativo 5/2015, texto refundido del Estatuto Básico del Empleado Público, art. 21", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a21", "tipo": "norma", "dice": "Las retribuciones básicas y el incremento de la masa salarial «deberán reflejarse para cada ejercicio presupuestario en la correspondiente ley de presupuestos»."},
+    {"id": "S3", "titulo": "AIReF: Nota de prensa del Informe sobre los proyectos y líneas fundamentales de los presupuestos de las Administraciones públicas para 2027 (4-11-2026)", "url": "https://www.airef.es/wp-content/uploads/2026/11/Informe_lineas_presupuestos_aapp-2027/Nota-de-prensa.-Informe-presupeustos-lineas-fundamentales-2027.-Noviembre-2026.pdf", "tipo": "oficial", "dice": "Gasto primario neto: 5,7 % anual en 2026-2028 frente al 3,2 % comprometido; la desviación supera los márgenes de flexibilidad y «serían necesarias medidas para asegurar el cumplimiento de los compromisos fiscales europeos»."}
+   ]
+  },
+  {
+   "id": "m-incentivar-las-plazas-sanitarias-de-dificil-cobertura",
+   "via": "En Ceuta y Melilla, medidas del INGESA (Real Decreto 118/2023); en el resto, incentivos de cada comunidad con criterios comunes del SNS",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "La versión del PP es viable ya: en Ceuta y Melilla la sanidad la gestiona el INGESA, organismo estatal, y sus puestos sanitarios son de difícil cobertura por real decreto. La de Vox, para plazas rurales en general, depende de las comunidades, que fijan los complementos.",
+   "estado": "El Real Decreto 118/2023 habilita al INGESA a incentivar la contratación en Ceuta y Melilla. Un acuerdo del SNS de marzo de 2023 fija criterios mínimos para identificar puestos de difícil cobertura.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Fuera de Ceuta y Melilla, los incentivos económicos son complementos que fija cada servicio de salud autonómico (art. 43 Ley 55/2003). El Estado solo puede acordar criterios comunes o financiar.",
+     "fuentes": ["S2", "S3"]},
+    {"tipo": "coste", "nivel": "bajo",
+     "texto": "Los incentivos tienen coste para el INGESA o las comunidades, pero acotado a los puestos declarados de difícil cobertura.",
+     "fuentes": ["S1"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Real Decreto 118/2023, de 21 de febrero, por el que se regula la organización y funcionamiento del Instituto Nacional de Gestión Sanitaria", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-4653", "tipo": "norma", "dice": "D. A. 3.ª: «Los puestos de trabajo de personal sanitario del INGESA en Ceuta y Melilla se configuran como de difícil cobertura»; la Dirección puede incentivar la contratación."},
+    {"id": "S2", "titulo": "Ministerio de Sanidad: Puestos de difícil cobertura", "url": "https://www.sanidad.gob.es/areas/profesionesSanitarias/profesiones/puestosDificilCobertura/home.htm", "tipo": "oficial", "dice": "Acuerdo de la Comisión de Recursos Humanos del SNS de 21-3-2023 con «criterios mínimos para identificar los puestos de difícil cobertura» e incentivos económicos y no económicos."},
+    {"id": "S3", "titulo": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a43", "tipo": "norma", "dice": "Art. 43.1: los conceptos, cuantías y criterios de las retribuciones complementarias se determinan «en el ámbito de cada servicio de salud»."}
+   ]
+  }
+ ]
+}

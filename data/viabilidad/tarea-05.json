@@ -1,0 +1,636 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "m-renovar-y-modernizar-la-flota-pesquera",
+   "tipo": "medida",
+   "bloque": "Campo y mundo rural",
+   "objetivo": "Defender el sector pesquero",
+   "titulo": "Renovar y modernizar la flota pesquera",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 51,
+     "extracto": "pp-0227",
+     "cita": "un régimen competitivo para los buques españoles, renovación de flota y fiscalidad adaptada."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 34,
+     "extracto": "vox-0053",
+     "cita": "reforzando la competitividad, la modernización de la flota, el relevo generacional y la continuidad de las explotaciones pesqueras familiares"
+    }
+   ]
+  },
+  {
+   "id": "o-defender-la-caza-y-su-papel-en-el",
+   "tipo": "objetivo",
+   "bloque": "Campo y mundo rural",
+   "titulo": "Defender la caza y su papel en el medio rural",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 35,
+      "extracto": "vox-0059",
+      "cita": "Defensa de la caza como actividad esencial para el control de las poblaciones y para la protección de las explotaciones agrícolas y ganaderas"
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Reducir las trabas a la caza sostenible",
+     "citas": [
+      {
+       "pagina": 51,
+       "extracto": "pp-0226",
+       "cita": "Reduciremos las trabas a la caza sostenible y respaldaremos su contribución a la economía de los pueblos y al mantenimiento de la biodiversidad."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-defender-y-promover-la-tauromaquia",
+   "tipo": "objetivo",
+   "bloque": "Campo y mundo rural",
+   "titulo": "Defender y promover la tauromaquia",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 43,
+      "extracto": "vox-0077",
+      "cita": "Defensa de la Tauromaquia y promoción de la difusión del arte taurino y potenciación del conjunto de actividades alrededor de esta tradición."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Restituir el Premio Nacional de Tauromaquia",
+     "citas": [
+      {
+       "pagina": 38,
+       "extracto": "pp-0152",
+       "cita": "Recuperaremos el respeto y la promoción de las expresiones que mejor combinan tradición y futuro, empezando por la restitución del Premio Nacional de Tauromaquia"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-aumentar-la-inversion-en-infraestructuras-para-vertebrar-el",
+   "tipo": "objetivo",
+   "bloque": "Infraestructuras y transporte",
+   "titulo": "Aumentar la inversión en infraestructuras para vertebrar el territorio",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 61,
+      "extracto": "vox-0112",
+      "cita": "Todas las inversiones en infraestructuras deben diseñarse pensando en el interés del conjunto de los españoles y con el fin de conectar los distintos territorios que conforman España."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Aprobar un Plan Nacional de Infraestructuras con más inversión"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Priorizar en los presupuestos el mantenimiento y la seguridad de las infraestructuras",
+     "citas": [
+      {
+       "pagina": 36,
+       "extracto": "pp-0132",
+       "cita": "EL MANTENIMIENTO Y LA SEGURIDAD DE LAS INFRAESTRUCTURAS TENDRÁN PRIORIDAD EN LOS PRESUPUESTOS."
+      }
+     ]
+    },
+    {
+     "titulo": "Evaluar la eficiencia de las inversiones y su contribución a la vertebración",
+     "citas": [
+      {
+       "pagina": 36,
+       "extracto": "pp-0132",
+       "cita": "Evaluaremos la eficiencia de las inversiones y su contribución a la vertebración territorial."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-aprobar-un-plan-nacional-de-infraestructuras-con-mas",
+   "tipo": "medida",
+   "bloque": "Infraestructuras y transporte",
+   "objetivo": "Aumentar la inversión en infraestructuras para vertebrar el territorio",
+   "titulo": "Aprobar un Plan Nacional de Infraestructuras con más inversión",
+   "grado": "parecida",
+   "matiz": "El PP moviliza con el sector privado más de 300.000 millones en 15 años para vías, Alta Velocidad, Cercanías e infraestructuras hidráulicas y energéticas; Vox no fija cifra e incluye también telecomunicaciones, nodos logísticos y puertos.",
+   "pp": [
+    {
+     "pagina": 36,
+     "extracto": "pp-0133",
+     "cita": "movilizaremos, junto con el sector privado, más de 300.000 millones en los próximos 15 años para impulsar autovías y redes viarias, Alta Velocidad y Cercanías e infraestructuras hidráulicas y energéticas a través de un Plan Nacional de Infraestructuras."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 61,
+     "extracto": "vox-0112",
+     "cita": "Aumento de la inversión en infraestructuras que incluya, al menos, red de carreteras, red ferroviaria, infraestructuras hidráulicas y de contención de inundaciones, telecomunicaciones, nodos logísticos, transporte y puertos."
+    }
+   ]
+  },
+  {
+   "id": "o-recuperar-la-seguridad-y-la-fiabilidad-del-ferrocarril",
+   "tipo": "objetivo",
+   "bloque": "Infraestructuras y transporte",
+   "titulo": "Recuperar la seguridad y la fiabilidad del ferrocarril",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Priorizar la seguridad y el mantenimiento de la red ferroviaria",
+    "Mejorar los servicios de Cercanías",
+    "Auditar el estado de la red",
+    "Modernizar las líneas ferroviarias convencionales"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Aprobar un plan de atención urgente a pasajeros de trenes detenidos",
+     "citas": [
+      {
+       "pagina": 36,
+       "extracto": "pp-0134",
+       "cita": "Aprobaremos un plan de atención urgente a los pasajeros cuando un tren quede detenido durante el trayecto."
+      }
+     ]
+    },
+    {
+     "titulo": "Hacer efectivas las indemnizaciones por retrasos",
+     "citas": [
+      {
+       "pagina": 36,
+       "extracto": "pp-0135",
+       "cita": "Haremos efectivas las indemnizaciones por retrasos."
+      }
+     ]
+    },
+    {
+     "titulo": "Abrir nuevas conexiones de Alta Velocidad solo con la seguridad del servicio garantizada",
+     "citas": [
+      {
+       "pagina": 36,
+       "extracto": "pp-0135",
+       "cita": "Las nuevas conexiones se realizarán progresivamente, cuando esté garantizada la seguridad del servicio existente, y se ejecutarán con calendarios realistas, financiación asegurada y previsión de sus costes de mantenimiento."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-priorizar-la-seguridad-y-el-mantenimiento-de-la",
+   "tipo": "medida",
+   "bloque": "Infraestructuras y transporte",
+   "objetivo": "Recuperar la seguridad y la fiabilidad del ferrocarril",
+   "titulo": "Priorizar la seguridad y el mantenimiento de la red ferroviaria",
+   "grado": "parecida",
+   "matiz": "El PP da prioridad al mantenimiento de todas las infraestructuras y renueva vías y trenes del AVE, empezando por el corredor a Andalucía; Vox prioriza la seguridad y el mantenimiento de la red ferroviaria.",
+   "pp": [
+    {
+     "pagina": 36,
+     "extracto": "pp-0132",
+     "cita": "Daremos prioridad al mantenimiento de las infraestructuras que deben unir a personas y territorios con seguridad, calidad y puntualidad."
+    },
+    {
+     "pagina": 36,
+     "extracto": "pp-0135",
+     "cita": "Renovaremos las vías y trenes más antiguos, e intensificaremos el mantenimiento preventivo para reducir progresivamente averías y retrasos, empezando por el Corredor de Alta Velocidad a Andalucía."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 61,
+     "extracto": "vox-0113",
+     "cita": "Prioridad a la seguridad ferroviaria, al mantenimiento de una red abandonada e infradotada"
+    }
+   ]
+  },
+  {
+   "id": "m-mejorar-los-servicios-de-cercanias",
+   "tipo": "medida",
+   "bloque": "Infraestructuras y transporte",
+   "objetivo": "Recuperar la seguridad y la fiabilidad del ferrocarril",
+   "titulo": "Mejorar los servicios de Cercanías",
+   "grado": "parecida",
+   "matiz": "El PP renueva vías, trenes y equipos de Cercanías y Rodalies, empezando por las líneas con más incidencias, y refuerza frecuencias; Vox da prioridad a los servicios de Cercanías y de Media Distancia.",
+   "pp": [
+    {
+     "pagina": 36,
+     "extracto": "pp-0136",
+     "cita": "TAMBIÉN RECUPERAREMOS LA FIABILIDAD DE LAS REDES DE CERCANÍAS Y RODALIES. Actuaremos progresivamente, empezando por las líneas que concentran más averías, retrasos y cancelaciones. Renovaremos las vías, los trenes y los equipos priorizando la seguridad y reforzando las frecuencias de acuerdo con la demanda."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 61,
+     "extracto": "vox-0113",
+     "cita": "y a los servicios de Cercanías y Media Distancia."
+    }
+   ]
+  },
+  {
+   "id": "m-auditar-el-estado-de-la-red",
+   "tipo": "medida",
+   "bloque": "Infraestructuras y transporte",
+   "objetivo": "Recuperar la seguridad y la fiabilidad del ferrocarril",
+   "titulo": "Auditar el estado de la red",
+   "grado": "parecida",
+   "matiz": "El PP auditará el funcionamiento del conjunto de las infraestructuras y analizará las más de 1.000 limitaciones temporales de velocidad; Vox audita el estado de la red ferroviaria.",
+   "pp": [
+    {
+     "pagina": 36,
+     "extracto": "pp-0132",
+     "cita": "corregiremos las ineficiencias generadas por el abandono continuado de los últimos años, auditaremos su funcionamiento y solventaremos las necesidades urgentes con la mayor celeridad."
+    },
+    {
+     "pagina": 36,
+     "extracto": "pp-0134",
+     "cita": "Analizaremos las más de 1.000 limitaciones temporales de velocidad y cuantificaremos las inversiones necesarias para abordarlas, estableciendo prioridades a corto y medio plazo."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 61,
+     "extracto": "vox-0113",
+     "cita": "Auditoría del estado de la red."
+    }
+   ]
+  },
+  {
+   "id": "m-modernizar-las-lineas-ferroviarias-convencionales",
+   "tipo": "medida",
+   "bloque": "Infraestructuras y transporte",
+   "objetivo": "Recuperar la seguridad y la fiabilidad del ferrocarril",
+   "titulo": "Modernizar las líneas ferroviarias convencionales",
+   "grado": "parecida",
+   "matiz": "El PP moderniza las infraestructuras clave de la red convencional y mejora sus servicios; Vox moderniza y electrifica las líneas convencionales para conectar ciudades pequeñas y la España rural.",
+   "pp": [
+    {
+     "pagina": 36,
+     "extracto": "pp-0137",
+     "cita": "Modernizaremos las infraestructuras clave de la red convencional y mejoraremos sus servicios."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 61,
+     "extracto": "vox-0113",
+     "cita": "Modernización y electrificación de las líneas convencionales para conectar también las ciudades pequeñas y la España rural."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-igualdad-de-acceso-a-la-sanidad",
+   "tipo": "objetivo",
+   "bloque": "Sanidad",
+   "titulo": "Garantizar la igualdad de acceso a la sanidad en toda España",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 53,
+      "extracto": "pp-0240",
+      "cita": "Aseguraremos la igualdad en el acceso a la prevención, al diagnóstico, a la atención y a los tratamientos innovadores en toda España."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 37,
+      "extracto": "vox-0060",
+      "cita": "Misma atención de calidad para todos los españoles"
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Crear una tarjeta sanitaria única con historia clínica compartida en toda España"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Impulsar un Pacto de Estado por la Sanidad Pública con las comunidades",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0238",
+       "cita": "Impulsaremos un gran Pacto de Estado por la Sanidad Pública con las Comunidades Autónomas. El Estado ejercerá sus competencias de coordinación sanitaria para garantizar la cohesión del sistema y la igualdad de acceso a sus prestaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Hacer de la sanidad un pilar del nuevo sistema de financiación autonómica",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0238",
+       "cita": "El nuevo sistema de financiación autonómica tendrá en la sanidad uno de sus pilares y garantizará recursos suficientes para asegurar la sostenibilidad de la sanidad pública"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-crear-una-tarjeta-sanitaria-unica-con-historia-clinica",
+   "tipo": "medida",
+   "bloque": "Sanidad",
+   "objetivo": "Garantizar la igualdad de acceso a la sanidad en toda España",
+   "titulo": "Crear una tarjeta sanitaria única con historia clínica compartida en toda España",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 31,
+     "extracto": "pp-0106",
+     "cita": "HABRÁ UNA TARJETA Y UN HISTORIAL ÚNICOS."
+    },
+    {
+     "pagina": 31,
+     "extracto": "pp-0106",
+     "cita": "Un paciente que se desplace será atendido con su historia clínica y social completa en toda España."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 37,
+     "extracto": "vox-0060",
+     "cita": "tarjeta sanitaria única con historia clínica compartida en todo el territorio nacional."
+    }
+   ]
+  },
+  {
+   "id": "o-reducir-las-listas-de-espera",
+   "tipo": "objetivo",
+   "bloque": "Sanidad",
+   "titulo": "Reducir las listas de espera",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Aprobar un plan nacional de reducción de listas de espera"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": [
+    {
+     "titulo": "Fomentar la colaboración público-privada para reducir demoras",
+     "citas": [
+      {
+       "pagina": 37,
+       "extracto": "vox-0062",
+       "cita": "Fomento de la colaboración público-privada cuando ayude efectivamente a reducir demoras, con transparencia, evaluación de calidad y control del gasto."
+      }
+     ]
+    },
+    {
+     "titulo": "Publicar indicadores periódicos y comparables de listas de espera",
+     "citas": [
+      {
+       "pagina": 37,
+       "extracto": "vox-0062",
+       "cita": "Publicación de indicadores comparables y periódicos de listas de espera, actividad y resultados."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-aprobar-un-plan-nacional-de-reduccion-de-listas",
+   "tipo": "medida",
+   "bloque": "Sanidad",
+   "objetivo": "Reducir las listas de espera",
+   "titulo": "Aprobar un plan nacional de reducción de listas de espera",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 52,
+     "extracto": "pp-0238",
+     "cita": "pondremos en marcha, de acuerdo con las Comunidades Autónomas y respetando sus competencias de gestión, un plan urgente de reducción de listas de espera para asegurar una atención ágil y de calidad."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 37,
+     "extracto": "vox-0062",
+     "cita": "Plan nacional de reducción de listas de espera y mejora de la atención sanitaria. Reorganizar circuitos asistenciales, mejorar la capacidad diagnóstica y la actividad quirúrgica y facilitar derivaciones entre centros y territorios."
+    }
+   ]
+  },
+  {
+   "id": "o-reforzar-la-atencion-primaria",
+   "tipo": "objetivo",
+   "bloque": "Sanidad",
+   "titulo": "Reforzar la Atención Primaria",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 37,
+      "extracto": "vox-0061",
+      "cita": "Refuerzo de la atención primaria y pediátrica en todo el territorio nacional. Mejorar su accesibilidad y capacidad asistencial, con especial atención a las zonas rurales y de difícil cobertura"
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Incorporar al menos 4.500 médicos más en Atención Primaria",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0239",
+       "cita": "En Atención Primaria, al menos 4.500 médicos más."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-mejorar-las-condiciones-y-plantillas-de-los-profesionales",
+   "tipo": "objetivo",
+   "bloque": "Sanidad",
+   "titulo": "Mejorar las condiciones y plantillas de los profesionales sanitarios",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Reforzar las plantillas de médicos, enfermeras y demás profesionales sanitarios",
+    "Mejorar las retribuciones y condiciones laborales de los sanitarios",
+    "Incentivar las plazas sanitarias de difícil cobertura"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Aprobar una clasificación profesional que reconozca la formación de los sanitarios",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0239",
+       "cita": "aprobaremos una clasificación profesional que reconozca su formación, su capacitación y su responsabilidad."
+      }
+     ]
+    },
+    {
+     "titulo": "Aumentar la oferta de formación sanitaria especializada",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0239",
+       "cita": "Aumentaremos la oferta de formación sanitaria especializada para cubrir las necesidades asistenciales de los españoles"
+      }
+     ]
+    },
+    {
+     "titulo": "Reconocer a los médicos un ámbito de negociación propio",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0239",
+       "cita": "Atenderemos la singularidad de los médicos reconociendo un ámbito de negociación propio sobre sus condiciones laborales"
+      }
+     ]
+    },
+    {
+     "titulo": "Reducir la duración de las guardias médicas",
+     "citas": [
+      {
+       "pagina": 52,
+       "extracto": "pp-0239",
+       "cita": "Abordaremos la reducción de la duración de las guardias médicas mediante una planificación adecuada de los recursos humanos"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Crear una carrera profesional basada en formación, experiencia y méritos",
+     "citas": [
+      {
+       "pagina": 37,
+       "extracto": "vox-0063",
+       "cita": "carrera profesional basada en formación, experiencia y méritos."
+      }
+     ]
+    },
+    {
+     "titulo": "Impulsar contratos estables y contratos puente tras la residencia",
+     "citas": [
+      {
+       "pagina": 37,
+       "extracto": "vox-0063",
+       "cita": "impulso de contratos estables y contratos puente tras la residencia"
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar un plan de retorno de los sanitarios que trabajan en el extranjero",
+     "citas": [
+      {
+       "pagina": 37,
+       "extracto": "vox-0063",
+       "cita": "un programa de retorno de sanitarios españoles que trabajan en el extranjero."
+      },
+      {
+       "pagina": 37,
+       "extracto": "vox-0063",
+       "cita": "Plan para promover el retorno de los profesionales sanitarios que se han marchado al extranjero"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-las-plantillas-de-medicos-enfermeras-y-demas",
+   "tipo": "medida",
+   "bloque": "Sanidad",
+   "objetivo": "Mejorar las condiciones y plantillas de los profesionales sanitarios",
+   "titulo": "Reforzar las plantillas de médicos, enfermeras y demás profesionales sanitarios",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 52,
+     "extracto": "pp-0239",
+     "cita": "Incorporaremos, en coordinación con las Comunidades Autónomas, más profesionales al Sistema Nacional de Salud —médicos, enfermeras y resto de profesionales sanitarios— para contar con las plantillas que se necesitan hoy y en el futuro."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 37,
+     "extracto": "vox-0063",
+     "cita": "Refuerzo de plantillas médicas, de enfermería y personal administrativo."
+    }
+   ]
+  },
+  {
+   "id": "m-mejorar-las-retribuciones-y-condiciones-laborales-de-los",
+   "tipo": "medida",
+   "bloque": "Sanidad",
+   "objetivo": "Mejorar las condiciones y plantillas de los profesionales sanitarios",
+   "titulo": "Mejorar las retribuciones y condiciones laborales de los sanitarios",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 52,
+     "extracto": "pp-0239",
+     "cita": "mejoraremos las condiciones de trabajo, la conciliación y la retribución de los médicos y demás profesionales"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 37,
+     "extracto": "vox-0063",
+     "cita": "Mejorar las condiciones laborales y retributivas de todos los profesionales. Mejora progresiva de retribuciones, reconocimiento de guardias y turnos, conciliación efectiva"
+    }
+   ]
+  },
+  {
+   "id": "m-incentivar-las-plazas-sanitarias-de-dificil-cobertura",
+   "tipo": "medida",
+   "bloque": "Sanidad",
+   "objetivo": "Mejorar las condiciones y plantillas de los profesionales sanitarios",
+   "titulo": "Incentivar las plazas sanitarias de difícil cobertura",
+   "grado": "parecida",
+   "matiz": "El PP aplica los incentivos económicos y laborales a las plantillas de Ceuta y Melilla; Vox, a las plazas rurales o de difícil cobertura en general.",
+   "pp": [
+    {
+     "pagina": 54,
+     "extracto": "pp-0246",
+     "cita": "Aumentaremos las plantillas sanitarias con incentivos económicos y laborales por su condición de zonas de difícil cobertura"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 37,
+     "extracto": "vox-0063",
+     "cita": "Incentivos económicos y profesionales para plazas rurales o de difícil cobertura"
+    }
+   ]
+  }
+ ]
+}

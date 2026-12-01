@@ -1,0 +1,523 @@
+{
+ "evaluaciones": [
+  {
+   "id": "m-limpiar-y-conservar-los-cauces-y-barrancos",
+   "via": "Programa de conservación de cauces de las confederaciones hidrográficas (MITECO), con presupuesto, y convenios con ayuntamientos y comunidades para los tramos urbanos. No hace falta ley nueva.",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Es acción del Gobierno: las confederaciones ya tienen un programa de conservación de cauces. Los tramos urbanos corresponden a quien tiene la competencia urbanística. «Ampliar» cauces es una obra que altera el río y debe cumplir la Directiva Marco del Agua y la restauración de la naturaleza.",
+   "estado": "Existe el programa estatal de conservación de cauces. Desde 2023, las limpiezas sencillas (árboles muertos, restos) solo necesitan declaración responsable ante la confederación, y una instrucción de 25-4-2025 de la Secretaría de Estado de Medio Ambiente ordena estas actuaciones.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "En zonas urbanas, las obras en cauces corresponden a las administraciones con competencia en ordenación del territorio y urbanismo (ayuntamientos y comunidades), sin perjuicio de la confederación. El Estado puede financiarlas mediante convenios, pero no ejecutarlas por su cuenta.",
+     "fuentes": ["S1"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Limpiar es mantenimiento, pero ampliar un cauce modifica el río. La Directiva Marco del Agua solo admite nuevas modificaciones con interés público superior y sin alternativa ambientalmente mejor. El Reglamento de restauración de la naturaleza obliga además a recuperar ríos de curso libre, aunque prioriza retirar barreras que ya no sirvan contra inundaciones.",
+     "fuentes": ["S3", "S4"]},
+    {"tipo": "coste", "nivel": "bajo",
+     "texto": "Es gasto corriente de las confederaciones. Ampliar el programa depende de la dotación presupuestaria anual, sin otra barrera jurídica.",
+     "fuentes": ["S2"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 10/2001, de 5 de julio, del Plan Hidrológico Nacional (art. 28.4)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13042", "tipo": "norma", "dice": "Las actuaciones en cauces en zonas urbanas corresponden a las administraciones competentes en ordenación del territorio y urbanismo, sin perjuicio de las del organismo de cuenca; cabe financiarlas por convenio."},
+    {"id": "S2", "titulo": "MITECO: Programa de conservación de cauces", "url": "https://www.miteco.gob.es/es/agua/temas/delimitacion-y-restauracion-del-dominio-publico-hidraulico/estrategia-nacional-restauracion-rios/conservacion.html", "tipo": "oficial", "dice": "Describe el programa de conservación de cauces, la instrucción de 25-4-2025 y la declaración responsable para actuaciones sencillas tras la reforma del art. 52 del RDPH en 2023."},
+    {"id": "S3", "titulo": "Directiva 2000/60/CE, marco del agua (art. 4.7)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2000-82524", "tipo": "norma", "dice": "Las nuevas modificaciones solo se admiten si hay «interés público superior» y los beneficios no pueden lograrse por medios que sean una opción medioambiental significativamente mejor."},
+    {"id": "S4", "titulo": "Reglamento (UE) 2024/1991, relativo a la restauración de la naturaleza (art. 9)", "url": "https://boe.es/doue/2024/1991/L00001-00093.pdf", "tipo": "norma", "dice": "Obliga a inventariar y eliminar barreras para lograr 25.000 km de ríos de curso libre en 2030, priorizando las obsoletas que ya no se necesiten, entre otras cosas, contra inundaciones."}
+   ]
+  },
+  {
+   "id": "m-ejecutar-las-obras-hidraulicas-necesarias-contra-las-inundaciones",
+   "via": "Declaración de interés general y proyectos del MITECO (art. 46 del Texto Refundido de la Ley de Aguas), con evaluación ambiental y dotación en los Presupuestos.",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Puede hacerse con los Presupuestos y la gestión del MITECO. Cada obra exige estudio de viabilidad y evaluación ambiental. Las presas y embalses deben justificar interés público superior y que no hay alternativa ambientalmente mejor. Los plazos de proyecto y obra son de varios años.",
+   "estado": "En noviembre de 2025 el MITECO licitó por 3,8 millones la redacción de 10 proyectos contra inundaciones en la zona de la DANA, con 36 meses de plazo, dentro del Plan de mejora de la resiliencia.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Una presa o un embalse nuevos modifican masas de agua. La Directiva Marco del Agua solo lo permite con interés público superior y si no hay otra opción ambientalmente mejor. La versión del PP («donde estén técnicamente justificadas») encaja con esa exigencia si se documenta.",
+     "fuentes": ["S2"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Antes de declarar una obra de interés general hace falta un informe de viabilidad económica, técnica, social y ambiental. Las presas grandes requieren evaluación ambiental ordinaria. Solo redactar los proyectos lleva unos tres años.",
+     "fuentes": ["S1", "S3", "S4"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "La AIReF prevé que el gasto primario neto crezca por encima de lo comprometido con Bruselas, así que nuevas inversiones exigirán ajustes en otras partidas.",
+     "fuentes": ["S5"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Real Decreto Legislativo 1/2001, texto refundido de la Ley de Aguas (art. 46)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-14276", "tipo": "norma", "dice": "Son de interés general las obras de control, defensa y protección del dominio público hidráulico; antes de declararlas hace falta un informe de viabilidad económica, técnica, social y ambiental."},
+    {"id": "S2", "titulo": "Directiva 2000/60/CE, marco del agua (art. 4.7)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2000-82524", "tipo": "norma", "dice": "Nuevas modificaciones solo con «interés público superior» y si los beneficios no pueden lograrse con una opción medioambiental significativamente mejor."},
+    {"id": "S3", "titulo": "Ley 21/2013, de 9 de diciembre, de evaluación ambiental (anexo I)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913", "tipo": "norma", "dice": "Somete a evaluación ambiental ordinaria las presas que almacenen más de 10 hm³ nuevos o inunden más de 100 ha."},
+    {"id": "S4", "titulo": "MITECO licita la redacción de 10 proyectos para reducir el riesgo de inundación (17-11-2025)", "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2025/noviembre/el-miteco-licita-la-redaccion-de-10-proyectos-para-reducir-el-ri.html", "tipo": "oficial", "dice": "Licitación de 3,8 millones para redactar 10 proyectos, con 36 meses de plazo que incluyen la tramitación ambiental."},
+    {"id": "S5", "titulo": "AIReF: La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026, pese a los mecanismos de flexibilidad (4-11-2026)", "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/", "tipo": "oficial", "dice": "Estima un crecimiento medio del gasto primario neto del 5,7 % anual en 2026-2028, frente al 3,2 % comprometido, y ve necesarias medidas para cumplir con Europa."}
+   ]
+  },
+  {
+   "id": "o-prevenir-los-incendios-con-la-gestion-y-el",
+   "via": "Reforma de la Ley 43/2003 de Montes, más medios en los Presupuestos y, para endurecer penas, ley orgánica que modifique los arts. 352-353 del Código Penal.",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "PP y Vox tienen la mayoría absoluta que exige endurecer penas por ley orgánica y pueden reformar la Ley de Montes. El límite está en el reparto de competencias: la gestión forestal y la extinción son de las comunidades, y las restricciones de las directivas europeas siguen vigentes.",
+   "estado": "El Código Penal castiga el incendio forestal con 1 a 5 años de prisión y hasta 6 si hay agravantes, sin cambios desde 2015. En 2026 ardieron 254.730 hectáreas hasta el 17 de agosto.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La ley estatal de montes es legislación básica (art. 149.1.23.ª CE) y el TC la avaló en la STC 84/2013, pero deja margen a las comunidades. Ellas gestionan los montes y dirigen la extinción; los medios estatales se movilizan a petición suya.",
+     "fuentes": ["S1", "S2", "S5"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Las medidas de Vox para revisar restricciones ambientales chocan con la Directiva de hábitats en los espacios Red Natura: los planes con efectos apreciables necesitan evaluación adecuada, salvo los ligados a la gestión del propio espacio.",
+     "fuentes": ["S6"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Adaptar la fiscalidad al ciclo del monte (medida del PP) supone beneficios fiscales en IRPF o Sociedades. Su coste no está estimado y compite con un gasto que la AIReF ya ve por encima de lo comprometido.",
+     "fuentes": ["S7"]},
+    {"tipo": "rango", "nivel": "bajo",
+     "texto": "Endurecer las penas de prisión (medida de Vox) exige ley orgánica, porque afecta a la libertad. PP y Vox suman la mayoría absoluta necesaria.",
+     "fuentes": ["S3", "S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 43/2003, de 21 de noviembre, de Montes", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21339", "tipo": "norma", "dice": "Es casi entera legislación básica (DF 2.ª); el Estado aporta medios de apoyo a las comunidades en la extinción (art. 7.2.c) y prevé incentivos por externalidades (art. 65)."},
+    {"id": "S2", "titulo": "STC 84/2013, de 11 de abril", "url": "https://hj.tribunalconstitucional.es/HJ/docs/BOE/BOE-A-2013-4904.pdf", "tipo": "jurisprudencia", "dice": "Avala como legislación básica estatal, al amparo del art. 149.1.23.ª CE, la prohibición de cambiar el uso forestal tras un incendio, dejando margen de desarrollo autonómico."},
+    {"id": "S3", "titulo": "Ley Orgánica 10/1995, del Código Penal (arts. 352-353)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444", "tipo": "norma", "dice": "El incendio forestal se castiga con prisión de 1 a 5 años, y de 3 a 6 años en los supuestos agravados."},
+    {"id": "S4", "titulo": "STC 140/1986, de 11 de noviembre", "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/703", "tipo": "jurisprudencia", "dice": "Las normas penales que prevén penas privativas de libertad «deben tener carácter de Orgánicas» (arts. 81.1 y 17.1 CE)."},
+    {"id": "S5", "titulo": "MITECO: la superficie forestal afectada por incendios se sitúa en 254.730 hectáreas (18-8-2026)", "url": "https://www.miteco.gob.es/en/prensa/ultimas-noticias/2026/agosto/la-superficie-forestal-afectada-por-incendios-se-situa-en-254-73.html", "tipo": "oficial", "dice": "254.730 hectáreas afectadas hasta el 17 de agosto; «Los medios estatales se movilizan a petición de las comunidades autónomas»."},
+    {"id": "S6", "titulo": "Directiva 92/43/CEE, relativa a la conservación de los hábitats (art. 6.3)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-1992-81200", "tipo": "norma", "dice": "Los planes o proyectos que puedan afectar de forma apreciable a un lugar Red Natura se someten a evaluación adecuada, salvo los relacionados directamente con su gestión."},
+    {"id": "S7", "titulo": "AIReF: La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026, pese a los mecanismos de flexibilidad (4-11-2026)", "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/", "tipo": "oficial", "dice": "Estima un crecimiento medio del gasto primario neto del 5,7 % anual en 2026-2028, frente al 3,2 % comprometido, y ve necesarias medidas para cumplir con Europa."}
+   ]
+  },
+  {
+   "id": "m-aumentar-los-medios-humanos-y-materiales-contra-los",
+   "via": "Más dotación en los Presupuestos para brigadas y medios aéreos estatales del MITECO, y protocolos de coordinación con comunidades y ayuntamientos.",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Ampliar los medios estatales depende de los Presupuestos y de contratos o compras de aeronaves con plazos largos. La extinción la dirigen las comunidades y los bomberos son autonómicos o locales, así que los protocolos comunes que propone Vox requieren acuerdo con ellos.",
+   "estado": "En mayo de 2026 el Gobierno anunció que la flota estatal contará con 15 aviones anfibios, con la incorporación prevista de 7 DHC-515. El Estado moviliza sus medios a petición de las comunidades.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "El Estado aporta medios de apoyo, pero la extinción y los servicios de bomberos son de las comunidades y entidades locales. Los protocolos y la coordinación que propone Vox necesitan su acuerdo.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "Los aviones anfibios se fabrican bajo pedido y con entregas a varios años; parte de la flota estatal anunciada sigue pendiente de llegar.",
+     "fuentes": ["S3"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Más brigadas y aeronaves son gasto estructural. La AIReF ya prevé que el gasto supere la senda comprometida con la UE.",
+     "fuentes": ["S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 43/2003, de 21 de noviembre, de Montes (art. 7.2.c)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21339", "tipo": "norma", "dice": "Corresponde a la Administración General del Estado el despliegue de medios estatales de apoyo a las comunidades autónomas para la extinción de incendios forestales."},
+    {"id": "S2", "titulo": "MITECO: la superficie forestal afectada por incendios se sitúa en 254.730 hectáreas (18-8-2026)", "url": "https://www.miteco.gob.es/en/prensa/ultimas-noticias/2026/agosto/la-superficie-forestal-afectada-por-incendios-se-situa-en-254-73.html", "tipo": "oficial", "dice": "«Los medios estatales se movilizan a petición de las comunidades autónomas»; 8.753 horas de vuelo en la campaña."},
+    {"id": "S3", "titulo": "Transcripción de la intervención del presidente del Gobierno sobre incendios forestales (21-5-2026)", "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2026/20260521-transcripcion-sanchez-incendio-forestales.aspx", "tipo": "oficial", "dice": "«Vamos a contar con una flota de quince aviones anfibios», con «la incorporación prevista ya de siete nuevas aeronaves DHC-515»."},
+    {"id": "S4", "titulo": "AIReF: La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026, pese a los mecanismos de flexibilidad (4-11-2026)", "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/", "tipo": "oficial", "dice": "Estima un crecimiento medio del gasto primario neto del 5,7 % anual en 2026-2028, frente al 3,2 % comprometido, y ve necesarias medidas para cumplir con Europa."}
+   ]
+  },
+  {
+   "id": "m-flexibilizar-la-normativa-forestal-para-facilitar-la-prevencion",
+   "via": "Ley ordinaria que modifique la Ley 43/2003 de Montes (legislación básica) y reglamentos con modelos de ordenación predefinidos.",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Reformar la Ley de Montes está al alcance de una ley ordinaria. Pero las restricciones que vienen de directivas europeas, como la evaluación en espacios Red Natura, no se pueden suprimir, y las comunidades pueden mantener normas de protección más estrictas.",
+   "estado": "La Ley de Montes se modificó por última vez con la Ley 4/2024 (BOE de 9-11-2024).",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "La Directiva de hábitats exige evaluación adecuada de planes y proyectos que afecten de forma apreciable a la Red Natura. Los trabajos ligados a la gestión del espacio quedan fuera, así que un modelo de ordenación integrado en esa gestión es la vía compatible. La versión de Vox solo cabe en lo que no venga del derecho europeo.",
+     "fuentes": ["S3"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "El Estado fija la legislación básica sobre montes y medio ambiente, pero las comunidades gestionan los montes y pueden establecer normas adicionales de protección. Flexibilizar la ley estatal no rebaja automáticamente las normas autonómicas.",
+     "fuentes": ["S2", "S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 43/2003, de 21 de noviembre, de Montes", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21339", "tipo": "norma", "dice": "Texto consolidado con última actualización de 9-11-2024; la disposición final segunda declara básica casi toda la ley al amparo del art. 149.1.23.ª CE."},
+    {"id": "S2", "titulo": "Constitución Española (arts. 148.1.8.ª y 149.1.23.ª)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "Las comunidades pueden asumir «los montes y aprovechamientos forestales»; el Estado dicta la legislación básica, «sin perjuicio» de normas adicionales de protección autonómicas."},
+    {"id": "S3", "titulo": "Directiva 92/43/CEE, relativa a la conservación de los hábitats (art. 6.3 y 6.4)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-1992-81200", "tipo": "norma", "dice": "Planes o proyectos no relacionados con la gestión del lugar y con efectos apreciables requieren evaluación adecuada de sus repercusiones."},
+    {"id": "S4", "titulo": "STC 84/2013, de 11 de abril", "url": "https://hj.tribunalconstitucional.es/HJ/docs/BOE/BOE-A-2013-4904.pdf", "tipo": "jurisprudencia", "dice": "La Ley de Montes es básica en virtud del art. 149.1.23.ª CE y deja a las comunidades margen de desarrollo."}
+   ]
+  },
+  {
+   "id": "o-frenar-la-despoblacion-del-medio-rural",
+   "via": "Ley ordinaria de medidas fiscales y Presupuestos, ayudas a empresas dentro del mapa de ayudas regionales de la UE y acuerdos con las comunidades para servicios y tributos cedidos.",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La mayoría de las medidas caben en leyes ordinarias y Presupuestos. Los límites: la vivienda nueva paga IVA obligatoriamente, las ayudas a negocios deben respetar las reglas de ayudas de Estado, los servicios de proximidad son autonómicos y el criterio de nacionalidad de Vox choca con el derecho de la UE.",
+   "estado": "Ya existen ayudas al funcionamiento en Soria, Teruel y Cuenca (rebajas de cotizaciones del 5 al 20 %) y deducciones autonómicas por residir en zonas rurales, como la de Castilla-La Mancha.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Eximir de impuestos a los jóvenes que compren vivienda (PP) no puede alcanzar al IVA de la vivienda nueva: la Directiva del IVA solo exime las entregas posteriores a la primera ocupación; como mucho cabe un tipo reducido para vivienda de política social. Sí cabe actuar sobre el impuesto de transmisiones de la vivienda usada, que gestionan las comunidades.",
+     "fuentes": ["S1"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Incentivar negocios en zonas concretas es una ayuda de Estado. Cabe dentro del mapa de ayudas regionales, como ya se hizo en Soria, Teruel y Cuenca, o con notificación a la Comisión.",
+     "fuentes": ["S2", "S3"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Los servicios de proximidad (sanidad, servicios sociales, transporte) y el impuesto de transmisiones son autonómicos. El Estado puede financiar o pactar, no gestionar.",
+     "fuentes": ["S4", "S6"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "Vincular el reparto de la PAC a la despoblación (Vox) tiene encaje parcial: el reglamento permite diferenciar la ayuda básica a la renta por grupos de territorios con condiciones socioeconómicas o agronómicas similares.",
+     "fuentes": ["S5"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Directiva 2006/112/CE, relativa al sistema común del IVA (arts. 12.1.a y 135.1.j y anexo III)", "url": "https://www.boe.es/doue/2006/347/L00001-00118.pdf", "tipo": "norma", "dice": "Exime solo las entregas de edificios posteriores a la primera ocupación; la primera entrega queda sujeta. El anexo III admite tipo reducido para vivienda de política social."},
+    {"id": "S2", "titulo": "Tratado de Funcionamiento de la UE, versión consolidada (art. 107)", "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf", "tipo": "norma", "dice": "Las ayudas estatales que falseen la competencia favoreciendo a determinadas empresas son incompatibles, salvo excepciones como el desarrollo de regiones desfavorecidas (art. 107.3)."},
+    {"id": "S3", "titulo": "La Moncloa: medidas contra la despoblación en Soria, Teruel y Cuenca (13-10-2022)", "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transicion-ecologica/Paginas/2022/131022-medidas-despoblacion.aspx", "tipo": "oficial", "dice": "Ayudas al funcionamiento con bonificaciones de cotizaciones del 5 al 20 %, «en consonancia con» el mapa de ayudas regionales de la UE."},
+    {"id": "S4", "titulo": "AEAT, Manual IRPF 2025: deducción de Castilla-La Mancha por residencia habitual en zonas rurales", "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/residencia-habitual-zonas-rurales.html", "tipo": "oficial", "dice": "Deducción del 10 al 25 % de la cuota autonómica para residentes en zonas rurales en riesgo de despoblación (art. 12 bis de la Ley 8/2013)."},
+    {"id": "S5", "titulo": "Reglamento (UE) 2021/2115, sobre los planes estratégicos de la PAC (art. 22.2)", "url": "https://www.boe.es/doue/2021/435/L00001-00186.pdf", "tipo": "norma", "dice": "La ayuda básica a la renta puede diferenciarse por grupos de territorios con condiciones socioeconómicas o agronómicas similares."},
+    {"id": "S6", "titulo": "Constitución Española (art. 148.1)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148", "tipo": "norma", "dice": "Enumera competencias que pueden asumir las comunidades, como ordenación del territorio, urbanismo y vivienda, asistencia social y sanidad e higiene."}
+   ]
+  },
+  {
+   "id": "m-bajar-los-impuestos-a-quienes-viven-en-zonas",
+   "via": "Ley ordinaria tributaria estatal (deducciones en IRPF y Sociedades) para la parte estatal; leyes autonómicas para el tramo cedido.",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Una deducción por residir en zonas despobladas cabe en ley ordinaria y ya existe en comunidades. Tal como lo formula Vox, limitado a «residentes españoles» y «españoles», choca con la prohibición europea de discriminar por nacionalidad. Las rebajas a quien invierte o produce son ayudas de Estado.",
+   "estado": "Varias comunidades ya aplican deducciones por residir en zonas rurales; Castilla-La Mancha descuenta entre el 10 y el 25 % de su cuota de IRPF.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "Reservar la ventaja a los españoles (Vox) discrimina por nacionalidad, prohibido por el art. 18 TFUE. Los trabajadores de otros Estados miembros tienen derecho a las mismas ventajas fiscales que los nacionales. Un criterio de residencia, como el del PP o el de Castilla-La Mancha, evita el problema.",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Bajar impuestos a quien invierte y produce en zonas concretas favorece a determinadas empresas: es ayuda de Estado. Debe encajar en el mapa de ayudas regionales o notificarse a la Comisión.",
+     "fuentes": ["S1", "S4"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La mitad del IRPF y otros tributos están cedidos a las comunidades, que fijan su propio tramo. El Estado solo puede rebajar su parte; la rebaja completa necesita a las comunidades.",
+     "fuentes": ["S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Tratado de Funcionamiento de la UE, versión consolidada (arts. 18 y 107)", "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf", "tipo": "norma", "dice": "Se prohíbe toda discriminación por razón de nacionalidad (art. 18); las ayudas estatales selectivas son incompatibles salvo excepciones (art. 107)."},
+    {"id": "S2", "titulo": "Reglamento (UE) 492/2011, relativo a la libre circulación de los trabajadores (art. 7.2)", "url": "https://www.boe.es/doue/2011/141/L00001-00012.pdf", "tipo": "norma", "dice": "El trabajador de otro Estado miembro «se beneficiará de las mismas ventajas sociales y fiscales que los trabajadores nacionales»."},
+    {"id": "S3", "titulo": "AEAT, Manual IRPF 2025: deducción de Castilla-La Mancha por residencia habitual en zonas rurales", "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/residencia-habitual-zonas-rurales.html", "tipo": "oficial", "dice": "Deducción autonómica del 10 al 25 % de la cuota por residencia habitual en zonas rurales, basada en la residencia y no en la nacionalidad."},
+    {"id": "S4", "titulo": "La Moncloa: medidas contra la despoblación en Soria, Teruel y Cuenca (13-10-2022)", "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transicion-ecologica/Paginas/2022/131022-medidas-despoblacion.aspx", "tipo": "oficial", "dice": "Las ayudas al funcionamiento por despoblación se aplican «en consonancia con» el mapa de ayudas regionales de la UE."}
+   ]
+  },
+  {
+   "id": "o-compensar-los-costes-de-la-insularidad-y-la",
+   "via": "Declaraciones de obligación de servicio público, inversiones y ayudas al transporte en los Presupuestos; para el IGIC y el AIEM, reforma de la Ley 20/1991 con informe previo de Canarias.",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las rutas de servicio público, las inversiones y las ayudas al transporte dependen del Gobierno y los Presupuestos. Rebajar el IGIC y suprimir el AIEM (Vox) toca impuestos cuyos tipos fija Canarias y cuyos ingresos son de Canarias y los cabildos, y exige oír al Parlamento canario.",
+   "estado": "En octubre de 2026 el Gobierno destinó 120 millones del Fondo de Contingencia a ayudas al transporte en Canarias, Baleares, Ceuta y Melilla. La UE autoriza las exenciones del AIEM hasta el 31-12-2027.",
+   "obstaculos": [
+    {"tipo": "competencias", "nivel": "alto",
+     "texto": "Rebajar el IGIC y suprimir el AIEM (Vox) toca recursos del régimen canario. Los tipos del IGIC los fija una ley canaria por delegación estatal; su recaudación es de la comunidad (50,35 %) y los cabildos (49,65 %), y el AIEM es recurso del REF. Hacerlo desde el Estado exige reformar la Ley 20/1991 y quita ingresos que el Estatuto declara adicionales.",
+     "fuentes": ["S1"]},
+    {"tipo": "rango", "nivel": "medio",
+     "texto": "Modificar el régimen económico y fiscal de Canarias exige informe previo del Parlamento canario, que solo es favorable si lo aprueban 2/3. Si es desfavorable por 2/3, interviene la Comisión Bilateral; pasados dos meses sin acuerdo, la tramitación sigue.",
+     "fuentes": ["S2", "S3"]},
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Las ayudas al transporte de residentes y mercancías son gasto anual del Estado, ya reforzado con el Fondo de Contingencia en 2026.",
+     "fuentes": ["S5"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "Las obligaciones de servicio público en rutas aéreas a regiones periféricas solo pueden imponerse en la medida necesaria para asegurar un servicio mínimo.",
+     "fuentes": ["S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 20/1991, de 7 de junio, de modificación de los aspectos fiscales del Régimen Económico Fiscal de Canarias (arts. 27, 64, 67 y 92)", "url": "https://www.boe.es/eli/es/l/1991/06/07/20/con", "tipo": "norma", "dice": "Los tipos del IGIC se regulan en la Ley canaria 4/2012 (art. 27); su recaudación se reparte 50,35 % comunidad y 49,65 % cabildos (art. 64); el AIEM es recurso del REF (art. 92)."},
+    {"id": "S2", "titulo": "Constitución Española (disposición adicional tercera)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229", "tipo": "norma", "dice": "La modificación del régimen económico y fiscal del archipiélago canario requiere informe previo de la Comunidad Autónoma."},
+    {"id": "S3", "titulo": "Ley Orgánica 1/2018, de reforma del Estatuto de Autonomía de Canarias (arts. 166 y 167)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-15138", "tipo": "norma", "dice": "El REF solo se modifica con informe previo del Parlamento canario y, si es desfavorable, tras la Comisión Bilateral (art. 167); sus recursos son adicionales a la financiación autonómica (art. 166.3)."},
+    {"id": "S4", "titulo": "Reglamento (CE) 1008/2008, sobre servicios aéreos en la Comunidad (art. 16)", "url": "https://www.boe.es/doue/2008/293/L00003-00020.pdf", "tipo": "norma", "dice": "Pueden imponerse obligaciones de servicio público en rutas a regiones periféricas «en la medida necesaria» para garantizar un servicio mínimo."},
+    {"id": "S5", "titulo": "Hacienda: 120 millones del Fondo de Contingencia para ayudas al transporte (27-10-2026)", "url": "https://www.hacienda.gob.es/eu-ES/Prensa/Noticias/Paginas/2026/20261027-NP-CM-AYUDAS-TRANSPORTE.aspx", "tipo": "oficial", "dice": "Aplica 120 millones del Fondo de Contingencia a subvenciones al transporte en Canarias, Baleares, Ceuta y Melilla."},
+    {"id": "S6", "titulo": "Decisión (UE) 2020/1792 del Consejo, relativa al AIEM", "url": "https://boe.es/doue/2020/402/L00013-00020.pdf", "tipo": "norma", "dice": "Autoriza, con base en el art. 349 TFUE, exenciones o reducciones del AIEM para productos locales hasta el 31-12-2027."}
+   ]
+  },
+  {
+   "id": "m-compensar-el-coste-de-vida-a-los-empleados",
+   "via": "Norma con rango de ley que habilite revisar la indemnización por residencia fuera de Baleares, como el RDL 19/2026; después, acuerdo del Consejo de Ministros negociado con los sindicatos.",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Basta una ley ordinaria o un decreto-ley que autorice al Gobierno a revisar la indemnización por residencia, y un acuerdo posterior negociado con los sindicatos. El RDL 19/2026 lo hizo para Baleares; para Canarias y el resto haría falta otra habilitación. El límite es presupuestario.",
+   "estado": "El RDL 19/2026, convalidado el 23-7-2026, autorizó revisar la indemnización solo en Baleares. En julio de 2026 subió alrededor de un 100 % en Mallorca y más de un 300 % en las demás islas, igualándola con Canarias; afecta a 11.176 empleados.",
+   "obstaculos": [
+    {"tipo": "rango", "nivel": "bajo",
+     "texto": "Según el propio RDL 19/2026, cambiar la indemnización por residencia requiere norma con rango de ley, y ese decreto solo cubre Baleares. Para Canarias, Ceuta o Melilla hace falta otra habilitación legal, al alcance de la mayoría simple.",
+     "fuentes": ["S1", "S4"]},
+    {"tipo": "coste", "nivel": "bajo",
+     "texto": "Es gasto de personal del Estado, sujeto a los Presupuestos y a la negociación colectiva en la Mesa General de la Administración del Estado.",
+     "fuentes": ["S2", "S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Real Decreto-ley 19/2026, de 29 de junio, de medidas urgentes en materia de jubilación parcial anticipada del personal laboral de las Administraciones Públicas y de complemento de insularidad en Illes Balears", "url": "https://www.boe.es/boe/dias/2026/06/30/pdfs/BOE-A-2026-14113.pdf", "tipo": "norma", "dice": "Habilita al Gobierno a revisar, previa negociación, la indemnización por residencia en Illes Balears sin reducir las cuantías; su modificación «requiere norma con rango de ley»."},
+    {"id": "S2", "titulo": "Orden PJC/683/2026, que publica el Acuerdo del Consejo de Ministros de 7-7-2026", "url": "https://www.boe.es/boe/dias/2026/07/08/pdfs/BOE-A-2026-14761.pdf", "tipo": "norma", "dice": "Eleva la indemnización por residencia del personal del sector público estatal en Illes Balears, tras el acuerdo de la Mesa General de 6-7-2026."},
+    {"id": "S3", "titulo": "Función Pública: el Gobierno acuerda con los sindicatos elevar las indemnizaciones de residencia (6-7-2026)", "url": "https://digital.gob.es/comunicacion/notas-prensa/secretaria-estado-funcion-publica/2026/06/el-gobierno-acuerda-con-los-sindicatos-elevar-las-indemnizacione", "tipo": "oficial", "dice": "Subida de alrededor del 100 % en Mallorca y de más del 300 % en las demás islas, equiparando a Canarias; 11.176 empleados."},
+    {"id": "S4", "titulo": "Resolución de 23 de julio de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 19/2026", "url": "https://www.boe.es/boe/dias/2026/07/25/pdfs/BOE-A-2026-16171.pdf", "tipo": "norma", "dice": "El Congreso acordó el 23 de julio de 2026 convalidar el Real Decreto-ley 19/2026, conforme al artículo 86.2 de la Constitución."}
+   ]
+  },
+  {
+   "id": "o-garantizar-la-financiacion-estable-del-campo-el-mar",
+   "via": "Negociación del Marco Financiero Plurianual 2028-2034 (unanimidad del Consejo) y ley de reforma de la financiación autonómica con el coste de la ruralidad.",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "media",
+   "resumen": "La pieza principal, los fondos de la PAC y la pesca, depende del presupuesto de la UE, que exige unanimidad de los 27 y el Parlamento Europeo. Incluir el coste de la ruralidad en la financiación autonómica está al alcance de PP y Vox. El Pacto Nacional no tiene contenido definido.",
+   "estado": "La cumbre extraordinaria de líderes de la UE del 26-11-2026 terminó sin acuerdo sobre el presupuesto 2028-2034; se retoma el 17 y 18 de diciembre. El 4-9-2026 el CPFF aprobó un nuevo modelo de financiación que incluye la despoblación; queda su ley.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "El Marco Financiero Plurianual lo aprueba el Consejo por unanimidad, con aprobación del Parlamento Europeo. España puede vetar un recorte, pero no imponer su posición. Sin acuerdo se prorrogan los techos del último año.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La financiación autonómica se pacta en el Consejo de Política Fiscal y Financiera y se aprueba por ley. La ley vigente ya pondera superficie, dispersión e insularidad; añadir ruralidad es reformarla, algo a su alcance.",
+     "fuentes": ["S3", "S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Tratado de Funcionamiento de la UE, versión consolidada (art. 312)", "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf", "tipo": "norma", "dice": "El Consejo adopta el marco financiero plurianual por unanimidad, previa aprobación del Parlamento Europeo; si no hay nuevo marco, se prorrogan los límites del último año."},
+    {"id": "S2", "titulo": "Los líderes retomarán en diciembre la negociación del presupuesto tras una cumbre que no resuelve los escollos (Infobae, con Europa Press, 26-11-2026)", "url": "https://www.infobae.com/america/agencias/2026/11/26/los-lideres-retomaran-en-diciembre-la-negociacion-del-presupuesto-tras-una-cumbre-que-no-resuelve-los-escollos/", "tipo": "prensa", "dice": "La cumbre extraordinaria del 26-11-2026 terminó sin acuerdo sobre el marco 2028-2034; España pide más ambición en agricultura y cohesión; los líderes lo retoman el 17 y 18 de diciembre."},
+    {"id": "S3", "titulo": "Ley 22/2009, del sistema de financiación de las comunidades autónomas de régimen común (art. 9)", "url": "https://www.boe.es/eli/es/l/2009/12/18/22/con", "tipo": "norma", "dice": "La población ajustada pondera población (30 %), superficie (1,8 %), dispersión (0,6 %) e insularidad, entre otras variables."},
+    {"id": "S4", "titulo": "Hacienda: rueda de prensa tras el Consejo de Política Fiscal y Financiera (4-9-2026)", "url": "https://www.hacienda.gob.es/es-es/prensa/noticias/paginas/2026/20260904-np-cpff-directo.aspx", "tipo": "oficial", "dice": "El CPFF aprobó un nuevo modelo con 20.975 millones más; la despoblación figura en sus bases y la ley pasará por el Consejo de Ministros y el Congreso."}
+   ]
+  },
+  {
+   "id": "m-rechazar-recortes-en-el-presupuesto-de-la-pac",
+   "via": "Posición de España en el Consejo Europeo y el Consejo sobre el Marco Financiero Plurianual 2028-2034, que exige unanimidad y aprobación del Parlamento Europeo.",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "alta",
+   "resumen": "El Gobierno solo controla su voto. El presupuesto de la UE exige unanimidad: España puede bloquear un recorte, pero no garantizar la cuantía. La propuesta de la Comisión integra la PAC en planes nacionales y regionales con otros fondos, lo contrario de mantenerla como política separada.",
+   "estado": "La Comisión propuso el 16-7-2025 un mínimo reservado de 300.000 millones para la renta agraria dentro de planes nacionales. Los ministros de Agricultura cerraron un acuerdo parcial el 26-10-2026; la cumbre del 26-11-2026 terminó sin acuerdo presupuestario.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "El Marco Financiero Plurianual necesita unanimidad del Consejo y aprobación del Parlamento Europeo. España puede vetar, pero el resultado depende de los otros 26, y la última propuesta del presidente del Consejo Europeo recorta en torno a un 10 % la de la Comisión. Sin acuerdo se prorrogan los techos del último año.",
+     "fuentes": ["S1", "S3"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "La Comisión propone integrar la PAC en los planes de asociación nacionales y regionales. Mantenerla como política propia exige cambiar esa propuesta; el acuerdo parcial de los ministros va en esa dirección, pero no fija presupuesto.",
+     "fuentes": ["S2", "S4"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Tratado de Funcionamiento de la UE, versión consolidada (art. 312)", "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf", "tipo": "norma", "dice": "El marco financiero plurianual se adopta por unanimidad del Consejo, previa aprobación del Parlamento Europeo; sin nuevo marco se prorrogan los límites del último año."},
+    {"id": "S2", "titulo": "Comisión Europea, DG AGRI: The CAP post-2027 and the next EU budget", "url": "https://agriculture.ec.europa.eu/common-agricultural-policy/cap-post-2027-next-eu-budget_en", "tipo": "oficial", "dice": "«A ring-fenced budget of at least €300 billion for income and crisis support» y «The integration of the CAP into the National and Regional Partnership (NRP) Plans»."},
+    {"id": "S3", "titulo": "Los líderes retomarán en diciembre la negociación del presupuesto tras una cumbre que no resuelve los escollos (Infobae, con Europa Press, 26-11-2026)", "url": "https://www.infobae.com/america/agencias/2026/11/26/los-lideres-retomaran-en-diciembre-la-negociacion-del-presupuesto-tras-una-cumbre-que-no-resuelve-los-escollos/", "tipo": "prensa", "dice": "Sin acuerdo en la cumbre del 26-11-2026; la última propuesta de Costa baja el marco de 1,76 a 1,58 billones; los líderes lo retoman el 17 y 18 de diciembre."},
+    {"id": "S4", "titulo": "La Moncloa: Luis Planas valora el acuerdo sobre la PAC: «Hemos conseguido mantenerla como política europea» (27-10-2026)", "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/agricultura/Paginas/2026/271026-acuerdo-pac.aspx", "tipo": "oficial", "dice": "Acuerdo general parcial, por unanimidad, sobre el reglamento de ejecución de la PAC, con «un reglamento propio»; el presupuesto lo decidirá el Consejo Europeo."}
+   ]
+  },
+  {
+   "id": "o-proteger-al-sector-primario-de-la-competencia-desleal",
+   "via": "Posición de España en el Consejo de la UE (política comercial común) y solicitudes de salvaguardia a la Comisión.",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La política comercial es competencia exclusiva de la UE y el Consejo decide por mayoría cualificada: España no puede rechazar sola el acuerdo con Mercosur (Vox), que ya se aplica provisionalmente. El objetivo avanza por otras vías: España puede pedir salvaguardias (PP) y reforzar los controles en frontera.",
+   "estado": "El acuerdo comercial interino UE-Mercosur se aplica provisionalmente desde el 1-5-2026. El Parlamento Europeo pidió en enero de 2026 un dictamen al Tribunal de Justicia, que suspende su aprobación parlamentaria y sigue pendiente. El Reglamento (UE) 2026/687 regula las salvaguardias agrícolas.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "La política comercial común es competencia exclusiva de la UE. Los acuerdos los negocia la Comisión y el Consejo los aprueba en general por mayoría cualificada. Rechazar Mercosur, medida solo de Vox, depende de formar una minoría de bloqueo o del Parlamento Europeo y el Tribunal de Justicia. No impide las salvaguardias ni los controles.",
+     "fuentes": ["S1", "S2", "S3"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Las salvaguardias «inmediatas» (PP) no las activa España: la Comisión vigila los productos sensibles y abre investigaciones, también cuando el daño se concentra en uno o varios Estados miembros. España puede pedirlas y aportar datos.",
+     "fuentes": ["S4"]},
+    {"tipo": "rango", "nivel": "bajo",
+     "texto": "Dejar de financiar proyectos agrarios fuera de la UE (Vox) es decisión del Gobierno dentro de la cooperación al desarrollo. La Ley 1/2023 fija el objetivo del 0,7 % de la renta nacional en 2030, pero no qué sectores financiar.",
+     "fuentes": ["S5"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Tratado de Funcionamiento de la UE, versión consolidada (arts. 3.1, 207 y 218)", "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf", "tipo": "norma", "dice": "La política comercial común es competencia exclusiva de la Unión; el Consejo decide por mayoría cualificada salvo excepciones; los acuerdos comerciales requieren aprobación del Parlamento Europeo."},
+    {"id": "S2", "titulo": "Access2Markets: aplicación del acuerdo comercial interino UE-Mercosur el 1 de mayo de 2026", "url": "https://trade.ec.europa.eu/access-to-markets/es/news/aplicacion-del-acuerdo-comercial-interino-ue-mercosur-el-1-de-mayo-de-2026", "tipo": "oficial", "dice": "El acuerdo interino se aplica provisionalmente desde el 1-5-2026 e incluye una salvaguardia bilateral."},
+    {"id": "S3", "titulo": "El Parlamento Europeo frena el acuerdo UE-Mercosur en los tribunales (Real Instituto Elcano)", "url": "https://www.realinstitutoelcano.org/comentarios/el-parlamento-europeo-frena-el-acuerdo-ue-mercosur-en-los-tribunales-que-esta-en-juego/", "tipo": "estudio", "dice": "El 21-1-2026 el Parlamento votó 334-324 pedir un dictamen al Tribunal de Justicia, lo que suspende su aprobación; estos dictámenes suelen tardar más de un año."},
+    {"id": "S4", "titulo": "Reglamento (UE) 2026/687, por el que se aplican las cláusulas bilaterales de salvaguardia de los acuerdos UE-Mercosur para los productos agrícolas (arts. 4 a 6)", "url": "https://www.boe.es/doue/2026/687/L00001-00014.pdf", "tipo": "norma", "dice": "La Comisión vigila los productos sensibles y abre investigaciones a petición de un Estado miembro o del sector, también cuando el perjuicio se concentra en uno o varios Estados miembros."},
+    {"id": "S5", "titulo": "Ley 1/2023, de 20 de febrero, de Cooperación para el Desarrollo Sostenible (art. 1.6)", "url": "https://www.boe.es/eli/es/l/2023/02/20/1/con", "tipo": "norma", "dice": "Fija el objetivo de destinar el 0,7 % de la renta nacional bruta a ayuda oficial al desarrollo en 2030."}
+   ]
+  },
+  {
+   "id": "m-exigir-a-los-alimentos-importados-las-mismas-condiciones",
+   "via": "Propuesta española en el Consejo para que la Comisión legisle requisitos de producción para los alimentos importados; España no puede imponerlos sola.",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "media",
+   "resumen": "Las condiciones de importación son derecho de la UE y competencia exclusiva en política comercial. La parte de seguridad alimentaria (PP) avanza: la Comisión propone límites cero de residuos para ciertos plaguicidas. Las cláusulas espejo generales (Vox) siguen en fase de estudio y dependen de la Comisión y del Consejo.",
+   "estado": "En febrero de 2026 la Comisión anunció un estudio sobre plaguicidas prohibidos en importaciones, una consulta sobre bienestar animal y una propuesta de 16-12-2025 de límites máximos de residuos cero para sustancias peligrosas.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "Fijar condiciones a las importaciones corresponde a la UE: política comercial (competencia exclusiva) y legislación agraria y sanitaria común. España solo puede impulsar propuestas, y la iniciativa es de la Comisión.",
+     "fuentes": ["S1"]},
+    {"tipo": "practico", "nivel": "medio",
+     "texto": "La Comisión está en fase de estudio y evaluación de impacto para extender a las importaciones los estándares sobre plaguicidas y bienestar animal. Una norma general llevaría años.",
+     "fuentes": ["S2"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Tratado de Funcionamiento de la UE, versión consolidada (arts. 3.1, 43 y 207)", "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf", "tipo": "norma", "dice": "La política comercial común es competencia exclusiva; la PAC se legisla por procedimiento legislativo ordinario a propuesta de la Comisión."},
+    {"id": "S2", "titulo": "Consejo de la UE, doc. 6466/26 ADD 1: declaración de la Comisión (23-2-2026)", "url": "https://data.consilium.europa.eu/doc/document/ST-6466-2026-ADD-1/es/pdf", "tipo": "oficial", "dice": "Principio de que los plaguicidas más peligrosos prohibidos en la UE no vuelvan por las importaciones; estudio preliminar en verano de 2026 y propuesta de límites de residuos cero."}
+   ]
+  },
+  {
+   "id": "m-intensificar-los-controles-en-frontera-de-los-productos",
+   "via": "Más personal e inspecciones en los puestos de control fronterizo (sanidad exterior, competencia estatal) dentro del Reglamento (UE) 2017/625.",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Reforzar plantillas e inspecciones es decisión del Gobierno, y el reglamento europeo exige personal suficiente. Pero la frecuencia de los controles se basa en el riesgo y la UE la armoniza: no se puede endurecer de forma discriminatoria para un origen sin justificarlo.",
+   "estado": "La Comisión anunció un aumento del 50 % de sus auditorías en terceros países en dos años desde el 1-1-2026 y más comprobaciones de los controles en los puntos de entrada a la UE.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Los controles deben basarse en el riesgo, incluido el de engaño sobre el origen, y la Comisión fija por actos de ejecución las frecuencias de los controles en frontera. El margen nacional está en los medios, no en cambiar las reglas.",
+     "fuentes": ["S1"]},
+    {"tipo": "coste", "nivel": "bajo",
+     "texto": "Contratar inspectores y ampliar puestos de control exige oferta de empleo y presupuesto, con plazos de selección y formación.",
+     "fuentes": ["S1", "S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Reglamento (UE) 2017/625, relativo a los controles oficiales (arts. 5.1.e, 9 y 54)", "url": "https://www.boe.es/doue/2017/095/L00001-00142.pdf", "tipo": "norma", "dice": "Las autoridades deben disponer de personal suficiente; los controles se basan en el riesgo, incluido el de inducir a error sobre el origen; la Comisión fija frecuencias uniformes."},
+    {"id": "S2", "titulo": "Consejo de la UE, doc. 6466/26 ADD 1: declaración de la Comisión (23-2-2026)", "url": "https://data.consilium.europa.eu/doc/document/ST-6466-2026-ADD-1/es/pdf", "tipo": "oficial", "dice": "La Comisión aumentará un 50 % sus auditorías en terceros países en dos años desde el 1-1-2026 y hará más comprobaciones en los principales puntos de entrada."},
+    {"id": "S3", "titulo": "Constitución Española (art. 149.1.16.ª)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "El Estado tiene competencia exclusiva sobre la sanidad exterior."}
+   ]
+  },
+  {
+   "id": "o-proteger-los-ingresos-de-agricultores-y-ganaderos",
+   "via": "",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Casi todo cabe en leyes ordinarias y actos del Gobierno. Límites: el fondo de Vox debe encajar en las reglas de ayudas de Estado; los peajes de la tarifa por campañas los fija la CNMC; y la rebaja de protección del lobo está recurrida ante el Constitucional.",
+   "estado": "El lobo dejó de estar protegido de forma estricta en la Directiva de hábitats en 2025 y salió del listado español al norte del Duero con la Ley 1/2025, recurrida por el Defensor del Pueblo; el TSXG llevó esa reforma al Constitucional en 2026.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Un fondo que compense costes de normas europeas (Vox) sería una ayuda al funcionamiento selectiva, sin excepción clara en el Tratado: habría que notificarla a la Comisión o limitarla al tope de minimis (50.000 euros por empresa en tres años). La parte de desastres naturales sí está permitida. El nivel depende de un diseño aún sin concretar.",
+     "fuentes": ["S1", "S7"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "Una tarifa adaptada a las campañas (PP) depende de dos piezas: los cargos, que fija el Ministerio por orden, y los peajes de red, que fija la CNMC por resolución con su propia metodología. El Gobierno no puede imponer los peajes. La ley ya permite a los regantes contratar dos potencias distintas al año.",
+     "fuentes": ["S8", "S2"]},
+    {"tipo": "constitucion", "nivel": "medio",
+     "texto": "La Directiva 2025/1237 rebaja la protección del lobo, pero permite a cada Estado mantener la estricta. El Defensor del Pueblo recurrió en 2025 las disposiciones de la Ley 1/2025 que lo sacaron del listado al norte del Duero, y el TSXG planteó en 2026 una cuestión de inconstitucionalidad por hacerlo por ley sin los informes técnicos exigidos.",
+     "fuentes": ["S3", "S4", "S9"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "El seguro de ingresos (PP) tiene base europea: la PAC admite instrumentos de estabilización de ingresos si las pérdidas superan el 20 %, con ayuda pública de hasta el 70 %. Los pagos por beneficios ambientales tienen un marco europeo de certificación voluntario.",
+     "fuentes": ["S5", "S6"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Tratado de Funcionamiento de la UE, versión consolidada (art. 107)", "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf", "tipo": "norma", "dice": "Son incompatibles las ayudas selectivas que falseen la competencia; son compatibles las destinadas a reparar daños por desastres naturales (art. 107.2.b)."},
+    {"id": "S2", "titulo": "CNMC: Retribuciones y peajes", "url": "https://www.cnmc.es/gl/node/232154", "tipo": "oficial", "dice": "La CNMC dicta las «resoluciones por las que se establecerán los peajes de los sectores eléctrico y gasista»."},
+    {"id": "S3", "titulo": "Directiva (UE) 2025/1237, que modifica la Directiva 92/43/CEE respecto al lobo", "url": "https://www.boe.es/doue/2025/1237/L00001-00002.pdf", "tipo": "norma", "dice": "Pasa el lobo del anexo IV al V; los Estados siguen siendo libres de mantener su protección estricta (art. 193 TFUE)."},
+    {"id": "S4", "titulo": "CGPJ: El TSXG solicita al Tribunal Constitucional que se pronuncie sobre la legitimidad de la ley que rebaja la protección del lobo (16-6-2026)", "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-TSXG-solicita-al-Tribunal-Constitucional-que-se-pronuncie-sobre-la-legitimidad-de-la-ley-que-rebaja-la-proteccion-del-lobo", "tipo": "oficial", "dice": "Cuestión de inconstitucionalidad sobre la disposición adicional octava y la final decimonovena de la Ley 1/2025, por prescindir de trámites e informes técnicos preceptivos."},
+    {"id": "S5", "titulo": "Reglamento (UE) 2021/2115, sobre los planes estratégicos de la PAC (art. 76)", "url": "https://www.boe.es/doue/2021/435/L00001-00186.pdf", "tipo": "norma", "dice": "Admite instrumentos de estabilización de ingresos con pérdidas superiores al 20 % y ayuda de hasta el 70 % de los costes subvencionables."},
+    {"id": "S6", "titulo": "Reglamento (UE) 2024/3012, marco de certificación de absorciones de carbono y carbonocultura", "url": "https://www.boe.es/doue/2024/3012/L00001-00029.pdf", "tipo": "norma", "dice": "Establece un marco voluntario de la Unión para certificar absorciones de carbono y reducciones de emisiones del suelo."},
+    {"id": "S7", "titulo": "Reglamento (UE) 2024/3118 de la Comisión, que modifica el Reglamento (UE) 1408/2013, relativo a las ayudas de minimis en el sector agrícola", "url": "https://www.boe.es/doue/2024/3118/L00001-00007.pdf", "tipo": "norma", "dice": "Las ayudas de minimis a una única empresa agrícola no excederán de 50.000 euros en cualquier periodo de tres años; aplicable hasta el 31-12-2032."},
+    {"id": "S8", "titulo": "Ley 24/2013, de 26 de diciembre, del Sector Eléctrico (art. 16 y disposición final quinta bis)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-13645", "tipo": "norma", "dice": "La CNMC aprueba los peajes por resolución y el Ministerio los cargos por orden (art. 16.5); el contrato de regadío puede tener dos potencias distintas en doce meses."},
+    {"id": "S9", "titulo": "Defensor del Pueblo: recurso de inconstitucionalidad contra la disposición adicional octava, la transitoria única y la final decimonovena de la Ley 1/2025 (1-7-2025)", "url": "https://www.defensordelpueblo.es/recurso-tc/resolucion-adoptada-por-el-defensor-del-pueblo-el-1-de-julio-de-2025-con-motivo-de-la-interposicion-de-recurso-de-inconstitucionalidad-contra-la-disposicion-adicional-octava-la-disposicion-transito/", "tipo": "oficial", "dice": "Recurso n.º 4926/2025, pendiente de sentencia, por vulnerar los artículos 45 y 24.1 de la Constitución."}
+   ]
+  },
+  {
+   "id": "m-mejorar-y-reforzar-el-sistema-de-seguros-agrarios",
+   "via": "Plan anual de Seguros Agrarios Combinados aprobado por el Gobierno (art. 5 de la Ley 87/1978) con más dotación en los Presupuestos.",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "El Gobierno aprueba cada año el plan de seguros agrarios y fija la aportación del Estado según el presupuesto. Reforzarlo no choca con ninguna norma. La UE limita la ayuda pública al 70 % del coste del seguro, y hoy el Estado cubre entre el 45 y el 50 %.",
+   "estado": "El 47.º Plan de Seguros Agrarios Combinados, para 2026, cuenta con 315 millones y subvenciones mínimas del 45-50 %, que pueden llegar al 70 % con las ayudas autonómicas.",
+   "obstaculos": [
+    {"tipo": "coste", "nivel": "medio",
+     "texto": "Subir la subvención a las primas es gasto anual. La ley condiciona las aportaciones del Estado a las disponibilidades presupuestarias.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "ue", "nivel": "bajo",
+     "texto": "La ayuda pública a los seguros agrarios no puede superar el 70 % de los costes subvencionables. Ya se alcanza sumando Estado y comunidades para algunos colectivos.",
+     "fuentes": ["S2", "S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Ley 87/1978, de 28 de diciembre, de Seguros Agrarios Combinados (art. 5)", "url": "https://www.boe.es/eli/es/l/1978/12/28/87/con", "tipo": "norma", "dice": "El Gobierno establece anualmente el Plan de Seguros Combinados y las aportaciones del Estado «de acuerdo con las disponibilidades presupuestarias»."},
+    {"id": "S2", "titulo": "MAPA: el Consejo de Ministros aprueba el 47.º Plan de Seguros Agrarios Combinados (23-12-2025)", "url": "https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2025/25-12-23-cm-plan-seguros-agrarios-combinados.pdf", "tipo": "oficial", "dice": "315 millones para 2026; subvenciones mínimas del 50 % y 45 % que pueden llegar al 70 %, máximo permitido por la UE."},
+    {"id": "S3", "titulo": "Reglamento (UE) 2021/2115, sobre los planes estratégicos de la PAC (art. 76)", "url": "https://www.boe.es/doue/2021/435/L00001-00186.pdf", "tipo": "norma", "dice": "La ayuda a los instrumentos de gestión de riesgos se limita al 70 % de los costes subvencionables."}
+   ]
+  },
+  {
+   "id": "o-asegurar-el-relevo-generacional-en-el-campo",
+   "via": "",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas dependen sobre todo del Gobierno: el plan estratégico de la PAC, la orden de contratación en origen y ventajas fiscales por ley ordinaria. Anticipar la ayuda a la instalación debe respetar las reglas europeas de la PAC, y la Formación Profesional se comparte con las comunidades.",
+   "estado": "Desde 2025, el reglamento de extranjería (RD 1155/2024) regula la gestión colectiva de contrataciones en origen, que se concreta en una orden ministerial.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "La ayuda a la instalación de jóvenes se rige por el reglamento europeo de la PAC: suma a tanto alzado de hasta 100.000 euros. Los anticipos que admite el reglamento financiero de la PAC cubren pagos directos, ayudas por superficie o animales e inversiones, no esta ayuda. Anticipar el 70 % (PP) tendría que articularse como fraccionamiento del pago o con un cambio del reglamento.",
+     "fuentes": ["S1", "S4", "S5"]},
+    {"tipo": "competencias", "nivel": "bajo",
+     "texto": "La Formación Profesional del sector primario (Vox) depende del Estado para los títulos y de las comunidades para la oferta y gestión educativas.",
+     "fuentes": ["S2"]},
+    {"tipo": "practico", "nivel": "bajo",
+     "texto": "Agilizar la contratación en origen (PP) se hace con la orden anual de gestión colectiva y medios consulares; el reglamento ya prevé visados en plazo abreviado.",
+     "fuentes": ["S3"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Reglamento (UE) 2021/2115, sobre los planes estratégicos de la PAC (art. 75)", "url": "https://www.boe.es/doue/2021/435/L00001-00186.pdf", "tipo": "norma", "dice": "La ayuda al establecimiento de jóvenes agricultores se concede como suma a tanto alzado o instrumento financiero, con un máximo de 100.000 euros."},
+    {"id": "S2", "titulo": "Constitución Española (art. 149.1.30.ª)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149", "tipo": "norma", "dice": "El Estado regula la obtención, expedición y homologación de títulos académicos y profesionales y las normas básicas del art. 27."},
+    {"id": "S3", "titulo": "Real Decreto 1155/2024, Reglamento de la Ley Orgánica 4/2000 de extranjería", "url": "https://www.boe.es/eli/es/rd/2024/11/19/1155/con", "tipo": "norma", "dice": "El título VI regula la gestión colectiva de contrataciones en origen; los visados se emiten en el plazo abreviado que fije la orden ministerial."},
+    {"id": "S4", "titulo": "Reglamento (UE) 2021/2116, sobre la financiación, la gestión y el seguimiento de la PAC (art. 44)", "url": "https://www.boe.es/doue/2021/435/L00187-00261.pdf", "tipo": "norma", "dice": "Permite anticipos de pagos directos y de ayudas de desarrollo rural por superficie o animales (art. 44.2), y de hasta el 50 % en inversiones y cooperación (art. 44.3)."},
+    {"id": "S5", "titulo": "Reglamento (UE) 2025/2649, que modifica los Reglamentos (UE) 2021/2115 y 2021/2116", "url": "https://boe.es/doue/2025/2649/L00001-00038.pdf", "tipo": "norma", "dice": "Mantiene el máximo de 100.000 euros para la instalación de jóvenes (art. 75.4) y eleva los anticipos al 70 % en pagos directos y al 85 % en desarrollo rural por superficie."}
+   ]
+  },
+  {
+   "id": "o-defender-el-sector-pesquero",
+   "via": "",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "media",
+   "resumen": "La pesca marítima es en gran parte competencia de la UE: reformar la Política Pesquera Común requiere a la Comisión, el Consejo y el Parlamento Europeo. Renovar la flota choca con el fondo europeo, que no financia construir barcos, y con los límites de capacidad. La acuicultura es autonómica.",
+   "estado": "La evaluación de la Comisión (30-4-2026) considera el reglamento aún pertinente y atribuye muchas carencias a su aplicación; señala buques envejecidos y baja rentabilidad de parte de la flota.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "La conservación de los recursos pesqueros es competencia exclusiva de la UE y la Política Pesquera Común se reforma por procedimiento legislativo ordinario a propuesta de la Comisión. España no tiene la iniciativa.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "El fondo europeo de pesca no financia construir o adquirir buques, salvo la primera compra por pescadores de hasta 40 años, y solo cambia motores en barcos de hasta 24 metros. Además, la capacidad de la flota debe ajustarse a las posibilidades de pesca: cada alta exige retirar igual capacidad.",
+     "fuentes": ["S3", "S4"]},
+    {"tipo": "competencias", "nivel": "medio",
+     "texto": "La acuicultura es competencia de las comunidades. Reducir sus plazos (PP) exige acuerdos con ellas; el Estado solo puede actuar sobre los trámites estatales que intervienen.",
+     "fuentes": ["S5"]},
+    {"tipo": "tratados", "nivel": "bajo",
+     "texto": "El Acuerdo de la OMC sobre subvenciones a la pesca, que prohíbe subvenciones perjudiciales, limita también ayudas nacionales a la flota.",
+     "fuentes": ["S6"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Tratado de Funcionamiento de la UE, versión consolidada (arts. 3.1.d y 43)", "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf", "tipo": "norma", "dice": "Es competencia exclusiva de la Unión la conservación de los recursos biológicos marinos dentro de la política pesquera común; esta se legisla por procedimiento ordinario."},
+    {"id": "S2", "titulo": "Consejo de la UE, doc. 8795/26 ADD 1: resumen de la evaluación del Reglamento (UE) 1380/2013, SWD(2026) 121 (30-4-2026)", "url": "https://data.consilium.europa.eu/doc/document/ST-8795-2026-ADD-1/en/pdf", "tipo": "oficial", "dice": "La UE tiene competencia exclusiva para conservar los recursos marinos; el reglamento sigue siendo pertinente y sus carencias dependen a menudo de su aplicación; señala buques envejecidos y baja rentabilidad."},
+    {"id": "S3", "titulo": "Reglamento (UE) 2021/1139, del Fondo Europeo Marítimo, de Pesca y de Acuicultura (arts. 13, 17 y 18)", "url": "https://www.boe.es/doue/2021/247/L00001-00049.pdf", "tipo": "norma", "dice": "No son subvencionables la construcción y adquisición de buques, salvo la primera adquisición por menores de 40 años; los motores solo en buques de hasta 24 metros."},
+    {"id": "S4", "titulo": "Reglamento (UE) 1380/2013, sobre la Política Pesquera Común (arts. 22 y 23)", "url": "https://www.boe.es/doue/2013/354/L00022-00061.pdf", "tipo": "norma", "dice": "Los Estados ajustan la capacidad de su flota a sus posibilidades de pesca; la nueva capacidad sin ayuda pública se compensa con la retirada previa de la misma capacidad."},
+    {"id": "S5", "titulo": "Constitución Española (arts. 148.1.11.ª y 149.1.19.ª)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148", "tipo": "norma", "dice": "Las comunidades pueden asumir «la pesca en aguas interiores, el marisqueo y la acuicultura»; la pesca marítima es del Estado, sin perjuicio de la ordenación del sector."},
+    {"id": "S6", "titulo": "OMC: Acuerdo sobre subvenciones a la pesca", "url": "https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/fish_e.htm", "tipo": "oficial", "dice": "El Acuerdo prohíbe las subvenciones pesqueras perjudiciales; el umbral de aceptaciones para su entrada en vigor se alcanzó el 15 de septiembre de 2025."}
+   ]
+  },
+  {
+   "id": "m-promover-la-reforma-de-la-politica-pesquera-comun",
+   "via": "Propuesta de España en el Consejo para revisar el Reglamento (UE) 1380/2013 (procedimiento legislativo ordinario) y negociación anual de las cuotas en el Consejo.",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "media",
+   "resumen": "El Gobierno puede pedir la reforma, pero la iniciativa es de la Comisión, cuya evaluación de 2026 considera el reglamento todavía pertinente. Las cuotas las fija cada año el Consejo y deben respetar el rendimiento máximo sostenible. Los fondos dependen del presupuesto europeo, que exige unanimidad.",
+   "estado": "La Comisión publicó el 30-4-2026 su evaluación del reglamento de la Política Pesquera Común, que servirá para decidir si se mantiene o se modifica.",
+   "obstaculos": [
+    {"tipo": "ue", "nivel": "alto",
+     "texto": "Reformar el reglamento requiere propuesta de la Comisión y acuerdo del Consejo y el Parlamento Europeo. La evaluación de la Comisión lo considera todavía pertinente y atribuye muchas carencias a su aplicación o al derecho derivado, no al reglamento.",
+     "fuentes": ["S1", "S2"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Revisar cuotas y restricciones (Vox) tiene un límite: el reglamento obliga a mantener las poblaciones por encima del rendimiento máximo sostenible y a aplicar el criterio de precaución. Las cuotas las fija el Consejo cada año a propuesta de la Comisión.",
+     "fuentes": ["S1", "S3"]},
+    {"tipo": "ue", "nivel": "medio",
+     "texto": "Los fondos europeos suficientes (PP) dependen del Marco Financiero Plurianual 2028-2034, que requiere unanimidad y sigue sin acuerdo.",
+     "fuentes": ["S1"]}
+   ],
+   "fuentes": [
+    {"id": "S1", "titulo": "Tratado de Funcionamiento de la UE, versión consolidada (arts. 43 y 312)", "url": "https://www.boe.es/doue/2016/202/Z00001-00388.pdf", "tipo": "norma", "dice": "La PAC y la pesca se legislan por procedimiento ordinario; el Consejo fija y reparte las posibilidades de pesca; el marco financiero exige unanimidad."},
+    {"id": "S2", "titulo": "Consejo de la UE, doc. 8795/26 ADD 1: resumen de la evaluación del Reglamento (UE) 1380/2013, SWD(2026) 121 (30-4-2026)", "url": "https://data.consilium.europa.eu/doc/document/ST-8795-2026-ADD-1/en/pdf", "tipo": "oficial", "dice": "El reglamento sigue siendo un instrumento pertinente; las ineficiencias detectadas dependen a menudo de la plena aplicación de sus disposiciones o del derecho derivado."},
+    {"id": "S3", "titulo": "Reglamento (UE) 1380/2013, sobre la Política Pesquera Común (art. 2.2)", "url": "https://www.boe.es/doue/2013/354/L00022-00061.pdf", "tipo": "norma", "dice": "La PPC aplica el criterio de precaución y mantiene las poblaciones por encima de niveles que puedan producir el rendimiento máximo sostenible."}
+   ]
+  }
+ ]
+}

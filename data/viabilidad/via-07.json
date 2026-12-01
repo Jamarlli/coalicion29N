@@ -1,0 +1,1375 @@
+{
+ "evaluaciones": [
+  {
+   "id": "o-proteger-el-patrimonio-y-promover-la-cultura-espanola",
+   "via": "Leyes ordinarias: reforma de las Leyes 16/1985 y 10/2015, nueva ley de mecenazgo, presupuestos de museos estatales y, en su caso, tipos de IVA (Ley 37/1992)",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Todo cabe en leyes ordinarias y presupuestos. El límite principal es competencial: el Estado solo protege el patrimonio frente a la exportación y el expolio y gestiona sus propios museos; el resto es autonómico. La rebaja del IVA cultural debe respetar la Directiva del IVA.",
+   "estado": "La Ley 16/1985 se modificó en 2026 (Ley 4/2026, accesibilidad, y Real Decreto-ley 12/2026). La entrada a espectáculos culturales en vivo y la venta de obras de arte por sus autores ya tributan al 10 % de IVA.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado tiene competencia exclusiva solo para defender el patrimonio contra la exportación y la expoliación y sobre sus museos (art. 149.1.28.ª CE). La STC 17/1991 impide extenderla a otros ámbitos. Actualizar la Ley 16/1985 no puede vaciar las leyes autonómicas de patrimonio, que son las que se aplican a la mayoría de los bienes.",
+     "fuentes": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "La medida de Vox de rebajar impuestos al arte y a los espectáculos en vivo se haría sobre todo con el IVA. Ya están al 10 %. Bajar a un tipo inferior al 5 % solo cabe en siete categorías del anexo III de la Directiva del IVA, de las que España ya usa varias.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "El impulso a los Museos Nacionales, como el Prado y el Reina Sofía, es una decisión de presupuesto del Estado: el Prado es un organismo público estatal que se financia con asignaciones del Estado e ingresos propios.",
+     "fuentes": [
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, art. 149.1.28.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Competencia exclusiva del Estado: «Defensa del patrimonio cultural, artístico y monumental español contra la exportación y la expoliación; museos, bibliotecas y archivos de titularidad estatal»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 17/1991, de 31 de enero (Ley 16/1985 del Patrimonio Histórico Español)",
+     "url": "https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/1656",
+     "tipo": "jurisprudencia",
+     "dice": "El Estado tiene competencia exclusiva contra la exportación y la expoliación, pero «no cabe sin embargo extender la competencia estatal a ámbitos no queridos por el constituyente»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12534",
+     "tipo": "norma",
+     "dice": "Art. 6: ejecutan la ley los organismos de cada comunidad; los del Estado, frente a la exportación ilícita y la expoliación. Última modificación por la Ley 4/2026, de 1 de octubre."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 37/1992, del Impuesto sobre el Valor Añadido, art. 91",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a91",
+     "tipo": "norma",
+     "dice": "Tipo del 10 % para la entrada a museos, teatros, conciertos y «demás espectáculos culturales en vivo», y para las entregas de objetos de arte por sus autores."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva (UE) 2022/542 del Consejo, que modifica la Directiva 2006/112/CE en lo que respecta a los tipos del IVA",
+     "url": "https://www.boe.es/doue/2022/107/L00001-00012.pdf",
+     "tipo": "norma",
+     "dice": "Máximo dos tipos reducidos de al menos el 5 % y un tipo inferior al 5 % en «un máximo de siete de los puntos del anexo III»; el punto 7 incluye espectáculos, conciertos y museos."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley 46/2003, de 25 de noviembre, reguladora del Museo Nacional del Prado",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21539",
+     "tipo": "norma",
+     "dice": "El Museo Nacional del Prado es un organismo público con personalidad jurídica propia; se financia, entre otros recursos, con asignaciones de los Presupuestos Generales del Estado."
+    }
+   ]
+  },
+  {
+   "id": "m-aprobar-una-nueva-ley-de-mecenazgo",
+   "via": "Ley ordinaria que sustituya o reforme la Ley 49/2002, de régimen fiscal de las entidades sin fines lucrativos y de los incentivos fiscales al mecenazgo",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Basta una ley ordinaria que eleve las deducciones de la Ley 49/2002 en el IRPF y en Sociedades. No choca con normas superiores. Su efecto es una menor recaudación y no alcanza al IRPF del País Vasco ni de Navarra, que regulan sus propios incentivos.",
+   "estado": "La Ley 49/2002 se reformó por el Real Decreto-ley 6/2023, vigente desde el 1-1-2024: deducción en el IRPF del 80 % de los primeros 250 € y del 40 % del resto (45 % si el donativo es recurrente).",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "En el País Vasco el IRPF es un tributo concertado de normativa autónoma: las diputaciones forales fijan sus propias deducciones por donativos. Lo mismo ocurre en Navarra. La nueva ley estatal no se aplicaría a sus residentes.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 49/2002, de 23 de diciembre, de régimen fiscal de las entidades sin fines lucrativos y de los incentivos fiscales al mecenazgo (texto consolidado)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-25039",
+     "tipo": "norma",
+     "dice": "Art. 19: deducción en el IRPF del 80 % hasta 250 euros y del 40 % del resto; 45 % si se ha donado a la misma entidad los dos años anteriores."
+    },
+    {
+     "id": "S2",
+     "titulo": "Claves de la nueva Ley de Mecenazgo: un impulso a la cultura y la investigación (LegalToday, 19-2-2024)",
+     "url": "https://www.legaltoday.com/?p=174180",
+     "tipo": "prensa",
+     "dice": "El Real Decreto-ley 6/2023 elevó las deducciones por donativos y en Sociedades subió la deducción del 35 % al 40 %, en vigor desde el 1 de enero de 2024."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 12/2002, de 23 de mayo, por la que se aprueba el Concierto Económico con la Comunidad Autónoma del País Vasco, art. 6",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9969#a6",
+     "tipo": "norma",
+     "dice": "«El Impuesto sobre la Renta de las Personas Físicas es un tributo concertado de normativa autónoma»; lo exige la diputación foral si el contribuyente reside en el País Vasco."
+    }
+   ]
+  },
+  {
+   "id": "m-proteger-el-patrimonio-historico-frente-al-deterioro-y",
+   "via": "Planes y presupuestos del Ministerio de Cultura, convenios con las comunidades y, si se endurecen las penas, ley orgánica que reforme el art. 323 del Código Penal",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "La medida se basa sobre todo en gasto y en cooperación con las comunidades, que tienen la mayor parte de la competencia sobre patrimonio. El Estado puede actuar frente al expolio, la exportación ilícita y sus propios bienes. Endurecer penas por vandalismo exigiría ley orgánica, que PP y Vox alcanzan.",
+   "estado": "El daño a bienes de valor histórico ya se castiga con prisión de seis meses a tres años (art. 323 del Código Penal). Desde el 28-6-2025 se aplica el Reglamento (UE) 2019/880 contra la importación ilícita de bienes culturales.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La conservación y rehabilitación de bienes, incluidas iglesias y monumentos rurales, la ejecutan sobre todo las comunidades. El Estado solo interviene frente a la exportación ilícita y la expoliación o en bienes que gestiona él mismo. Por eso el PP plantea la medida «en colaboración con las Comunidades Autónomas».",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "El control del tráfico ilícito en la importación ya lo regula un reglamento europeo de aplicación directa, con licencias y declaraciones del importador. España lo aplica, pero no puede fijar un régimen de importación propio distinto.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Endurecer las penas por vandalismo contra el patrimonio requiere reformar el Código Penal, que es ley orgánica: mayoría absoluta del Congreso en una votación final sobre el conjunto (art. 81 CE). PP y Vox suman 184.",
+     "fuentes": [
+      "S3",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español, art. 6",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12534#asexto",
+     "tipo": "norma",
+     "dice": "Son competentes los organismos de cada comunidad y los del Estado cuando sea necesaria su intervención «para la defensa frente a la exportación ilícita y la expoliación»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 17/1991, de 31 de enero (Ley 16/1985 del Patrimonio Histórico Español)",
+     "url": "https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/1656",
+     "tipo": "jurisprudencia",
+     "dice": "La cultura es competencia concurrente; el Estado tiene la exclusiva contra exportación y expoliación, pero no puede extenderla a ámbitos no queridos por el constituyente."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, art. 323",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a323",
+     "tipo": "norma",
+     "dice": "Prisión de seis meses a tres años o multa para quien «cause daños en bienes de valor histórico, artístico, científico, cultural o monumental»."
+    },
+    {
+     "id": "S4",
+     "titulo": "La UE introduce nuevos controles a la importación de bienes culturales (Comisión Europea, Access2Markets, 23-7-2025)",
+     "url": "https://trade.ec.europa.eu/access-to-markets/es/news/la-ue-introduce-nuevos-controles-la-importacion-de-bienes-culturales",
+     "tipo": "oficial",
+     "dice": "Desde el 28 de junio de 2025 es aplicable el Reglamento (UE) 2019/880, «destinado a prevenir el comercio ilegal de bienes culturales», con licencias de importación y declaraciones del importador."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española, art. 81",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81",
+     "tipo": "norma",
+     "dice": "Las leyes orgánicas exigen mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto."
+    }
+   ]
+  },
+  {
+   "id": "o-proteger-y-transmitir-las-tradiciones-populares-de-espana",
+   "via": "",
+   "mayoria": "no_aplica",
+   "alcanza": true,
+   "veredicto": "vaga",
+   "confianza": "media",
+   "resumen": "Ninguno de los dos concreta medidas: no dice qué tradiciones, con qué norma ni con qué fondos. El marco existe: la Ley 10/2015 permite al Estado proteger manifestaciones que superan una comunidad, y el resto lo regulan las comunidades. Haría falta saber qué protección concreta se busca.",
+   "estado": "La Ley 10/2015, para la salvaguardia del Patrimonio Cultural Inmaterial, está en vigor. La STC 177/2016 anuló la prohibición catalana de las corridas de toros por invadir la competencia estatal sobre cultura.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado puede declarar Manifestación Representativa del Patrimonio Cultural Inmaterial solo en ciertos casos: si supera el ámbito de una comunidad sin instrumento de cooperación, si la comunidad lo pide, entre otros. La mayoría de fiestas y folclores locales los protegen las comunidades.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "La STC 177/2016 reconoce al Estado una competencia sobre cultura (art. 149.2 CE) que le permite proteger tradiciones como patrimonio común frente a prohibiciones autonómicas. La protección de tradiciones religiosas debe respetar la aconfesionalidad del Estado (art. 16.3 CE).",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 10/2015, de 26 de mayo, para la salvaguardia del Patrimonio Cultural Inmaterial, arts. 11 y 12",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a12",
+     "tipo": "norma",
+     "dice": "El Estado declara la protección de bienes inmateriales cuando «superen el ámbito territorial de una Comunidad Autónoma» sin instrumento de cooperación, o cuando lo solicite la comunidad, entre otros casos."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 177/2016, de 20 de octubre (prohibición de las corridas de toros en Cataluña)",
+     "url": "https://www.boe.es/boe/dias/2016/11/25/pdfs/BOE-A-2016-11124.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Estima el recurso y declara «inconstitucional y nulo» el art. 1 de la Ley catalana 28/2010 que prohibía las corridas de toros; encuadre en competencias sobre patrimonio histórico y cultura."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española, art. 16",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16",
+     "tipo": "norma",
+     "dice": "«Ninguna confesión tendrá carácter estatal»; los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad y cooperarán con las confesiones."
+    }
+   ]
+  },
+  {
+   "id": "o-impulsar-el-deporte-espanol",
+   "via": "Presupuestos del Consejo Superior de Deportes, incentivos fiscales por ley ordinaria y real decreto de Seguridad Social para la cotización de deportistas de alto nivel",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Financiación, becas, incentivos fiscales y cotización de deportistas dependen del Gobierno y de leyes ordinarias. El punto que no controlan es la final del Mundial 2030: la elige la FIFA entre tres estadios, y condicionar la participación española no obliga a la FIFA.",
+   "estado": "El Real Decreto 739/2026 permite a los deportistas profesionales, salvo futbolistas, computar como cotizados los años previos a su inclusión en la Seguridad Social; entra en vigor el 25-12-2026. La FIFA aún no ha elegido la sede de la final.",
+   "obstaculos": [
+    {
+     "tipo": "practico",
+     "nivel": "alto",
+     "texto": "La sede de la final del Mundial 2030 la decide la FIFA. Compiten el Santiago Bernabéu, el Camp Nou y el estadio Hassan II de Marruecos, coanfitrión con Portugal. La FIFA dijo en septiembre de 2026 que decidirá «a su debido tiempo». La medida del PP depende de un tercero.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La promoción del deporte es competencia que pueden asumir las comunidades (art. 148.1.19.ª CE). El Estado actúa sobre el deporte de alto nivel y las competiciones oficiales estatales, a menudo en colaboración con las comunidades, como prevé la Ley del Deporte.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "El Real Decreto 739/2026 solo cubre a deportistas profesionales con relación laboral. Corregir la falta de cotización de deportistas de alto nivel aficionados exigiría otro real decreto o una ley, y fijar quién paga esos periodos.",
+     "fuentes": [
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "La sede de la final del Mundial 2030 se decidirá «a su debido tiempo», asegura la FIFA (Teletica/AFP, 11-9-2026)",
+     "url": "https://www.teletica.com/internacional/la-sede-de-la-final-del-mundial-2030-se-decidira-a-su-debido-tiempo-asegura-la-fifa_417138",
+     "tipo": "prensa",
+     "dice": "La FIFA: «tomará una decisión a su debido tiempo»; aún no se ha tomado ninguna decisión. España, Marruecos y Portugal son coanfitriones."
+    },
+    {
+     "id": "S2",
+     "titulo": "Las tres claves de la FIFA para elegir la sede de la final del Mundial 2030 (Infobae, 7-8-2026)",
+     "url": "https://www.infobae.com/espana/deportes/2026/08/07/las-tres-claves-de-la-fifa-para-elegir-la-sede-de-la-final-del-mundial-2030-y-como-afectan-al-santiago-bernabeu/",
+     "tipo": "prensa",
+     "dice": "Los candidatos son el Santiago Bernabéu, el Camp Nou y el Grand Stade Hassan II de Casablanca; la FIFA no ha confirmado la elección."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española, art. 148.1.19.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades autónomas podrán asumir competencias en «Promoción del deporte y de la adecuada utilización del ocio»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 39/2022, de 30 de diciembre, del Deporte, art. 24",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-24430",
+     "tipo": "norma",
+     "dice": "El Estado, en colaboración con las comunidades, adoptará medidas para deportistas de alto nivel, entre ellas su «inclusión en el Sistema de la Seguridad Social»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Real Decreto 739/2026, de 23 de septiembre, cómputo como cotizados de periodos de actividad de deportistas profesionales",
+     "url": "https://boe.es/boe/dias/2026/09/25/pdfs/BOE-A-2026-19849.pdf",
+     "tipo": "norma",
+     "dice": "Computa como cotizados los periodos de deportista profesional desde el 15-3-1980 hasta la inclusión de su colectivo; excluye a los futbolistas; entra en vigor a los tres meses."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley 4/2026, de 1 de octubre, disposición final decimoséptima (bonificación a entidades deportivas no profesionales)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528",
+     "tipo": "norma",
+     "dice": "Bonificación del cien por cien de la cuota empresarial por contingencias comunes a clubes no profesionales sin ánimo de lucro por entrenadores de menores de dieciocho años."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-igualdad-real-en-el-deporte-femenino",
+   "via": "Reforma por ley ordinaria de la Ley 39/2022 del Deporte para las competiciones oficiales de ámbito estatal",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El objetivo descansa en una sola medida común: usar el sexo biológico en las categorías femeninas. Cabe por ley ordinaria para las competiciones estatales, si se justifica y es proporcionada; las competiciones autonómicas dependen de las comunidades y las internacionales, de cada federación.",
+   "estado": "La Ley 4/2023 remite el deporte federado a normas que, de modo justificado y proporcionado, eviten ventajas competitivas. El COI reservó en 2026 la categoría femenina olímpica a mujeres biológicas desde Los Ángeles 2028.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Una ley estatal solo alcanza a las competiciones oficiales estatales. Las comunidades regulan el deporte en su territorio y las federaciones internacionales fijan sus propias reglas de elegibilidad.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, art. 148.1.19.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades autónomas podrán asumir competencias en «Promoción del deporte y de la adecuada utilización del ocio»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, art. 26.3",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366",
+     "tipo": "norma",
+     "dice": "En el deporte federado se estará a la normativa nacional, autonómica e internacional que, «de modo justificado y proporcionado», evite «ventajas competitivas» contrarias a la igualdad."
+    }
+   ]
+  },
+  {
+   "id": "m-usar-el-sexo-biologico-como-criterio-en-las",
+   "via": "Ley ordinaria que reforme la Ley 39/2022 del Deporte y, si hace falta, el art. 26 de la Ley 4/2023 para las competiciones oficiales estatales",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Basta una ley ordinaria. La Ley 4/2023 ya admite reglas deportivas que eviten ventajas competitivas si son justificadas y proporcionadas. Una exclusión general, también en deporte base o de menores, sería más vulnerable ante el principio de igualdad. El alcance estatal es limitado.",
+   "estado": "No hay norma estatal que fije el sexo biológico como criterio. El COI aprobó en 2026 una prueba genética SRY para la categoría femenina olímpica desde Los Ángeles 2028, no retroactiva ni aplicable al deporte de base.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Diferenciar por sexo biológico afecta a la igualdad y no discriminación (art. 14 CE) de las mujeres trans y de algunas personas intersexuales. La propia Ley 4/2023 exige que las reglas que eviten ventajas competitivas sean justificadas y proporcionadas. No consta sentencia del TC sobre este punto.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado regula las competiciones oficiales estatales. Las autonómicas dependen de las leyes de cada comunidad (art. 148.1.19.ª CE) y las internacionales, de las federaciones internacionales y del COI.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "bajo",
+     "texto": "En Semenya c. Suiza (2025), la Gran Sala del TEDH exigió un examen judicial «particularmente riguroso» de las reglas de elegibilidad femenina. No se pronunció sobre si son legítimas. Exige garantizar un recurso judicial efectivo.",
+     "fuentes": [
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, art. 26.3",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366",
+     "tipo": "norma",
+     "dice": "En el deporte federado se estará a la normativa que, «de modo justificado y proporcionado», tenga por objeto «evitar ventajas competitivas» contrarias al principio de igualdad."
+    },
+    {
+     "id": "S2",
+     "titulo": "Constitución Española, art. 14",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14",
+     "tipo": "norma",
+     "dice": "Los españoles son iguales ante la ley, sin discriminación por razón de sexo o «cualquier otra condición o circunstancia personal o social»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española, art. 148.1.19.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades autónomas podrán asumir competencias en «Promoción del deporte y de la adecuada utilización del ocio»."
+    },
+    {
+     "id": "S4",
+     "titulo": "El COI introduce una prueba genética para competir como mujer a partir de los Juegos Olímpicos de Los Ángeles (El Español, 15-5-2026)",
+     "url": "https://www.elespanol.com/deportes/otros-deportes/20260515/coi-introduce-prueba-genetica-competir-mujer-partir-juegos-olimpicos-angeles/1003744247734_0.amp.html",
+     "tipo": "prensa",
+     "dice": "La categoría femenina «quedará reservada exclusivamente a mujeres biológicas» desde Los Ángeles 2028, con un test SRY; no es retroactiva ni se aplica al deporte de base."
+    },
+    {
+     "id": "S5",
+     "titulo": "Semenya c. Suiza (Gran Sala), demanda n.º 10934/21, 10-7-2025: preguntas y respuestas del TEDH",
+     "url": "https://www.echr.coe.int/documents/d/echr/press-q-a-semenya-eng",
+     "tipo": "jurisprudencia",
+     "dice": "Viola el art. 6.1 CEDH: el Tribunal Federal suizo no hizo el examen «particularmente riguroso» exigido al revisar las reglas DSD de World Athletics."
+    }
+   ]
+  },
+  {
+   "id": "o-aliviar-el-coste-de-criar-a-los-hijos",
+   "via": "Leyes ordinarias que reformen las leyes del IRPF, de familias numerosas y del IVA, y convenios con las comunidades para la etapa de 0 a 3 años",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Todas las medidas caben en leyes ordinarias y presupuestos. Los límites son el coste, las competencias de las comunidades (tramo autonómico, IRPF vasco y navarro, tasas y servicios) y la Directiva del IVA, que solo permite tipos reducidos para los productos de su anexo III.",
+   "estado": "El Real Decreto-ley 35/2026 amplía desde el 1-1-2027 el título de familia numerosa y crea uno de familia monoparental. El IRPF solo permite tributar conjuntamente a matrimonios o a un progenitor con sus hijos, no a parejas de hecho.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Deflactar los mínimos, crear una deducción reembolsable para todas las familias y extender los beneficios de familia numerosa desde el primer hijo reducen ingresos o aumentan gasto. Por la regla de gasto, cada rebaja permanente de recaudación obliga a reducir en la misma cuantía el gasto computable.",
+     "fuentes": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Muchos beneficios de familia numerosa (tasas, precios públicos, transporte) los fija cada administración competente, no el Estado. El IRPF del País Vasco y de Navarra es normativa foral: una reforma estatal no llega allí.",
+     "fuentes": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "La Directiva del IVA solo permite tipos reducidos para los productos de su anexo III: entre ellos, ropa y calzado infantil, sillas de coche y productos absorbentes de higiene personal, que incluyen los pañales. Rebajar productos infantiles no incluidos exigiría cambiar la directiva por unanimidad.",
+     "fuentes": [
+      "S4",
+      "S7"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 35/2006, del Impuesto sobre la Renta de las Personas Físicas, arts. 58, 81 y 82",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+     "tipo": "norma",
+     "dice": "Mínimo por descendientes de 2.400, 2.700, 4.000 y 4.500 euros; deducción por maternidad de hasta 1.200 euros; unidad familiar formada por cónyuges o por un progenitor con sus hijos."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales",
+     "url": "https://www.boe.es/boe/dias/2026/11/11/pdfs/BOE-A-2026-23604.pdf",
+     "tipo": "norma",
+     "dice": "Crea un título de familia monoparental y equipara a familia numerosa a las monoparentales con dos hijos; la reforma de la Ley 40/2003 surte efectos el 1-1-2027."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas, art. 12",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21052",
+     "tipo": "norma",
+     "dice": "«Las Administraciones públicas competentes establecerán» el régimen de exenciones y bonificaciones en tasas y precios para las familias numerosas."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva (UE) 2022/542 del Consejo, que modifica la Directiva 2006/112/CE en lo que respecta a los tipos del IVA, anexo III",
+     "url": "https://www.boe.es/doue/2022/107/L00001-00012.pdf",
+     "tipo": "norma",
+     "dice": "Admite tipos reducidos para «productos absorbentes de higiene personal» (punto 3) y «Ropa y calzado infantil; suministro de asientos infantiles para acoplar en automóviles» (punto 24)."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 12/2002, de 23 de mayo, Concierto Económico con el País Vasco, art. 6",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9969#a6",
+     "tipo": "norma",
+     "dice": "El IRPF es un tributo concertado de normativa autónoma: lo regulan las instituciones forales vascas."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12",
+     "tipo": "norma",
+     "dice": "Cuando se aprueben cambios normativos que disminuyan la recaudación, el nivel de gasto computable «deberá disminuirse en la cuantía equivalente»."
+    },
+    {
+     "id": "S7",
+     "titulo": "Consejo de la UE, documento de la Presidencia WK 1864/2021 sobre los tipos del IVA (10-2-2021)",
+     "url": "https://data.consilium.europa.eu/doc/document/WK-1864-2021-INIT/en/pdf",
+     "tipo": "oficial",
+     "dice": "La categoría «absorbent hygiene products» del punto 3 se añade para aclarar que incluye, además de la higiene femenina, «baby diapers and adult incontinence products»."
+    }
+   ]
+  },
+  {
+   "id": "m-hacer-gratuita-la-educacion-infantil-de-0-a",
+   "via": "Crédito en los Presupuestos y convenios con cada comunidad para cofinanciar al 50 % las plazas de 0 a 3 años; opcionalmente, reforma del art. 15 de la LOE",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "No choca con ninguna norma superior, pero depende de las comunidades: gestionan la educación infantil y, según el Constitucional, los fondos estatales deben repartirse con criterios objetivos o convenios y gestionarlos ellas. Cada comunidad debe aceptar y pagar su mitad, y hacen falta plazas suficientes.",
+   "estado": "La LOE solo declara gratuito el segundo ciclo (3-6 años) y pide aumentar progresivamente las plazas públicas de 0 a 3. El Gobierno lanzó en 2026 un programa de 175 millones con las comunidades para familias vulnerables. La Comunitat Valenciana ya financia la gratuidad universal.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La gestión del primer ciclo corresponde a las comunidades. Los fondos estatales deben territorializarse por criterios objetivos o convenios, y la gestión es autonómica. Si una comunidad no firma o no aporta su mitad, la gratuidad no llegará allí.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Gratuidad para todas las familias que la soliciten exige plazas suficientes. La propia LOE reconoce que la oferta pública aún debe crecer. El programa estatal de 2026 se limitó a familias vulnerables y no creaba plazas.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Solo la gratuidad universal en la Comunitat Valenciana cuesta unos 163 millones por curso. Extenderla a toda España supone un gasto plurianual que el Estado y las comunidades deben encajar en la regla de gasto.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación, art. 15",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+     "tipo": "norma",
+     "dice": "Las administraciones «incrementarán progresivamente la oferta de plazas públicas en el primer ciclo»; «El segundo ciclo de la educación infantil será gratuito»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Sentencia del Tribunal Constitucional 13/1992, de 6 de febrero, FJ 8",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/GetDocumentResolucion/1900",
+     "tipo": "jurisprudencia",
+     "dice": "Cuando la gestión es autonómica, los fondos estatales se distribuyen entre las comunidades con criterios objetivos o mediante convenios, y la gestión corresponde a ellas."
+    },
+    {
+     "id": "S3",
+     "titulo": "Tolón presenta el programa de escolarización de cero a tres años (La Moncloa, 25-3-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/paginas/2026/250326-tolon-escolarizacion-cero-a-tres-anos.aspx",
+     "tipo": "oficial",
+     "dice": "Programa de 175 millones en dos años con las comunidades para familias vulnerables; «El objetivo no será crear más plazas»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Mazón resalta la inversión de 163 millones para la educación gratuita de 0 a 3 años el próximo curso (Valencia Plaza, 15-7-2025)",
+     "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/mazon-resalta-la-inversion-de-163-millones-para-la-educacion-gratuita-de-0-a-3-anos-el-proximo-curso",
+     "tipo": "prensa",
+     "dice": "La Generalitat destina 162,98 millones al curso 2025-2026 (65,2 con cargo a 2025 y 97,8 a 2026) a la gratuidad de 0 a 3 años."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12",
+     "tipo": "norma",
+     "dice": "El gasto computable de las administraciones no puede superar la tasa de referencia de crecimiento del PIB a medio plazo."
+    }
+   ]
+  },
+  {
+   "id": "o-conciliar-familia-y-trabajo-sin-penalizar-a-quien",
+   "via": "Leyes ordinarias o reales decretos-leyes que reformen el Estatuto de los Trabajadores, la Ley General de la Seguridad Social, el Estatuto del Trabajo Autónomo y el Real Decreto-ley 1/2023",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas laborales y de cotización son competencia estatal y caben por ley ordinaria. El límite es el coste para la Seguridad Social. Los servicios de apoyo en colegios dependen de las comunidades, que gestionan la educación.",
+   "estado": "El Real Decreto-ley 42/2026, vigente desde el 26-11-2026, amplió el permiso por nacimiento a 20 semanas. Debe convalidarse antes del 24-12-2026, previsiblemente en la Diputación Permanente del Congreso disuelto. Las autónomas tienen una bonificación del 80 % durante 24 meses tras la maternidad.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Ampliar permisos, bonificar al 100 % la cuota de autónomos durante dos años y la cotización del empleo de hogar (hoy reducción del 20 % del Real Decreto-ley 16/2022, o 45 % en familias numerosas) aumenta el gasto o reduce ingresos de la Seguridad Social.",
+     "fuentes": [
+      "S2",
+      "S3",
+      "S4",
+      "S11"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "El Real Decreto-ley 42/2026 debe convalidarse en 30 días desde su promulgación (24-11-2026). Con las Cortes disueltas decide la Diputación Permanente del Congreso saliente (art. 78.2 CE), como con el Real Decreto-ley 36/2026; el nuevo Congreso no se constituye hasta el 23-12. Si decae, el permiso vuelve a 19 semanas.",
+     "fuentes": [
+      "S1",
+      "S5",
+      "S8",
+      "S9",
+      "S10"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "El Estado solo dicta normas básicas en educación. Ampliar servicios complementarios en los colegios depende de las comunidades, salvo que el Estado los financie por convenio.",
+     "fuentes": [
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el Estatuto de los Trabajadores y el Estatuto Básico del Empleado Público",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700",
+     "tipo": "norma",
+     "dice": "Amplía el permiso por nacimiento «de diecinueve a veinte semanas» por progenitor y a 34 en monoparentalidad; entra en vigor el 26-11-2026."
+    },
+    {
+     "id": "S2",
+     "titulo": "Estatuto de los Trabajadores (Real Decreto Legislativo 2/2015), arts. 34.8 y 48.4",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+     "tipo": "norma",
+     "dice": "Permiso de veinte semanas, seis obligatorias; derecho a solicitar adaptaciones de jornada y trabajo a distancia hasta que los hijos cumplan doce años."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 20/2007, de 11 de julio, del Estatuto del Trabajo Autónomo, art. 38 bis",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409",
+     "tipo": "norma",
+     "dice": "Bonificación del 80 % de la cuota por contingencias comunes durante 24 meses a las autónomas que se reincorporan tras la maternidad."
+    },
+    {
+     "id": "S4",
+     "titulo": "Guía práctica del empleo en el hogar (Tesorería General de la Seguridad Social)",
+     "url": "https://portal.seg-social.gob.es/wps/wcm/connect/importass/importass_contenidos/colectivos/empleo+del+hogar/guia",
+     "tipo": "oficial",
+     "dice": "Reducción del 20 % en la cuota por contingencias comunes; beneficio del 45 % para familias numerosas, no acumulable con el anterior."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española, art. 86.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86",
+     "tipo": "norma",
+     "dice": "Los decretos-leyes deben someterse al Congreso, que se pronuncia sobre su convalidación o derogación «en el plazo de los treinta días siguientes a su promulgación»."
+    },
+    {
+     "id": "S6",
+     "titulo": "Constitución Española, art. 149.1.30.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "Corresponden al Estado las «normas básicas para el desarrollo del artículo 27», sobre educación."
+    },
+    {
+     "id": "S7",
+     "titulo": "Real Decreto-ley 1/2023, de 10 de enero, de incentivos a la contratación laboral, art. 17",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-625",
+     "tipo": "norma",
+     "dice": "Bonificación de 366 euros al mes por contratos con jóvenes desempleados para sustituir a quienes disfrutan del permiso por nacimiento y cuidado del menor."
+    },
+    {
+     "id": "S8",
+     "titulo": "Constitución Española, art. 78.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+     "tipo": "norma",
+     "dice": "Si las Cámaras han sido disueltas, las Diputaciones Permanentes asumen sus facultades conforme a los arts. 86 y 116, entre ellas la convalidación de decretos-leyes."
+    },
+    {
+     "id": "S9",
+     "titulo": "Referencia del Consejo de Ministros de 5-10-2026: Real Decreto de disolución del Congreso y del Senado y de convocatoria de elecciones",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2026/20261005-referencia-convocatoria-elecciones.aspx",
+     "tipo": "oficial",
+     "dice": "Las Cámaras elegidas el 29 de noviembre «se reunirán, en sesiones constitutivas, el día 23 de diciembre de 2026, a las diez horas»."
+    },
+    {
+     "id": "S10",
+     "titulo": "Resolución de 18 de noviembre de 2026, del Congreso de los Diputados, de convalidación del Real Decreto-ley 36/2026",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24297",
+     "tipo": "norma",
+     "dice": "«la Diputación Permanente del Congreso de los Diputados, en su sesión del día de hoy, acordó convalidar» el Real Decreto-ley 36/2026."
+    },
+    {
+     "id": "S11",
+     "titulo": "Real Decreto-ley 16/2022, de 6 de septiembre, para la mejora de las condiciones de trabajo y de Seguridad Social de las personas trabajadoras al servicio del hogar, disposición adicional primera",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-14680",
+     "tipo": "norma",
+     "dice": "Reducción del 20 % en la aportación empresarial por contingencias comunes; alternativa del 45 % o 30 % según renta y patrimonio. Deroga el art. 9 de la Ley 40/2003."
+    }
+   ]
+  },
+  {
+   "id": "m-incentivar-a-las-empresas-que-apoyan-la-conciliacion",
+   "via": "Ley ordinaria o real decreto-ley que añada bonificaciones al Real Decreto-ley 1/2023 y, para la versión fiscal de Vox, reforma de la Ley del Impuesto sobre Sociedades",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "media",
+   "resumen": "Las bonificaciones de cotización y los incentivos fiscales son competencia estatal y caben por ley ordinaria. La versión del PP (incentivo por cada trabajador con hijos) y la de Vox (empresas que fomenten la conciliación o hagan descuentos) son igual de viables; la de Vox debe definir qué conducta se premia.",
+   "estado": "El Real Decreto-ley 1/2023 ya bonifica con 366 euros al mes la contratación de jóvenes desempleados que sustituyen a quienes están de permiso por nacimiento. No hay incentivo general por tener en plantilla trabajadores con hijos.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Un incentivo por cada trabajador con hijos pequeños, también por los que ya están en plantilla, alcanza a millones de contratos. Su coste para la Seguridad Social o Hacienda dependerá de la cuantía y la duración.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Una bonificación fiscal en el Impuesto sobre Sociedades no se aplicaría a las empresas sujetas a la normativa foral del País Vasco y de Navarra, que regulan su propio impuesto.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto-ley 1/2023, de 10 de enero, de incentivos a la contratación laboral, arts. 10 y 17",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-625",
+     "tipo": "norma",
+     "dice": "Las bonificaciones se aplican sobre las aportaciones empresariales con el límite del 100 %; 366 euros al mes por sustituir a quien disfruta del permiso por nacimiento."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 12/2002, de 23 de mayo, Concierto Económico con el País Vasco, art. 14",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9969#a14",
+     "tipo": "norma",
+     "dice": "El Impuesto sobre Sociedades es un tributo concertado de normativa autónoma para los sujetos pasivos con domicilio fiscal en el País Vasco, salvo excepciones por volumen de operaciones."
+    }
+   ]
+  },
+  {
+   "id": "o-ayudar-a-las-mujeres-que-quieren-ser-madres",
+   "via": "Orden del Ministerio de Sanidad que actualice la cartera común de reproducción asistida, previo acuerdo del Consejo Interterritorial, y leyes ordinarias sobre ayudas familiares",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Ampliar la reproducción asistida pública exige actualizar la cartera común con evaluación técnica y acuerdo del Consejo Interterritorial, donde están las comunidades. Computar al concebido en ayudas cabe por ley ordinaria. La atención al embarazo y parto ya está en la cartera común; reforzarla depende de los servicios autonómicos.",
+   "estado": "La cartera común limita la reproducción asistida a mujeres menores de 40 años al iniciar el estudio y solo cubre la congelación de óvulos por indicación médica, no a petición propia. El Código Civil ya tiene al concebido por nacido para los efectos favorables.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La cartera común se actualiza por orden ministerial «previo acuerdo» del Consejo Interterritorial y tras evaluar la técnica. El Gobierno no puede cambiarla solo. Revisar los límites de edad «conforme a criterios médicos» también exige esa evaluación.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "El Código Civil reconoce efectos favorables al concebido si nace con vida, pero cada ayuda fija su propio cómputo de hijos. Hay que reformar las normas de cada prestación (familia numerosa, IRPF, Seguridad Social) y decidir qué pasa si no llega a nacer.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto 1030/2006, de 15 de septiembre, cartera de servicios comunes del Sistema Nacional de Salud, art. 7 y anexo III, apartado 5.3.8",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212",
+     "tipo": "norma",
+     "dice": "La cartera se actualiza por orden ministerial «previo acuerdo» del Consejo Interterritorial; acceso para mujeres menores de 40 años; congelación de gametos solo por indicación médica."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Civil, art. 29",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763",
+     "tipo": "norma",
+     "dice": "«el concebido se tiene por nacido para todos los efectos que le sean favorables, siempre que nazca» con vida."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas, art. 2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21052",
+     "tipo": "norma",
+     "dice": "Define la familia numerosa por el número de hijos de uno o dos ascendientes; no menciona al concebido."
+    }
+   ]
+  },
+  {
+   "id": "o-combatir-la-soledad-no-deseada",
+   "via": "Programas estatales y convenios o subvenciones con comunidades, ayuntamientos y tercer sector, dentro del Marco Estratégico Estatal de Soledades",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El objetivo se apoya en una sola medida común, reforzar la detección y los programas, que el Gobierno puede impulsar con presupuesto. Los servicios sociales y las residencias son competencia autonómica y municipal, así que el resultado depende de la colaboración con ellas.",
+   "estado": "El Consejo de Ministros aprobó en febrero de 2026 el Marco Estratégico Estatal de Soledades 2026-2030 y una Mesa Interinstitucional. La Ley 4/2026 protege a las personas con discapacidad «contra la soledad forzosa o no deseada».",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La asistencia social es competencia autonómica. El Estado puede financiar programas, pero según el Constitucional debe repartir los fondos con criterios objetivos o convenios y dejar la gestión a las comunidades.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, art. 148.1.20.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades autónomas podrán asumir competencias en «Asistencia social»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Sentencia del Tribunal Constitucional 13/1992, de 6 de febrero, FJ 8",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/GetDocumentResolucion/1900",
+     "tipo": "jurisprudencia",
+     "dice": "Cuando la gestión es autonómica, los fondos estatales se distribuyen entre las comunidades con criterios objetivos o mediante convenios, y la gestión corresponde a ellas."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Gobierno aprueba la primera estrategia para detectar y combatir los distintos tipos de soledad (Ministerio de Derechos Sociales, 24-2-2026)",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/gobierno-aprueba-primera-estrategia-detectar-combatir-distintos-tipos",
+     "tipo": "oficial",
+     "dice": "El Consejo de Ministros aprobó el primer Marco Estratégico Estatal de Soledades (2026-2030) y una Mesa Interinstitucional de Soledades."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 4/2026, de 1 de octubre, que modifica la Ley General de derechos de las personas con discapacidad y la Ley 39/2006",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528",
+     "tipo": "norma",
+     "dice": "«Las personas con discapacidad y sus familias estarán protegidas contra la soledad forzosa o no deseada»."
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-la-deteccion-y-la-atencion-de-la",
+   "via": "Créditos en los Presupuestos y convenios con comunidades, ayuntamientos y entidades sociales para programas de detección y acompañamiento",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Cabe sin cambiar leyes: es gasto y cooperación. Ninguno de los dos fija cuantía ni instrumento. El PP prevé hacerlo con comunidades y ayuntamientos; Vox añade más plazas en residencias, que crean y gestionan sobre todo las comunidades. Sin su colaboración el alcance será limitado.",
+   "estado": "Ya existe el Marco Estratégico Estatal de Soledades 2026-2030, aprobado en febrero de 2026, con una Mesa Interinstitucional. La Ley 4/2026 obliga a proteger a las personas con discapacidad contra la soledad no deseada.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Servicios sociales y residencias son competencia autonómica, con gestión también municipal. El Estado puede financiar, pero debe territorializar los fondos por criterios objetivos o convenios. Las plazas en residencias dependen de las comunidades.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "Los programas de detección y acompañamiento son de coste moderado. Crear plazas residenciales sí exige inversión plurianual de las comunidades.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, art. 148.1.20.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades autónomas podrán asumir competencias en «Asistencia social»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Sentencia del Tribunal Constitucional 13/1992, de 6 de febrero, FJ 8",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/GetDocumentResolucion/1900",
+     "tipo": "jurisprudencia",
+     "dice": "Cuando la gestión es autonómica, los fondos estatales se distribuyen entre las comunidades con criterios objetivos o mediante convenios, y la gestión corresponde a ellas."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Gobierno aprueba la primera estrategia para detectar y combatir los distintos tipos de soledad (Ministerio de Derechos Sociales, 24-2-2026)",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/gobierno-aprueba-primera-estrategia-detectar-combatir-distintos-tipos",
+     "tipo": "oficial",
+     "dice": "Marco Estratégico Estatal de Soledades 2026-2030; el 20 % de la población experimenta soledad no deseada."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 4/2026, de 1 de octubre, que modifica la Ley General de derechos de las personas con discapacidad y la Ley 39/2006",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528",
+     "tipo": "norma",
+     "dice": "«Las personas con discapacidad y sus familias estarán protegidas contra la soledad forzosa o no deseada»."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-que-la-atencion-a-la-dependencia-llegue",
+   "via": "Presupuestos y convenios con las comunidades para la dependencia, y reforma de la Ley del IRPF para la deducción del 40 %",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Estado ya fijó un plazo de tres meses y financia la mitad del gasto; la deducción del PP cabe por ley ordinaria. Pero valorar, resolver y crear plazas lo hacen las comunidades, con esperas muy desiguales. Que la atención llegue a tiempo depende sobre todo de ellas.",
+   "estado": "La Ley 4/2026 fija un plazo máximo de 3 meses para resolver y genera el derecho a la prestación a los 6 meses sin resolución. En septiembre de 2026 la tramitación duraba 293 días de media según el Ministerio (314 según el Observatorio de la Dependencia).",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "alto",
+     "texto": "La resolución la dicta la administración autonómica y las plazas residenciales dependen de las comunidades. Según el Ministerio, la espera media llegaba a 529 días en Murcia en septiembre de 2026; el Observatorio sitúa Aragón en 109. El Estado puede financiar y fijar plazos, pero no gestionar.",
+     "fuentes": [
+      "S1",
+      "S5",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "La deducción del 40 % en el IRPF no alcanzaría a los contribuyentes del País Vasco y Navarra, cuyo IRPF regulan las instituciones forales.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "La deducción reduce la recaudación del IRPF; por la regla de gasto, esa rebaja obliga a reducir en la misma cuantía el gasto computable.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 4/2026, de 1 de octubre, que modifica la Ley General de derechos de las personas con discapacidad y la Ley 39/2006 (arts. 28 y disposición final primera de la Ley 39/2006)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528",
+     "tipo": "norma",
+     "dice": "Plazo máximo de 3 meses; resolución de la «Administración Autonómica correspondiente»; derecho a prestaciones a los seis meses sin resolución expresa."
+    },
+    {
+     "id": "S2",
+     "titulo": "Más de 21.000 personas fallecen esperando atención a la dependencia durante los nueve primeros meses de 2026 (Corresponsables)",
+     "url": "https://www.corresponsables.com/actualidad/mas-de-21-000-personas-fallecen-esperando-atencion-a-la-dependencia-durante-los-nueve-primeros-meses-de-2026/",
+     "tipo": "prensa",
+     "dice": "Según el Observatorio Estatal de la Dependencia, 236.736 personas esperaban algún trámite a finales de septiembre de 2026 y la resolución tardaba 314 días de media."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 12/2002, de 23 de mayo, Concierto Económico con el País Vasco, art. 6",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9969#a6",
+     "tipo": "norma",
+     "dice": "El IRPF es un tributo concertado de normativa autónoma: lo regulan las instituciones forales vascas."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.4",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12",
+     "tipo": "norma",
+     "dice": "Cuando se aprueben cambios normativos que disminuyan la recaudación, el nivel de gasto computable «deberá disminuirse en la cuantía equivalente»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Los gobiernos autonómicos recibieron más de 700 millones de euros adicionales para la dependencia entre julio y septiembre (Ministerio de Derechos Sociales, 19-10-2026)",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/gobiernos-autonomicos-recibieron-mas-700-millones-euros-adicionales",
+     "tipo": "oficial",
+     "dice": "Panel del SAAD del tercer trimestre: el tiempo medio de tramitación «se sitúa en 293 días»; la lista de espera, en 134.734 personas; Murcia, 529 días."
+    }
+   ]
+  },
+  {
+   "id": "m-aumentar-la-financiacion-del-sistema-de-dependencia",
+   "via": "Créditos en la Ley de Presupuestos para los niveles mínimo y acordado, convenios con las comunidades y, si se quiere blindar, reforma del art. 32 de la Ley 39/2006",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Aumentar la financiación es una decisión presupuestaria que PP y Vox pueden tomar. El 50 % estatal ya está en la ley desde 2026. Más gasto estructural debe encajar en la senda de gasto comprometida con Bruselas, que la AIReF ya prevé incumplir, y el Pacto de Estado requiere a las comunidades.",
+   "estado": "La Ley 4/2026 obliga al Estado a financiar el 50 % del gasto certificado por cada comunidad. El Real Decreto-ley 36/2026, convalidado por la Diputación Permanente el 18-11-2026, eleva la aportación estatal de 2027 a 7.240 millones.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Mantener o subir los 7.240 millones de 2027 exige consolidarlos en los Presupuestos. La AIReF prevé que España supere la senda de gasto neto comprometida con Bruselas y pide no aprobar gasto estructural sin financiación permanente: el aumento debe compensarse con otros recortes o ingresos.",
+     "fuentes": [
+      "S1",
+      "S6",
+      "S5",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "El 50 % se aplica a partir de los criterios de certificación del gasto que debe proponer un grupo de trabajo con las comunidades, constituido en el plazo de doce meses desde la entrada en vigor de la Ley 4/2026.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Un Pacto de Estado y la financiación plurianual del nivel acordado requieren convenios con cada comunidad, que pueden negarse a firmarlos.",
+     "fuentes": [
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 4/2026, de 1 de octubre: art. 32 de la Ley 39/2006 y disposición adicional vigésima",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528",
+     "tipo": "norma",
+     "dice": "El Estado garantizará «una financiación equivalente al cincuenta por ciento del gasto total certificado por cada comunidad autónoma»; un grupo de trabajo fijará los criterios de certificación."
+    },
+    {
+     "id": "S2",
+     "titulo": "El Congreso convalida el real decreto-ley que crea el título de familias monomarentales (Ministerio de Derechos Sociales, 18-11-2026)",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/congreso-convalida-real-decreto-ley-que-crea-titulo-familias",
+     "tipo": "oficial",
+     "dice": "Convalidado el Real Decreto-ley 36/2026: inversión estatal en dependencia de 7.240 millones en 2027, el 50 % de la financiación total del sistema."
+    },
+    {
+     "id": "S3",
+     "titulo": "El Gobierno aprobará una inversión de 6.200 millones de euros en dependencia (El Salto, 23-6-2026)",
+     "url": "https://www.elsaltodiario.com/dependencia/gobierno-aprobara-una-inversion-6-200-millones-euros-dependencia",
+     "tipo": "prensa",
+     "dice": "Anuncia 6.200 millones para 2026-2027 con el objetivo de que el Estado financie el 50 % del sistema."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12",
+     "tipo": "norma",
+     "dice": "El gasto computable de las administraciones no puede superar la tasa de referencia de crecimiento del PIB a medio plazo."
+    },
+    {
+     "id": "S5",
+     "titulo": "La AIReF prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026, pese a los mecanismos de flexibilidad (AIReF, 4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Gasto primario neto al 5,7 % anual frente al 3,2 % del plan; recomienda «evitar nuevas medidas que estructuralmente incrementen el gasto» sin financiación permanente."
+    },
+    {
+     "id": "S6",
+     "titulo": "Real Decreto-ley 36/2026, de 10 de noviembre, de medidas para el adecuado despliegue de la reforma del Sistema para la Autonomía y Atención a la Dependencia",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23605",
+     "tipo": "norma",
+     "dice": "Fija el nivel mínimo y dota el nivel acordado con 904.197.420 euros; según su exposición de motivos, la inversión estatal en el SAAD alcanzará 7.240 millones en 2027."
+    },
+    {
+     "id": "S7",
+     "titulo": "Resolución de 18 de noviembre de 2026, del Congreso de los Diputados, de convalidación del Real Decreto-ley 36/2026",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24297",
+     "tipo": "norma",
+     "dice": "«la Diputación Permanente del Congreso de los Diputados, en su sesión del día de hoy, acordó convalidar» el Real Decreto-ley 36/2026."
+    }
+   ]
+  },
+  {
+   "id": "o-evitar-que-cuidar-a-hijos-o-familiares-penalice",
+   "via": "Reforma por ley ordinaria de la Ley General de la Seguridad Social (arts. 236, 237 y disposición adicional decimocuarta) con cargo a los Presupuestos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Ampliar los periodos de cuidado que cuentan como cotizados es competencia estatal y cabe por ley ordinaria; el límite es el coste. La versión de Vox, limitada a españoles, choca con la igualdad de trato que el derecho de la UE garantiza a ciudadanos europeos y residentes de larga duración.",
+   "estado": "Ya cuentan como cotizados hasta 3 años de excedencia por cuidado de hijo o familiar, los 3 primeros años de reducción de jornada al 100 % y hasta 270 días por hijo. El IMSERSO paga el convenio especial de cuidadores que cobran la prestación familiar.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Limitarla a «los españoles», como propone Vox, choca con el derecho de la UE. Los períodos de crianza cuentan para la pensión de vejez, y el Reglamento 883/2004 exige igual trato a los ciudadanos de la UE que hayan estado asegurados y a sus familias; al resto los protegen el art. 18 TFUE y la Directiva 2004/38. La Directiva 2003/109 protege a los residentes de larga duración.",
+     "fuentes": [
+      "S3",
+      "S7",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Cotizar por todos los cuidadores, cobren o no prestación, amplía el gasto de la Seguridad Social o del Estado, que debe financiarlo con transferencias presupuestarias.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Para el resto de extranjeros, la igualdad del art. 14 de la Ley Orgánica 4/2000 puede cambiarse por ley orgánica, que PP y Vox alcanzan. El art. 13 CE admite tratos distintos por nacionalidad en prestaciones de configuración legal si son proporcionados y respetan los tratados (STC 236/2007).",
+     "fuentes": [
+      "S4",
+      "S8"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley General de la Seguridad Social (Real Decreto Legislativo 8/2015), arts. 236, 237 y disposición adicional decimocuarta",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+     "tipo": "norma",
+     "dice": "Tres años de excedencia por cuidado computan como cotizados; reducción de jornada computada al 100 % tres años; convenio especial de cuidadores a cargo del IMSERSO."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 4/2026, de 1 de octubre, que modifica la Ley 39/2006 (disposición final cuarta bis)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528",
+     "tipo": "norma",
+     "dice": "El Consejo Territorial acordará en seis meses criterios comunes de apoyo a las personas cuidadoras no profesionales."
+    },
+    {
+     "id": "S3",
+     "titulo": "Reglamento (CE) 883/2004, sobre la coordinación de los sistemas de seguridad social, arts. 2, 3 y 4",
+     "url": "https://www.boe.es/doue/2004/166/L00001-00123.pdf",
+     "tipo": "norma",
+     "dice": "Se aplica a los nacionales de la UE que «estén o hayan estado sujetas» a la legislación de un Estado y a sus familias; incluye la vejez; igualdad de trato con los nacionales."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España, art. 14",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "tipo": "norma",
+     "dice": "«Los extranjeros residentes tienen derecho a acceder a las prestaciones y servicios de la Seguridad Social en las mismas condiciones que los españoles»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva 2004/38/CE, relativa al derecho de los ciudadanos de la Unión y de los miembros de sus familias a circular y residir libremente, art. 24",
+     "url": "https://www.boe.es/doue/2004/158/L00077-00123.pdf",
+     "tipo": "norma",
+     "dice": "Los ciudadanos de la Unión que residan en el Estado de acogida conforme a la Directiva «gozarán de igualdad de trato respecto de los nacionales de dicho Estado»."
+    },
+    {
+     "id": "S6",
+     "titulo": "Directiva 2003/109/CE, relativa al estatuto de los nacionales de terceros países residentes de larga duración, art. 11.1.d)",
+     "url": "https://www.boe.es/doue/2004/016/L00044-00053.pdf",
+     "tipo": "norma",
+     "dice": "Los residentes de larga duración gozarán del mismo trato que los nacionales en «las prestaciones de la seguridad social, de la asistencia social y de la protección social»."
+    },
+    {
+     "id": "S7",
+     "titulo": "TJUE, sentencia C-576/20, Pensionsversicherungsanstalt (comunicado de prensa n.º 119/22, 7-7-2022)",
+     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2022-07/cp220119es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Los períodos de educación de los hijos deben computarse para la pensión de vejez; aplica el Reglamento 987/2009 y el art. 21 TFUE aunque la madre no trabajara entonces."
+    },
+    {
+     "id": "S8",
+     "titulo": "STC 236/2007, de 7 de noviembre (reforma de la Ley Orgánica 4/2000 por la Ley Orgánica 8/2000), FJ 4",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/GetDocumentResolucion/6203",
+     "tipo": "jurisprudencia",
+     "dice": "En derechos como la prestación de desempleo el legislador puede introducir «tratamientos desiguales entre españoles y extranjeros», pero respetando los tratados y con proporcionalidad."
+    }
+   ]
+  },
+  {
+   "id": "m-pagar-desde-el-estado-la-cotizacion-de-quienes",
+   "via": "Ley ordinaria que reforme la Ley General de la Seguridad Social: extender el convenio especial de cuidadores y los periodos de cuidado computables, financiados por el Estado",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "La versión del PP cabe por ley ordinaria: amplía a cuidadores sin prestación el convenio especial que ya paga el IMSERSO. La de Vox cabe si se abre a todos los residentes; limitada a españoles, choca con el derecho de la UE. El límite común es el coste.",
+   "estado": "El IMSERSO solo paga el convenio especial de quien cobra la prestación por cuidados en el entorno familiar. Ya computan como cotizados hasta 3 años de excedencia por cuidado y los 3 primeros años de reducción de jornada al 100 %.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Limitarla a «los españoles», como propone Vox, choca con el derecho de la UE. Los períodos de crianza cuentan para la pensión de vejez, y el Reglamento 883/2004 exige igual trato a los ciudadanos de la UE que hayan estado asegurados y a sus familias; al resto los protegen el art. 18 TFUE y la Directiva 2004/38. La Directiva 2003/109 protege a los residentes de larga duración.",
+     "fuentes": [
+      "S2",
+      "S6",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Cotizar por todo el que reduce jornada o deja de trabajar para cuidar, cobre o no prestación, o por todos los que crían hijos, amplía mucho los beneficiarios. El Estado debe transferir esas cuotas a la Seguridad Social.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "bajo",
+     "texto": "Para el resto de extranjeros, la igualdad del art. 14 de la Ley Orgánica 4/2000 puede cambiarse por ley orgánica, que PP y Vox alcanzan. El art. 13 CE admite tratos distintos por nacionalidad en prestaciones de configuración legal si son proporcionados y respetan los tratados (STC 236/2007).",
+     "fuentes": [
+      "S3",
+      "S7"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley General de la Seguridad Social (Real Decreto Legislativo 8/2015), art. 237 y disposición adicional decimocuarta",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+     "tipo": "norma",
+     "dice": "El convenio especial de cuidadores no profesionales lo paga el IMSERSO si perciben la prestación del art. 18 de la Ley 39/2006; excedencias y reducciones de jornada computan como cotizadas."
+    },
+    {
+     "id": "S2",
+     "titulo": "Reglamento (CE) 883/2004, sobre la coordinación de los sistemas de seguridad social, arts. 2, 3 y 4",
+     "url": "https://www.boe.es/doue/2004/166/L00001-00123.pdf",
+     "tipo": "norma",
+     "dice": "Se aplica a los nacionales de la UE que «estén o hayan estado sujetas» a la legislación de un Estado y a sus familias; incluye la vejez; igualdad de trato con los nacionales."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España, art. 14",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "tipo": "norma",
+     "dice": "«Los extranjeros residentes tienen derecho a acceder a las prestaciones y servicios de la Seguridad Social en las mismas condiciones que los españoles»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2004/38/CE, relativa al derecho de los ciudadanos de la Unión y de los miembros de sus familias a circular y residir libremente, art. 24",
+     "url": "https://www.boe.es/doue/2004/158/L00077-00123.pdf",
+     "tipo": "norma",
+     "dice": "Los ciudadanos de la Unión que residan en el Estado de acogida conforme a la Directiva «gozarán de igualdad de trato respecto de los nacionales de dicho Estado»."
+    },
+    {
+     "id": "S5",
+     "titulo": "Directiva 2003/109/CE, relativa al estatuto de los nacionales de terceros países residentes de larga duración, art. 11.1.d)",
+     "url": "https://www.boe.es/doue/2004/016/L00044-00053.pdf",
+     "tipo": "norma",
+     "dice": "Los residentes de larga duración gozarán del mismo trato que los nacionales en «las prestaciones de la seguridad social, de la asistencia social y de la protección social»."
+    },
+    {
+     "id": "S6",
+     "titulo": "TJUE, sentencia C-576/20, Pensionsversicherungsanstalt (comunicado de prensa n.º 119/22, 7-7-2022)",
+     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2022-07/cp220119es.pdf",
+     "tipo": "jurisprudencia",
+     "dice": "Los períodos de educación de los hijos deben computarse para la pensión de vejez; aplica el Reglamento 987/2009 y el art. 21 TFUE aunque la madre no trabajara entonces."
+    },
+    {
+     "id": "S7",
+     "titulo": "STC 236/2007, de 7 de noviembre (reforma de la Ley Orgánica 4/2000 por la Ley Orgánica 8/2000), FJ 4",
+     "url": "https://hj.tribunalconstitucional.es/es/Resolucion/GetDocumentResolucion/6203",
+     "tipo": "jurisprudencia",
+     "dice": "En derechos como la prestación de desempleo el legislador puede introducir «tratamientos desiguales entre españoles y extranjeros», pero respetando los tratados y con proporcionalidad."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-autonomia-y-las-oportunidades-de-las",
+   "via": "Leyes ordinarias que reformen la Ley General de la Seguridad Social y la de discapacidad, real decreto sobre jubilación anticipada y presupuestos para accesibilidad",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas de Seguridad Social, fiscales y de empleo son estatales y caben por ley ordinaria o real decreto. La jubilación anticipada solo puede ampliarse a discapacidades con evidencia de menor esperanza de vida, salvo reforma legal. La accesibilidad de edificios, transporte y servicios depende en gran parte de comunidades y ayuntamientos.",
+   "estado": "El síndrome de Down ya permite jubilarse a los 56 años con un 45 % de discapacidad. La pensión de incapacidad absoluta se suspende si se trabaja con alta. La Ley 4/2026 creó un Programa Estatal de Promoción de la Accesibilidad.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Hacer compatible la pensión de incapacidad absoluta con un empleo, hoy suspendida en ese caso, y reforzar bonificaciones y deducciones aumenta el gasto de la Seguridad Social y reduce la recaudación.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "La accesibilidad de edificios, urbanismo, transporte y servicios sociales es en gran parte autonómica y municipal. El Estado fija condiciones básicas y puede financiar, como hace el programa de la Ley 4/2026.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La ley solo admite reducir la edad de jubilación con un 45 % de discapacidad si hay evidencias contrastadas de menor esperanza de vida. Ampliar más el acceso del síndrome de Down, por ejemplo con menor grado, exige reformar la ley.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley General de la Seguridad Social (Real Decreto Legislativo 8/2015), arts. 198.2, 206 bis y 366",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+     "tipo": "norma",
+     "dice": "Se suspende la pensión de incapacidad absoluta si el trabajo da lugar al alta; jubilación anticipada con un 45 % solo ante «evidencias contrastadas» de menor esperanza de vida."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto 1851/2009, de 4 de diciembre, anticipación de la jubilación de trabajadores con discapacidad, art. 3 y anexo",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20652",
+     "tipo": "norma",
+     "dice": "Edad mínima de jubilación de cincuenta y seis años con discapacidad del 45 %; el anexo incluye el «Síndrome de Down»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española, art. 149.1.1.ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+     "tipo": "norma",
+     "dice": "El Estado regula «las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 4/2026, de 1 de octubre, que modifica la Ley General de derechos de las personas con discapacidad",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528",
+     "tipo": "norma",
+     "dice": "Crea un Programa Estatal de Promoción de la Accesibilidad Universal para sufragar, total o parcialmente, iniciativas de accesibilidad."
+    },
+    {
+     "id": "S5",
+     "titulo": "Real Decreto 632/2026, de 29 de julio, que modifica el anexo del Real Decreto 1851/2009",
+     "url": "https://www.boe.es/eli/es/rd/2026/07/29/632",
+     "tipo": "norma",
+     "dice": "Modifica el anexo de discapacidades del 45 % que permiten anticipar la jubilación."
+    }
+   ]
+  }
+ ]
+}

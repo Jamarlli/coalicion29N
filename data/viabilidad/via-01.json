@@ -1,0 +1,1440 @@
+{
+ "evaluaciones": [
+  {
+   "id": "o-construir-mas-vivienda-nueva",
+   "via": "Leyes ordinarias estatales (suelo, IVA, IRPF), decisiones del Gobierno sobre suelo público y líneas ICO, y acuerdos con comunidades y ayuntamientos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas comunes caben en leyes ordinarias y decisiones del Gobierno, pero urbanismo y vivienda son competencias autonómicas. La rebaja drástica de impuestos de Vox choca con el límite europeo del IVA si incluye un tipo cero. El millón de viviendas del PP depende también de comunidades, ayuntamientos y empresas.",
+   "estado": "Hay avales ICO para promotores de alquiler social y construcción industrializada (RDL 29/2026). El Plan Estatal de Vivienda 2026-2030 se financia al 60 % por el Estado y al 40 % por las comunidades. La Ley de Suelo no se modifica desde 2023.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Ordenación del territorio, urbanismo y vivienda son competencias que asumen las comunidades. El Tribunal Constitucional impide al Estado regular el régimen completo del suelo. Planes, licencias y cesión de suelo dependen de comunidades y ayuntamientos; la medida del PP ya prevé hacerlo con ellos.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "La Directiva del IVA solo permite tipos por debajo del 5 % o tipo cero en una lista cerrada. La vivienda solo entra si el Estado ya aplicaba ese tipo el 1 de enero de 2021, como el 4 % de la vivienda protegida. Afecta a la rebaja de Vox si incluye el IVA; los impuestos autonómicos o locales sobre la obra no tienen ese límite.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Las rebajas fiscales y las nuevas líneas de financiación tienen coste. El Plan Estatal exige que las comunidades pongan el 40 % de la financiación, así que ampliarlo también las compromete a ellas.",
+     "fuentes": [
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, art. 148.1.3ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades autónomas podrán asumir competencias en «ordenación del territorio, urbanismo y vivienda»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 61/1997, de 20 de marzo",
+     "url": "https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/3326",
+     "tipo": "jurisprudencia",
+     "dice": "Los títulos estatales «en modo alguno podrían legitimar una regulación general del entero régimen jurídico del suelo»; el Estado regula las condiciones básicas de la propiedad urbana."
+    },
+    {
+     "id": "S3",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (arts. 16, 17 y 19)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Crea avales ICO de hasta 2.000 millones para promotores de alquiler social, 280 millones para pymes de construcción industrializada y la línea de préstamos TU CASA."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva (UE) 2022/542 del Consejo, de 5 de abril de 2022 (tipos del IVA)",
+     "url": "https://www.boe.es/doue/2022/107/L00001-00012.pdf",
+     "tipo": "norma",
+     "dice": "Art. 98.2: tipos inferiores al 5 % o tipo cero solo en los puntos 1-6 y 10 quater del anexo III o en los que el Estado ya aplicaba el 1-1-2021 (art. 105 bis.1)."
+    },
+    {
+     "id": "S5",
+     "titulo": "Real Decreto 326/2026, de 22 de abril, Plan Estatal de Vivienda 2026-2030 (art. 6)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8872",
+     "tipo": "norma",
+     "dice": "De 2027 a 2030 la financiación del Plan será en un 60 % del Ministerio y en un 40 % de las comunidades autónomas."
+    },
+    {
+     "id": "S6",
+     "titulo": "Real Decreto Legislativo 7/2015, texto refundido de la Ley de Suelo y Rehabilitación Urbana",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11723",
+     "tipo": "norma",
+     "dice": "Texto consolidado con última actualización publicada el 25/05/2023."
+    }
+   ]
+  },
+  {
+   "id": "m-reformar-la-ley-del-suelo",
+   "via": "Ley ordinaria que modifique el texto refundido de la Ley de Suelo y Rehabilitación Urbana (Real Decreto Legislativo 7/2015), dentro de las competencias estatales",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Basta una ley ordinaria y PP y Vox tienen mayoría. El límite es competencial: el Estado solo regula condiciones básicas de la propiedad, valoraciones, procedimiento y medio ambiente; el planeamiento es autonómico. Agilizarlo no puede eliminar la evaluación ambiental de los planes, que exige el derecho europeo.",
+   "estado": "El texto refundido de 2015 no se modifica desde mayo de 2023. El Gobierno retiró en mayo de 2024 un proyecto de reforma. Un borrador de decreto de julio de 2026 que la incluía no salió adelante, y el RDL 29/2026 no la recoge.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Estado no puede regular el régimen completo del suelo ni el planeamiento, que corresponden a las comunidades. Puede fijar reglas básicas, por ejemplo sobre los efectos de la anulación de un plan, pero la agilización del planeamiento depende sobre todo de las leyes urbanísticas autonómicas.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Los planes de ordenación del territorio y uso del suelo deben pasar evaluación ambiental estratégica, que traspone una directiva europea. Si el órgano ambiental no se pronuncia a tiempo, no cuenta como favorable. Una reforma que acorte plazos debe respetar estas reglas.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto Legislativo 7/2015, texto refundido de la Ley de Suelo y Rehabilitación Urbana",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11723",
+     "tipo": "norma",
+     "dice": "Texto consolidado con última actualización publicada el 25/05/2023."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 61/1997, de 20 de marzo",
+     "url": "https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/3326",
+     "tipo": "jurisprudencia",
+     "dice": "Los títulos estatales no permiten «una regulación general del entero régimen jurídico del suelo»; las comunidades pueden asumir competencia exclusiva en urbanismo."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 21/2013, de 9 de diciembre, de evaluación ambiental (arts. 6 y 10)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913",
+     "tipo": "norma",
+     "dice": "Somete a evaluación ambiental estratégica los planes sobre «ordenación del territorio urbano y rural, o del uso del suelo»; la falta de informe en plazo no equivale a evaluación favorable."
+    },
+    {
+     "id": "S4",
+     "titulo": "Proyecto de Ley 121/000019, por la que se modifica el texto refundido de la Ley de Suelo y Rehabilitación Urbana: retirada (BOCG Congreso, serie A, núm. 19-3, 31-5-2024)",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-19-3.PDF",
+     "tipo": "oficial",
+     "dice": "La Mesa toma conocimiento de la retirada por el Gobierno del proyecto de ley que modificaba el texto refundido de la Ley de Suelo."
+    },
+    {
+     "id": "S5",
+     "titulo": "El Gobierno renuncia a la reforma de la Ley del Suelo en el nuevo decreto (elDiario.es, 28-9-2026)",
+     "url": "https://www.eldiario.es/1_cea5f0",
+     "tipo": "prensa",
+     "dice": "Un borrador de decreto que incluía la reforma circuló en julio entre los grupos y se frenó ante el rechazo de Junts y Podemos; el nuevo decreto no la incluirá."
+    }
+   ]
+  },
+  {
+   "id": "m-ampliar-el-suelo-disponible-para-construir-vivienda",
+   "via": "Acuerdos con comunidades y ayuntamientos para clasificar y movilizar suelo; decisiones del Gobierno sobre suelo estatal; cambios básicos en el texto refundido de la Ley de Suelo",
+   "mayoria": "otros",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Estado puede aportar su propio suelo y cambiar reglas básicas, pero decidir qué suelo se urbaniza corresponde a los planes autonómicos y municipales. La medida depende de su colaboración y de la evaluación ambiental de cada plan. La diferencia entre PP y Vox no cambia la viabilidad.",
+   "estado": "El RDL 29/2026 prevé aportar inmuebles públicos estatales a la entidad pública Casa 47 para vivienda asequible. El texto refundido obliga a reservar a vivienda protegida el 40 % de la edificabilidad residencial en suelo nuevo y el 20 % en suelo urbanizado.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Clasificar suelo como urbanizable y aprobar planes es competencia de comunidades y ayuntamientos. El Estado solo decide sobre su propio patrimonio y sobre reglas básicas, así que la ampliación de suelo depende de acuerdos con ellos, como ya prevé la medida del PP.",
+     "fuentes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Cada plan que clasifique suelo nuevo debe pasar evaluación ambiental estratégica, y los que afecten a espacios Red Natura 2000 tienen protección adicional. Esto alarga los plazos y puede excluir algunos terrenos.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, art. 148.1.3ª",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+     "tipo": "norma",
+     "dice": "Las comunidades autónomas podrán asumir competencias en «ordenación del territorio, urbanismo y vivienda»."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 61/1997, de 20 de marzo",
+     "url": "https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/3326",
+     "tipo": "jurisprudencia",
+     "dice": "Las comunidades pueden asumir competencia exclusiva en urbanismo; el Estado no puede regular el régimen jurídico completo del suelo."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 21/2013, de 9 de diciembre, de evaluación ambiental (art. 6)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913",
+     "tipo": "norma",
+     "dice": "Requieren evaluación ambiental estratégica los planes sobre uso del suelo y los que afecten a espacios Red Natura 2000."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (art. 12)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Regula la aportación a Casa 47 de inmuebles del Patrimonio del Estado y de la Seguridad Social para destinarlos a vivienda asequible."
+    },
+    {
+     "id": "S5",
+     "titulo": "Real Decreto Legislativo 7/2015, texto refundido de la Ley de Suelo y Rehabilitación Urbana (art. 20)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11723",
+     "tipo": "norma",
+     "dice": "Reserva para vivienda protegida del 40 % de la edificabilidad residencial en suelo rural que se urbanice y del 20 % en suelo urbanizado."
+    }
+   ]
+  },
+  {
+   "id": "m-agilizar-los-tramites-urbanisticos-y-suprimir-trabas-para",
+   "via": "Ley ordinaria que modifique el art. 11.4 del texto refundido de la Ley de Suelo y reformas de las leyes urbanísticas autonómicas para plazos y silencio positivo",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El Estado puede fijar plazos y suprimir duplicidades en lo que regula. Para el silencio positivo en licencias de obra nueva debe cambiar su propia regla de silencio negativo. Las licencias las tramitan los ayuntamientos según leyes autonómicas, y nada contrario al planeamiento se obtiene por silencio.",
+   "estado": "Hoy las licencias de obra nueva requieren resolución expresa y la falta de respuesta equivale a denegación (art. 11.4 del texto refundido). El Tribunal Constitucional avaló esta regla estatal para las obras de nueva planta en 2017.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El Tribunal Constitucional admite que el Estado fije el sentido del silencio en obras de nueva planta por sus competencias sobre edificación y seguridad, pero anuló otros supuestos por invadir competencias autonómicas. El plazo de tres meses y la tramitación en paralelo dependen sobre todo de leyes autonómicas y ayuntamientos.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El silencio positivo no da derecho a construir contra el planeamiento: la ley excluye adquirir por silencio facultades contrarias a la ordenación. Una licencia obtenida así puede revisarse después, lo que reduce la seguridad jurídica que busca la medida.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "bajo",
+     "texto": "Los proyectos sometidos a evaluación de impacto ambiental, que traspone una directiva europea, no pueden aprobarse por silencio: la falta de declaración no equivale a evaluación favorable. Afecta a pocas promociones de vivienda.",
+     "fuentes": [
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto Legislativo 7/2015, texto refundido de la Ley de Suelo y Rehabilitación Urbana (art. 11)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11723",
+     "tipo": "norma",
+     "dice": "Serán expresos, «con silencio administrativo negativo», los actos que autoricen obras de nueva planta; no se adquieren por silencio facultades contrarias a la ordenación."
+    },
+    {
+     "id": "S2",
+     "titulo": "STC 143/2017, de 14 de diciembre",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-605",
+     "tipo": "jurisprudencia",
+     "dice": "Avala el silencio negativo estatal en obras de nueva planta, amparado en títulos sobre edificación, y anula el de divisiones de fincas por invadir competencias autonómicas."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 21/2013, de 9 de diciembre, de evaluación ambiental (art. 10)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913",
+     "tipo": "norma",
+     "dice": "La falta de declaración o informe ambiental en plazo «en ningún caso podrá entenderse que equivale a una evaluación ambiental favorable»."
+    }
+   ]
+  },
+  {
+   "id": "m-mejorar-los-instrumentos-de-financiacion-para-construir-vivienda",
+   "via": "Acuerdos del Consejo de Ministros y convenios con el ICO y el BEI; ampliación de líneas por ley de presupuestos o decreto ley",
+   "mayoria": "gobierno",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Es sobre todo decisión del Gobierno: líneas del ICO, préstamos del BEI y partidas presupuestarias. Las ayudas a promotores privados deben cumplir las normas europeas de ayudas de Estado, más flexibles para vivienda social. Los fondos del Plan de Recuperación terminan en 2026. PP y Vox coinciden en lo esencial.",
+   "estado": "Ya existen avales ICO de hasta 2.000 millones para promotores de alquiler social y de 280 millones para construcción industrializada, y la línea TU CASA (RDL 29/2026), además del Plan Estatal de Vivienda 2026-2030.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Los avales y préstamos en condiciones mejores que las de mercado son ayudas de Estado. La compensación por vivienda social está exenta de notificar a Bruselas, pero la financiación a promotores de vivienda libre debe ajustarse a las reglas generales, como ya exige el RDL 29/2026.",
+     "fuentes": [
+      "S2",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Los hitos del Plan de Recuperación debían cumplirse antes del 31 de agosto de 2026 y todos los pagos de la Comisión deben ejecutarse antes del 31 de diciembre de 2026. Los «fondos europeos» deberán venir de otros programas o de préstamos del BEI.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "Los avales no son gasto inmediato, pero el Estado responde si fallan los préstamos. Las subvenciones y el Plan Estatal exigen dotación presupuestaria y cofinanciación autonómica.",
+     "fuentes": [
+      "S1",
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (arts. 16, 17 y 19)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Avales ICO de hasta 2.000 millones para alquiler social y 280 millones para construcción industrializada, estos últimos sujetos a ayudas de Estado; línea TU CASA cuyo importe fija el Consejo de Ministros."
+    },
+    {
+     "id": "S2",
+     "titulo": "Decisión 2012/21/UE de la Comisión, de 20 de diciembre de 2011 (servicios de interés económico general)",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32012D0021",
+     "tipo": "norma",
+     "dice": "Exime de notificación la compensación por servicios de interés económico general que atiendan necesidades sociales, entre ellas las «viviendas sociales»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Comunicación de la Comisión C/2026/2614 sobre la fase final y el cierre del Mecanismo de Recuperación y Resiliencia",
+     "url": "https://www.boe.es/doue/2026/2614/Z00001-00010.pdf",
+     "tipo": "oficial",
+     "dice": "Los hitos deben completarse a más tardar el 31 de agosto de 2026 y todos los pagos ejecutarse a más tardar el 31 de diciembre de 2026."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto 326/2026, de 22 de abril, Plan Estatal de Vivienda 2026-2030 (art. 6)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8872",
+     "tipo": "norma",
+     "dice": "De 2027 a 2030 la financiación será en un 60 % estatal y en un 40 % de las comunidades autónomas."
+    }
+   ]
+  },
+  {
+   "id": "o-aumentar-la-vivienda-protegida-y-asequible",
+   "via": "Ley de presupuestos o decreto ley para el uso del superávit y la financiación local; leyes autonómicas para suelo dotacional y cambios de uso",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las medidas del PP caben en leyes ordinarias y decisiones del Gobierno, pero el suelo dotacional y los cambios de uso dependen de leyes autonómicas y planes municipales. Reservar la vivienda protegida a «familias españolas», como propone Vox, choca con la igualdad de trato que exige el derecho de la UE.",
+   "estado": "El RDL 38/2026 permite a las comunidades destinar su superávit de 2026 a inversiones, incluida la vivienda protegida, y prorroga para 2027 la regla del superávit local. El Plan Estatal 2026-2030 solo financia vivienda con protección permanente.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "La medida de Vox limita la vivienda protegida a familias españolas. El derecho de la UE obliga a dar el mismo trato a ciudadanos de la UE residentes y a extranjeros residentes de larga duración, incluido el acceso a la vivienda. Para encajar, el requisito tendría que basarse en la residencia y no en la nacionalidad.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Destinar suelo dotacional a vivienda y cambiar el uso de oficinas y locales exige modificar planes y leyes urbanísticas, que son de comunidades y ayuntamientos. El Estado puede incentivarlo con financiación, no imponerlo.",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Aumentar la inversión pública por habitante, como propone Vox, choca con el margen fiscal: la AIReF prevé que España incumpla desde 2026 la senda de gasto pactada con Bruselas. Vincular el uso del superávit a vivienda no supone gasto nuevo.",
+     "fuentes": [
+      "S6",
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto-ley 38/2026, de 17 de noviembre (arts. 3 y 4)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24120",
+     "tipo": "norma",
+     "dice": "El superávit de 2026 de las comunidades puede ir a inversiones financieramente sostenibles, que incluyen «en todo caso» la vivienda social, asequible o protegida; prorroga la regla local para 2027."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto 326/2026, de 22 de abril, Plan Estatal de Vivienda 2026-2030",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8872",
+     "tipo": "norma",
+     "dice": "Solo se financian promociones que aseguren la permanencia indefinida del régimen de protección."
+    },
+    {
+     "id": "S3",
+     "titulo": "Directiva 2003/109/CE del Consejo, residentes de larga duración (art. 11)",
+     "url": "https://boe.es/doue/2004/016/L00044-00053.pdf",
+     "tipo": "norma",
+     "dice": "Los residentes de larga duración gozarán del mismo trato que los nacionales en los beneficios fiscales y en «los procedimientos para acceder a la vivienda»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2004/38/CE, derecho de libre circulación de los ciudadanos de la Unión (art. 24)",
+     "url": "https://www.boe.es/doue/2004/158/L00077-00123.pdf",
+     "tipo": "norma",
+     "dice": "Los ciudadanos de la Unión que residan en otro Estado miembro gozarán de igualdad de trato respecto de sus nacionales en el ámbito del Tratado."
+    },
+    {
+     "id": "S5",
+     "titulo": "STC 61/1997, de 20 de marzo",
+     "url": "https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/3326",
+     "tipo": "jurisprudencia",
+     "dice": "Las comunidades pueden asumir competencia exclusiva en urbanismo; el Estado no puede regular el régimen completo del suelo."
+    },
+    {
+     "id": "S6",
+     "titulo": "AIReF: prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 (nota de 4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "El gasto neto crecería un 5,7 % anual en 2026-2028, frente al 3,2 % del plan fiscal; prevé incumplimiento incluso con la máxima flexibilidad."
+    }
+   ]
+  },
+  {
+   "id": "o-aumentar-la-oferta-de-alquiler-con-seguridad-juridica",
+   "via": "Ley ordinaria que derogue o modifique la Ley 12/2023 de vivienda, la Ley de Arrendamientos Urbanos y la Ley del IRPF",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Basta una ley ordinaria. El Estado puede suprimir zonas tensionadas e índice de precios, y las comunidades no podrían fijar topes propios. Hay que rehacer lo que la Ley de Vivienda y el decreto de 2026 cambiaron en otras leyes. La «fiscalidad media» de Vox no concreta tributo ni cuantía.",
+   "estado": "Siguen en vigor las zonas tensionadas y la contención de rentas. El RDL 29/2026, convalidado el 12-11-2026 por la Diputación Permanente (35 a 34, con PP, Vox y Junts en contra), añadió una prórroga extraordinaria de contratos, una deducción para inquilinos y nuevas reducciones para propietarios.",
+   "obstaculos": [
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "Derogar una ley no devuelve la vigencia a los artículos que esa ley cambió. La Ley de Vivienda modificó la Ley de Arrendamientos Urbanos, la Ley de Enjuiciamiento Civil y el IRPF, y el RDL 29/2026 los volvió a cambiar. Habrá que redactar de nuevo cada precepto y regular los contratos en vigor.",
+     "fuentes": [
+      "S3",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "La «fiscalidad media» para operaciones de alquiler de larga duración que propone Vox no dice qué impuesto ni qué tipo. No se puede valorar hasta que se concrete.",
+     "fuentes": [
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 12/2023, de 24 de mayo, por el derecho a la vivienda",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203",
+     "tipo": "norma",
+     "dice": "Regula las zonas de mercado residencial tensionado (art. 18) y modifica la LAU, el IRPF, el IBI, la Ley de Suelo y la LEC en sus disposiciones finales."
+    },
+    {
+     "id": "S2",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Modifica la LAU, la Ley 12/2023, la LEC y el IRPF; fue convalidado por la Diputación Permanente del Congreso (Resolución de 12 de noviembre de 2026)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Código Civil, art. 2.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763",
+     "tipo": "norma",
+     "dice": "«Por la simple derogación de una ley no recobran vigencia las que ésta hubiere derogado»."
+    },
+    {
+     "id": "S4",
+     "titulo": "STC 37/2022, de 10 de marzo",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-5807",
+     "tipo": "jurisprudencia",
+     "dice": "La competencia estatal sobre bases de las obligaciones contractuales impide que un legislador autonómico limite la libertad de las partes para fijar la renta inicial del alquiler."
+    },
+    {
+     "id": "S5",
+     "titulo": "La Diputación Permanente convalida el decreto que prohíbe los desahucios (Law&Trends, 13-11-2026)",
+     "url": "https://www.lawandtrends.com/noticias/alquiler/la-diputacion-permanente-convalida-el-decreto-que-prohibe-los-desahucios-y-tumba-el-que-hacia-indefinidos-los-alquileres-1.html",
+     "tipo": "prensa",
+     "dice": "El RDL 29/2026 salió adelante por 35 votos a 34; en contra votaron los 34 de PP, Vox y Junts."
+    },
+    {
+     "id": "S6",
+     "titulo": "La Diputación Permanente convalida el real decreto-ley de medidas urgentes para la protección de la función social de la vivienda (nota de prensa del Congreso, 12-11-2026)",
+     "url": "https://www.congreso.es/en/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52613",
+     "tipo": "oficial",
+     "dice": "La Diputación Permanente convalidó el 12 de noviembre el Real Decreto-ley 29/2026 por 35 votos a favor y 34 en contra."
+    }
+   ]
+  },
+  {
+   "id": "m-derogar-la-ley-de-vivienda",
+   "via": "Ley ordinaria que derogue la Ley 12/2023 y dé nueva redacción a los artículos que modificó de la LAU, la LEC, el IRPF, el IBI y la Ley de Suelo",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Basta una ley ordinaria y PP y Vox suman mayoría. La Constitución no lo impide: el derecho a la vivienda orienta a los poderes públicos, pero no exige medidas concretas. Derogarla no restaura los textos anteriores, así que hay que redactar de nuevo lo que cambió en otras leyes.",
+   "estado": "La Ley 12/2023 está en vigor salvo los preceptos anulados por la STC 79/2024. La modificó el RDL 29/2026, que, con las Cortes disueltas, convalidó la Diputación Permanente el 12-11-2026 por 35 votos a 34, con PP, Vox y Junts en contra.",
+   "obstaculos": [
+    {
+     "tipo": "rango",
+     "nivel": "medio",
+     "texto": "Derogar una ley no devuelve la vigencia a las normas que modificó. La Ley de Vivienda cambió la LAU, la LEC, el IRPF, el IBI y la Ley de Suelo en sus disposiciones finales, y el RDL 29/2026 añadió cambios. La ley derogatoria debe redactar de nuevo cada precepto.",
+     "fuentes": [
+      "S2",
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "bajo",
+     "texto": "Hay contratos firmados y prórrogas en curso con las reglas actuales. La ley debe incluir un régimen transitorio para ellos, como es habitual en reformas de arrendamientos.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "Derogar la ley estatal no afecta a las leyes autonómicas de vivienda, que siguen vigentes en lo que regulan, como la vivienda protegida. Las comunidades no podrían, en cambio, limitar por su cuenta la renta de los contratos privados, que es legislación civil estatal.",
+     "fuentes": [
+      "S9"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 12/2023, de 24 de mayo, por el derecho a la vivienda",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203",
+     "tipo": "norma",
+     "dice": "Sus disposiciones finales primera a quinta modifican la LAU, el IRPF, el IBI, la Ley de Suelo y la LEC."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Civil, art. 2.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763",
+     "tipo": "norma",
+     "dice": "«Por la simple derogación de una ley no recobran vigencia las que ésta hubiere derogado»."
+    },
+    {
+     "id": "S3",
+     "titulo": "STC 79/2024, de 21 de mayo",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12808",
+     "tipo": "jurisprudencia",
+     "dice": "Estima en parte el recurso de la Junta de Andalucía: anula los arts. 16, 27.3, parte de los arts. 19.3 y 27.1 y la disposición transitoria primera; desestima el resto."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Modifica la Ley 12/2023, la LAU (prórroga extraordinaria en zonas tensionadas) y la LEC; convalidado por la Diputación Permanente según Resolución de 12 de noviembre de 2026."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española, art. 53.3",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
+     "tipo": "norma",
+     "dice": "Los principios del capítulo tercero, como el derecho a la vivienda, «informarán la legislación positiva» y solo podrán alegarse según las leyes que los desarrollen."
+    },
+    {
+     "id": "S6",
+     "titulo": "La Diputación Permanente convalida el decreto que prohíbe los desahucios (Law&Trends, 13-11-2026)",
+     "url": "https://www.lawandtrends.com/noticias/alquiler/la-diputacion-permanente-convalida-el-decreto-que-prohibe-los-desahucios-y-tumba-el-que-hacia-indefinidos-los-alquileres-1.html",
+     "tipo": "prensa",
+     "dice": "El RDL 29/2026 salió adelante por 35 votos a 34; en contra votaron los 34 de PP, Vox y Junts."
+    },
+    {
+     "id": "S7",
+     "titulo": "La Diputación Permanente convalida el real decreto-ley de medidas urgentes para la protección de la función social de la vivienda (nota de prensa del Congreso, 12-11-2026)",
+     "url": "https://www.congreso.es/en/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52613",
+     "tipo": "oficial",
+     "dice": "La Diputación Permanente convalidó el 12 de noviembre el Real Decreto-ley 29/2026 por 35 votos a favor y 34 en contra."
+    },
+    {
+     "id": "S8",
+     "titulo": "Referencia del Consejo de Ministros de 5 de octubre de 2026: disolución de las Cortes y convocatoria de elecciones",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2026/20261005-referencia-convocatoria-elecciones.aspx",
+     "tipo": "oficial",
+     "dice": "Real Decreto de disolución del Congreso y del Senado y convocatoria de elecciones para el domingo 29 de noviembre de 2026."
+    },
+    {
+     "id": "S9",
+     "titulo": "STC 37/2022, de 10 de marzo",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-5807",
+     "tipo": "jurisprudencia",
+     "dice": "Anula la ley catalana 11/2020 de contención de rentas: las bases de las obligaciones contractuales son competencia estatal (art. 149.1.8.ª CE)."
+    }
+   ]
+  },
+  {
+   "id": "m-crear-una-deduccion-fiscal-para-los-inquilinos",
+   "via": "Ley ordinaria que modifique el art. 68.6 de la Ley del IRPF, introducido por el RDL 29/2026, para fijar tramos según ingresos",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "alta",
+   "resumen": "Ya existe una deducción estatal del 10 % del alquiler para rentas bajas, creada en octubre de 2026. Cambiar su cuantía o sus tramos exige una ley ordinaria. Limitarla a inquilinos españoles, como plantea Vox, choca con la igualdad de trato fiscal que impone el derecho de la UE.",
+   "estado": "El RDL 29/2026 creó el art. 68.6 de la Ley del IRPF: deducción del 10 % de lo pagado por el alquiler de la vivienda habitual si la base imponible es inferior a 33.007,20 euros.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Reservar la deducción a inquilinos españoles discrimina a ciudadanos de otros países de la UE residentes en España y a extranjeros residentes de larga duración. Las directivas europeas les garantizan igual trato en beneficios fiscales. La versión del PP, por ingresos, no tiene este problema.",
+     "fuentes": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "En el País Vasco y en Navarra el IRPF es de normativa foral propia, así que la deducción estatal no se aplica allí. Las comunidades tienen además sus propias deducciones por alquiler en el tramo autonómico.",
+     "fuentes": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (art. 6)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Añade la «Deducción por alquiler de la vivienda habitual»: 10 % de lo pagado si la base imponible es inferior a 33.007,20 euros anuales."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 35/2006, del Impuesto sobre la Renta de las Personas Físicas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+     "tipo": "norma",
+     "dice": "Texto consolidado que recoge la deducción por alquiler de la vivienda habitual en su art. 68.6."
+    },
+    {
+     "id": "S3",
+     "titulo": "Directiva 2003/109/CE del Consejo, residentes de larga duración (art. 11)",
+     "url": "https://boe.es/doue/2004/016/L00044-00053.pdf",
+     "tipo": "norma",
+     "dice": "Los residentes de larga duración gozarán del mismo trato que los nacionales en lo que respecta a «los beneficios fiscales»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Directiva 2004/38/CE, derecho de libre circulación de los ciudadanos de la Unión (art. 24)",
+     "url": "https://www.boe.es/doue/2004/158/L00077-00123.pdf",
+     "tipo": "norma",
+     "dice": "Los ciudadanos de la Unión residentes en otro Estado miembro gozan de igualdad de trato respecto de sus nacionales en el ámbito del Tratado."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 12/2002, de 23 de mayo, Concierto Económico con el País Vasco",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9969",
+     "tipo": "norma",
+     "dice": "El IRPF es un tributo concertado de normativa autónoma en el País Vasco."
+    },
+    {
+     "id": "S6",
+     "titulo": "Ley 28/1990, de 26 de diciembre, por la que se aprueba el Convenio Económico entre el Estado y la Comunidad Foral de Navarra (arts. 1 y 9)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-31117",
+     "tipo": "norma",
+     "dice": "Navarra tiene potestad para «mantener, establecer y regular su propio régimen tributario»; le corresponde la exacción del IRPF de quienes residen allí."
+    }
+   ]
+  },
+  {
+   "id": "m-dar-incentivos-fiscales-al-propietario-que-alquila-a",
+   "via": "Ley ordinaria que modifique el art. 23.2 de la Ley del IRPF (reducciones por alquiler de vivienda) o cree una deducción en la cuota",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "via_libre",
+   "confianza": "alta",
+   "resumen": "Basta una ley ordinaria. Ya existe una reducción del 50 % del rendimiento cuando el nuevo contrato no supera la renta anterior. La versión del PP cambiaría la condición: renovar tres años con subida por debajo del IPC. Vox no concreta. El límite es el coste recaudatorio.",
+   "estado": "Tras el RDL 29/2026, el art. 23.2 de la Ley del IRPF reduce entre un 15 % y un 100 % el rendimiento neto del alquiler de vivienda según la evolución de la renta y otras condiciones.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "bajo",
+     "texto": "Todo beneficio fiscal en un tributo del Estado debe aprobarse por ley y reduce la recaudación. La nueva reducción convive con las ya aprobadas en 2026, y habrá que decidir si las sustituye o se suma a ellas.",
+     "fuentes": [
+      "S3",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "En el País Vasco y en Navarra el IRPF es de normativa foral, así que el incentivo estatal no se aplicaría allí.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (art. 6)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Si la renta inicial no supera la última renta del contrato anterior, la reducción es del 50 %; si baja más de un 5 %, llega hasta el 100 %."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 35/2006, del Impuesto sobre la Renta de las Personas Físicas (art. 23.2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+     "tipo": "norma",
+     "dice": "Texto consolidado con las reducciones del rendimiento neto por arrendamiento de vivienda."
+    },
+    {
+     "id": "S3",
+     "titulo": "Constitución Española, art. 133.3",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a133",
+     "tipo": "norma",
+     "dice": "«Todo beneficio fiscal que afecte a los tributos del Estado deberá establecerse en virtud de ley»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 12/2002, de 23 de mayo, Concierto Económico con el País Vasco",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9969",
+     "tipo": "norma",
+     "dice": "El IRPF es un tributo concertado de normativa autónoma en el País Vasco."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 28/1990, de 26 de diciembre, por la que se aprueba el Convenio Económico entre el Estado y la Comunidad Foral de Navarra (arts. 1 y 9)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-31117",
+     "tipo": "norma",
+     "dice": "Navarra tiene potestad para «mantener, establecer y regular su propio régimen tributario»; le corresponde la exacción del IRPF de quienes residen allí."
+    }
+   ]
+  },
+  {
+   "id": "o-facilitar-la-compra-de-la-primera-vivienda",
+   "via": "Leyes ordinarias del IVA, el IRPF y el ITP; real decreto para el plazo de reinversión; acuerdos del Consejo de Ministros con el ICO para los avales",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Avales, Hucha Hogar Joven, deducción por vivienda y plazo de reinversión caben en leyes ordinarias o decisiones del Gobierno. No pagar ningún impuesto choca con el límite europeo al IVA reducido, y el ITP es autonómico. Limitar ventajas a familias españolas, como propone Vox, choca con el derecho de la UE.",
+   "estado": "Existe una línea de avales ICO para la primera vivienda de jóvenes y familias con menores, y la línea TU CASA de préstamos sin interés (RDL 29/2026). La deducción por compra de vivienda habitual solo se aplica a compras anteriores a 2013.",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Que la compra no pague IVA o pague menos del 5 % solo cabe en supuestos tasados por la Directiva del IVA. Además, limitar la ventaja a familias españolas, como propone Vox, discrimina a residentes de la UE y de larga duración, a quienes el derecho europeo garantiza igual trato fiscal.",
+     "fuentes": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "El ITP de la vivienda usada está cedido a las comunidades, que fijan tipos y bonificaciones. El PP prevé acordarlo con ellas; una rebaja impuesta por el Estado obligaría a compensarles la recaudación perdida.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Pagar el IVA al ritmo de la hipoteca tiene encaje limitado: la Directiva solo permite retrasar la exigibilidad del impuesto hasta el cobro del precio. Si el banco paga la vivienda de una vez, el IVA es exigible entonces; fraccionarlo exigiría que Hacienda lo aplace y financie.",
+     "fuentes": [
+      "S2"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Recuperar la deducción por inversión en vivienda habitual, suprimida para compras desde 2013, y crear la Hucha Hogar Joven reduce la recaudación del IRPF. Los avales son pasivos del Estado si fallan los préstamos.",
+     "fuentes": [
+      "S5",
+      "S7"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Ampliar a cuatro años el plazo para reinvertir en vivienda habitual sin tributar basta con un real decreto, porque el plazo de dos años está en el reglamento del IRPF.",
+     "fuentes": [
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Directiva (UE) 2022/542 del Consejo, de 5 de abril de 2022 (tipos del IVA)",
+     "url": "https://www.boe.es/doue/2022/107/L00001-00012.pdf",
+     "tipo": "norma",
+     "dice": "Art. 98.2: tipos inferiores al 5 % o tipo cero solo en los puntos 1-6 y 10 quater del anexo III o en los que el Estado ya aplicaba el 1-1-2021 (art. 105 bis.1)."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva 2006/112/CE del Consejo, sistema común del IVA (arts. 63 y 66)",
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj?locale=es",
+     "tipo": "norma",
+     "dice": "El IVA es exigible con la entrega; los Estados pueden retrasar la exigibilidad, «como plazo máximo, en el momento del cobro del precio»."
+    },
+    {
+     "id": "S3",
+     "titulo": "Directiva 2003/109/CE del Consejo, residentes de larga duración (art. 11)",
+     "url": "https://boe.es/doue/2004/016/L00044-00053.pdf",
+     "tipo": "norma",
+     "dice": "Los residentes de larga duración gozarán del mismo trato que los nacionales en «los beneficios fiscales» y en el acceso a la vivienda."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 22/2009, de 18 de diciembre, de financiación de las comunidades autónomas (art. 49 y disposición adicional sexta)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375",
+     "tipo": "norma",
+     "dice": "Las comunidades regulan tipos, deducciones y bonificaciones del ITP en la transmisión de inmuebles; las normas estatales que reduzcan sus ingresos deben valorar ese impacto."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 35/2006, del IRPF (disposición transitoria decimoctava)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+     "tipo": "norma",
+     "dice": "La deducción por inversión en vivienda habitual solo se mantiene para quienes compraron antes del 1 de enero de 2013."
+    },
+    {
+     "id": "S6",
+     "titulo": "Real Decreto 439/2007, Reglamento del IRPF (art. 41.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820",
+     "tipo": "norma",
+     "dice": "La reinversión en vivienda habitual debe hacerse «en un período no superior a dos años»."
+    },
+    {
+     "id": "S7",
+     "titulo": "Adenda al convenio MIVAU-ICO de la línea de avales para la adquisición de primera vivienda de jóvenes y familias con menores a cargo",
+     "url": "https://www.boe.es/boe/dias/2026/07/02/pdfs/BOE-A-2026-14404.pdf",
+     "tipo": "oficial",
+     "dice": "Modifica el convenio de la línea de avales para la primera vivienda de jóvenes y familias con menores, creada por el RDL 5/2023."
+    },
+    {
+     "id": "S8",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (art. 19)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Línea TU CASA: préstamos ICO a interés cero por el menor entre el 20 % del valor y 50.000 euros para la primera vivienda."
+    }
+   ]
+  },
+  {
+   "id": "m-bajar-el-iva-de-la-compra-de-la",
+   "via": "Ley ordinaria que modifique el art. 91 de la Ley 37/1992 del IVA",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "dificil",
+   "confianza": "media",
+   "resumen": "La ley del IVA se cambia por mayoría simple, pero la Directiva europea solo admite tipos inferiores al 5 % o tipo cero en una lista cerrada o donde ya se aplicaban en 2021. Ni el 4 % por edad del PP ni el 0 % de Vox encajan.",
+   "estado": "La vivienda tributa al 10 %. El 4 % se aplica a la protegida de régimen especial o promoción pública y, desde el 1 de diciembre de 2026, a la protegida con calificación permanente entregada por el promotor (RDL 29/2026).",
+   "obstaculos": [
+    {
+     "tipo": "ue",
+     "nivel": "alto",
+     "texto": "Desde 2022, el art. 98.2 de la Directiva solo admite tipos inferiores al 5 % o tipo cero en una lista cerrada sin la vivienda libre. Para la vivienda valen los tipos que el Estado aplicaba el 1-1-2021, o copiar los de otro Estado si se regulaba antes del 7-10-2023. España solo aplicaba el 4 % a vivienda protegida.",
+     "fuentes": [
+      "S2",
+      "S1"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "La rebaja reduce la recaudación del IVA, que se reparte con las comunidades. La AIReF ya prevé que España incumpla desde 2026 la senda fiscal pactada con Bruselas.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 37/1992, del Impuesto sobre el Valor Añadido (art. 91)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+     "tipo": "norma",
+     "dice": "Las viviendas tributan al 10 %; al 4 % las de protección oficial de régimen especial o promoción pública y las protegidas permanentes entregadas por sus promotores."
+    },
+    {
+     "id": "S2",
+     "titulo": "Directiva (UE) 2022/542 del Consejo, de 5 de abril de 2022 (arts. 98, 105 bis y anexo III)",
+     "url": "https://www.boe.es/doue/2022/107/L00001-00012.pdf",
+     "tipo": "norma",
+     "dice": "Art. 98.2: tipos inferiores al 5 % o tipo cero solo en los puntos 1-6 y 10 quater del anexo III o en los que el Estado ya aplicaba el 1-1-2021 (art. 105 bis.1)."
+    },
+    {
+     "id": "S3",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (art. 7)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Con efectos desde el 1 de diciembre de 2026, extiende el 4 % a las viviendas protegidas con calificación permanente o indefinida entregadas por sus promotores."
+    },
+    {
+     "id": "S4",
+     "titulo": "AIReF: prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 (nota de 4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Prevé el incumplimiento del plan fiscal con Europa desde 2026 incluso con la máxima flexibilidad."
+    }
+   ]
+  },
+  {
+   "id": "m-rebajar-el-itp-de-la-primera-vivienda-usada",
+   "via": "Acuerdo con las comunidades para que rebajen el ITP en sus leyes, o ley estatal del ITP con una bonificación propia y compensación a las comunidades",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "El ITP está cedido a las comunidades, que fijan tipos y bonificaciones. El Estado puede aprobar por ley una bonificación propia, pero debe valorar y compensar la pérdida de ingresos autonómicos. La vía del PP, acordarlo con las comunidades, evita ese coste; la bonificación del 100 % de Vox lo maximiza.",
+   "estado": "El ITP es un tributo cedido: las comunidades regulan su tipo, deducciones y bonificaciones en la compra de inmuebles, y ya aplican rebajas propias que varían entre territorios.",
+   "obstaculos": [
+    {
+     "tipo": "competencias",
+     "nivel": "medio",
+     "texto": "Las comunidades tienen capacidad normativa sobre el ITP. El Estado conserva la ley del impuesto y puede fijar bonificaciones estatales, compatibles con las autonómicas, pero las rebajas en manos de cada comunidad dependen de que quieran aplicarlas.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "El ITP es un ingreso autonómico. Una bonificación estatal del 100 % reduciría la recaudación de las comunidades, y la ley de financiación obliga a valorar ese efecto y a acordar su compensación por lealtad institucional.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "En el País Vasco el ITP es un tributo concertado de normativa autónoma, y Navarra regula su propio régimen tributario, así que una bonificación estatal no se aplicaría en esos territorios.",
+     "fuentes": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 22/2009, de 18 de diciembre, de financiación de las comunidades autónomas (art. 49 y disposición adicional sexta)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375",
+     "tipo": "norma",
+     "dice": "Las deducciones y bonificaciones autonómicas del ITP son compatibles con las estatales y se aplican después; las normas estatales que reduzcan ingresos autonómicos deben valorarlos."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 12/2002, de 23 de mayo, Concierto Económico con el País Vasco",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9969",
+     "tipo": "norma",
+     "dice": "El Impuesto sobre Transmisiones Patrimoniales es un tributo concertado de normativa autónoma en el País Vasco."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley 28/1990, de 26 de diciembre, por la que se aprueba el Convenio Económico entre el Estado y la Comunidad Foral de Navarra (art. 1)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-31117",
+     "tipo": "norma",
+     "dice": "En virtud de su régimen foral, Navarra tiene potestad para «mantener, establecer y regular su propio régimen tributario»."
+    }
+   ]
+  },
+  {
+   "id": "o-acabar-con-la-ocupacion-ilegal-de-viviendas",
+   "via": "Leyes orgánicas y ordinarias que reformen el Código Penal, la LECrim, la LEC, la Ley de Propiedad Horizontal y la Ley de Bases de Régimen Local",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "PP y Vox tienen mayoría para reformar el Código Penal y las leyes procesales. El límite son las garantías: entrar en un domicilio exige consentimiento, orden judicial o flagrante delito, y un juez debe poder valorar la proporcionalidad. Tratar el impago como estafa solo cabe si el delito exige engaño.",
+   "estado": "Existen el desalojo civil acelerado del art. 441.1 bis LEC y el juicio rápido por usurpación (LO 1/2025). El RDL 29/2026 suspende hasta 2030 desahucios de personas vulnerables sin alternativa habitacional.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "alto",
+     "texto": "Si la vivienda ocupada es el domicilio de quien está dentro, la policía solo puede entrar con su consentimiento, orden judicial o flagrante delito. Un desalojo en 24 horas sin juez, como podría leerse la medida de Vox, solo cabe en flagrancia.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "El Protocolo 4 del CEDH prohíbe la prisión «por la única razón de no poder ejecutar una obligación contractual». Un delito que exija engaño, como la estafa, no choca con él; sí lo haría castigar el mero impago. Alquilar con engaño previo ya es estafa hoy (art. 248 CP). El choque depende de cómo se redacte el delito.",
+     "fuentes": [
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El RDL 29/2026 suspende hasta 2030 desahucios de personas vulnerables sin alternativa habitacional, con excepciones si el propietario es persona física con pocas viviendas. Habría que derogarlo o modificarlo. Los plazos reales dependen de la carga de los juzgados.",
+     "fuentes": [
+      "S4"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "El Tribunal Europeo de Derechos Humanos exige que quien puede perder su casa pueda pedir a un juez que valore la proporcionalidad, aunque no tenga derecho a ocuparla. Los desalojos exprés deben dejar ese margen.",
+     "fuentes": [
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, art. 18.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18",
+     "tipo": "norma",
+     "dice": "«El domicilio es inviolable. Ninguna entrada o registro podrá hacerse en él sin consentimiento del titular o resolución judicial, salvo en caso de flagrante delito»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 1/2000, de Enjuiciamiento Civil (arts. 250.1.4º y 441.1 bis)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323",
+     "tipo": "norma",
+     "dice": "El propietario persona física puede pedir la inmediata recuperación; si los ocupantes no aportan título en cinco días, se ordena el desalojo."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley de Enjuiciamiento Criminal (art. 795)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036",
+     "tipo": "norma",
+     "dice": "Los delitos de allanamiento de morada y usurpación se tramitan por juicio rápido desde la reforma de la LO 1/2025."
+    },
+    {
+     "id": "S4",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (art. 2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Suspende hasta el 31-12-2030 desahucios de personas vulnerables sin alternativa habitacional; la vulnerabilidad del demandado no prevalece si el demandante es persona física con dos viviendas o menos."
+    },
+    {
+     "id": "S5",
+     "titulo": "STEDH Yordanova y otros c. Bulgaria (2012)",
+     "url": "https://hudoc.echr.coe.int/eng?i=001-110449",
+     "tipo": "jurisprudencia",
+     "dice": "Quien arriesga perder su vivienda debe poder obtener un examen de proporcionalidad por un tribunal, aunque según el derecho interno no tenga derecho a ocuparla."
+    },
+    {
+     "id": "S6",
+     "titulo": "Protocolo n.º 4 al Convenio Europeo de Derechos Humanos (art. 1)",
+     "url": "https://boe.es/boe/dias/2009/10/13/pdfs/BOE-A-2009-16302.pdf",
+     "tipo": "norma",
+     "dice": "«Nadie puede ser privado de su libertad por la única razón de no poder ejecutar una obligación contractual»."
+    },
+    {
+     "id": "S7",
+     "titulo": "Código Penal (art. 248)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Cometen estafa quienes, con ánimo de lucro, utilizan «engaño bastante» para producir error en otro y que realice un acto de disposición."
+    }
+   ]
+  },
+  {
+   "id": "m-eximir-al-propietario-de-impuestos-y-suministros-mientras",
+   "via": "Ley ordinaria que reforme el texto refundido de Haciendas Locales (IBI) y la Ley del IRPF, y regule quién paga los suministros durante la ocupación",
+   "mayoria": "simple",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Una ley estatal puede crear beneficios fiscales en el IBI y el IRPF, pero debe compensar a los ayuntamientos por el IBI. Agua, luz y gas son contratos privados: si el propietario no paga, alguien debe asumir el coste, sea el ocupante, la empresa o la administración.",
+   "estado": "No existe una exención específica para viviendas ocupadas. El IRPF imputa una renta a los inmuebles urbanos que no están alquilados ni son vivienda habitual (art. 85 de la Ley del IRPF).",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "medio",
+     "texto": "Los beneficios fiscales en tributos locales solo pueden crearse por ley, y la ley debe prever cómo se compensa a los ayuntamientos. Hará falta además un sistema para acreditar la ocupación, por ejemplo con la denuncia o la demanda.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "Los suministros son contratos entre el titular y la empresa. Exonerar al propietario exige decidir quién paga. Un modelo posible es el del RDL 29/2026: si se suspende un desahucio, la administración compensa al propietario persona física, incluidos los suministros impagados.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "competencias",
+     "nivel": "bajo",
+     "texto": "En el País Vasco y en Navarra el IRPF es de normativa foral propia, así que la exención estatal en ese impuesto no se aplicaría allí.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Real Decreto Legislativo 2/2004, texto refundido de la Ley Reguladora de las Haciendas Locales (art. 9)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+     "tipo": "norma",
+     "dice": "Solo hay beneficios fiscales en tributos locales si los prevé una ley; esas leyes «determinarán las fórmulas de compensación que procedan»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 35/2006, del IRPF (art. 85)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+     "tipo": "norma",
+     "dice": "Imputa una renta a los inmuebles urbanos que no generan rendimientos ni son vivienda habitual del contribuyente."
+    },
+    {
+     "id": "S3",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (art. 2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Si se suspende el desahucio, la administración asume la compensación al demandante persona física: como máximo, la renta dejada de percibir, los suministros impagados y las costas."
+    },
+    {
+     "id": "S4",
+     "titulo": "Ley 12/2002, de 23 de mayo, Concierto Económico con el País Vasco",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9969",
+     "tipo": "norma",
+     "dice": "El IRPF es un tributo concertado de normativa autónoma en el País Vasco."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley 28/1990, de 26 de diciembre, por la que se aprueba el Convenio Económico entre el Estado y la Comunidad Foral de Navarra (arts. 1 y 9)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-31117",
+     "tipo": "norma",
+     "dice": "Navarra tiene potestad para «mantener, establecer y regular su propio régimen tributario»; le corresponde la exacción del IRPF de quienes residen allí."
+    }
+   ]
+  },
+  {
+   "id": "m-desalojar-la-vivienda-ocupada-en-cuestion-de-horas",
+   "via": "Ley orgánica que reforme la LECrim y la LEC para un desalojo cautelar en 24 a 48 horas acordado por un juez",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Un desalojo cautelar en 48 horas con orden judicial cabe por ley orgánica, como proponía una iniciativa de Junts que caducó con la disolución de 2026. Sin juez, solo cabe en flagrante delito si la vivienda es domicilio del ocupante. Además, hay desahucios de vulnerables suspendidos hasta 2030.",
+   "estado": "El propietario persona física puede pedir la recuperación inmediata por vía civil: el juez requiere título en cinco días y luego ordena el desalojo (art. 441.1 bis LEC). La usurpación se juzga por juicio rápido desde 2025.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "alto",
+     "texto": "Si la vivienda es el domicilio de quien la ocupa, solo se puede entrar con su consentimiento, orden judicial o en flagrante delito. Una recuperación en menos de 24 horas sin juez, como podría leerse la versión de Vox, solo encaja en casos de flagrancia. Con orden judicial, el problema desaparece.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "El Tribunal Europeo de Derechos Humanos exige que quien puede perder su vivienda pueda pedir a un juez que valore la proporcionalidad, aunque no tenga derecho a ocuparla. Un desalojo cautelar en 48 horas debe dejar ese margen, sobre todo si hay menores o personas vulnerables.",
+     "fuentes": [
+      "S5"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El RDL 29/2026 suspende hasta 2030 desahucios de personas vulnerables sin alternativa habitacional; no menciona de forma expresa la ocupación sin título, y habría que aclararlo o modificarlo. Cumplir plazos de horas depende además de la carga de juzgados y policía.",
+     "fuentes": [
+      "S6"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Constitución Española, art. 18.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18",
+     "tipo": "norma",
+     "dice": "«Ninguna entrada o registro podrá hacerse en él sin consentimiento del titular o resolución judicial, salvo en caso de flagrante delito»."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley 1/2000, de Enjuiciamiento Civil (arts. 250.1.4º y 441.1 bis)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323",
+     "tipo": "norma",
+     "dice": "Si los ocupantes no aportan título en cinco días tras el requerimiento, el tribunal ordena la inmediata entrega de la posesión de la vivienda."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley de Enjuiciamiento Criminal (art. 795)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036",
+     "tipo": "norma",
+     "dice": "El allanamiento de morada y la usurpación se tramitan por juicio rápido desde la LO 1/2025."
+    },
+    {
+     "id": "S4",
+     "titulo": "Proposición de Ley Orgánica 122/000150 (Junts), BOCG Congreso, serie B, núm. 173-1, 31-1-2025",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-173-1.PDF",
+     "tipo": "oficial",
+     "dice": "Propone un desalojo cautelar en 48 horas en la LECrim y el desalojo policial en flagrancia, y suprime el incidente de vulnerabilidad del art. 441 LEC."
+    },
+    {
+     "id": "S5",
+     "titulo": "STEDH Yordanova y otros c. Bulgaria (2012)",
+     "url": "https://hudoc.echr.coe.int/eng?i=001-110449",
+     "tipo": "jurisprudencia",
+     "dice": "Quien arriesga perder su vivienda debe poder obtener un examen de proporcionalidad por un tribunal, aunque según el derecho interno no tenga derecho a ocuparla."
+    },
+    {
+     "id": "S6",
+     "titulo": "Real Decreto-ley 29/2026, de 6 de octubre (art. 2)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+     "tipo": "norma",
+     "dice": "Suspende hasta el 31-12-2030 desahucios de personas vulnerables sin alternativa habitacional; la vulnerabilidad del demandado no prevalece si el demandante es persona física con dos viviendas o menos."
+    },
+    {
+     "id": "S7",
+     "titulo": "Reglamento del Congreso de los Diputados (art. 207)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196",
+     "tipo": "norma",
+     "dice": "Disuelto el Congreso, «quedarán caducados todos los asuntos pendientes de examen y resolución»."
+    }
+   ]
+  },
+  {
+   "id": "m-endurecer-las-penas-contra-la-ocupacion-ilegal",
+   "via": "Ley orgánica que modifique el art. 245 del Código Penal (usurpación) y, en la versión de Vox, el delito de estafa",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Subir las penas de usurpación o crear agravantes para organizaciones exige ley orgánica, y PP y Vox suman mayoría absoluta. Tratar como estafa el impago del alquiler solo encaja si el delito exige engaño: castigar el mero incumplimiento de un contrato con prisión choca con el CEDH.",
+   "estado": "La ocupación pacífica de un inmueble que no es morada se castiga con multa de tres a seis meses; con violencia o intimidación, con prisión de uno a dos años (art. 245 CP). Desde 2025 se juzga por juicio rápido.",
+   "obstaculos": [
+    {
+     "tipo": "cedh",
+     "nivel": "medio",
+     "texto": "El Protocolo 4 del CEDH prohíbe la prisión «por la única razón de no poder ejecutar una obligación contractual». Un delito que exija engaño, como la estafa, no choca con él; sí lo haría castigar el mero impago. Alquilar con engaño previo ya es estafa hoy (art. 248 CP). El choque depende de cómo se redacte el delito.",
+     "fuentes": [
+      "S3",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "constitucion",
+     "nivel": "medio",
+     "texto": "Las conductas castigadas deben estar definidas con precisión en la ley. Endurecer el castigo a las organizaciones que ocupan y alquilan viviendas ajenas es viable si el delito delimita bien la conducta.",
+     "fuentes": [
+      "S4"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Código Penal (art. 245)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "Usurpación con violencia o intimidación: prisión de uno a dos años; ocupación sin autorización de inmueble que no constituye morada: multa de tres a seis meses."
+    },
+    {
+     "id": "S2",
+     "titulo": "Código Penal (art. 248)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+     "tipo": "norma",
+     "dice": "La estafa exige utilizar «engaño bastante» para producir error en otro, induciéndolo a realizar un acto de disposición."
+    },
+    {
+     "id": "S3",
+     "titulo": "Protocolo n.º 4 al Convenio Europeo de Derechos Humanos (art. 1)",
+     "url": "https://boe.es/boe/dias/2009/10/13/pdfs/BOE-A-2009-16302.pdf",
+     "tipo": "norma",
+     "dice": "«Nadie puede ser privado de su libertad por la única razón de no poder ejecutar una obligación contractual»."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española, art. 25.1",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25",
+     "tipo": "norma",
+     "dice": "Nadie puede ser condenado por acciones que no constituyan delito según la legislación vigente en ese momento."
+    },
+    {
+     "id": "S5",
+     "titulo": "Ley de Enjuiciamiento Criminal (art. 795)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036",
+     "tipo": "norma",
+     "dice": "La usurpación y el allanamiento se juzgan por juicio rápido desde la LO 1/2025."
+    }
+   ]
+  },
+  {
+   "id": "m-impedir-el-empadronamiento-de-los-ocupas",
+   "via": "Ley ordinaria que reforme los arts. 15 a 17 de la Ley de Bases de Régimen Local y ley orgánica que cambie el art. 6.3 de la LO 4/2000 de extranjería",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Exige reformar la ley de régimen local, que obliga a toda persona a empadronarse donde vive. El padrón registra un hecho, no un derecho a ocupar. Puede reformarse para que no sirva de prueba de posesión, pero negar con ello derechos básicos, como la educación de menores, choca con la Constitución.",
+   "estado": "Toda persona que vive en España debe empadronarse donde reside. Las instrucciones del INE de 2020 dicen que el padrón no debe depender del derecho a ocupar la vivienda y que el ayuntamiento no juzga la propiedad.",
+   "obstaculos": [
+    {
+     "tipo": "constitucion",
+     "nivel": "alto",
+     "texto": "La versión de Vox busca impedir que ocupas e inmigrantes en situación irregular disfruten de los derechos ligados al padrón. Algunos, como la educación, la Constitución los reconoce a todos, y la ley de extranjería los garantiza a los menores extranjeros. Negarlos por falta de padrón tiene alto riesgo de inconstitucionalidad.",
+     "fuentes": [
+      "S4",
+      "S2"
+     ]
+    },
+    {
+     "tipo": "practico",
+     "nivel": "medio",
+     "texto": "El padrón refleja dónde vive la gente y sirve para estadística, censo electoral y reparto de recursos. Si no se inscribe a quien vive en una vivienda ocupada, deja de reflejar la realidad. Las instrucciones actuales ya prevén empadronar a personas sin domicilio, una vía para separar padrón y posesión.",
+     "fuentes": [
+      "S3"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "Para los extranjeros, la obligación de empadronar está en una ley orgánica, que exige mayoría absoluta en el Congreso. PP y Vox la tienen.",
+     "fuentes": [
+      "S2",
+      "S1"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "Ley 7/1985, Reguladora de las Bases del Régimen Local (arts. 15 y 16)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+     "tipo": "norma",
+     "dice": "«Toda persona que viva en España está obligada a inscribirse en el Padrón del municipio en el que resida habitualmente»; el padrón prueba residencia y domicilio."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 4/2000, de derechos y libertades de los extranjeros en España (arts. 6.3 y 9)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "tipo": "norma",
+     "dice": "Los ayuntamientos incorporarán al padrón a los extranjeros con domicilio habitual en el municipio; los menores extranjeros tienen derecho a la educación básica, gratuita y obligatoria."
+    },
+    {
+     "id": "S3",
+     "titulo": "Resolución de 17 de febrero de 2020, instrucciones técnicas sobre la gestión del Padrón municipal",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4784",
+     "tipo": "oficial",
+     "dice": "El padrón «no debe resultar distorsionado» por los derechos a residir en el domicilio; pedir el título no da al ayuntamiento competencia para juzgar la propiedad."
+    },
+    {
+     "id": "S4",
+     "titulo": "Constitución Española, art. 27.1",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27",
+     "tipo": "norma",
+     "dice": "«Todos tienen el derecho a la educación. Se reconoce la libertad de enseñanza»."
+    }
+   ]
+  },
+  {
+   "id": "o-reducir-la-deuda-y-el-deficit-publicos",
+   "via": "Leyes de presupuestos ajustadas a la senda de estabilidad y reforma de la Ley Orgánica 6/2013 para ampliar las funciones de la AIReF",
+   "mayoria": "absoluta",
+   "alcanza": true,
+   "veredicto": "condiciones",
+   "confianza": "media",
+   "resumen": "Las reglas de deuda y déficit ya existen en la Constitución, la ley de estabilidad y las normas europeas. Reformar la AIReF exige ley orgánica, que PP y Vox pueden aprobar. El obstáculo es fiscal: la AIReF prevé incumplir la senda europea desde 2026, y las rebajas de impuestos reducen margen.",
+   "estado": "La AIReF prevé un déficit del 2,8 % del PIB en 2026 y una deuda del 95,4 % en 2031, e incumplimiento del plan fiscal con Europa. La ley ya obliga a valorar el impacto presupuestario de cada norma.",
+   "obstaculos": [
+    {
+     "tipo": "coste",
+     "nivel": "alto",
+     "texto": "La AIReF prevé que el gasto neto crezca un 5,7 % anual en 2026-2028, frente al 3,2 % comprometido con Bruselas. Las rebajas de impuestos que proponen ambos partidos reducen ingresos; bajar a la vez deuda y déficit exige contener el gasto en una cuantía que los programas no detallan.",
+     "fuentes": [
+      "S1"
+     ]
+    },
+    {
+     "tipo": "ue",
+     "nivel": "medio",
+     "texto": "Las reglas europeas fijan una senda de gasto neto para cada país y llevan una cuenta de control de las desviaciones. Los objetivos nacionales deben ajustarse a ella, como ya prevé la medida del PP.",
+     "fuentes": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "tipo": "rango",
+     "nivel": "bajo",
+     "texto": "La AIReF ya evalúa a todas las administraciones públicas; ampliar sus funciones exige reformar su ley orgánica por mayoría absoluta. La regla de no aprobar gasto sin financiación existe en parte: toda norma debe valorar su impacto y supeditarse a la estabilidad.",
+     "fuentes": [
+      "S3",
+      "S2"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "id": "S1",
+     "titulo": "AIReF: prevé el incumplimiento del plan fiscal comprometido con Europa desde 2026 (nota de 4-11-2026)",
+     "url": "https://www.airef.es/es/la-airef-preve-el-incumplimiento-del-plan-fiscal-comprometido-con-europa-desde-2026-pese-a-los-mecanismos-de-flexibilidad/",
+     "tipo": "oficial",
+     "dice": "Déficit del 2,8 % del PIB en 2026 y deuda del 95,4 % en 2031; gasto neto al 5,7 % anual frente al 3,2 % del plan."
+    },
+    {
+     "id": "S2",
+     "titulo": "Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera (art. 7.3)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+     "tipo": "norma",
+     "dice": "Toda norma que afecte a gastos o ingresos públicos deberá valorar sus repercusiones y «supeditarse de forma estricta» a la estabilidad presupuestaria."
+    },
+    {
+     "id": "S3",
+     "titulo": "Ley Orgánica 6/2013, de 14 de noviembre, de creación de la Autoridad Independiente de Responsabilidad Fiscal",
+     "url": "https://www.boe.es/eli/es/lo/2013/11/14/6/con",
+     "tipo": "norma",
+     "dice": "La AIReF garantiza el cumplimiento por las Administraciones Públicas del principio de estabilidad mediante la evaluación del ciclo presupuestario y del endeudamiento."
+    },
+    {
+     "id": "S4",
+     "titulo": "Reglamento (UE) 2024/1263, sobre la coordinación eficaz de las políticas económicas y la supervisión presupuestaria multilateral",
+     "url": "https://www.hacienda.gob.es/DocLeyes/REPOSITORIO%20NORMATIVA/87039.htm",
+     "tipo": "norma",
+     "dice": "Los planes fiscales-estructurales nacionales incluirán una senda del gasto neto; la Comisión llevará una cuenta de control de las desviaciones."
+    },
+    {
+     "id": "S5",
+     "titulo": "Constitución Española, art. 135",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135",
+     "tipo": "norma",
+     "dice": "Las administraciones se adecuarán al principio de estabilidad presupuestaria; Estado y comunidades no podrán superar el déficit estructural que fije la UE."
+    }
+   ]
+  }
+ ]
+}

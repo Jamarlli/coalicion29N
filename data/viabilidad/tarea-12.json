@@ -1,0 +1,325 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "m-devolver-a-quienes-entraron-ilegalmente-en-ceuta",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Defender la españolidad de Ceuta y Melilla y recuperar su normalidad",
+   "titulo": "Devolver a quienes entraron ilegalmente en Ceuta",
+   "grado": "parecida",
+   "matiz": "El PP devuelve a quienes entraron ilegalmente y no tengan derecho a permanecer en España; Vox propone la expulsión inmediata de todos los que llama invasores.",
+   "pp": [
+    {
+     "pagina": 14,
+     "extracto": "pp-0022",
+     "cita": "Procederemos a las devoluciones de quienes entraron ilegalmente y no tengan derecho a permanecer en España."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 7,
+     "extracto": "vox-0001",
+     "cita": "Expulsión de todos los invasores con carácter inmediato."
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-la-proteccion-de-la-frontera-de-ceuta",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Defender la españolidad de Ceuta y Melilla y recuperar su normalidad",
+   "titulo": "Reforzar la protección de la frontera de Ceuta",
+   "grado": "parecida",
+   "matiz": "El PP fortalece físicamente la frontera de Ceuta; Vox la militariza y extiende el refuerzo a Melilla, a las aguas bajo soberanía española y al espacio aéreo.",
+   "pp": [
+    {
+     "pagina": 14,
+     "extracto": "pp-0022",
+     "cita": "Fortaleceremos físicamente la frontera y reclamaremos la cooperación de Marruecos en las readmisiones."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 7,
+     "extracto": "vox-0001",
+     "cita": "Militarización de la frontera para repeler cualquier intento futuro de invasión o ataque híbrido. Refuerzo de la protección de las fronteras terrestres de Ceuta y Melilla, sus aguas bajo soberanía española y su espacio aéreo."
+    }
+   ]
+  },
+  {
+   "id": "m-aprobar-un-plan-de-reactivacion-e-inversiones-para",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Defender la españolidad de Ceuta y Melilla y recuperar su normalidad",
+   "titulo": "Aprobar un plan de reactivación e inversiones para Ceuta",
+   "grado": "parecida",
+   "matiz": "El PP aprueba un Plan de Reactivación de Ceuta para después de la emergencia; Vox, un plan de inversiones para Ceuta y Melilla y medidas para reparar las consecuencias sociales, económicas y psicológicas en Ceuta.",
+   "pp": [
+    {
+     "pagina": 14,
+     "extracto": "pp-0022",
+     "cita": "Aprobaremos el Plan de Reactivación de Ceuta para que el respaldo del Estado continúe después de la emergencia."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 7,
+     "extracto": "vox-0001",
+     "cita": "Realizar un plan de inversiones que garantice el futuro y la prosperidad de ambas ciudades y su protección."
+    },
+    {
+     "pagina": 7,
+     "extracto": "vox-0001",
+     "cita": "reparar las consecuencias sociales, económicas y psicológicas de la producida en Ceuta."
+    }
+   ]
+  },
+  {
+   "id": "o-impulsar-la-aplicacion-de-la-inteligencia-artificial-en",
+   "tipo": "objetivo",
+   "bloque": "Tecnología y entorno digital",
+   "titulo": "Impulsar la aplicación de la inteligencia artificial en la economía",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Facilitar la implantación de la inteligencia artificial en las empresas y pymes"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Crear entornos de prueba sin cargas añadidas y una AESIA que acompañe a las empresas",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0209",
+       "cita": "Habrá entornos de prueba seguros, sin cargas nacionales añadidas al marco europeo, y respuesta a los trámites en treinta días."
+      },
+      {
+       "pagina": 48,
+       "extracto": "pp-0209",
+       "cita": "La Agencia Española de Supervisión de Inteligencia Artificial (AESIA) acompañará a las empresas en el cumplimiento de las nuevas reglas, y no se limitará a vigilarlas."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Impulsar la investigación y el desarrollo de la inteligencia artificial",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "vox-0037",
+       "cita": "Impulsar la investigación, el desarrollo y la aplicación de la inteligencia artificial como motor de desarrollo de la economía nacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-facilitar-la-implantacion-de-la-inteligencia-artificial-en",
+   "tipo": "medida",
+   "bloque": "Tecnología y entorno digital",
+   "objetivo": "Impulsar la aplicación de la inteligencia artificial en la economía",
+   "titulo": "Facilitar la implantación de la inteligencia artificial en las empresas y pymes",
+   "grado": "parecida",
+   "matiz": "El PP concreta aplicaciones listas para usar, asesoramiento, formación y ayuda frente a ciberataques para las pymes; Vox menciona también a los autónomos y la formación de trabajadores y jóvenes.",
+   "pp": [
+    {
+     "pagina": 48,
+     "extracto": "pp-0209",
+     "cita": "Apoyaremos a las empresas que lleven la IA del laboratorio a la fábrica. Las pymes tendrán aplicaciones listas para usar, con asesoramiento, formación y ayuda para protegerse frente a ciberataques."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 27,
+     "extracto": "vox-0037",
+     "cita": "Facilitar su implantación en nuestras empresas, especialmente pymes y autónomos, y promover la formación de trabajadores y jóvenes para aprovechar las nuevas oportunidades presentes y futuras."
+    }
+   ]
+  },
+  {
+   "id": "o-proteger-a-los-menores-en-el-entorno-digital",
+   "tipo": "objetivo",
+   "bloque": "Tecnología y entorno digital",
+   "titulo": "Proteger a los menores en el entorno digital",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 52,
+      "extracto": "vox-0097",
+      "cita": "Preservar la inocencia de los menores y protegerlos frente a los riesgos presentes en los entornos digitales, tales como la adicción al juego o la pornografía o la mayor vulnerabilidad ante ciertos delitos."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Prohibir las redes sociales a menores de 14 años y exigir autorización parental hasta los 16",
+     "citas": [
+      {
+       "pagina": 45,
+       "extracto": "pp-0187",
+       "cita": "NINGÚN MENOR DE 14 AÑOS PODRÁ TENER UNA CUENTA EN REDES SOCIALES, Y HASTA LOS 16 NECESITARÁ AUTORIZACIÓN DE SUS PADRES."
+      }
+     ]
+    },
+    {
+     "titulo": "Hacer obligatoria la verificación de edad y prohibir a menores contenidos adultos y apuestas",
+     "citas": [
+      {
+       "pagina": 45,
+       "extracto": "pp-0187",
+       "cita": "Los controles parentales y la verificación de edad serán obligatorios. El acceso a contenidos para adultos y a apuestas estará prohibido en todo caso."
+      }
+     ]
+    },
+    {
+     "titulo": "Sancionar a las plataformas incumplidoras en proporción a su facturación",
+     "citas": [
+      {
+       "pagina": 45,
+       "extracto": "pp-0187",
+       "cita": "Las plataformas que incumplan estas obligaciones responderán con sanciones proporcionales a su facturación."
+      }
+     ]
+    },
+    {
+     "titulo": "Completar el Código Penal para que lo que es delito en la calle lo sea en internet",
+     "citas": [
+      {
+       "pagina": 45,
+       "extracto": "pp-0187",
+       "cita": "completaremos el Código Penal para que lo que es delito en la calle sea delito en el mundo digital."
+      }
+     ]
+    },
+    {
+     "titulo": "Garantizar el descanso digital nocturno y limitar el scroll infinito",
+     "citas": [
+      {
+       "pagina": 45,
+       "extracto": "pp-0187",
+       "cita": "garantizaremos el descanso digital en periodo nocturno, los límites al scroll infinito y la posibilidad de fijar tiempos máximos de uso, así como el etiquetado obligatorio de contenidos."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-defender-el-interes-nacional-y-la-soberania-en",
+   "tipo": "objetivo",
+   "bloque": "España en el mundo",
+   "titulo": "Defender el interés nacional y la soberanía en la política exterior",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 55,
+      "extracto": "pp-0253",
+      "cita": "LA POLÍTICA EXTERIOR VOLVERÁ A SER DE ESTADO: DEFENDERÁ EL INTERÉS NACIONAL, PROTEGERÁ A LOS ESPAÑOLES Y ABRIRÁ MERCADOS A NUESTRAS EMPRESAS."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 47,
+      "extracto": "vox-0092",
+      "cita": "Defender nuestra soberanía ante injerencias extranjeras y recuperar una posición internacional que priorice la defensa de los intereses reales de los españoles y de la Unidad Nacional."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Exigir autorización de las Cortes para acuerdos que afecten a la soberanía o las fronteras",
+     "citas": [
+      {
+       "pagina": 55,
+       "extracto": "pp-0253",
+       "cita": "Ningún cambio de posición sobre nuestros intereses esenciales se adoptará sin informar antes al Parlamento. No firmaremos ningún acuerdo que afecte a la soberanía o a las fronteras sin la autorización de las Cortes."
+      }
+     ]
+    },
+    {
+     "titulo": "Presentar en las Cortes una Estrategia de Acción Exterior",
+     "citas": [
+      {
+       "pagina": 55,
+       "extracto": "pp-0253",
+       "cita": "Al inicio de la legislatura presentaremos en las Cortes una Estrategia de Acción Exterior."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-reivindicar-la-soberania-espanola-sobre-gibraltar",
+   "tipo": "objetivo",
+   "bloque": "España en el mundo",
+   "titulo": "Reivindicar la soberanía española sobre Gibraltar",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 56,
+      "extracto": "pp-0260",
+      "cita": "Seguiremos reivindicando nuestra soberanía, nuestros intereses y la prosperidad en el Campo de Gibraltar."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Retomar el diálogo con el Reino Unido para revisar el acuerdo sobre Gibraltar",
+     "citas": [
+      {
+       "pagina": 56,
+       "extracto": "pp-0260",
+       "cita": "Retomaremos un diálogo responsable con el Reino Unido para revisar las consecuencias del acuerdo entre la Unión Europea y el Reino Unido, que no ha sido refrendado por el Parlamento español."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Aplicar toda la presión internacional necesaria para recuperar Gibraltar",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "vox-0093",
+       "cita": "Aplicación de toda la presión internacional necesaria para la recuperación de la soberanía española sobre el Peñón de Gibraltar."
+      }
+     ]
+    },
+    {
+     "titulo": "Desmantelar las redes ilícitas originadas en Gibraltar y recuperar el control de las aguas",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "vox-0093",
+       "cita": "Desmantelamiento de las redes de piratería, narcotráfico, contrabando y blanqueo de capitales que se originan en la colonia y afectan a España. Recuperación del control de las aguas españolas."
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar un plan de inversiones para el Campo de Gibraltar",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "vox-0093",
+       "cita": "Plan de inversiones para recuperar la prosperidad del Campo de Gibraltar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,803 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "o-fortalecer-la-defensa-nacional-y-las-fuerzas-armadas",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Fortalecer la Defensa nacional y las Fuerzas Armadas",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 45,
+      "extracto": "vox-0079",
+      "cita": "con unas Fuerzas Armadas profesionales y unas Fuerzas y Cuerpos de Seguridad del Estado bien dimensionadas con todos los recursos necesarios para defender nuestra soberanía y garantizar nuestra seguridad y libertad."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Reconocer la profesión militar como profesión de riesgo",
+    "Mejorar las retribuciones y condiciones de vida de los militares",
+    "Aumentar los efectivos, los medios y la inversión de las Fuerzas Armadas"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Aprobar una ley de programación y financiación de la defensa",
+     "citas": [
+      {
+       "pagina": 21,
+       "extracto": "pp-0061",
+       "cita": "Aprobaremos una ley de programación y financiación de la defensa, con objetivos de personal y material a medio y largo plazo. España volverá a ser un socio fiable y todo compromiso será respaldado por las Cortes."
+      }
+     ]
+    },
+    {
+     "titulo": "Construir una carrera militar basada en el mérito y la capacidad",
+     "citas": [
+      {
+       "pagina": 21,
+       "extracto": "pp-0062",
+       "cita": "Revisaremos la normativa en materia de personal para construir una carrera militar para oficiales, suboficiales y tropa y marinería basada en el mérito y la capacidad."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Difundir la Cultura de Seguridad y Defensa",
+     "citas": [
+      {
+       "pagina": 47,
+       "extracto": "vox-0089",
+       "cita": "Dignificación de la vocación profesional militar. Reconocimiento de la profesión y servicio en las Fuerzas Armadas como profesión de riesgo. Difusión de la Cultura de Seguridad y Defensa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-reconocer-la-profesion-militar-como-profesion-de-riesgo",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Fortalecer la Defensa nacional y las Fuerzas Armadas",
+   "titulo": "Reconocer la profesión militar como profesión de riesgo",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 21,
+     "extracto": "pp-0062",
+     "cita": "Aumentaremos los efectivos, los reconoceremos como profesión de riesgo"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 47,
+     "extracto": "vox-0089",
+     "cita": "Reconocimiento de la profesión y servicio en las Fuerzas Armadas como profesión de riesgo."
+    }
+   ]
+  },
+  {
+   "id": "m-mejorar-las-retribuciones-y-condiciones-de-vida-de",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Fortalecer la Defensa nacional y las Fuerzas Armadas",
+   "titulo": "Mejorar las retribuciones y condiciones de vida de los militares",
+   "grado": "parecida",
+   "matiz": "El PP mejora sus retribuciones, sus condiciones de vida laboral y la conciliación; Vox propone sueldos dignos y ayudas a la movilidad geográfica y a la vivienda y alojamiento.",
+   "pp": [
+    {
+     "pagina": 21,
+     "extracto": "pp-0062",
+     "cita": "los reconoceremos como profesión de riesgo, mejoraremos sus retribuciones y modernizaremos su doctrina"
+    },
+    {
+     "pagina": 21,
+     "extracto": "pp-0062",
+     "cita": "con más formación y especialización, promoción por mérito, mejores condiciones de vida laboral y conciliación."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 47,
+     "extracto": "vox-0089",
+     "cita": "Aumento de la inversión en Defensa, sueldos dignos y ayudas a la movilidad geográfica y a la vivienda y alojamiento."
+    }
+   ]
+  },
+  {
+   "id": "m-aumentar-los-efectivos-los-medios-y-la-inversion",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Fortalecer la Defensa nacional y las Fuerzas Armadas",
+   "titulo": "Aumentar los efectivos, los medios y la inversión de las Fuerzas Armadas",
+   "grado": "parecida",
+   "matiz": "El PP aumenta los efectivos y moderniza material y medios tecnológicos; Vox aumenta la inversión en Defensa y extiende la dotación de medios al CNI, las Fuerzas de Seguridad, Vigilancia Aduanera y prisiones.",
+   "pp": [
+    {
+     "pagina": 21,
+     "extracto": "pp-0062",
+     "cita": "Aumentaremos los efectivos, los reconoceremos como profesión de riesgo, mejoraremos sus retribuciones y modernizaremos su doctrina, su material y sus medios tecnológicos"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 45,
+     "extracto": "vox-0083",
+     "cita": "Dotar de suficientes medios humanos y recursos materiales, técnicos, tecnológicos, jurídicos, organizativos y presupuestarios, así como de las infraestructuras, instalaciones y demás capacidades a las Fuerzas Armadas"
+    },
+    {
+     "pagina": 47,
+     "extracto": "vox-0089",
+     "cita": "Aumento de la inversión en Defensa, sueldos dignos"
+    }
+   ]
+  },
+  {
+   "id": "o-mejorar-la-prevencion-y-la-respuesta-ante-emergencias",
+   "tipo": "objetivo",
+   "bloque": "Seguridad, justicia y defensa",
+   "titulo": "Mejorar la prevención y la respuesta ante emergencias",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 47,
+      "extracto": "vox-0090",
+      "cita": "Mejorar la prevención, preparación, coordinación y respuesta ante incendios, inundaciones, catástrofes naturales y emergencias de especial gravedad, garantizando la protección de la población y la recuperación de las zonas afectadas."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Reformar y reforzar el Sistema Nacional de Protección Civil"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Integrar bajo una sola dirección a protección civil, sanitarios, seguridad y Fuerzas Armadas",
+     "citas": [
+      {
+       "pagina": 20,
+       "extracto": "pp-0058",
+       "cita": "Cuando la gravedad de la situación lo exija, el Gobierno podrá integrar bajo una misma dirección a los servicios de protección civil y sanitarios, las fuerzas de seguridad, las Fuerzas Armadas y los operadores de infraestructuras."
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar un nuevo Plan Nacional de Emergencias",
+     "citas": [
+      {
+       "pagina": 21,
+       "extracto": "pp-0059",
+       "cita": "Aprobaremos un nuevo Plan Nacional de Emergencias que deje preparada una respuesta eficaz, profesional y coordinada con las Comunidades Autónomas y las entidades locales."
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar una ley de coordinación de bomberos",
+     "citas": [
+      {
+       "pagina": 21,
+       "extracto": "pp-0059",
+       "cita": "Aprobaremos una ley de coordinación de bomberos que refuerce su formación y coordinación."
+      }
+     ]
+    },
+    {
+     "titulo": "Crear un Registro Nacional de Empresas Estratégicas para emergencias",
+     "citas": [
+      {
+       "pagina": 21,
+       "extracto": "pp-0059",
+       "cita": "Estableceremos un mecanismo de habilitación nacional de Protección Civil y aumentaremos la colaboración con las empresas que puedan aportar medios y recursos en situaciones de emergencia, creando un Registro Nacional de Empresas Estratégicas."
+      }
+     ]
+    },
+    {
+     "titulo": "Mejorar la detección de riesgos y los avisos a la población",
+     "citas": [
+      {
+       "pagina": 20,
+       "extracto": "pp-0057",
+       "cita": "Mejoraremos la detección de riesgos y los sistemas de aviso para que la población reciba a tiempo mensajes claros, accesibles y con instrucciones sobre cómo protegerse."
+      }
+     ]
+    },
+    {
+     "titulo": "Reformar la Ley de Montes para mantener la prevención todo el año",
+     "citas": [
+      {
+       "pagina": 20,
+       "extracto": "pp-0057",
+       "cita": "Reformaremos la Ley de Montes para mantener la prevención durante todo el año, con gestión activa del monte y apoyo a la agricultura y ganadería preventivas."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-reformar-y-reforzar-el-sistema-nacional-de-proteccion",
+   "tipo": "medida",
+   "bloque": "Seguridad, justicia y defensa",
+   "objetivo": "Mejorar la prevención y la respuesta ante emergencias",
+   "titulo": "Reformar y reforzar el Sistema Nacional de Protección Civil",
+   "grado": "parecida",
+   "matiz": "El PP lo reforma con urgencia, con un Mecanismo Nacional de Respuesta y un mando único de emergencias; Vox propone reforzarlo sin detallar cómo.",
+   "pp": [
+    {
+     "pagina": 20,
+     "extracto": "pp-0058",
+     "cita": "Reformaremos con urgencia el Sistema Nacional de Protección Civil, constituiremos el Mecanismo Nacional de Respuesta y crearemos un mando único de protección civil y emergencias"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 47,
+     "extracto": "vox-0090",
+     "cita": "Refuerzo del Sistema Nacional de Protección Civil."
+    }
+   ]
+  },
+  {
+   "id": "o-combatir-la-corrupcion-y-controlar-el-destino-del",
+   "tipo": "objetivo",
+   "bloque": "Instituciones y modelo de Estado",
+   "titulo": "Combatir la corrupción y controlar el destino del dinero público",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 24,
+      "extracto": "pp-0065",
+      "cita": "Acabar con la corrupción y con los mecanismos que la protegen es una condición de la reconstrucción nacional."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Endurecer las penas por malversación de caudales públicos",
+    "Auditar el gasto, las ayudas, las subvenciones y los contratos de las administraciones"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Restablecer las penas por malversación e incorporar el marco penal europeo anticorrupción",
+     "citas": [
+      {
+       "pagina": 28,
+       "extracto": "pp-0093",
+       "cita": "Restableceremos las penas por malversación."
+      },
+      {
+       "pagina": 28,
+       "extracto": "pp-0093",
+       "cita": "Incorporaremos sin demora a la legislación española el marco penal europeo contra la corrupción para reforzar la persecución de estos delitos y el castigo a sus responsables."
+      }
+     ]
+    },
+    {
+     "titulo": "Reforzar la Oficina de Recuperación y Gestión de Activos",
+     "citas": [
+      {
+       "pagina": 28,
+       "extracto": "pp-0093",
+       "cita": "Reforzaremos la Oficina de Recuperación y Gestión de Activos para localizar y administrar los bienes procedentes de los delitos que se hayan cometido."
+      }
+     ]
+    },
+    {
+     "titulo": "Dar al Tribunal de Cuentas acceso en tiempo real a contratos y subvenciones",
+     "citas": [
+      {
+       "pagina": 28,
+       "extracto": "pp-0091",
+       "cita": "Tendrá acceso en tiempo real a los datos de contratación, subvenciones, financiación política y grandes transferencias de fondos públicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Implantar un sistema único de trazabilidad digital de contratos, subvenciones y transferencias",
+     "citas": [
+      {
+       "pagina": 28,
+       "extracto": "pp-0095",
+       "cita": "Implantaremos un sistema único e interoperable de trazabilidad digital de los contratos, las subvenciones y las grandes transferencias de fondos públicos de todas las administraciones, que identifique a los beneficiarios reales de las empresas adjudicatarias."
+      },
+      {
+       "pagina": 28,
+       "extracto": "pp-0095",
+       "cita": "Reforzaremos los controles de conflictos de interés, la protección efectiva de los informantes y el cruce de información entre órganos de control"
+      }
+     ]
+    },
+    {
+     "titulo": "Impedir que la Abogacía del Estado defienda pleitos particulares de altos cargos",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "pp-0085",
+       "cita": "La asistencia jurídica pública no podrá utilizarse para pleitos particulares ajenos al ejercicio legítimo de esas funciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Reformar el suplicatorio y limitar los aforamientos",
+     "citas": [
+      {
+       "pagina": 25,
+       "extracto": "pp-0072",
+       "cita": "Evitaremos que el suplicatorio pueda convertirse en un instrumento de impunidad ante la Justicia. Corregiremos la extensión excesiva de los aforamientos"
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Hacer responder con todos sus bienes a los cargos condenados por corrupción",
+     "citas": [
+      {
+       "pagina": 57,
+       "extracto": "vox-0107",
+       "cita": "Reforzaremos la responsabilidad patrimonial personal de los cargos públicos condenados por delitos de corrupción, garantizando que respondan con todos sus bienes presentes y futuros por la totalidad del perjuicio económico causado a las arcas públicas"
+      }
+     ]
+    },
+    {
+     "titulo": "Dar más medios a los juzgados y unidades policiales contra la corrupción",
+     "citas": [
+      {
+       "pagina": 56,
+       "extracto": "vox-0106",
+       "cita": "Mayores medios y recursos a los juzgados y las unidades de la Guardia Civil y del Cuerpo Nacional de Policía especializadas en la lucha contra la corrupción."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-endurecer-las-penas-por-malversacion-de-caudales-publicos",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Combatir la corrupción y controlar el destino del dinero público",
+   "titulo": "Endurecer las penas por malversación de caudales públicos",
+   "grado": "parecida",
+   "matiz": "El PP restablece las penas por malversación; Vox agrava el tipo delictivo de la malversación de caudales públicos.",
+   "pp": [
+    {
+     "pagina": 28,
+     "extracto": "pp-0093",
+     "cita": "LOS CORRUPTOS DEVOLVERÁN LO ROBADO. Restableceremos las penas por malversación."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 55,
+     "extracto": "vox-0103",
+     "cita": "agravar el tipo delictivo de la malversación de caudales públicos"
+    }
+   ]
+  },
+  {
+   "id": "m-auditar-el-gasto-las-ayudas-las-subvenciones-y",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Combatir la corrupción y controlar el destino del dinero público",
+   "titulo": "Auditar el gasto, las ayudas, las subvenciones y los contratos de las administraciones",
+   "grado": "parecida",
+   "matiz": "El PP plantea conocer en qué se ha gastado el dinero y cómo se concedieron ayudas, subvenciones y contratos; Vox, una auditoría integral de todas las administraciones para llevar ante la Justicia los indicios de corrupción.",
+   "pp": [
+    {
+     "pagina": 12,
+     "extracto": "pp-0009",
+     "cita": "Este deterioro tiene arreglo, y comienza por conocer la situación real: en qué se ha gastado el dinero de los españoles, cómo se han concedido ayudas, subvenciones y contratos"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 57,
+     "extracto": "vox-0107",
+     "cita": "Auditoría integral de todas las Administraciones con el fin destapar cualquier indicio de corrupción y llevarlo ante la Justicia."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-los-mismos-derechos-y-servicios-en-toda",
+   "tipo": "objetivo",
+   "bloque": "Instituciones y modelo de Estado",
+   "titulo": "Garantizar los mismos derechos y servicios en toda España",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 31,
+      "extracto": "pp-0104",
+      "cita": "queremos que los derechos valgan lo mismo en cualquier lugar de España"
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 20,
+      "extracto": "vox-0025",
+      "cita": "Poner en marcha todas las medidas necesarias para garantizar la calidad de los servicios públicos, la igualdad y los derechos de todos los españoles con independencia del lugar de España en el que residan"
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Mantener las prestaciones al cambiar de comunidad autónoma",
+     "citas": [
+      {
+       "pagina": 31,
+       "extracto": "pp-0105",
+       "cita": "Cambiar de Comunidad Autónoma no significará perder prestaciones, empezar de cero un trámite o recibir peor atención."
+      }
+     ]
+    },
+    {
+     "titulo": "Fortalecer la Alta Inspección del Estado",
+     "citas": [
+      {
+       "pagina": 31,
+       "extracto": "pp-0105",
+       "cita": "Fortaleceremos la Alta Inspección del Estado para que compruebe que los derechos reconocidos por ley nacional se ejercen en toda España."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-garantizar-el-respeto-a-los-simbolos-de-espana",
+   "tipo": "objetivo",
+   "bloque": "Instituciones y modelo de Estado",
+   "titulo": "Garantizar el respeto a los símbolos de España",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Reforzar por ley la protección de los símbolos de España"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": [
+    {
+     "titulo": "Agravar las penas por ofensas y ultrajes a España y sus símbolos",
+     "citas": [
+      {
+       "pagina": 56,
+       "extracto": "vox-0105",
+       "cita": "Las penas por las ofensas y ultrajes a España y sus símbolos o emblemas deben agravarse para que ninguna afrenta a ellos quede impune."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-reforzar-por-ley-la-proteccion-de-los-simbolos",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Garantizar el respeto a los símbolos de España",
+   "titulo": "Reforzar por ley la protección de los símbolos de España",
+   "grado": "parecida",
+   "matiz": "El PP plantea una reforma legal que rehabilite y proteja los símbolos del Estado, incluidos los autonómicos; Vox pide la máxima protección jurídica para la Bandera, el Escudo, el Himno y la Corona, y agravar las penas por ultrajes.",
+   "pp": [
+    {
+     "pagina": 37,
+     "extracto": "pp-0144",
+     "cita": "Llevaremos a cabo una reforma legal que rehabilite y proteja los símbolos del Estado, incluidos los de las Comunidades Autónomas."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 56,
+     "extracto": "vox-0105",
+     "cita": "Dotar de la máxima protección jurídica a los símbolos de la Nación, especialmente la Bandera, el Escudo y el Himno o la Corona."
+    }
+   ]
+  },
+  {
+   "id": "o-simplificar-los-tramites-y-garantizar-la-atencion-al",
+   "tipo": "objetivo",
+   "bloque": "Instituciones y modelo de Estado",
+   "titulo": "Simplificar los trámites y garantizar la atención al ciudadano",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 9,
+      "extracto": "pp-0006",
+      "cita": "para que deje de poner trabas y tratar como sospechoso a quien trabaja, emprende o cumple."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Garantizar la atención presencial en las oficinas públicas",
+    "Aplicar la inteligencia artificial en la Administración para reducir la burocracia",
+    "Unificar en un expediente único los trámites de las distintas administraciones"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Reconocer de oficio las ayudas y prestaciones cuando la Administración tenga los datos",
+     "citas": [
+      {
+       "pagina": 14,
+       "extracto": "pp-0019",
+       "cita": "Cuando la Administración ya tenga los datos, las ayudas y prestaciones a las que un ciudadano tenga derecho se le reconocerán sin que tenga que pedirlas."
+      }
+     ]
+    },
+    {
+     "titulo": "Acortar los plazos de devolución de impuestos y de pago de ayudas",
+     "citas": [
+      {
+       "pagina": 14,
+       "extracto": "pp-0020",
+       "cita": "Acortaremos los plazos legales de devolución de impuestos, optimizaremos la diferencia entre retención y recaudación y agilizaremos el pago de las ayudas reconocidas."
+      }
+     ]
+    },
+    {
+     "titulo": "Impedir que los informes no vinculantes paralicen los expedientes",
+     "citas": [
+      {
+       "pagina": 14,
+       "extracto": "pp-0020",
+       "cita": "Reformaremos las reglas de suspensión para que los informes no vinculantes dejen de paralizar los expedientes cuando llegan tarde."
+      }
+     ]
+    },
+    {
+     "titulo": "Extender la asistencia digital 24 horas y ayudar a quien carezca de medios",
+     "citas": [
+      {
+       "pagina": 14,
+       "extracto": "pp-0018",
+       "cita": "Se extenderá la asistencia digital las 24 horas a todos los servicios para resolver las consultas más habituales. Las personas mayores, con discapacidad o sin medios digitales tendrán más ayuda para completar sus gestiones."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-garantizar-la-atencion-presencial-en-las-oficinas-publicas",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Simplificar los trámites y garantizar la atención al ciudadano",
+   "titulo": "Garantizar la atención presencial en las oficinas públicas",
+   "grado": "parecida",
+   "matiz": "El PP garantiza la atención presencial junto a la telefónica y la digital, con cita previa para organizarla; Vox reconoce el derecho a ser atendido presencialmente de forma inmediata, sin turno previo.",
+   "pp": [
+    {
+     "pagina": 14,
+     "extracto": "pp-0018",
+     "cita": "Garantizaremos atención presencial, telefónica y digital."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 27,
+     "extracto": "vox-0039",
+     "cita": "Derecho a ser atendido presencialmente en cualquier oficina pública de forma inmediata sin necesidad de solicitar turno por internet."
+    },
+    {
+     "pagina": 27,
+     "extracto": "vox-0037",
+     "cita": "mejorar los servicios públicos, garantizando siempre la atención presencial."
+    }
+   ]
+  },
+  {
+   "id": "m-aplicar-la-inteligencia-artificial-en-la-administracion-para",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Simplificar los trámites y garantizar la atención al ciudadano",
+   "titulo": "Aplicar la inteligencia artificial en la Administración para reducir la burocracia",
+   "grado": "parecida",
+   "matiz": "El PP revisa uno a uno los procedimientos para suprimir los innecesarios y automatizar los repetitivos, con supervisión humana; Vox plantea implantar la inteligencia artificial en las administraciones sin detallar procedimientos.",
+   "pp": [
+    {
+     "pagina": 14,
+     "extracto": "pp-0019",
+     "cita": "Revisaremos uno a uno los procedimientos de la Administración del Estado para suprimir los que no hagan falta y automatizar de principio a fin los repetitivos, con inteligencia artificial y con supervisión humana en toda decisión que afecte a derechos."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 27,
+     "extracto": "vox-0037",
+     "cita": "Implantarla en las administraciones para reducir la burocracia y mejorar los servicios públicos"
+    }
+   ]
+  },
+  {
+   "id": "m-unificar-en-un-expediente-unico-los-tramites-de",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Simplificar los trámites y garantizar la atención al ciudadano",
+   "titulo": "Unificar en un expediente único los trámites de las distintas administraciones",
+   "grado": "parecida",
+   "matiz": "El PP integra en un expediente las autorizaciones e informes de cada proyecto o prestación y promueve sistemas interoperables; Vox crea un expediente digital centralizado para todos los trámites y obliga a compartir los datos.",
+   "pp": [
+    {
+     "pagina": 14,
+     "extracto": "pp-0020",
+     "cita": "Integraremos en un mismo expediente la tramitación de todas las autorizaciones o informes que necesite un proyecto o prestación (estatales, autonómicos y locales)"
+    },
+    {
+     "pagina": 15,
+     "extracto": "pp-0025",
+     "cita": "impulsaremos estándares comunes y sistemas digitales que se comuniquen entre sí."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 27,
+     "extracto": "vox-0038",
+     "cita": "Creación de un expediente digital único y centralizado que unifique la gestión de trámites para ciudadanos y empresas, obligando a las diferentes administraciones a compartir los datos entre sí."
+    },
+    {
+     "pagina": 27,
+     "extracto": "vox-0038",
+     "cita": "Instauración de la ventanilla y dato único en la Administración."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-medios-publicos-independientes-y-la-libertad-de",
+   "tipo": "objetivo",
+   "bloque": "Instituciones y modelo de Estado",
+   "titulo": "Garantizar medios públicos independientes y la libertad de información",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 27,
+      "extracto": "pp-0088",
+      "cita": "GARANTIZAREMOS LA LIBERTAD DE PRENSA, EL PLURALISMO INFORMATIVO Y LA INDEPENDENCIA DE LOS MEDIOS DE COMUNICACIÓN FRENTE A CUALQUIER INJERENCIA DEL PODER POLÍTICO."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 58,
+      "extracto": "vox-0110",
+      "cita": "Garantizar el derecho a comunicar o recibir libremente información veraz."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Reformar RTVE para garantizar su independencia y pluralidad"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Reforzar la protección de los periodistas, sus fuentes y el secreto profesional",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "pp-0088",
+       "cita": "Reforzaremos la protección de los periodistas, de sus fuentes y del secreto profesional."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-reformar-rtve-para-garantizar-su-independencia-y-pluralidad",
+   "tipo": "medida",
+   "bloque": "Instituciones y modelo de Estado",
+   "objetivo": "Garantizar medios públicos independientes y la libertad de información",
+   "titulo": "Reformar RTVE para garantizar su independencia y pluralidad",
+   "grado": "parecida",
+   "matiz": "El PP inicia la reforma en los primeros cien días, incluye la agencia EFE y fija una dirección profesional; Vox plantea una reforma integral que aparte a los que llama comisarios políticos y acabe con el despilfarro.",
+   "pp": [
+    {
+     "pagina": 27,
+     "extracto": "pp-0087",
+     "cita": "INICIAREMOS EN LOS PRIMEROS CIEN DÍAS LA REFORMA DE RTVE Y EFE PARA RECUPERAR SU INDEPENDENCIA."
+    },
+    {
+     "pagina": 27,
+     "extracto": "pp-0087",
+     "cita": "Desde el inicio de la legislatura adoptaremos las medidas necesarias para garantizar una información rigurosa, plural e independiente, una dirección profesional y una verdadera vocación de servicio público."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 58,
+     "extracto": "vox-0110",
+     "cita": "Limpiar RTVE de comisarios políticos, acabar con el despilfarro y ponerla al servicio de los españoles."
+    },
+    {
+     "pagina": 58,
+     "extracto": "vox-0110",
+     "cita": "Reforma integral de la Radio y la Televisión pública para que preste un verdadero servicio público informando con objetividad y pluralidad."
+    }
+   ]
+  },
+  {
+   "id": "o-defender-la-espanolidad-de-ceuta-y-melilla-y",
+   "tipo": "objetivo",
+   "bloque": "Instituciones y modelo de Estado",
+   "titulo": "Defender la españolidad de Ceuta y Melilla y recuperar su normalidad",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 56,
+      "extracto": "pp-0256",
+      "cita": "Ceuta, Melilla y Canarias son España, igual que el resto de territorios españoles en el norte de África y nuestras aguas, y defenderemos su españolidad siempre."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 7,
+      "extracto": "vox-0001",
+      "cita": "Defender la españolidad de Ceuta y Melilla, y a los trabajadores, familias y empresas de estas dos ciudades españolas."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Devolver a quienes entraron ilegalmente en Ceuta",
+    "Reforzar la protección de la frontera de Ceuta",
+    "Aprobar un plan de reactivación e inversiones para Ceuta"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Reforzar el hospital, la vivienda y las dependencias policiales y militares en Ceuta",
+     "citas": [
+      {
+       "pagina": 14,
+       "extracto": "pp-0022",
+       "cita": "Reforzaremos la plantilla del hospital público e impulsaremos la construcción de nuevas viviendas para atender las necesidades de la población ceutí."
+      },
+      {
+       "pagina": 14,
+       "extracto": "pp-0022",
+       "cita": "Construiremos nuevas dependencias para la Policía Nacional y la Guardia Civil y desarrollaremos una base militar única."
+      }
+     ]
+    },
+    {
+     "titulo": "Aprobar un nuevo modelo de financiación y blindar el marco fiscal de Ceuta y Melilla",
+     "citas": [
+      {
+       "pagina": 15,
+       "extracto": "pp-0023",
+       "cita": "Aprobaremos un nuevo modelo de financiación para ambas ciudades, blindando su marco fiscal e inversor y las bonificaciones en las cotizaciones de las actividades esenciales."
+      },
+      {
+       "pagina": 15,
+       "extracto": "pp-0023",
+       "cita": "Una nueva ley permitirá adaptar la normativa urbanística y de suelo a las necesidades de Ceuta y Melilla."
+      }
+     ]
+    },
+    {
+     "titulo": "Impulsar la incorporación de Ceuta y Melilla al Comité Europeo de las Regiones",
+     "citas": [
+      {
+       "pagina": 15,
+       "extracto": "pp-0023",
+       "cita": "Impulsaremos su incorporación al Comité Europeo de las Regiones, para que las dos ciudades tengan voz propia en Europa."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Promover el procesamiento del anterior Gobierno por su actuación en Ceuta",
+     "citas": [
+      {
+       "pagina": 7,
+       "extracto": "vox-0001",
+       "cita": "Promover ante la Justicia el procesamiento a Pedro Sánchez y su gobierno por traición y delitos contra la seguridad del Estado por su actuación durante la invasión sufrida en Ceuta."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

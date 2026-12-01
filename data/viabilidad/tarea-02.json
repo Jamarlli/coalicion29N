@@ -1,0 +1,769 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "nota": "Citas literales de los programas; el texto entero de cada extracto está en data/fuente/extractos.json.",
+ "items": [
+  {
+   "id": "o-auditar-y-recortar-el-gasto-publico-innecesario",
+   "tipo": "objetivo",
+   "bloque": "Impuestos y cuentas públicas",
+   "titulo": "Auditar y recortar el gasto público innecesario",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 12,
+      "extracto": "pp-0009",
+      "cita": "Por reducir estructura política y gastos innecesarios, asegurar lo esencial y reforzar la presencia del Estado allí donde ha desaparecido."
+     }
+    ],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Reducir el tamaño de la estructura administrativa del Estado",
+    "Auditar el gasto de las administraciones públicas"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Evaluar cada año los programas de gasto antes del presupuesto",
+     "citas": [
+      {
+       "pagina": 13,
+       "extracto": "pp-0014",
+       "cita": "Cada año, antes de aprobar el presupuesto, se evaluará con criterios independientes un conjunto de programas de gasto, con un calendario que cubra todo el presupuesto a lo largo de la legislatura."
+      }
+     ]
+    },
+    {
+     "titulo": "Prorrogar las subvenciones solo tras una evaluación positiva de resultados",
+     "citas": [
+      {
+       "pagina": 14,
+       "extracto": "pp-0021",
+       "cita": "Las subvenciones sólo se prorrogarán tras una evaluación positiva de sus resultados."
+      },
+      {
+       "pagina": 12,
+       "extracto": "pp-0010",
+       "cita": "Revisaremos las ayudas, los contratos públicos y las subvenciones otorgadas: los fraudulentos serán denunciados y los que no estén cumpliendo su objetivo serán corregidos o eliminados."
+      }
+     ]
+    },
+    {
+     "titulo": "Priorizar la conservación de infraestructuras frente a las obras nuevas",
+     "citas": [
+      {
+       "pagina": 13,
+       "extracto": "pp-0011",
+       "cita": "La conservación irá por delante de las obras nuevas, y acometeremos las inversiones que generan empleo y riqueza conforme dispongamos de recursos para financiarlas."
+      }
+     ]
+    },
+    {
+     "titulo": "Cerrar organismos sin finalidad y fijar fecha de caducidad a los nuevos",
+     "citas": [
+      {
+       "pagina": 13,
+       "extracto": "pp-0012",
+       "cita": "Cerraremos los organismos que hayan perdido su finalidad, incluidos los creados para proyectos temporales ya concluidos."
+      },
+      {
+       "pagina": 13,
+       "extracto": "pp-0012",
+       "cita": "Cada nuevo organismo, agencia o fundación del Estado tendrá fecha de caducidad y sólo podrá prorrogarse cuando las Cortes voten mantenerlo."
+      }
+     ]
+    },
+    {
+     "titulo": "Vender las participaciones empresariales sin interés estratégico y elegir gestores por mérito",
+     "citas": [
+      {
+       "pagina": 13,
+       "extracto": "pp-0012",
+       "cita": "Revisaremos todas las participaciones empresariales del Estado y venderemos aquellas que no respondan a un interés público o estratégico acreditado."
+      },
+      {
+       "pagina": 13,
+       "extracto": "pp-0012",
+       "cita": "Los gestores de las empresas públicas serán elegidos por su experiencia, mérito y capacidad, no por afinidad política."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Recortar el gasto superfluo y reducir al mínimo el tamaño de la Administración",
+     "citas": [
+      {
+       "pagina": 29,
+       "extracto": "vox-0043",
+       "cita": "Reducir al mínimo estrictamente necesario el tamaño de la Administración Pública."
+      },
+      {
+       "pagina": 9,
+       "extracto": "vox-0003",
+       "cita": "mediante el control del déficit, la eliminación del gasto superfluo e ideológico y el impulso del crecimiento económico."
+      }
+     ]
+    },
+    {
+     "titulo": "Eliminar las subvenciones a partidos, sindicatos, patronales y ONG",
+     "citas": [
+      {
+       "pagina": 29,
+       "extracto": "vox-0043",
+       "cita": "Reducir progresivamente hasta su eliminación total las subvenciones a partidos, sindicatos, patronales, ONGs, observatorios y otros organismos ideológicos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-reducir-el-tamano-de-la-estructura-administrativa-del",
+   "tipo": "medida",
+   "bloque": "Impuestos y cuentas públicas",
+   "objetivo": "Auditar y recortar el gasto público innecesario",
+   "titulo": "Reducir el tamaño de la estructura administrativa del Estado",
+   "grado": "parecida",
+   "matiz": "El PP concreta menos ministerios, altos cargos y asesores y la fusión de organismos duplicados; Vox propone reducir al mínimo estrictamente necesario el tamaño de toda la Administración Pública.",
+   "pp": [
+    {
+     "pagina": 13,
+     "extracto": "pp-0012",
+     "cita": "Habrá menos ministerios, altos cargos y asesores. Fusionaremos organismos con funciones duplicadas, eliminando estructuras y gastos administrativos innecesarios."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 29,
+     "extracto": "vox-0043",
+     "cita": "Reducir al mínimo estrictamente necesario el tamaño de la Administración Pública."
+    }
+   ]
+  },
+  {
+   "id": "m-auditar-el-gasto-de-las-administraciones-publicas",
+   "tipo": "medida",
+   "bloque": "Impuestos y cuentas públicas",
+   "objetivo": "Auditar y recortar el gasto público innecesario",
+   "titulo": "Auditar el gasto de las administraciones públicas",
+   "grado": "parecida",
+   "matiz": "El PP audita en cien días todo el gasto, la Administración, los organismos y las empresas del Estado; Vox propone una auditoría sistemática de los gastos no imprescindibles para suprimirlos, con publicación de sus análisis.",
+   "pp": [
+    {
+     "pagina": 12,
+     "extracto": "pp-0010",
+     "cita": "Realizaremos una auditoría de todo el gasto que se ha hecho estos años y del funcionamiento de la Administración, de los organismos y de las empresas del Estado."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 29,
+     "extracto": "vox-0043",
+     "cita": "Promover una auditoría sistemática de todos los gastos no imprescindibles de las administraciones públicas que serán susceptibles de supresión. Los análisis de esta auditoría se irán haciendo públicos."
+    }
+   ]
+  },
+  {
+   "id": "o-bajar-la-carga-fiscal-de-familias-y-empresas",
+   "tipo": "objetivo",
+   "bloque": "Impuestos y cuentas públicas",
+   "titulo": "Bajar la carga fiscal de familias y empresas",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 47,
+      "extracto": "pp-0202",
+      "cita": "ELIMINAREMOS LOS IMPUESTOS QUE FRENAN LA INVERSIÓN. Queremos evitar que su coste acabe trasladándose a los ciudadanos."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 9,
+      "extracto": "vox-0002",
+      "cita": "Rebaja masiva de impuestos para proteger a los españoles del infierno fiscal y burocrático que impide la prosperidad de los españoles."
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Destinar lo recuperado del fraude a bajar impuestos a quien cumple",
+     "citas": [
+      {
+       "pagina": 47,
+       "extracto": "pp-0202",
+       "cita": "Los ingresos que recuperemos servirán para bajar los impuestos a quienes cumplen."
+      }
+     ]
+    },
+    {
+     "titulo": "Garantizar que las comunidades puedan bajar sus impuestos cuanto quieran",
+     "citas": [
+      {
+       "pagina": 47,
+       "extracto": "pp-0204",
+       "cita": "Las Comunidades Autónomas seguirán decidiendo con libertad sobre sus impuestos propios y cedidos, dentro de sus competencias, y podrán bajarlos cuanto quieran."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Revisar y reducir sistemáticamente todos los impuestos y tasas",
+     "citas": [
+      {
+       "pagina": 9,
+       "extracto": "vox-0002",
+       "cita": "Revisión y reducción sistemática de todos los impuestos y tasas que lastran la prosperidad de los trabajadores, familias y empresas españolas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-reducir-el-irpf-de-los-trabajadores-y-las",
+   "tipo": "objetivo",
+   "bloque": "Impuestos y cuentas públicas",
+   "titulo": "Reducir el IRPF de los trabajadores y las familias",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Bajar el IRPF"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Elevar los mínimos personales y familiares del IRPF",
+     "citas": [
+      {
+       "pagina": 47,
+       "extracto": "pp-0196",
+       "cita": "Elevaremos los mínimos personales y familiares del IRPF"
+      }
+     ]
+    },
+    {
+     "titulo": "Eximir del IRPF a quien cobre el salario mínimo",
+     "citas": [
+      {
+       "pagina": 47,
+       "extracto": "pp-0196",
+       "cita": "Quien cobre el salario mínimo no pagará IRPF: por ley, el umbral subirá automáticamente cada vez que suba el SMI"
+      }
+     ]
+    },
+    {
+     "titulo": "Deflactar la tarifa del IRPF",
+     "citas": [
+      {
+       "pagina": 47,
+       "extracto": "pp-0197",
+       "cita": "Deflactaremos la tarifa y actualizaremos los principales parámetros del impuesto para impedir que la inflación vuelva a utilizarse como una subida encubierta de impuestos."
+      }
+     ]
+    },
+    {
+     "titulo": "Reducir el IRPF de los jóvenes de 18 a 35 años durante cuatro años",
+     "citas": [
+      {
+       "pagina": 47,
+       "extracto": "pp-0198",
+       "cita": "Reduciremos el IRPF de los trabajadores y autónomos de 18 a 35 años durante los cuatro primeros años en que paguen IRPF."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Reducir el tipo del IRPF según el número de hijos",
+     "citas": [
+      {
+       "pagina": 9,
+       "extracto": "vox-0002",
+       "cita": "Reducción del tipo aplicable del IRPF para cada contribuyente o familia en función del número de hijos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-bajar-el-irpf",
+   "tipo": "medida",
+   "bloque": "Impuestos y cuentas públicas",
+   "objetivo": "Reducir el IRPF de los trabajadores y las familias",
+   "titulo": "Bajar el IRPF",
+   "grado": "parecida",
+   "matiz": "El PP lo baja a las rentas medias y bajas y a las familias; Vox propone una bajada general y simplificar el impuesto.",
+   "pp": [
+    {
+     "pagina": 47,
+     "extracto": "pp-0196",
+     "cita": "bajaremos el IRPF de las rentas medias y bajas y de las familias."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 9,
+     "extracto": "vox-0002",
+     "cita": "Reforma del sistema de tributación sobre la renta (IRPF). Simplificación y bajada del IRPF."
+    }
+   ]
+  },
+  {
+   "id": "o-bajar-el-iva-de-los-productos-basicos",
+   "tipo": "objetivo",
+   "bloque": "Impuestos y cuentas públicas",
+   "titulo": "Bajar el IVA de los productos básicos",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Rebajar el IVA de los alimentos y productos de primera necesidad"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-rebajar-el-iva-de-los-alimentos-y-productos",
+   "tipo": "medida",
+   "bloque": "Impuestos y cuentas públicas",
+   "objetivo": "Bajar el IVA de los productos básicos",
+   "titulo": "Rebajar el IVA de los alimentos y productos de primera necesidad",
+   "grado": "parecida",
+   "matiz": "El PP aplica un IVA del 0 % a los alimentos básicos mientras dure la crisis de inflación; Vox rebaja los tipos reducido y general, con prioridad para los productos de primera necesidad.",
+   "pp": [
+    {
+     "pagina": 47,
+     "extracto": "pp-0199",
+     "cita": "Mientras persista la actual crisis de inflación y de poder adquisitivo, aplicaremos un IVA del 0% a los alimentos básicos, incluidos la carne, el pescado y las conservas."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 9,
+     "extracto": "vox-0002",
+     "cita": "Rebaja del tipo reducido y del tipo general del IVA atendiendo prioritariamente a productos esenciales y de primera necesidad."
+    }
+   ]
+  },
+  {
+   "id": "o-reducir-el-impuesto-sobre-sociedades",
+   "tipo": "objetivo",
+   "bloque": "Impuestos y cuentas públicas",
+   "titulo": "Reducir el Impuesto sobre Sociedades",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Ampliar la libertad de amortización de las inversiones empresariales",
+     "citas": [
+      {
+       "pagina": 47,
+       "extracto": "pp-0200",
+       "cita": "Ampliaremos la libertad de amortización: lo que una empresa invierta en maquinaria, equipos, digitalización, inteligencia artificial, ciberseguridad, software o patentes podrá descontarse entero el mismo año."
+      },
+      {
+       "pagina": 47,
+       "extracto": "pp-0200",
+       "cita": "facilitaremos que las startups y las empresas innovadoras que todavía no tienen beneficios puedan recibir anticipadamente parte del incentivo fiscal a la inversión."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Reducir el tipo del Impuesto de Sociedades",
+     "citas": [
+      {
+       "pagina": 9,
+       "extracto": "vox-0002",
+       "cita": "Reducir el tipo del Impuesto de Sociedades con el fin de promover la dinamización de nuestra economía, el crecimiento de nuestras empresas y la creación efectiva de empleo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-las-pensiones-y-su-sostenibilidad",
+   "tipo": "objetivo",
+   "bloque": "Trabajo, salarios y pensiones",
+   "titulo": "Garantizar las pensiones y su sostenibilidad",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 34,
+      "extracto": "pp-0123",
+      "cita": "GARANTIZAREMOS LAS PENSIONES DE HOY Y SU FUTURO."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 10,
+      "extracto": "vox-0007",
+      "cita": "Garantizar la sostenibilidad del sistema de pensiones. Revitalizar la economía, impulsar el empleo, mejorar los salarios y aumentar la riqueza."
+     },
+     {
+      "pagina": 10,
+      "extracto": "vox-0007",
+      "cita": "es necesario impulsar medidas de apoyo a las familias, fomento de la natalidad y ayuda a la crianza, contribuyendo a revertir el envejecimiento demográfico"
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Revalorizar las pensiones cada año con el IPC",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "pp-0123",
+       "cita": "Aseguraremos que mantengan su poder adquisitivo y suban cada año con el IPC."
+      }
+     ]
+    },
+    {
+     "titulo": "Reconstruir el Pacto de Toledo",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "pp-0123",
+       "cita": "Reconstruiremos el Pacto de Toledo sobre un principio claro: las pensiones son un compromiso de Estado"
+      }
+     ]
+    },
+    {
+     "titulo": "Incentivar la jubilación activa con deducciones en el IRPF",
+     "citas": [
+      {
+       "pagina": 34,
+       "extracto": "pp-0123",
+       "cita": "Incentivaremos la jubilación activa mediante deducciones en el IRPF."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  },
+  {
+   "id": "o-fomentar-el-empleo-estable-y-reducir-la-precariedad",
+   "tipo": "objetivo",
+   "bloque": "Trabajo, salarios y pensiones",
+   "titulo": "Fomentar el empleo estable y reducir la precariedad",
+   "declaran": {
+    "pp": [
+     {
+      "pagina": 46,
+      "extracto": "pp-0193",
+      "cita": "LAS EMPRESAS QUE DEN ESTABILIDAD A SUS TRABAJADORES PAGARÁN MENOS."
+     }
+    ],
+    "vox": [
+     {
+      "pagina": 11,
+      "extracto": "vox-0008",
+      "cita": "Trabajo estable y salarios dignos para los españoles. Poner fin a la situación de desempleo, precariedad laboral y bajos salarios"
+     }
+    ]
+   },
+   "medidas_comunes": [],
+   "medidas_pp": [
+    {
+     "titulo": "Reducir la cotización por desempleo a las empresas con plantillas estables",
+     "citas": [
+      {
+       "pagina": 46,
+       "extracto": "pp-0193",
+       "cita": "Las empresas que mantengan sus plantillas más estables que la media de su sector cotizarán menos por desempleo."
+      }
+     ]
+    },
+    {
+     "titulo": "Publicar cada mes los fijos discontinuos que no están trabajando",
+     "citas": [
+      {
+       "pagina": 46,
+       "extracto": "pp-0193",
+       "cita": "publicaremos cada mes, junto al paro registrado, cuántos fijos discontinuos no están trabajando, para que se conozca el dato real del desempleo."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Derogar la legislación laboral del anterior Gobierno",
+     "citas": [
+      {
+       "pagina": 11,
+       "extracto": "vox-0008",
+       "cita": "Derogar la legislación laboral de Sánchez que ha agravado la precariedad, desincentivado la contratación y empeorado una situación ya de por sí insostenible"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-formar-a-los-trabajadores-ante-la-inteligencia-artificial",
+   "tipo": "objetivo",
+   "bloque": "Trabajo, salarios y pensiones",
+   "titulo": "Formar a los trabajadores ante la inteligencia artificial",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Formar a los trabajadores en inteligencia artificial"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-formar-a-los-trabajadores-en-inteligencia-artificial",
+   "tipo": "medida",
+   "bloque": "Trabajo, salarios y pensiones",
+   "objetivo": "Formar a los trabajadores ante la inteligencia artificial",
+   "titulo": "Formar a los trabajadores en inteligencia artificial",
+   "grado": "parecida",
+   "matiz": "El PP da a cada trabajador un cheque de formación que conserva aunque cambie de empresa, financiado con las cuotas de formación; Vox propone promover la formación de trabajadores y jóvenes en IA.",
+   "pp": [
+    {
+     "pagina": 45,
+     "extracto": "pp-0188",
+     "cita": "LA INTELIGENCIA ARTIFICIAL AMPLIARÁ LAS OPORTUNIDADES DE TRABAJAR, Y CADA TRABAJADOR TENDRÁ UN CHEQUE PARA FORMARSE EN ELLA."
+    },
+    {
+     "pagina": 45,
+     "extracto": "pp-0188",
+     "cita": "Cada trabajador tendrá un cheque de formación, que conservará, aunque cambie de empresa, para formarse donde elija."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 27,
+     "extracto": "vox-0037",
+     "cita": "promover la formación de trabajadores y jóvenes para aprovechar las nuevas oportunidades presentes y futuras."
+    }
+   ]
+  },
+  {
+   "id": "o-reducir-la-burocracia-y-la-carga-regulatoria",
+   "tipo": "objetivo",
+   "bloque": "Economía, empresa e industria",
+   "titulo": "Reducir la burocracia y la carga regulatoria",
+   "declaran": {
+    "pp": [],
+    "vox": [
+     {
+      "pagina": 27,
+      "extracto": "vox-0036",
+      "cita": "Simplificar al mínimo la burocracia que soporta el ciudadano."
+     }
+    ]
+   },
+   "medidas_comunes": [
+    "Suprimir tres normas vigentes por cada norma nueva",
+    "Extender el silencio administrativo positivo y la declaración responsable"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Aprobar un decreto de simplificación y reducir las cargas administrativas un 25 %",
+     "citas": [
+      {
+       "pagina": 13,
+       "extracto": "pp-0016",
+       "cita": "Aprobaremos un decreto de simplificación para eliminar la burocracia que hace perder tiempo y dinero a ciudadanos y empresas. Antes de 2029 reduciremos las cargas administrativas generales un 25% y un 35% para las pymes."
+      }
+     ]
+    },
+    {
+     "titulo": "Pedir una pausa regulatoria de un año en la Unión Europea",
+     "citas": [
+      {
+       "pagina": 13,
+       "extracto": "pp-0016",
+       "cita": "Nos sumaremos a la petición de varios países europeos de hacer una pausa de un año para que la Unión no genere nuevas normas hasta revisar todas las existentes."
+      }
+     ]
+    },
+    {
+     "titulo": "Implantar un test de productividad previo a toda nueva regulación económica",
+     "citas": [
+      {
+       "pagina": 48,
+       "extracto": "pp-0205",
+       "cita": "Implantaremos un test de productividad para evaluar, antes de aprobar cualquier nueva regulación económica, su impacto sobre el empleo, la productividad y la competitividad exterior."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": [
+    {
+     "titulo": "Someter toda actuación administrativa a una revisión permanente de su necesidad",
+     "citas": [
+      {
+       "pagina": 27,
+       "extracto": "vox-0036",
+       "cita": "Toda actuación administrativa deberá justificar su existencia, su utilidad y su proporcionalidad. Lo que no sea estrictamente necesario, se suprime."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-suprimir-tres-normas-vigentes-por-cada-norma-nueva",
+   "tipo": "medida",
+   "bloque": "Economía, empresa e industria",
+   "objetivo": "Reducir la burocracia y la carga regulatoria",
+   "titulo": "Suprimir tres normas vigentes por cada norma nueva",
+   "grado": "igual",
+   "matiz": "",
+   "pp": [
+    {
+     "pagina": 13,
+     "extracto": "pp-0016",
+     "cita": "Cada nueva regulación irá acompañada de la supresión de tres normas innecesarias, obsoletas o duplicadas."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 28,
+     "extracto": "vox-0040",
+     "cita": "Derogar tres normas por cada una que se apruebe. Cada ley nueva tendrá que identificar, en su propio texto, qué tres normas vigentes deroga."
+    }
+   ]
+  },
+  {
+   "id": "m-extender-el-silencio-administrativo-positivo-y-la-declaracion",
+   "tipo": "medida",
+   "bloque": "Economía, empresa e industria",
+   "objetivo": "Reducir la burocracia y la carga regulatoria",
+   "titulo": "Extender el silencio administrativo positivo y la declaración responsable",
+   "grado": "parecida",
+   "matiz": "El PP amplía los supuestos de actividades de bajo riesgo con las comunidades y las entidades locales; Vox los convierte en regla general, salvo en nacionalidad, residencia, permisos de trabajo a extranjeros e inmigración.",
+   "pp": [
+    {
+     "pagina": 14,
+     "extracto": "pp-0017",
+     "cita": "Reformaremos la normativa estatal para que más actividades de bajo riesgo puedan iniciarse mediante declaración responsable. Ampliaremos los supuestos de silencio administrativo positivo"
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 28,
+     "extracto": "vox-0041",
+     "cita": "Silencio administrativo positivo y declaración responsable como regla general. Si la Administración no contesta en plazo, el ciudadano ha de poder seguir adelante con su proyecto."
+    }
+   ]
+  },
+  {
+   "id": "o-garantizar-la-unidad-de-mercado-en-toda-espana",
+   "tipo": "objetivo",
+   "bloque": "Economía, empresa e industria",
+   "titulo": "Garantizar la unidad de mercado en toda España",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Validar en toda España las licencias obtenidas en una comunidad"
+   ],
+   "medidas_pp": [],
+   "medidas_vox": []
+  },
+  {
+   "id": "m-validar-en-toda-espana-las-licencias-obtenidas-en",
+   "tipo": "medida",
+   "bloque": "Economía, empresa e industria",
+   "objetivo": "Garantizar la unidad de mercado en toda España",
+   "titulo": "Validar en toda España las licencias obtenidas en una comunidad",
+   "grado": "parecida",
+   "matiz": "El PP fija por ley requisitos comunes sector a sector con las comunidades, y la licencia vale en las que los compartan; Vox propone una Ley de Unidad de Mercado sin trámites adicionales en ningún territorio.",
+   "pp": [
+    {
+     "pagina": 32,
+     "extracto": "pp-0107",
+     "cita": "los requisitos comunes para ejercer una actividad en España, de modo que una licencia, una autorización o una inscripción obtenidas en una comunidad sirvan en todas las que compartan esos requisitos."
+    }
+   ],
+   "vox": [
+    {
+     "pagina": 28,
+     "extracto": "vox-0042",
+     "cita": "Cualquier empresa, profesional o producto que ya opere legalmente en una Comunidad Autónoma podrá hacerlo en el resto del territorio nacional sin trámites, licencias ni registros adicionales."
+    }
+   ]
+  },
+  {
+   "id": "o-facilitar-el-emprendimiento-y-aliviar-las-cargas-de",
+   "tipo": "objetivo",
+   "bloque": "Economía, empresa e industria",
+   "titulo": "Facilitar el emprendimiento y aliviar las cargas de los autónomos",
+   "declaran": {
+    "pp": [],
+    "vox": []
+   },
+   "medidas_comunes": [
+    "Eximir de cuota a los autónomos que no lleguen al salario mínimo"
+   ],
+   "medidas_pp": [
+    {
+     "titulo": "Proteger por defecto la vivienda habitual del autónomo",
+     "citas": [
+      {
+       "pagina": 46,
+       "extracto": "pp-0189",
+       "cita": "la vivienda habitual del autónomo quedará protegida por defecto, para que arriesgar en un negocio no signifique arriesgar la casa."
+      }
+     ]
+    },
+    {
+     "titulo": "Eximir del IVA a los autónomos que facturen menos de 85.000 euros",
+     "citas": [
+      {
+       "pagina": 46,
+       "extracto": "pp-0190",
+       "cita": "SI ERES AUTÓNOMO Y FACTURAS MENOS DE 85.000 EUROS, NO TENDRÁS QUE COBRAR NI DECLARAR EL IVA."
+      },
+      {
+       "pagina": 46,
+       "extracto": "pp-0190",
+       "cita": "Los autónomos podrán pasar de cuatro declaraciones trimestrales a dos semestrales en todos los impuestos sujetos a esa obligación."
+      }
+     ]
+    },
+    {
+     "titulo": "Bonificar las cotizaciones por el primer y el segundo trabajador contratado",
+     "citas": [
+      {
+       "pagina": 46,
+       "extracto": "pp-0190",
+       "cita": "bonificaremos el 100% de las cotizaciones empresariales por el primer trabajador durante un año y el 50% por el segundo."
+      }
+     ]
+    },
+    {
+     "titulo": "Bonificar la cuota del autónomo enfermo y ampliar la segunda oportunidad",
+     "citas": [
+      {
+       "pagina": 46,
+       "extracto": "pp-0191",
+       "cita": "El autónomo con una enfermedad grave tendrá bonificada su cuota desde el primer día de baja. Ampliaremos los supuestos que dan derecho a la prestación por cese de actividad"
+      },
+      {
+       "pagina": 46,
+       "extracto": "pp-0191",
+       "cita": "quien cierre su negocio podrá empezar de nuevo: ampliaremos los umbrales de protección de la Ley de Segunda Oportunidad."
+      }
+     ]
+    }
+   ],
+   "medidas_vox": []
+  }
+ ]
+}

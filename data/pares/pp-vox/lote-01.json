@@ -1,0 +1,943 @@
+{
+ "par": [
+  "pp",
+  "vox"
+ ],
+ "bloques": [
+  {
+   "id": "vivienda",
+   "nombre": "Vivienda",
+   "subtemas": [
+    {
+     "id": "vivienda-publica",
+     "nombre": "Vivienda pública y social"
+    },
+    {
+     "id": "vivienda-alquiler",
+     "nombre": "Alquiler"
+    },
+    {
+     "id": "vivienda-compra",
+     "nombre": "Compra y acceso a la primera vivienda"
+    },
+    {
+     "id": "vivienda-especulacion",
+     "nombre": "Especulación, fondos y vivienda turística"
+    },
+    {
+     "id": "vivienda-okupacion-desahucios",
+     "nombre": "Okupación y desahucios"
+    },
+    {
+     "id": "vivienda-suelo-construccion",
+     "nombre": "Suelo, construcción y rehabilitación"
+    },
+    {
+     "id": "vivienda-fiscalidad",
+     "nombre": "Impuestos sobre la vivienda"
+    },
+    {
+     "id": "vivienda-derecho",
+     "nombre": "Derecho a la vivienda y ley de vivienda"
+    }
+   ],
+   "extractos": [
+    {
+     "id": "pp-0163",
+     "partido": "pp",
+     "subtema": "vivienda-suelo-construccion",
+     "subtema_nombre": "Suelo, construcción y rehabilitación",
+     "titular": "Construir un millón de viviendas y aprobar una nueva Ley del Suelo",
+     "pagina": 41,
+     "texto": "**144 CONSTRUIREMOS UN MILLÓN DE VIVIENDAS.** Movilizaremos suelo público y privado en colaboración con las Comunidades Autónomas y las entidades locales. Aprobaremos una nueva Ley del Suelo para agilizar el planeamiento urbanístico y reforzar su seguridad jurídica. Publicaremos todas las parcelas públicas destinadas a vivienda para que cualquier promotor o cooperativa pueda conocerlas. Se abrirá la posibilidad de construir vivienda social en suelo dotacional y se permitirá el cambio de uso en suelo de oficinas y locales para transformarlo en vivienda asequible. Facilitaremos la segregación de viviendas grandes, siguiendo la experiencia de otros países europeos. Las licencias de obra nueva y de rehabilitación se resolverán en tres meses, con silencio positivo. Incentivaremos la financiación de las entidades que cumplan con los objetivos nacionales de creación de suelo y movilización de suelo público. Cada año publicaremos cuántas viviendas se han iniciado y cuántas se han terminado, tanto en suelo público como privado."
+    },
+    {
+     "id": "pp-0164",
+     "partido": "pp",
+     "subtema": "vivienda-derecho",
+     "subtema_nombre": "Derecho a la vivienda y ley de vivienda",
+     "titular": "Derogar la Ley de Vivienda y eliminar zonas tensionadas e índice de precios",
+     "pagina": 42,
+     "texto": "**145 DEROGAREMOS LA LEY DE VIVIENDA.** Recuperaremos la seguridad jurídica que necesitan propietarios e inquilinos. Eliminaremos las zonas tensionadas y el índice de precios, que han introducido más intervención, más incertidumbre y menos oferta en el mercado del alquiler."
+    },
+    {
+     "id": "pp-0165",
+     "partido": "pp",
+     "subtema": "vivienda-suelo-construccion",
+     "subtema_nombre": "Suelo, construcción y rehabilitación",
+     "titular": "Crear proyectos residenciales estratégicos que unifiquen los trámites urbanísticos",
+     "pagina": 42,
+     "texto": "**146 IMPULSAREMOS LOS PROYECTOS RESIDENCIALES ESTRATÉGICOS PARA CONSTRUIR ANTES.** Crearemos, con las Comunidades Autónomas y los ayuntamientos, una figura urbanística que unifique los trámites de planeamiento, gestión y ejecución de los grandes desarrollos de vivienda, con declaración implícita de utilidad pública. Reduciremos la tramitación necesaria para iniciar las obras. Eliminaremos trámites e informes duplicados, fijaremos plazos máximos de resolución y facilitaremos la tramitación en paralelo. Coordinaremos las actuaciones de las administraciones para reducir las esperas entre cada fase del desarrollo del suelo."
+    },
+    {
+     "id": "pp-0166",
+     "partido": "pp",
+     "subtema": "vivienda-suelo-construccion",
+     "subtema_nombre": "Suelo, construcción y rehabilitación",
+     "titular": "Suprimir las barreras normativas y financieras a la vivienda industrializada",
+     "pagina": 42,
+     "texto": "**147 PROMOVEREMOS LA VIVIENDA INDUSTRIALIZADA.** Necesitamos construir más viviendas y hacerlo en menos tiempo. La vivienda industrializada permite reducir plazos, mejorar la calidad y la eficiencia de los edificios y aliviar la falta de trabajadores en la construcción. Suprimiremos las barreras normativas y financieras que hoy frenan su desarrollo."
+    },
+    {
+     "id": "pp-0167",
+     "partido": "pp",
+     "subtema": "vivienda-suelo-construccion",
+     "subtema_nombre": "Suelo, construcción y rehabilitación",
+     "titular": "Fomentar la rehabilitación con IVA del 4 %, ayudas y avales",
+     "pagina": 42,
+     "texto": "**148 FOMENTAREMOS LA REHABILITACIÓN PARA QUE CADA VIVIENDA VACÍA O DETERIORADA VUELVA A SER UN HOGAR.** Queremos aprovechar mejor la vivienda que ya existe, recuperar edificios degradados y devolver vida a barrios y cascos históricos. La rehabilitación de vivienda habitual tendrá un IVA superreducido del 4%, contará con ayudas, financiación pública y avales preferentes, y podrá apoyarse en la figura del agente rehabilitador. Cuando sea necesario para hacer viable una actuación, se facilitará una mayor densidad y edificabilidad."
+    },
+    {
+     "id": "pp-0168",
+     "partido": "pp",
+     "subtema": "vivienda-suelo-construccion",
+     "subtema_nombre": "Suelo, construcción y rehabilitación",
+     "titular": "Flexibilizar edificabilidad, alturas y remontas para la regeneración urbana",
+     "pagina": 42,
+     "texto": "**149 FLEXIBILIZAREMOS LA REGENERACIÓN URBANA PARA CREAR MÁS VIVIENDA.** Facilitaremos la renovación de barrios y edificios aprovechando mejor el suelo ya urbanizado. Impulsaremos con las Comunidades Autónomas los cambios necesarios en sus leyes de suelo para facilitar los ajustes de edificabilidad y altura, las transferencias de aprovechamiento entre parcelas, el uso de la edificabilidad que no se haya consumido y las remontas para añadir plantas a edificios existentes priorizando estos cambios en la vivienda de carácter social. Estas operaciones se desarrollarán dentro del mismo ámbito de actuación, con las debidas garantías de seguridad y habitabilidad."
+    },
+    {
+     "id": "pp-0169",
+     "partido": "pp",
+     "subtema": "vivienda-suelo-construccion",
+     "subtema_nombre": "Suelo, construcción y rehabilitación",
+     "titular": "Financiación con ICO, BEI y fondos europeos para suelo y vivienda asequible",
+     "pagina": 42,
+     "texto": "**150 FACILITAREMOS EL ACCESO AL CRÉDITO PARA DESARROLLAR SUELO Y CONSTRUIR VIVIENDA ASEQUIBLE.** Pondremos en marcha instrumentos de financiación para las fases necesarias en la construcción de la vivienda: el desarrollo del suelo, su urbanización y la construcción de vivienda asequible. Para ello movilizaremos el ICO, el Banco Europeo de Inversiones, los fondos europeos y fondos propios."
+    },
+    {
+     "id": "pp-0170",
+     "partido": "pp",
+     "subtema": "vivienda-publica",
+     "subtema_nombre": "Vivienda pública y social",
+     "titular": "Vincular la financiación local a objetivos de suelo y vivienda asequible",
+     "pagina": 42,
+     "texto": "**151 LA FINANCIACIÓN LOCAL IMPULSARÁ LA CONSTRUCCIÓN DE VIVIENDA.** Vincularemos las mejoras de financiación y la flexibilización del uso de los superávits y los remanentes de tesorería al cumplimiento de objetivos de suelo, construcción y puesta a disposición de vivienda pública y a precio asequible."
+    },
+    {
+     "id": "pp-0171",
+     "partido": "pp",
+     "subtema": "vivienda-suelo-construccion",
+     "subtema_nombre": "Suelo, construcción y rehabilitación",
+     "titular": "Plan de formación y empleo para los oficios de la construcción",
+     "pagina": 42,
+     "texto": "**152 FORMAREMOS E INCORPORAREMOS A LOS PROFESIONALES QUE NECESITA LA CONSTRUCCIÓN.** Impulsaremos un plan de formación y empleo para atender las necesidades del sector y evitar que la falta de trabajadores frene la construcción de viviendas. Potenciaremos los planes formativos y la recualificación hacia los oficios de la construcción. Las necesidades de mano de obra del sector se podrán tener en cuenta al fijar los cupos de inmigración laboral, facilitando la contratación en origen."
+    },
+    {
+     "id": "pp-0172",
+     "partido": "pp",
+     "subtema": "vivienda-fiscalidad",
+     "subtema_nombre": "Impuestos sobre la vivienda",
+     "titular": "Reducir al 4 % el IVA de la primera vivienda para menores de 40",
+     "pagina": 43,
+     "texto": "**153 LOS JÓVENES NO PAGARÁN IMPUESTOS EN EL MOMENTO DE ADQUIRIR SU PRIMERA VIVIENDA.** Reduciremos el IVA de la compra de primera vivienda del 10% al 4% para menores de 40 años y permitiremos que se pague de forma fraccionada al ritmo de la hipoteca. Acordaremos con las Comunidades Autónomas un Impuesto de Transmisiones Patrimoniales reducido para la primera vivienda de los jóvenes cuando esta sea usada y se permitirá igualmente pagar fraccionadamente. Ampliaremos a cuatro años el plazo para reinvertir el importe de la venta de la vivienda habitual y mantener la exención en el IRPF."
+    },
+    {
+     "id": "pp-0173",
+     "partido": "pp",
+     "subtema": "vivienda-compra",
+     "subtema_nombre": "Compra y acceso a la primera vivienda",
+     "titular": "Ampliar el aval público de hasta el 20 % a compradores menores de 40",
+     "pagina": 43,
+     "texto": "**154 EL ESTADO AVALARÁ LA ENTRADA A QUIEN PUEDA PAGAR LA HIPOTECA.** Ampliaremos el aval público, que cubre hasta el 20% del valor de la vivienda, a los compradores menores de 40 años, con la posibilidad de ampliar el límite de edad hasta los 50, para que tener unos padres con ahorros deje de ser condición para comprar una vivienda. El aval público facilitará que la hipoteca cubra también la entrada que hoy muchos jóvenes no pueden reunir."
+    },
+    {
+     "id": "pp-0174",
+     "partido": "pp",
+     "subtema": "vivienda-compra",
+     "subtema_nombre": "Compra y acceso a la primera vivienda",
+     "titular": "Crear la Hucha Hogar Joven con deducción del 20 % de lo aportado",
+     "pagina": 43,
+     "texto": "**155 CREAREMOS LA HUCHA HOGAR JOVEN.** Los jóvenes menores de 40 años podrán aportar hasta 2.000 euros al año a una cuenta de ahorro para la compra de su primera vivienda, con una deducción fiscal del 20% de lo aportado. El límite de aportaciones acumuladas será de 40.000 euros. Los rendimientos generados estarán exentos de tributación siempre que el ahorro se destine a la compra de la primera vivienda. Además, podrán acceder a un aval por un importe equivalente al ahorro acumulado, hasta un máximo de 40.000 euros, para obtener financiación a un tipo de interés bonificado."
+    },
+    {
+     "id": "pp-0175",
+     "partido": "pp",
+     "subtema": "vivienda-alquiler",
+     "subtema_nombre": "Alquiler",
+     "titular": "Deducciones en el IRPF para inquilinos y propietarios que renueven tres años",
+     "pagina": 43,
+     "texto": "**156 «TRES AÑOS+». EL INQUILINO QUE CUMPLE PODRÁ QUEDARSE Y EL PROPIETARIO QUE LO HAGA POSIBLE PAGARÁ MENOS.** Daremos a las familias que viven de alquiler la posibilidad de estabilidad que hoy pierden cada vez que vence su contrato. Los inquilinos tendrán una deducción en el IRPF por el alquiler de su vivienda habitual, graduada según sus ingresos, con más apoyo para quien menos gana. El propietario particular que, al vencer el contrato de una vivienda habitual, lo renueve a su inquilino por tres años más subiendo la renta por debajo del IPC tendrá una deducción en el IRPF o un crédito fiscal que compense ese esfuerzo. Las familias tendrán la tranquilidad de seguir en su casa y quien se la ofrezca verá reconocido su compromiso."
+    },
+    {
+     "id": "pp-0176",
+     "partido": "pp",
+     "subtema": "vivienda-okupacion-desahucios",
+     "subtema_nombre": "Okupación y desahucios",
+     "titular": "Desalojar al ocupa en 48 horas por orden judicial",
+     "pagina": 43,
+     "texto": "**157 EL OCUPA SALDRÁ EN 48 HORAS POR ORDEN JUDICIAL.** Aprobaremos una ley para que el propietario pueda recuperar su vivienda en 48 horas desde el primer día. Reformaremos la Ley de Propiedad Horizontal para que las comunidades de propietarios puedan pedir al juez el desalojo. Quien tenga su vivienda ocupada no estará obligado a pagar el agua, la luz, el gas ni los impuestos de esa vivienda mientras dure la ocupación. Se declarará nulo el empadronamiento del ocupa. Endureceremos las penas para las mafias que promuevan la ocupación ilegal de viviendas."
+    },
+    {
+     "id": "vox-0026",
+     "partido": "vox",
+     "subtema": "vivienda-derecho",
+     "subtema_nombre": "Derecho a la vivienda y ley de vivienda",
+     "titular": "Derecho a una vivienda digna, con el control de fronteras como punto de partida",
+     "pagina": 23,
+     "texto": "26. Todos los españoles tienen derecho a disfrutar de una vivienda digna y adecuada para satisfacer sus necesidades y las de su familia. El punto de partida de todo programa de vivienda es el control férreo de las fronteras."
+    },
+    {
+     "id": "vox-0027",
+     "partido": "vox",
+     "subtema": "vivienda-publica",
+     "subtema_nombre": "Vivienda pública y social",
+     "titular": "Prioridad nacional en el acceso a vivienda protegida y ayudas al alquiler",
+     "pagina": 23,
+     "texto": "27. Las casas, en España, para los españoles. Prioridad nacional para acceder a una vivienda protegida, social o a una ayuda al alquiler. Modificación o derogación de cuantas normativas pudieran dificultar la consecución plena y efectiva del principio de prioridad nacional."
+    },
+    {
+     "id": "vox-0028",
+     "partido": "vox",
+     "subtema": "vivienda-suelo-construccion",
+     "subtema_nombre": "Suelo, construcción y rehabilitación",
+     "titular": "Reformar la Ley del Suelo para ampliar suelo y construir más vivienda",
+     "pagina": 23,
+     "texto": "28. Reforma de la Ley del Suelo. Volver a ver grúas en los cielos. Incrementar de manera sustancial y sostenida en el tiempo la construcción de vivienda nueva: ampliación de suelo disponible, agilización de procedimientos, supresión de trabas regulatorias innecesarias, simplificación administrativa."
+    },
+    {
+     "id": "vox-0029",
+     "partido": "vox",
+     "subtema": "vivienda-publica",
+     "subtema_nombre": "Vivienda pública y social",
+     "titular": "Ampliar la inversión pública y la colaboración público-privada en vivienda protegida",
+     "pagina": 23,
+     "texto": "29. Ampliación de la inversión pública en vivienda por habitante. Aumentar con urgencia la construcción de vivienda protegida para las familias españolas mediante su promoción y colaboración público-privada: cesiones de suelo, subvenciones, descuentos, avales a financiación y créditos blandos. Ningún español vulnerable quedará sin hogar."
+    },
+    {
+     "id": "vox-0030",
+     "partido": "vox",
+     "subtema": "vivienda-alquiler",
+     "subtema_nombre": "Alquiler",
+     "titular": "Derogar la Ley de Vivienda, incentivos al alquiler largo y regular las VUT",
+     "pagina": 23,
+     "texto": "30. Recuperar la seguridad jurídica y una oferta de alquileres estable, abundante y asequible. Derogación de la Ley de Vivienda. Incentivos fiscales al alquiler de larga duración y deducciones para inquilinos españoles. Regulación de la proliferación masiva de VUT y refuerzo del servicio de inspección de pisos turísticos ilegales."
+    },
+    {
+     "id": "vox-0031",
+     "partido": "vox",
+     "subtema": "vivienda-okupacion-desahucios",
+     "subtema_nombre": "Okupación y desahucios",
+     "titular": "Desalojo de la vivienda okupada en menos de 24 horas y delito de inquiocupación",
+     "pagina": 24,
+     "texto": "31. Mano dura contra la okupación y la inquiocupación. Desalojo de la vivienda okupada en menos de 24 horas y recuperación inmediata de la posesión por su legítimo titular, el propietario. Asistencia jurídica gratuita para los afectados y exención de impuestos y de las cargas fiscales y de suministros del inmueble mientras dure la okupación. Endurecimiento del Código penal. Tipificación de la inquiocupación como delito de estafa."
+    },
+    {
+     "id": "vox-0032",
+     "partido": "vox",
+     "subtema": "vivienda-alquiler",
+     "subtema_nombre": "Alquiler",
+     "titular": "Prohibir el arrendamiento a inmigrantes ilegales y exigir residencia legal",
+     "pagina": 24,
+     "texto": "32. Prohibición del arrendamiento a inmigrantes ilegales. Exigir la verificación previa de la residencia legal como requisito obligatorio para la formalización de contratos de alquiler, control del fraude en el empadronamiento por parte de okupas e inmigrantes ilegales, impidiendo que disfruten de los derechos que ello concede y fin de los pisos patera, domicilios ficticios y alojamientos ilegales."
+    },
+    {
+     "id": "vox-0033",
+     "partido": "vox",
+     "subtema": "vivienda-fiscalidad",
+     "subtema_nombre": "Impuestos sobre la vivienda",
+     "titular": "Reducir los impuestos del proceso edificatorio y mejorar la financiación a promotores",
+     "pagina": 24,
+     "texto": "33. Reducción drástica de los impuestos que gravan todo el proceso edificatorio y mejora de los instrumentos de financiación para promotores y constructores."
+    },
+    {
+     "id": "vox-0034",
+     "partido": "vox",
+     "subtema": "vivienda-fiscalidad",
+     "subtema_nombre": "Impuestos sobre la vivienda",
+     "titular": "IVA del 0 % e ITP bonificado al 100 % en la primera vivienda",
+     "pagina": 24,
+     "texto": "34. La primera vivienda habitual de una familia española no paga impuestos. Tipo 0% de IVA para la compra de tu primera vivienda habitual -de nueva construcción- y bonificación 100% del ITP para la compra de tu primera vivienda habitual -de segunda mano-. Recuperación de la deducción por inversión en vivienda habitual."
+    },
+    {
+     "id": "vox-0035",
+     "partido": "vox",
+     "subtema": "vivienda-fiscalidad",
+     "subtema_nombre": "Impuestos sobre la vivienda",
+     "titular": "Fiscalidad agravada para compradores no comunitarios y fondos especulativos",
+     "pagina": 25,
+     "texto": "35. Fiscalidad diferenciada para el resto de adquisiciones.\n\nFiscalidad media para operaciones de personas físicas o jurídicas destinadas a incrementar la oferta en alquiler residencial de larga duración. Fiscalidad agravada y disuasoria para compradores no comunitarios y operaciones especulativas de fondos o sociedades. La recaudación resultante se destinará a bonificaciones para la compra de vivienda y a la construcción de vivienda protegida.\n\n**ES SENTIDO COMÚN**"
+    }
+   ]
+  },
+  {
+   "id": "impuestos",
+   "nombre": "Impuestos y cuentas públicas",
+   "subtemas": [
+    {
+     "id": "imp-irpf",
+     "nombre": "IRPF e impuestos al trabajo"
+    },
+    {
+     "id": "imp-capital-patrimonio",
+     "nombre": "Capital, patrimonio y herencias"
+    },
+    {
+     "id": "imp-sociedades",
+     "nombre": "Impuesto de Sociedades y grandes empresas"
+    },
+    {
+     "id": "imp-iva-indirectos",
+     "nombre": "IVA e impuestos indirectos"
+    },
+    {
+     "id": "imp-verdes",
+     "nombre": "Fiscalidad verde y del lujo"
+    },
+    {
+     "id": "imp-fraude",
+     "nombre": "Fraude fiscal y paraísos fiscales"
+    },
+    {
+     "id": "imp-gasto-deuda",
+     "nombre": "Gasto público, déficit y deuda"
+    },
+    {
+     "id": "imp-modelo",
+     "nombre": "Modelo fiscal en general"
+    }
+   ],
+   "extractos": [
+    {
+     "id": "pp-0010",
+     "partido": "pp",
+     "subtema": "imp-gasto-deuda",
+     "subtema_nombre": "Gasto público, déficit y deuda",
+     "titular": "Auditoría en cien días de todo el gasto y la Administración",
+     "pagina": 12,
+     "texto": "**1 EN CIEN DÍAS, LOS ESPAÑOLES LO SABRÁN TODO.** Realizaremos una auditoría de todo el gasto que se ha hecho estos años y del funcionamiento de la Administración, de los organismos y de las empresas del Estado. Explicaremos en qué se ha gastado cada euro, para qué ha servido, qué criterios se han utilizado para la dotación de personal e inversión y el grado de mantenimiento en el que se encuentran los servicios públicos. Revisaremos las ayudas, los contratos públicos y las subvenciones otorgadas: los fraudulentos serán denunciados y los que no estén cumpliendo su objetivo serán corregidos o eliminados. El primer presupuesto tendrá en cuenta las conclusiones de esta auditoría: qué gastos se suprimen, qué estructuras se reducen y qué servicios necesitan más recursos."
+    },
+    {
+     "id": "pp-0011",
+     "partido": "pp",
+     "subtema": "imp-gasto-deuda",
+     "subtema_nombre": "Gasto público, déficit y deuda",
+     "titular": "Priorizar servicios públicos y conservación de infraestructuras frente a obras nuevas",
+     "pagina": 13,
+     "texto": "**2 LOS SERVICIOS PÚBLICOS Y LAS INFRAESTRUCTURAS ESENCIALES IRÁN PRIMERO.** Tenemos grandes proyectos para España, pero no vamos a prometer que todo puede hacerse a la vez. Daremos prioridad a recuperar la calidad de los servicios públicos y a garantizar la seguridad y el mantenimiento de las redes de transporte, agua, energía y comunicaciones. La conservación irá por delante de las obras nuevas, y acometeremos las inversiones que generan empleo y riqueza conforme dispongamos de recursos para financiarlas. Diremos la verdad a los españoles: qué haremos primero, qué tendrá que esperar y cómo se pagará."
+    },
+    {
+     "id": "pp-0013",
+     "partido": "pp",
+     "subtema": "imp-gasto-deuda",
+     "subtema_nombre": "Gasto público, déficit y deuda",
+     "titular": "Reducir la deuda y ampliar las competencias de la AIReF",
+     "pagina": 13,
+     "texto": "**4 DEJAREMOS UN PAÍS MEJOR, NO UNA FACTURA MAYOR.** Gobernar no da derecho a comprometer el dinero de mañana para resolver los problemas políticos de hoy. Por eso, reduciremos la deuda con objetivos para los próximos años conforme a las reglas europeas. Ningún gasto nuevo se aprobará sin garantizar cómo se financiará, también en el futuro. Además, ampliaremos las competencias de la AIReF para evaluar el gasto y la sostenibilidad de la deuda y reforzar su papel de control en el cumplimiento de las reglas fiscales en todas las administraciones."
+    },
+    {
+     "id": "pp-0014",
+     "partido": "pp",
+     "subtema": "imp-gasto-deuda",
+     "subtema_nombre": "Gasto público, déficit y deuda",
+     "titular": "Evaluar cada año los programas de gasto antes del presupuesto",
+     "pagina": 13,
+     "texto": "**5 NINGÚN GASTO SE RENOVARÁ POR INERCIA.** La revisión del gasto no terminará con la auditoría. Cada año, antes de aprobar el presupuesto, se evaluará con criterios independientes un conjunto de programas de gasto, con un calendario que cubra todo el presupuesto a lo largo de la legislatura. Los programas que no cumplan su objetivo perderán sus recursos en favor de los que sí lo cumplen. Las conclusiones se publicarán con el proyecto de presupuestos, para que los españoles sepan qué se financia, qué no y por qué."
+    },
+    {
+     "id": "pp-0021",
+     "partido": "pp",
+     "subtema": "imp-gasto-deuda",
+     "subtema_nombre": "Gasto público, déficit y deuda",
+     "titular": "Prorrogar subvenciones solo tras una evaluación positiva de resultados",
+     "pagina": 14,
+     "texto": "**12 NINGUNA SUBVENCIÓN SE PRORROGARÁ SIN DEMOSTRAR RESULTADOS.** Las subvenciones sólo se prorrogarán tras una evaluación positiva de sus resultados. Las ayudas se repartirán con baremos públicos y objetivos, y las de mayor importe incorporarán indicadores obligatorios de resultado. Reforzaremos con más recursos aquellas que son útiles y eliminaremos las que no lo son. Sustituiremos las ayudas directas por procesos competitivos siempre que sea posible, para eliminar la discrecionalidad. También priorizaremos las reducciones, exenciones o créditos fiscales sobre la subvención, para incentivar que el beneficiario se haga responsable de su éxito."
+    },
+    {
+     "id": "pp-0122",
+     "partido": "pp",
+     "subtema": "imp-gasto-deuda",
+     "subtema_nombre": "Gasto público, déficit y deuda",
+     "titular": "Reducir el déficit estructural y la deuda pensando en las siguientes generaciones",
+     "pagina": 34,
+     "texto": "**107 NO HIPOTECAREMOS A QUIENES VIENEN DETRÁS.** Reduciremos el déficit estructural y la deuda. Las grandes decisiones sobre vivienda, empleo, pensiones, educación y fiscalidad tendrán en cuenta su impacto en las siguientes generaciones y se orientarán a ampliar sus oportunidades de trabajar, ahorrar, emanciparse, emprender y formar una familia."
+    },
+    {
+     "id": "pp-0196",
+     "partido": "pp",
+     "subtema": "imp-irpf",
+     "subtema_nombre": "IRPF e impuestos al trabajo",
+     "titular": "Bajar el IRPF de rentas medias y bajas y que el SMI no tribute",
+     "pagina": 47,
+     "texto": "**177 LAS RENTAS MEDIAS Y BAJAS, LAS FAMILIAS, LOS AUTÓNOMOS Y LOS JÓVENES PAGARÁN MENOS IRPF.** Elevaremos los mínimos personales y familiares del IRPF y bajaremos el IRPF de las rentas medias y bajas y de las familias. Quien cobre el salario mínimo no pagará IRPF: por ley, el umbral subirá automáticamente cada vez que suba el SMI, para que ningún Gobierno pueda volver a cobrar impuestos a quien menos gana por el simple hecho de no tocar una cifra."
+    },
+    {
+     "id": "pp-0197",
+     "partido": "pp",
+     "subtema": "imp-irpf",
+     "subtema_nombre": "IRPF e impuestos al trabajo",
+     "titular": "Deflactar la tarifa del IRPF para que la inflación no suba impuestos",
+     "pagina": 47,
+     "texto": "**178 EL ESTADO NO HARÁ CAJA CON LA INFLACIÓN A COSTA DE LAS FAMILIAS.** La principal subida fiscal de los últimos años no se votó en ningún Parlamento: fue la decisión de no actualizar el IRPF mientras los precios crecían casi un 30%. Deflactaremos la tarifa y actualizaremos los principales parámetros del impuesto para impedir que la inflación vuelva a utilizarse como una subida encubierta de impuestos."
+    },
+    {
+     "id": "pp-0198",
+     "partido": "pp",
+     "subtema": "imp-irpf",
+     "subtema_nombre": "IRPF e impuestos al trabajo",
+     "titular": "Reducir el IRPF a jóvenes de 18 a 35 años durante cuatro años",
+     "pagina": 47,
+     "texto": "**179 UN JOVEN NO PAGARÁ IRPF EN EL PRIMER AÑO Y PAGARÁ MUCHO MENOS EN LOS TRES SIGUIENTES.** Reduciremos el IRPF de los trabajadores y autónomos de 18 a 35 años durante los cuatro primeros años en que paguen IRPF. La reducción será del 100% el primer año, del 75% el segundo, del 50% el tercero y del 25% el cuarto. Se aplicará desde la primera declaración tras la aprobación de la ley."
+    },
+    {
+     "id": "pp-0199",
+     "partido": "pp",
+     "subtema": "imp-iva-indirectos",
+     "subtema_nombre": "IVA e impuestos indirectos",
+     "titular": "Aplicar un IVA del 0 % a los alimentos básicos, incluidos carne y pescado",
+     "pagina": 47,
+     "texto": "**180 REBAJAREMOS EL IVA DE LOS ALIMENTOS BÁSICOS.** Mientras persista la actual crisis de inflación y de poder adquisitivo, aplicaremos un IVA del 0% a los alimentos básicos, incluidos la carne, el pescado y las conservas."
+    },
+    {
+     "id": "pp-0200",
+     "partido": "pp",
+     "subtema": "imp-sociedades",
+     "subtema_nombre": "Impuesto de Sociedades y grandes empresas",
+     "titular": "Ampliar la libertad de amortización para descontar la inversión el mismo año",
+     "pagina": 47,
+     "texto": "**181 LA EMPRESA QUE INVIERTA PARA CRECER PAGARÁ MENOS IMPUESTO SOBRE SOCIEDADES.** Ampliaremos la libertad de amortización: lo que una empresa invierta en maquinaria, equipos, digitalización, inteligencia artificial, ciberseguridad, software o patentes podrá descontarse entero el mismo año. Y facilitaremos que las startups y las empresas innovadoras que todavía no tienen beneficios puedan recibir anticipadamente parte del incentivo fiscal a la inversión."
+    },
+    {
+     "id": "pp-0201",
+     "partido": "pp",
+     "subtema": "imp-modelo",
+     "subtema_nombre": "Modelo fiscal en general",
+     "titular": "Aprobar un Estatuto del Contribuyente con derecho al error",
+     "pagina": 47,
+     "texto": "**182 HACIENDA CONFIARÁ EN EL CONTRIBUYENTE QUE CUMPLE.** Aprobaremos un Estatuto del Contribuyente que cambie la relación con Hacienda. Reconoceremos el derecho al error y garantizaremos que ningún cambio de criterio desfavorable se aplique con efecto retroactivo. Simplificaremos el sistema tributario y reforzaremos el Consejo para la Defensa del Contribuyente y las garantías institucionales para ofrecer mayor seguridad al contribuyente y hacer más previsible la política tributaria. Mediremos y evaluaremos los resultados de estas medidas para comprobar su eficacia."
+    },
+    {
+     "id": "pp-0202",
+     "partido": "pp",
+     "subtema": "imp-fraude",
+     "subtema_nombre": "Fraude fiscal y paraísos fiscales",
+     "titular": "Intensificar la lucha contra el fraude para bajar impuestos a quien cumple",
+     "pagina": 47,
+     "texto": "**183 ELIMINAREMOS LOS IMPUESTOS QUE FRENAN LA INVERSIÓN.** Queremos evitar que su coste acabe trasladándose a los ciudadanos. Intensificaremos la lucha contra el fraude fiscal para que quienes incumplen sus obligaciones paguen lo que les corresponde. Los ingresos que recuperemos servirán para bajar los impuestos a quienes cumplen."
+    },
+    {
+     "id": "pp-0203",
+     "partido": "pp",
+     "subtema": "imp-capital-patrimonio",
+     "subtema_nombre": "Capital, patrimonio y herencias",
+     "titular": "Trato fiscal equivalente para todas las formas de ahorro",
+     "pagina": 47,
+     "texto": "**184 HACIENDA NO PENALIZARÁ NINGUNA FORMA DE AHORRO.** Queremos ayudar a que los españoles ahorren. Hay muchas formas de hacerlo y todas son beneficiosas. Por eso Hacienda dará un trato fiscal equivalente a las distintas formas de ahorro mientras el dinero siga invertido, para que los españoles puedan elegir cómo ahorrar y en qué ahorrar."
+    },
+    {
+     "id": "pp-0204",
+     "partido": "pp",
+     "subtema": "imp-modelo",
+     "subtema_nombre": "Modelo fiscal en general",
+     "titular": "Las comunidades decidirán sus impuestos y podrán bajarlos cuanto quieran",
+     "pagina": 47,
+     "texto": "**185 NINGÚN GOBIERNO OBLIGARÁ A UNA COMUNIDAD A SUBIR IMPUESTOS.** Las Comunidades Autónomas seguirán decidiendo con libertad sobre sus impuestos propios y cedidos, dentro de sus competencias, y podrán bajarlos cuanto quieran."
+    },
+    {
+     "id": "vox-0002",
+     "partido": "vox",
+     "subtema": "imp-modelo",
+     "subtema_nombre": "Modelo fiscal en general",
+     "titular": "Rebaja masiva de impuestos: IRPF, IVA, Sociedades y cuota cero de autónomos",
+     "pagina": 9,
+     "texto": "2. Rebaja masiva de impuestos para proteger a los españoles del infierno fiscal y burocrático que impide la prosperidad de los españoles.\n - Reforma del sistema de tributación sobre la renta (IRPF). Simplificación y bajada del IRPF. Reducción del tipo aplicable del IRPF para cada contribuyente o familia en función del número de hijos.\n - Rebaja del tipo reducido y del tipo general del IVA atendiendo prioritariamente a productos esenciales y de primera necesidad.\n - Reducir el tipo del Impuesto de Sociedades con el fin de promover la dinamización de nuestra economía, el crecimiento de nuestras empresas y la creación efectiva de empleo.\n - Apoyo a los trabajadores autónomos. Cuota de cero euros si los ingresos no llegan al Salario Mínimo Interprofesional y, superado dicho umbral, una cuota progresiva desde los 50 euros en función de sus ingresos.\n - Revisión y reducción sistemática de todos los impuestos y tasas que lastran la prosperidad de los trabajadores, familias y empresas españolas."
+    },
+    {
+     "id": "vox-0003",
+     "partido": "vox",
+     "subtema": "imp-gasto-deuda",
+     "subtema_nombre": "Gasto público, déficit y deuda",
+     "titular": "Reducir la deuda pública con control del déficit y eliminación del gasto superfluo",
+     "pagina": 9,
+     "texto": "3. Reducción de la deuda pública. Compatibilizar la rebaja de impuestos con la financiación de los servicios públicos esenciales, mediante el control del déficit, la eliminación del gasto superfluo e ideológico y el impulso del crecimiento económico."
+    },
+    {
+     "id": "vox-0043",
+     "partido": "vox",
+     "subtema": "imp-gasto-deuda",
+     "subtema_nombre": "Gasto público, déficit y deuda",
+     "titular": "Auditoría del gasto y eliminar subvenciones a partidos, sindicatos y ONG",
+     "pagina": 29,
+     "texto": "43. Auditoría integral de las administraciones y reducción radical de los gastos de la Administración Pública. Para compensar la bajada masiva de impuestos, se recortarán todos los gastos superfluos de la Administración hasta el mínimo imprescindible.\n - Promover una auditoría sistemática de todos los gastos no imprescindibles de las administraciones públicas que serán susceptibles de supresión. Los análisis de esta auditoría se irán haciendo públicos.\n - Reducir al mínimo estrictamente necesario el tamaño de la Administración Pública. Reducir progresivamente hasta su eliminación total las subvenciones a partidos, sindicatos, patronales, ONGs, observatorios y otros organismos ideológicos."
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo, salarios y pensiones",
+   "subtemas": [
+    {
+     "id": "trab-salarios",
+     "nombre": "Salario mínimo y salarios"
+    },
+    {
+     "id": "trab-jornada",
+     "nombre": "Jornada y tiempo de trabajo"
+    },
+    {
+     "id": "trab-contratos-despido",
+     "nombre": "Contratos, despido y reforma laboral"
+    },
+    {
+     "id": "trab-empleo",
+     "nombre": "Desempleo y políticas de empleo"
+    },
+    {
+     "id": "trab-pensiones",
+     "nombre": "Pensiones y Seguridad Social"
+    },
+    {
+     "id": "trab-sindicatos",
+     "nombre": "Negociación colectiva y participación"
+    },
+    {
+     "id": "trab-empleo-publico",
+     "nombre": "Empleo público"
+    }
+   ],
+   "extractos": [
+    {
+     "id": "pp-0015",
+     "partido": "pp",
+     "subtema": "trab-empleo-publico",
+     "subtema_nombre": "Empleo público",
+     "titular": "Mantener las oposiciones como vía única de acceso al empleo público",
+     "pagina": 13,
+     "texto": "**6 EL ESTADO TENDRÁ LOS EMPLEADOS PÚBLICOS QUE NECESITA.** Casi la mitad de los empleados de la Administración General del Estado se jubilará en los próximos diez años. Tenemos la oportunidad de repensar qué debemos hacer con cada servicio, cómo reforzar su neutralidad e imparcialidad y cómo cubrir cada vacante con el perfil que hace falta hoy. Mantendremos las oposiciones como vía única de acceso al empleo público en condiciones de igualdad, mérito y capacidad. Protegeremos a los funcionarios en el ejercicio legítimo de sus funciones y preservaremos su estabilidad e independencia. La tecnología liberará a los empleados públicos de tareas repetitivas para que dediquen su tiempo a atender a las personas en la prestación de servicios públicos."
+    },
+    {
+     "id": "pp-0123",
+     "partido": "pp",
+     "subtema": "trab-pensiones",
+     "subtema_nombre": "Pensiones y Seguridad Social",
+     "titular": "Revalorizar las pensiones con el IPC y reconstruir el Pacto de Toledo",
+     "pagina": 34,
+     "texto": "**108 GARANTIZAREMOS LAS PENSIONES DE HOY Y SU FUTURO.** Reconstruiremos el Pacto de Toledo sobre un principio claro: las pensiones son un compromiso de Estado, por encima de la confrontación partidista. Aseguraremos que mantengan su poder adquisitivo y suban cada año con el IPC. Aseguraremos a los más jóvenes que sus futuras pensiones también mantendrán su poder adquisitivo. Incentivaremos la jubilación activa mediante deducciones en el IRPF. Proteger a quienes han sostenido el sistema durante toda su vida exige también que quienes hoy empiezan a trabajar puedan confiar en que habrá una pensión para ellos."
+    },
+    {
+     "id": "pp-0181",
+     "partido": "pp",
+     "subtema": "trab-jornada",
+     "subtema_nombre": "Jornada y tiempo de trabajo",
+     "titular": "Extender los bancos de horas, horarios flexibles y teletrabajo para conciliar",
+     "pagina": 44,
+     "texto": "**162 LAS FAMILIAS TENDRÁN MÁS CONTROL SOBRE SU TIEMPO.** Extenderemos el uso de los bancos de horas para que los trabajadores con hijos o con personas dependientes a su cargo puedan adaptar parte de su jornada a sus necesidades familiares, acumulando y recuperando horas dentro de unos márgenes acordados. Facilitaremos horarios flexibles de entrada y salida y el teletrabajo cuando la naturaleza del puesto lo permita."
+    },
+    {
+     "id": "pp-0188",
+     "partido": "pp",
+     "subtema": "trab-empleo",
+     "subtema_nombre": "Desempleo y políticas de empleo",
+     "titular": "Cheque de formación en inteligencia artificial para cada trabajador",
+     "pagina": 45,
+     "texto": "**169 LA INTELIGENCIA ARTIFICIAL AMPLIARÁ LAS OPORTUNIDADES DE TRABAJAR, Y CADA TRABAJADOR TENDRÁ UN CHEQUE PARA FORMARSE EN ELLA.** La inteligencia artificial puede hacer más productivas a nuestras empresas, crear nuevas profesiones y mejorar muchos empleos, pero también provoca un temor comprensible entre quienes no saben cómo cambiará su trabajo. De la mano de los agentes sociales, nos haremos cargo de las dos realidades con flexibilidad, para que las empresas innoven y creen empleo; formación, para que los trabajadores pasen de un puesto a otro; y protección, para que nadie quede desamparado durante la transición. Cada trabajador tendrá un cheque de formación, que conservará, aunque cambie de empresa, para formarse donde elija. Los trabajadores mayores y los de los sectores más expuestos tendrán más recursos. Lo financiaremos con las cuotas de formación que ya pagan empresas y trabajadores, sin imponerles nuevas cargas."
+    },
+    {
+     "id": "pp-0193",
+     "partido": "pp",
+     "subtema": "trab-contratos-despido",
+     "subtema_nombre": "Contratos, despido y reforma laboral",
+     "titular": "Menos cotización por desempleo para empresas con plantillas más estables",
+     "pagina": 46,
+     "texto": "**174 LAS EMPRESAS QUE DEN ESTABILIDAD A SUS TRABAJADORES PAGARÁN MENOS.** Las empresas que mantengan sus plantillas más estables que la media de su sector cotizarán menos por desempleo. Y publicaremos cada mes, junto al paro registrado, cuántos fijos discontinuos no están trabajando, para que se conozca el dato real del desempleo."
+    },
+    {
+     "id": "pp-0194",
+     "partido": "pp",
+     "subtema": "trab-contratos-despido",
+     "subtema_nombre": "Contratos, despido y reforma laboral",
+     "titular": "Proteger a los enfermos graves y atajar el absentismo injustificado",
+     "pagina": 46,
+     "texto": "**175 PROTEGEREMOS MEJOR A LOS ENFERMOS MÁS GRAVES Y ATAJAREMOS EL ABSENTISMO INJUSTIFICADO.** Protegeremos mejor a quien padezca enfermedades severas y de larga duración con hasta el 100% de la base reguladora. En el marco del diálogo social, reforzaremos los medios de la Seguridad Social y el papel de las mutuas para agilizar la gestión de la incapacidad temporal. Mejoraremos los sistemas para que los criterios estén mejor fundados y se intercambie la información, y estableceremos un sistema que premie a las empresas que mejor gestionen la incapacidad temporal. Perseguiremos el fraude de quienes se aprovechan del sistema para no trabajar y cobrar prestaciones indebidas a costa del esfuerzo de los demás."
+    },
+    {
+     "id": "vox-0007",
+     "partido": "vox",
+     "subtema": "trab-pensiones",
+     "subtema_nombre": "Pensiones y Seguridad Social",
+     "titular": "Garantizar la sostenibilidad de las pensiones con crecimiento económico y natalidad",
+     "pagina": 10,
+     "texto": "7. Garantizar la sostenibilidad del sistema de pensiones. Revitalizar la economía, impulsar el empleo, mejorar los salarios y aumentar la riqueza. Una economía más productiva es la garantía de sostenibilidad de las pensiones y de mejores servicios públicos. Además, es necesario impulsar medidas de apoyo a las familias, fomento de la natalidad y ayuda a la crianza, contribuyendo a revertir el envejecimiento demográfico y el descenso de la natalidad en España."
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "nombre": "Economía, empresa e industria",
+   "subtemas": [
+    {
+     "id": "eco-industria",
+     "nombre": "Política industrial"
+    },
+    {
+     "id": "eco-autonomos-pymes",
+     "nombre": "Autónomos y pymes"
+    },
+    {
+     "id": "eco-burocracia",
+     "nombre": "Burocracia y regulación"
+    },
+    {
+     "id": "eco-innovacion",
+     "nombre": "Ciencia, I+D e innovación"
+    },
+    {
+     "id": "eco-publico-banca",
+     "nombre": "Empresas públicas, banca y competencia"
+    },
+    {
+     "id": "eco-consumo-precios",
+     "nombre": "Consumo y coste de la vida"
+    },
+    {
+     "id": "eco-turismo-comercio",
+     "nombre": "Turismo, comercio y sectores"
+    },
+    {
+     "id": "eco-modelo",
+     "nombre": "Crecimiento y productividad"
+    }
+   ],
+   "extractos": [
+    {
+     "id": "pp-0016",
+     "partido": "pp",
+     "subtema": "eco-burocracia",
+     "subtema_nombre": "Burocracia y regulación",
+     "titular": "Eliminar tres normas por cada nueva y reducir cargas un 25 %",
+     "pagina": 13,
+     "texto": "**7 PARA APROBAR UNA NORMA NUEVA, ELIMINAREMOS TRES VIGENTES.** Cada nueva regulación irá acompañada de la supresión de tres normas innecesarias, obsoletas o duplicadas. Aprobaremos un decreto de simplificación para eliminar la burocracia que hace perder tiempo y dinero a ciudadanos y empresas. Antes de 2029 reduciremos las cargas administrativas generales un 25% y un 35% para las pymes. Nos sumaremos a la petición de varios países europeos de hacer una pausa de un año para que la Unión no genere nuevas normas hasta revisar todas las existentes."
+    },
+    {
+     "id": "pp-0017",
+     "partido": "pp",
+     "subtema": "eco-burocracia",
+     "subtema_nombre": "Burocracia y regulación",
+     "titular": "Ampliar la declaración responsable y el silencio administrativo positivo",
+     "pagina": 14,
+     "texto": "**8 LA ADMINISTRACIÓN CONFIARÁ EN EL CIUDADANO.** Reformaremos la normativa estatal para que más actividades de bajo riesgo puedan iniciarse mediante declaración responsable. Ampliaremos los supuestos de silencio administrativo positivo en colaboración con las Comunidades Autónomas y las entidades locales, para que más solicitudes se entiendan aprobadas cuando venza el plazo sin que se haya notificado una resolución expresa, preservando las garantías de seguridad. Facilitaremos la subsanación de errores de buena fe. La Administración ayudará a corregir las equivocaciones y perseguirá a quien actúe fraudulentamente."
+    },
+    {
+     "id": "pp-0107",
+     "partido": "pp",
+     "subtema": "eco-burocracia",
+     "subtema_nombre": "Burocracia y regulación",
+     "titular": "Licencias empresariales válidas en toda España sin permisos nuevos en cada comunidad",
+     "pagina": 32,
+     "texto": "**94 UNA EMPRESA PODRÁ CRECER EN TODA ESPAÑA SIN PEDIR UN PERMISO NUEVO EN CADA COMUNIDAD.** Fijaremos por ley, sector a sector y de acuerdo con las Comunidades Autónomas, los requisitos comunes para ejercer una actividad en España, de modo que una licencia, una autorización o una inscripción obtenidas en una comunidad sirvan en todas las que compartan esos requisitos. Cualquier exigencia autonómica adicional tendrá que ser necesaria y proporcionada, y quien encuentre una traba injustificada podrá denunciarla, con respuesta en un plazo breve y con la Comisión Nacional de los Mercados y la Competencia legitimada para llevarla a los tribunales."
+    },
+    {
+     "id": "pp-0189",
+     "partido": "pp",
+     "subtema": "eco-autonomos-pymes",
+     "subtema_nombre": "Autónomos y pymes",
+     "titular": "Cuota cero el primer año para nuevos autónomos y proteger su vivienda habitual",
+     "pagina": 46,
+     "texto": "**170 DEJAREMOS EMPRENDER A QUIEN QUIERA EMPRENDER.** Los nuevos autónomos no pagarán cuota a la Seguridad Social durante su primer año, ni durante el segundo si sus ingresos no llegan al salario mínimo. Y la vivienda habitual del autónomo quedará protegida por defecto, para que arriesgar en un negocio no signifique arriesgar la casa."
+    },
+    {
+     "id": "pp-0190",
+     "partido": "pp",
+     "subtema": "eco-autonomos-pymes",
+     "subtema_nombre": "Autónomos y pymes",
+     "titular": "Eximir del IVA a autónomos que facturen menos de 85.000 euros",
+     "pagina": 46,
+     "texto": "**171 SI ERES AUTÓNOMO Y FACTURAS MENOS DE 85.000 EUROS, NO TENDRÁS QUE COBRAR NI DECLARAR EL IVA.** Habrá reglas claras para deducir gastos, también los de vivienda y vehículo. Los autónomos podrán pasar de cuatro declaraciones trimestrales a dos semestrales en todos los impuestos sujetos a esa obligación. Quienes inicien su actividad sólo tendrán que presentarlas una vez al año. Contratar dejará de ser un salto al vacío: bonificaremos el 100% de las cotizaciones empresariales por el primer trabajador durante un año y el 50% por el segundo."
+    },
+    {
+     "id": "pp-0191",
+     "partido": "pp",
+     "subtema": "eco-autonomos-pymes",
+     "subtema_nombre": "Autónomos y pymes",
+     "titular": "Bonificar la cuota del autónomo con enfermedad grave y ampliar la segunda oportunidad",
+     "pagina": 46,
+     "texto": "**172 SI ENFERMAS O EL NEGOCIO VA MAL, TENDRÁS UNA SEGUNDA OPORTUNIDAD.** El autónomo con una enfermedad grave tendrá bonificada su cuota desde el primer día de baja. Ampliaremos los supuestos que dan derecho a la prestación por cese de actividad y eliminaremos la burocracia que hoy la deniega. Y quien cierre su negocio podrá empezar de nuevo: ampliaremos los umbrales de protección de la Ley de Segunda Oportunidad."
+    },
+    {
+     "id": "pp-0195",
+     "partido": "pp",
+     "subtema": "eco-autonomos-pymes",
+     "subtema_nombre": "Autónomos y pymes",
+     "titular": "Reforzar la economía social con un marco normativo estable",
+     "pagina": 46,
+     "texto": "**176 UNA ECONOMÍA SOCIAL MÁS FUERTE Y COMPETITIVA.** Reconoceremos el papel estratégico de la Economía Social en la creación de empleo, la generación de riqueza y la cohesión social. Favoreceremos el crecimiento y la competitividad de cooperativas, sociedades laborales, mutualidades, empresas de inserción, centros especiales de empleo y demás entidades que la integran. Garantizaremos un marco normativo estable, seguridad jurídica y respeto a la diversidad de sus modelos empresariales, eliminando las barreras que dificultan su desarrollo."
+    },
+    {
+     "id": "pp-0205",
+     "partido": "pp",
+     "subtema": "eco-burocracia",
+     "subtema_nombre": "Burocracia y regulación",
+     "titular": "Test de productividad previo a toda nueva regulación económica",
+     "pagina": 48,
+     "texto": "**186 TODA NUEVA NORMA ECONÓMICA PASARÁ UN TEST DE PRODUCTIVIDAD.** Acercarnos al nivel de vida de los países más prósperos de Europa exige una economía más productiva. Revisaremos la normativa que frene la productividad y eliminaremos las trabas que impidan a las empresas crecer, innovar y competir. Implantaremos un test de productividad para evaluar, antes de aprobar cualquier nueva regulación económica, su impacto sobre el empleo, la productividad y la competitividad exterior. Sus resultados serán públicos y cualquier efecto negativo significativo deberá justificarse expresamente."
+    },
+    {
+     "id": "pp-0206",
+     "partido": "pp",
+     "subtema": "eco-autonomos-pymes",
+     "subtema_nombre": "Autónomos y pymes",
+     "titular": "Revisar los umbrales que castigan el crecimiento de las pymes",
+     "pagina": 48,
+     "texto": "**187 CRECER NO SERÁ UN CASTIGO PARA LAS PYMES.** Hoy una pyme que crece se encuentra con más obligaciones, más controles y más costes justo cuando empieza a ganar tamaño, y por eso muchas prefieren no crecer. Una empresa no debe tener que elegir entre seguir siendo pequeña o soportar más trabas por haber tenido éxito. Revisaremos los umbrales nacionales que castigan el crecimiento y, donde el derecho europeo lo permita, los nuevos requisitos sólo se aplicarán cuando la empresa lleve cuatro años creciendo de forma consolidada. Simplificaremos las obligaciones de las empresas de hasta 250 trabajadores. Estableceremos un sistema de incentivos (fiscales, laborales, administrativos, de contratación) a aquellas empresas que incrementen su tamaño."
+    },
+    {
+     "id": "pp-0207",
+     "partido": "pp",
+     "subtema": "eco-innovacion",
+     "subtema_nombre": "Ciencia, I+D e innovación",
+     "titular": "Agilizar la incorporación de investigadores y tributación al 20 % seis años",
+     "pagina": 48,
+     "texto": "**188 LOS INVESTIGADORES QUE SE FUERON PODRÁN VOLVER Y LOS MEJORES QUERRÁN VENIR.**\n\nAgilizaremos la incorporación de investigadores y el reconocimiento de sus trayectorias, con procesos abiertos y por mérito. La financiación pública de la I+D tendrá continuidad de un año a otro, y una parte dependerá de los resultados, incluida la transferencia a las empresas. Y los profesionales que vengan a trabajar en grandes proyectos tecnológicos tributarán al 20% durante seis años."
+    },
+    {
+     "id": "pp-0208",
+     "partido": "pp",
+     "subtema": "eco-innovacion",
+     "subtema_nombre": "Ciencia, I+D e innovación",
+     "titular": "Aumentar la deducción por I+D+i y la compra pública innovadora",
+     "pagina": 48,
+     "texto": "**189 INNOVAR EN ESPAÑA DESGRAVARÁ MÁS, Y EL ESTADO SERÁ EL PRIMER CLIENTE DE LA INNOVACIÓN ESPAÑOLA.** Incrementaremos la deducción por investigación e innovación y la dotaremos de mayor seguridad jurídica. Simplificaremos las ayudas, facilitaremos las licencias de patentes públicas y mejoraremos la compra pública innovadora a startups y pymes tecnológicas, que tendrán así un primer cliente para crecer."
+    },
+    {
+     "id": "pp-0210",
+     "partido": "pp",
+     "subtema": "eco-innovacion",
+     "subtema_nombre": "Ciencia, I+D e innovación",
+     "titular": "Crear zonas de innovación estratégica con trato fiscal favorable siete años",
+     "pagina": 48,
+     "texto": "**191 CREAREMOS ZONAS DE INNOVACIÓN ESTRATÉGICA PARA QUE LOS GRANDES PROYECTOS TECNOLÓGICOS ELIJAN ESPAÑA.** Tendrán suelo disponible, conexión eléctrica y digital garantizada, ventanilla única y tramitación acelerada, y estarán conectadas con universidades y centros de investigación. Los proyectos en inteligencia artificial, semiconductores, biotecnología, baterías o del sector aeroespacial tendrán durante siete años un trato fiscal más favorable. No serán zonas francas: la ventaja se ganará invirtiendo, contratando e innovando en España. Impulsaremos, también, el desarrollo y la aplicación industrial de tecnologías disruptivas como la cuántica, la fotónica y la sensórica, para reforzar nuestras capacidades tecnológicas y productivas."
+    },
+    {
+     "id": "pp-0211",
+     "partido": "pp",
+     "subtema": "eco-industria",
+     "subtema_nombre": "Política industrial",
+     "titular": "Tramitación prioritaria para proyectos industriales de al menos cien empleos",
+     "pagina": 48,
+     "texto": "**192 ACELERAREMOS LAS GRANDES INVERSIONES INDUSTRIALES.** Declararemos estratégicos de interés nacional los proyectos que creen al menos cien empleos. Tendrán una dirección única, tramitación prioritaria, un único trámite digital para las autorizaciones del Estado, incluidas las ambientales, y su conexión eléctrica planificada en seis meses. Facilitaremos, en colaboración con las Comunidades Autónomas y las entidades locales, suelo industrial vinculado a universidades y centros tecnológicos, así como financiación para modernizar procesos. Identificaremos las dependencias críticas y apoyaremos la extracción, transformación y reciclaje de materias primas. Fortaleceremos las cadenas de suministro esenciales con pruebas de resistencia periódicas y reservas estratégicas de materias primas y componentes junto a nuestros socios europeos."
+    },
+    {
+     "id": "pp-0212",
+     "partido": "pp",
+     "subtema": "eco-industria",
+     "subtema_nombre": "Política industrial",
+     "titular": "Asegurar el suministro de alimentos y medicamentos con reservas estratégicas",
+     "pagina": 49,
+     "texto": "**193 LO ESENCIAL NO FALTARÁ: ALIMENTOS Y MEDICAMENTOS CON SUMINISTRO ASEGURADO.**\n\nSabremos de qué dependemos para producir alimentos y medicamentos, como semillas, fertilizantes, piensos, principios activos o productos sanitarios críticos. Acordaremos con cada sector planes de continuidad y suministros alternativos. Crearemos reservas estratégicas donde esté justificado, también de medicamentos, con las Comunidades Autónomas y la industria. Atraeremos a España la fabricación de medicamentos esenciales, en coordinación con Europa. La compra pública valorará la seguridad del suministro. Y conectaremos los sistemas de trazabilidad, coordinaremos los controles sanitarios y perseguiremos el fraude, para que el consumidor sepa qué come y de dónde viene."
+    },
+    {
+     "id": "pp-0213",
+     "partido": "pp",
+     "subtema": "eco-turismo-comercio",
+     "subtema_nombre": "Turismo, comercio y sectores",
+     "titular": "Impulsar un turismo de más valor y menos dependiente de la temporada alta",
+     "pagina": 49,
+     "texto": "**194 EL TURISMO ESPAÑOL CRECERÁ EN VALOR, PRODUCTIVIDAD Y CALIDAD.** Dinamizaremos el sector turístico y hostelero, uno de los grandes motores de nuestra economía, para que genere más gasto por visitante, más inversión, más empleo estable y más actividad durante todo el año. Facilitaremos que hoteles, bares, restaurantes, comercios y empresas turísticas incorporen tecnología, modernicen su oferta y ganen productividad. España puede recibir turistas y vivir bien a la vez, con un turismo de más valor, mejor distribuido en el territorio y menos dependiente de la temporada alta. Aspiramos a convertir a España en referente mundial en formación vinculada al turismo: si somos una potencia turística, también debemos serlo en la captación y la formación de talento."
+    },
+    {
+     "id": "vox-0005",
+     "partido": "vox",
+     "subtema": "eco-innovacion",
+     "subtema_nombre": "Ciencia, I+D e innovación",
+     "titular": "Reforzar la inversión en I+D+i y recuperar el talento emigrado",
+     "pagina": 10,
+     "texto": "5. Impulso nacional de la investigación, el desarrollo y la innovación. Reforzar la inversión en I+D+i, los incentivos fiscales a la innovación empresarial, la colaboración entre centros de investigación y empresas e industrias y la transferencia de conocimiento a nuestro tejido productivo, especialmente a las pymes. Plan para recuperar el talento que se ha tenido que marchar ante la falta de oportunidades."
+    },
+    {
+     "id": "vox-0008",
+     "partido": "vox",
+     "subtema": "eco-industria",
+     "subtema_nombre": "Política industrial",
+     "titular": "Reindustrialización, bajada de impuestos a la energía y recuperar el plan nuclear",
+     "pagina": 11,
+     "texto": "8. Reindustrialización radical de la economía española Revolucionar la política energética: segura, cierta y asequible. Un futuro para la España Abandonada.\n - Bajada masiva de los impuestos de la energía eléctrica a familias, empresas e industrias españolas. Fin de la doble imposición. Aprovechamiento de nuestros recursos energéticos, la mejora de las redes y la reducción de cargas fiscales y regulatorias. Plan Nacional de Soberanía Energética.\n\n**•** Fin del tope regulatorio a la inversión en redes eléctricas. Eliminar el tope a la inversión en redes para que España tenga la red eléctrica que necesita para crecer, contratar y construir vivienda. Además, las autorizaciones para construir líneas, subestaciones y puntos de conexión a la red se resolverán en plazos máximos cerrados y con silencio administrativo positivo.\n\n- Suspender la aplicación en España de acuerdos internacionales que impiden nuestro desarrollo productivo y la prosperidad de trabajadores, familias, empresas e industrias españolas.\n\n- Revertir las normativas que atacan frontalmente a la industria nacional (prohibición de motores de combustión, impuestos a las emisiones de CO2) inspiradas en el Pacto Verde Europeo, la Agenda 2030 y otros acuerdos no sometidos a votación por los españoles.\n\n- Fin a las restricciones para poder explorar, investigar y explotar nuestros recursos naturales y yacimientos minerales. Protección de España frente a la dependencia excesiva de materias primas, componentes y tecnologías críticas. Mayor peso a consideraciones sobre seguridad económica, soberanía industrial y seguridad nacional.\n\n- Recuperar urgentemente el plan nuclear nacional. Se garantizará la supervivencia de las centrales nucleares actuales, derogando el calendario de cierre. Se promoverán estudios urgentes para instalar centrales nucleares en los emplazamientos disponibles adyacentes a las actuales. Se llevarán a cabo aquellos proyectos que sean viables con la mayor brevedad posible.\n\n- Aprobación de un Plan Nacional de Reindustrialización enfocado a contrarrestar las deslocalizaciones, la competencia desleal, la pérdida de empleo industrial y la baja participación de la industria en el PIB. Atracción de inversiones estratégicas que favorezcan la economía nacional y el empleo.\n\n- Trabajo estable y salarios dignos para los españoles. Poner fin a la situación de desempleo, precariedad laboral y bajos salarios provocada por el Gobierno de Sánchez, que hacen prácticamente imposible que los jóvenes españoles puedan acceder a un empleo estable, desarrollar un proyecto de vida independiente, emanciparse y formar una familia.\n\n- Derogar la legislación laboral de Sánchez que ha agravado la precariedad, desincentivado la contratación y empeorado una situación ya de por sí insostenible, que ha maquillado las cifras de temporalidad y que beneficia al duopolio sindical que ha traicionado a los trabajadores.\n\n**•** Fomentar la industria turística mediante empleos de calidad y garantizando la convivencia y la preservación de la identidad de nuestros barrios. Adoptar medidas fiscales y de promoción interior y exterior de esta industria para crear empleo y riqueza, y para vertebrar esa España abandonada por los sucesivos gobiernos. Fomento del turismo rural, de montaña o interior, y apoyo a la conservación y difusión de nuestro patrimonio natural, cultural y artístico."
+    },
+    {
+     "id": "vox-0036",
+     "partido": "vox",
+     "subtema": "eco-burocracia",
+     "subtema_nombre": "Burocracia y regulación",
+     "titular": "Simplificar al mínimo la burocracia y suprimir lo innecesario",
+     "pagina": 27,
+     "texto": "36. Simplificar al mínimo la burocracia que soporta el ciudadano. Toda actuación administrativa deberá justificar su existencia, su utilidad y su proporcionalidad. Lo que no sea estrictamente necesario, se suprime. Lo que sea necesario, se simplifica al máximo. Esta revisión será permanente, transversal y afectará a todos los niveles administrativos, sin excepción y sin sectores blindados."
+    },
+    {
+     "id": "vox-0040",
+     "partido": "vox",
+     "subtema": "eco-burocracia",
+     "subtema_nombre": "Burocracia y regulación",
+     "titular": "Derogar tres normas por cada nueva que se apruebe",
+     "pagina": 28,
+     "texto": "40. Derogar tres normas por cada una que se apruebe. Cada ley nueva tendrá que identificar, en su propio texto, qué tres normas vigentes deroga. Sin esa identificación, no se tramita ni se aprueba. Basta ya de legislaturas que añaden miles de normas y no retiran ninguna. Los españoles no pueden seguir cargando con un Boletín Oficial que crece sin parar mientras su libertad mengua."
+    },
+    {
+     "id": "vox-0041",
+     "partido": "vox",
+     "subtema": "eco-burocracia",
+     "subtema_nombre": "Burocracia y regulación",
+     "titular": "Silencio administrativo positivo y declaración responsable como regla general",
+     "pagina": 28,
+     "texto": "41. Silencio administrativo positivo y declaración responsable como regla general. Si la Administración no contesta en plazo, el ciudadano ha de poder seguir adelante con su proyecto. Y si una actividad no entraña riesgo, basta con declararla para empezar a ejercerla. Quedan fuera, como excepción tasada, algunas materias que afectan a la soberanía nacional y al control de quién entra y se queda en España: nacionalidad, residencia, permisos de trabajo a extranjeros y, en general, inmigración. Ahí el silencio jamás jugará a favor de quien pretenda burlar nuestras leyes."
+    },
+    {
+     "id": "vox-0042",
+     "partido": "vox",
+     "subtema": "eco-burocracia",
+     "subtema_nombre": "Burocracia y regulación",
+     "titular": "Ley de Unidad de Mercado sin trámites adicionales entre comunidades",
+     "pagina": 28,
+     "texto": "42. España es un solo mercado y una sola Nación. Ley de Unidad de Mercado. Lo que es legal en una región de España, lo es en toda España. Una misma actividad económica no debe quedar sometida a requisitos administrativos diferentes e injustificados por razón del territorio en el que se ejerza. Cualquier empresa, profesional o producto que ya opere legalmente en una Comunidad Autónoma podrá hacerlo en el resto del territorio nacional sin trámites, licencias ni registros adicionales. Garantizar la unidad del mercado nacional mediante la eliminación de trabas administrativas y duplicidades regulatorias: no puede ser que un autónomo, un comerciante o un fabricante tenga que pedir diecisiete permisos distintos para vender lo mismo."
+    }
+   ]
+  },
+  {
+   "id": "energia-medioambiente",
+   "nombre": "Energía, clima y medio ambiente",
+   "subtemas": [
+    {
+     "id": "ener-modelo",
+     "nombre": "Modelo energético"
+    },
+    {
+     "id": "clima",
+     "nombre": "Cambio climático y emisiones"
+    },
+    {
+     "id": "agua",
+     "nombre": "Agua"
+    },
+    {
+     "id": "naturaleza",
+     "nombre": "Biodiversidad y espacios naturales"
+    },
+    {
+     "id": "residuos",
+     "nombre": "Residuos y economía circular"
+    },
+    {
+     "id": "animales",
+     "nombre": "Bienestar animal"
+    }
+   ],
+   "extractos": [
+    {
+     "id": "pp-0142",
+     "partido": "pp",
+     "subtema": "agua",
+     "subtema_nombre": "Agua",
+     "titular": "Pacto Nacional del Agua con 40.000 millones de inversión hasta 2030",
+     "pagina": 37,
+     "texto": "**126 PROMOVEREMOS UN PACTO NACIONAL DEL AGUA.** Dentro del Plan Nacional de Infraestructuras, movilizaremos hasta 40.000 millones de euros en inversiones hasta 2030. Modernizaremos los regadíos y generaremos recursos nuevos con infraestructuras, desalación y reutilización. Impulsaremos también soluciones de alta eficiencia a gran escala para el almacenamiento de energía como las centrales hidroeléctricas reversibles. Gestionar riesgos y prevenir inundaciones y sequías será prioritario. Las infraestructuras hidráulicas existentes se regirán por criterios claros y objetivos situando la seguridad y el mantenimiento de presas o la protección frente a avenidas y los sistemas de alerta temprana entre las prioridades."
+    },
+    {
+     "id": "pp-0218",
+     "partido": "pp",
+     "subtema": "agua",
+     "subtema_nombre": "Agua",
+     "titular": "Modernizar embalses y regadíos y reforzar la desalación y el agua depurada",
+     "pagina": 50,
+     "texto": "**199 GARANTIZAREMOS EL AGUA QUE NECESITAN EL CAMPO Y LA INDUSTRIA.** En el marco del Pacto Nacional del Agua, modernizaremos embalses y conducciones, renovaremos los regadíos para reducir su consumo de agua y energía, definiremos nuevos regadíos, ampliaremos el uso de agua depurada y reforzaremos la desalación donde sea necesaria."
+    },
+    {
+     "id": "pp-0225",
+     "partido": "pp",
+     "subtema": "naturaleza",
+     "subtema_nombre": "Biodiversidad y espacios naturales",
+     "titular": "Reformar la Ley de Montes y adaptar la fiscalidad al ciclo del monte",
+     "pagina": 50,
+     "texto": "**206 QUIEN CUIDE SU MONTE TENDRÁ MENOS PAPELES Y PAGARÁ MENOS IMPUESTOS.** La inacción no es conservación: el monte volverá a ser un activo económico. Reformaremos la Ley de Montes para facilitar la prevención, elaboraremos modelos de ordenación predefinidos y potenciaremos la agricultura y ganadería preventivas, la biomasa, los tratamientos selvícolas, los aprovechamientos colectivos y la industria forestal. Adaptaremos la fiscalidad al ciclo del monte para que pague menos quien lo cuide."
+    },
+    {
+     "id": "pp-0247",
+     "partido": "pp",
+     "subtema": "ener-modelo",
+     "subtema_nombre": "Modelo energético",
+     "titular": "Eliminar el calendario de cierre nuclear y extender la vida de las centrales",
+     "pagina": 54,
+     "texto": "**228 ELIMINAREMOS EL CALENDARIO DE CIERRE DE ALMARAZ, ASCÓ, VANDELLÓS, COFRENTES**\n\n**Y TRILLO.** En los primeros cien días de Gobierno tramitaremos la extensión de su vida útil con el visto bueno del Consejo de Seguridad Nuclear, garantizando la seguridad de las instalaciones. Reformularemos con realismo el Plan Nacional Integrado de Energía y Clima. Nuclear, renovables, almacenamiento y respaldo suficiente se complementarán, y todas las tecnologías competirán en igualdad en subastas, ayudas y regulación. Aprobaremos una estrategia nacional de energía nuclear y participaremos en las iniciativas europeas de reactores avanzados y de pequeños reactores modulares. Facilitaremos contratos de electricidad a largo plazo, que dan precios estables a la industria y a los hogares. La neutralidad tecnológica y la seguridad de suministro guiarán cada decisión. No será el Gobierno quien decida qué tecnología debe ganar, sino su capacidad para ofrecer energía segura, limpia y competitiva."
+    },
+    {
+     "id": "pp-0248",
+     "partido": "pp",
+     "subtema": "ener-modelo",
+     "subtema_nombre": "Modelo energético",
+     "titular": "Suprimir el impuesto eléctrico del 7 % y crear una Tarifa Social Única",
+     "pagina": 54,
+     "texto": "**229 REDUCIREMOS LA CARGA FISCAL DEL RECIBO DE LA LUZ Y CREAREMOS UNA TARIFA SOCIAL ÚNICA.** Eliminaremos de inmediato el impuesto del 7% a la producción eléctrica y reduciremos la carga fiscal del recibo. Aplicaremos un plan de choque para abaratar los servicios que ajustan la producción al consumo y mantienen estable el sistema eléctrico, cuyos costes se han multiplicado por ocho en los últimos años. Los hogares más vulnerables tendrán una Tarifa Social Única que sustituirá y mejorará los actuales bonos eléctrico y térmico. La ayuda llegará a quienes la necesitan y será compatible con cualquier contrato de luz y gas. Para el conjunto de los consumidores, aprobaremos un Estatuto del Consumidor Energético que refuerce sus derechos de información, transparencia y reclamación. También implantaremos modelos de contrato para electricidad, agua y gas, con condiciones comprensibles y un formato común que permita comparar ofertas. Quien se quede sin luz por un fallo del sistema recibirá una compensación automática, sin tener que reclamarla."
+    },
+    {
+     "id": "pp-0249",
+     "partido": "pp",
+     "subtema": "ener-modelo",
+     "subtema_nombre": "Modelo energético",
+     "titular": "Plan de choque de 18 meses para desbloquear el acceso a la red eléctrica",
+     "pagina": 54,
+     "texto": "**230 DESBLOQUEAREMOS EL ACCESO A LA RED ELÉCTRICA.** Prepararemos la red antes de que haga falta, con una planificación que se adapte a las nuevas necesidades. Anticiparemos la capacidad eléctrica necesaria en zonas industriales, logísticas y tecnológicas, y para viviendas y centros de datos. En 18 meses resolveremos, con un plan de choque, los problemas que frenan la conexión de estos proyectos. Revisaremos si la capacidad de conexión reservada corresponde a proyectos viables. Aprovecharemos mejor las redes existentes y daremos prioridad a las infraestructuras esenciales para transportar y distribuir electricidad. Mejoraremos las conexiones eléctricas con el resto de Europa."
+    },
+    {
+     "id": "pp-0250",
+     "partido": "pp",
+     "subtema": "ener-modelo",
+     "subtema_nombre": "Modelo energético",
+     "titular": "Plan nacional de seguridad del sistema eléctrico para evitar otro apagón",
+     "pagina": 54,
+     "texto": "**231 REFORZAREMOS EL SISTEMA ELÉCTRICO PARA EVITAR OTRO APAGÓN.** En seis meses actualizaremos las reglas de funcionamiento del sistema eléctrico. Aprobaremos un plan nacional para reforzar su seguridad y controlar las variaciones de tensión que puedan poner en riesgo el suministro. Supervisaremos la red en tiempo real, con alertas tempranas para detectar problemas y actuar a tiempo. Ninguna central de gas o hidroeléctrica que permita disponer de electricidad cuando se necesita cerrará sin una alternativa cuya capacidad para sustituirla esté técnicamente acreditada. Facilitaremos el almacenamiento de energía con baterías, centrales hidroeléctricas reversibles —que elevan agua a un embalse para generar electricidad después— y otras tecnologías competitivas. Modernizaremos la gestión de la red para reducir los costes de mantener estable el sistema. Cada incidente grave tendrá un informe público que explique sus causas y qué debe mejorarse para evitar que se repita."
+    },
+    {
+     "id": "pp-0251",
+     "partido": "pp",
+     "subtema": "clima",
+     "subtema_nombre": "Cambio climático y emisiones",
+     "titular": "Revisar los ritmos de descarbonización y frenar los calendarios imposibles",
+     "pagina": 55,
+     "texto": "**232 AFRONTAREMOS EL CAMBIO CLIMÁTICO CON RIGOR CIENTÍFICO.** Actuaremos desde la ciencia y sin dogmatismos. La lucha contra el cambio climático y la descarbonización son objetivos irrenunciables para Europa por razones ambientales, geoestratégicas y económicas. Pero ha llegado el momento de revisar los ritmos de cada sector atendiendo a tres factores: lo que está ocurriendo en el resto del mundo, la tecnología realmente disponible y la evolución de la demanda. Pondremos freno a la imposición de calendarios imposibles. Defendemos una transición ordenada, realista y justa, que haga compatible la protección del medioambiente con el crecimiento económico y el bienestar. Los ciudadanos no deben perder oportunidades ni sufrir un encarecimiento desproporcionado de la vida por las políticas climáticas. No impondremos obligaciones innecesarias y retiraremos las que perjudiquen la competitividad, la industria o el empleo."
+    },
+    {
+     "id": "pp-0252",
+     "partido": "pp",
+     "subtema": "residuos",
+     "subtema_nombre": "Residuos y economía circular",
+     "titular": "Economía circular sin obligaciones adicionales ni acelerar los tiempos",
+     "pagina": 55,
+     "texto": "**233 APROVECHAREMOS LA ECONOMÍA CIRCULAR QUE YA FUNCIONA** . La economía circular constituye una oportunidad para reducir residuos, aprovechar mejor los recursos y generar actividad económica. Creemos en la responsabilidad de los ciudadanos y en la iniciativa de las empresas para mejorar el cuidado del entorno. No impondremos obligaciones adicionales, no aceleraremos los tiempos ni desaprovecharemos las inversiones, infraestructuras y capacidades que ya tiene España."
+    },
+    {
+     "id": "vox-0044",
+     "partido": "vox",
+     "subtema": "clima",
+     "subtema_nombre": "Cambio climático y emisiones",
+     "titular": "Acabar con las imposiciones climáticas como el Pacto Verde y las ZBE",
+     "pagina": 29,
+     "texto": "44. Derogación o modificación de todas las leyes que dificultan la prosperidad y la libertad de trabajadores, familias y empresas españolas. Acabar con todas las imposiciones climáticas como el Pacto Verde que castigan nuestra industria, nuestro campo o que coartan la libertad de circulación de los españoles, como la imposición de ZBE."
+    },
+    {
+     "id": "vox-0054",
+     "partido": "vox",
+     "subtema": "ener-modelo",
+     "subtema_nombre": "Modelo energético",
+     "titular": "Impedir la instalación descontrolada de macro plantas solares y eólicas",
+     "pagina": 34,
+     "texto": "54. Impedir la destrucción de la riqueza agrícola y el patrimonio natural para la instalación descontrolada de macro plantas de energías renovables, solar y eólica."
+    },
+    {
+     "id": "vox-0055",
+     "partido": "vox",
+     "subtema": "naturaleza",
+     "subtema_nombre": "Biodiversidad y espacios naturales",
+     "titular": "Limpieza de montes, más medios contra incendios y penas a incendiarios",
+     "pagina": 34,
+     "texto": "55. Lucha contra los incendios. Limpieza y aprovechamiento de los montes. Revisión de las restricciones ambientales que obstaculizan las labores de prevención y aprovechamiento forestal. Prevención y lucha contra los incendios: protocolos comunes, coordinación de bomberos y protección civil de distintas administraciones y aumento de los medios humanos, materiales y tecnológicos. Endurecimiento de las penas a los incendiarios."
+    },
+    {
+     "id": "vox-0115",
+     "partido": "vox",
+     "subtema": "agua",
+     "subtema_nombre": "Agua",
+     "titular": "Plan Nacional del Agua con interconexión de todas las cuencas",
+     "pagina": 61,
+     "texto": "115. Plan Nacional del Agua. Interconexión de todas las cuencas que permita una gestión más eficiente del agua y pueda servir para reactivar económicamente a nuestro sector primario, así como para impulsar y modernizar los regadíos y la producción de energía. Al mismo tiempo, conclusión de las obras pendientes y desarrollo de las infraestructuras hidráulicas necesarias para garantizar la seguridad de los españoles ante las inundaciones."
+    }
+   ]
+  }
+ ]
+}

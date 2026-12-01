@@ -1,0 +1,16 @@
+{
+ "coincidencias": [
+  {"titulo": "Prohibir el burka y el niqab en los espacios públicos", "subtema": "igu-laicidad", "grado": "pleno", "matiz": "",
+   "a": [{"id": "pp-0052", "cita": "Prohibiremos el uso del burka y el niqab en los espacios públicos."}],
+   "b": [{"id": "vox-0071", "cita": "Prohibición del burka y el niqab en todos los espacios públicos y lugares donde se presten servicios públicos"}]},
+  {"titulo": "Limpiar cauces y barrancos y ejecutar las obras contra inundaciones", "subtema": "seg-emergencias", "grado": "pleno", "matiz": "",
+   "a": [{"id": "pp-0057", "cita": "Las confederaciones hidrográficas darán prioridad al mantenimiento, limpieza y ampliación de los cauces y barrancos"},
+         {"id": "pp-0057", "cita": "Ejecutaremos las obras necesarias, incluidas presas y embalses donde estén técnicamente justificadas, con especial atención al Mediterráneo."}],
+   "b": [{"id": "vox-0114", "cita": "Conclusión de las obras pendientes, conservación de cauces, adecuación de barrancos y desarrollo de las infraestructuras hidráulicas necesarias"}]},
+  {"titulo": "Reforzar la protección legal de los símbolos de España", "subtema": "inst-territorial", "grado": "parcial",
+   "matiz": "El PP propone una reforma legal que proteja los símbolos del Estado y de las comunidades autónomas; Vox, agravar las penas por ofensas y ultrajes a España y sus símbolos.",
+   "a": [{"id": "pp-0144", "cita": "Llevaremos a cabo una reforma legal que rehabilite y proteja los símbolos del Estado, incluidos los de las Comunidades Autónomas."}],
+   "b": [{"id": "vox-0105", "cita": "Las penas por las ofensas y ultrajes a España y sus símbolos o emblemas deben agravarse para que ninguna afrenta a ellos quede impune."}]}
+ ],
+ "choques": []
+}
