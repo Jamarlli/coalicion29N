@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/media/icono.png" width="88" alt="Coalición 29N">
+
 # Coalición 29N
 
 **Qué harán PP y Vox tras el 29N, según sus programas.**<br>
